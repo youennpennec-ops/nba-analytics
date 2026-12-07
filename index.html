@@ -242,7 +242,7 @@ footer {
 button,select{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:10px;cursor:pointer} nav button{border:0;border-radius:0;background:transparent;padding:16px;margin-right:12px} .filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.rankrow{display:grid;grid-template-columns:30px 38px minmax(0,1fr) 90px;align-items:center;gap:10px;padding:10px;border-bottom:1px solid var(--border);background:var(--panel)}.rankrow img{width:34px;height:34px;object-fit:contain}.rankrow strong{text-align:right;font-variant-numeric:tabular-nums}.rankrow small{color:var(--muted)}.game{cursor:pointer}.compare{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:8px;align-items:center;text-align:center;padding:12px;border-bottom:1px solid var(--border)}.compare span{color:var(--muted);font-size:12px}.summary{display:none}.games{grid-template-columns:1fr}.matchup{padding:10px;grid-template-columns:1fr 65px 1fr}.team img{width:44px;height:44px}.team-code{font-size:16px;margin-top:2px}.game-top,.game-footer{padding:8px 12px}.nav-content{gap:8px} [hidden]{display:none!important}
  
 #match{padding-top:12px}#match #back{padding:6px 10px;font-size:12px;margin-bottom:8px}#match .game-top{padding:6px 12px}#match .matchup{padding:6px 12px}#match .team img{width:38px;height:38px}#match .team-name{margin:2px 0}#match .game-footer{display:none}#match h2{font-size:15px;margin:12px 0 8px}#match .compare{padding:8px 6px;grid-template-columns:1fr 1.5fr 1fr;font-size:14px}#match .compare span{font-size:11px}.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.match-grid .game{cursor:default}.match-grid .compare:last-child{border-bottom:0}.match-grid h3{font-size:12px;color:var(--accent);margin:0;padding:10px;border-bottom:1px solid var(--border)}.match-grid .adv{color:var(--green)}.match-grid .teamheads{color:var(--muted);font-size:11px}.match-tabs{display:flex;gap:8px;margin:12px 0}.match-tabs button:disabled{opacity:.5;cursor:default}.match-tabs button{font-size:12px;padding:7px 10px}header{padding:12px 20px}nav button{padding:10px 12px}.nav-active{padding:10px 12px}@media(max-width:650px){.match-grid{grid-template-columns:1fr}.match-tabs{flex-wrap:wrap}}
-</style>
+.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:3px}.dots span{padding:3px 5px;border-radius:4px;color:white!important;font-size:10px!important}.dots .win{background:#16794d}.dots .loss{background:#a62d40}.empty-h2h{padding:12px}.match-grid{align-items:start} #match .filters{margin-bottom:10px}</style>
 </head>
 
 <body>
@@ -250,7 +250,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">NBA<span>ANALYTICS</span></div>
-        <div class="version">V0.3.1</div>
+        <div class="version">V0.5.0</div>
     </div>
 </header>
 
@@ -466,7 +466,34 @@ el("ranking").innerHTML=rows.slice(0,Number(el("limit").value)).map((t,i)=>'<div
 }
 for(const id of ["metric","conference","limit"])el(id).onchange=renderRanks;
 async function loadStandings(){try{const r=await fetch("data/standings.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error();const d=await r.json();if(!Array.isArray(d.teams)||d.teams.length!==30)throw Error();standings=d.teams;el("rankUpdated").textContent="Saison "+(d.season-1)+"-"+d.season+" · "+new Date(d.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris"});renderRanks()}catch{el("ranking").textContent="Classements indisponibles."}}
-function openMatch(id){const g=allGames.find(g=>String(g.id)===id);if(!g)return;const a=standings.find(t=>String(t.id)===String(g.away.id)),h=standings.find(t=>String(t.id)===String(g.home.id));let html=gameHTML(g);if(a&&h){const rows=[["Classement conférence",t=>t.conference_rank+"e"],["Bilan",t=>t.wins+"-"+t.losses],["Victoires",t=>pct(t.win_pct)],["Forme · 10 matchs",t=>t.last10],["Série",t=>t.streak],["Domicile",t=>t.home],["Extérieur",t=>t.away],["Points marqués",t=>num(t.points_for)+" · "+t.offense_rank+"e"],["Points encaissés",t=>num(t.points_against)+" · "+t.defense_rank+"e"],["Différentiel",t=>num(t.differential)]];const better=[t=>-t.conference_rank,t=>t.win_pct,t=>t.win_pct,t=>ratio(t.last10),null,t=>ratio(t.home),t=>ratio(t.away),t=>t.points_for,t=>-t.points_against,t=>t.differential];const block=(title,indices)=>'<section class="game"><h3>'+title+'</h3><div class="compare teamheads"><strong>'+escapeHTML(a.abbreviation)+'</strong><span>SAISON</span><strong>'+escapeHTML(h.abbreviation)+'</strong></div>'+indices.map(i=>{const [label,f]=rows[i],b=better[i];return '<div class="compare"><strong class="'+(b&&b(a)>b(h)?'adv':'')+'">'+escapeHTML(f(a))+'</strong><span>'+label+'</span><strong class="'+(b&&b(h)>b(a)?'adv':'')+'">'+escapeHTML(f(h))+'</strong></div>'}).join("")+'</section>';html+='<div class="match-tabs"><button aria-current="page">Synthèse</button><button disabled>H2H · à venir</button><button disabled>Joueurs · à venir</button></div><div class="match-grid">'+block("CLASSEMENT & FORME",[0,1,2,3,4,5,6])+block("ATTAQUE & DÉFENSE",[7,8,9])+'</div>'}else html+='<p>Classements indisponibles.</p>';html+='<p class="subtitle">Historique H2H et statistiques joueurs : à venir.</p>';el("matchContent").innerHTML=html;page("match")}
+
+let history=null, activeGame=null;
+const historyReady=fetch("data/history.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{if(!Array.isArray(d.games))throw Error();history=d.games}).catch(()=>{history=null});
+function sample(g,id,venue,n){
+ return history.filter(m=>new Date(m.date_utc)<new Date(g.date_utc)&&(venue!=="away"&&String(m.home.id)===String(id)||venue!=="home"&&String(m.away.id)===String(id))).sort((a,b)=>new Date(b.date_utc)-new Date(a.date_utc)).slice(0,n).map(m=>{const home=String(m.home.id)===String(id);return {p:home?m.home.score:m.away.score,c:home?m.away.score:m.home.score}});
+}
+function stats(s){const n=s.length,w=s.filter(m=>m.p>m.c).length;return {n,w,l:n-w,p:n?s.reduce((a,m)=>a+m.p,0)/n:null,c:n?s.reduce((a,m)=>a+m.c,0)/n:null}}
+function renderHistory(){
+ const g=activeGame;if(!g||!el("historyBody"))return;
+ if(!history){el("historyBody").textContent="Historique indisponible.";return}
+ const n=Number(el("period").value),v=el("venue").value;
+ const a=sample(g,g.away.id,v==="match"?"away":v,n),h=sample(g,g.home.id,v==="match"?"home":v,n),x=stats(a),y=stats(h);
+ const fmt=z=>z===null?"—":num(z), rate=z=>z.n?pct(z.w/z.n):"—";
+ const row=(label,l,r)=>'<div class="compare"><strong>'+l+'</strong><span>'+label+'</span><strong>'+r+'</strong></div>';
+ const dots=s=>'<div class="dots">'+s.slice(0,10).reverse().map(m=>'<span class="'+(m.p>m.c?"win":"loss")+'" title="'+m.p+' - '+m.c+'">'+(m.p>m.c?"V":"D")+'</span>').join("")+'</div>';
+ const head='<div class="compare teamheads"><strong>'+escapeHTML(g.away.abbreviation)+'</strong><span>ÉCHANTILLON</span><strong>'+escapeHTML(g.home.abbreviation)+'</strong></div>';
+ el("historyBody").innerHTML='<div class="match-grid"><section class="game"><h3>FORME RÉCENTE</h3>'+head+row("Matchs",x.n,y.n)+row("Bilan",x.w+"-"+x.l,y.w+"-"+y.l)+row("Victoires",rate(x),rate(y))+row("10 derniers · récent à droite",dots(a),dots(h))+'</section><section class="game"><h3>ATTAQUE & DÉFENSE</h3>'+head+row("Points marqués",fmt(x.p),fmt(y.p))+row("Points encaissés",fmt(x.c),fmt(y.c))+row("Différentiel",fmt(x.n?x.p-x.c:null),fmt(y.n?y.p-y.c:null))+row("Total moyen",fmt(x.n?x.p+x.c:null),fmt(y.n?y.p+y.c:null))+'</section></div>';
+ const ids=[String(g.away.id),String(g.home.id)];
+ const matches=history.filter(m=>new Date(m.date_utc)<new Date(g.date_utc)&&ids.includes(String(m.home.id))&&ids.includes(String(m.away.id))).sort((a,b)=>new Date(b.date_utc)-new Date(a.date_utc));
+ el("h2hBody").innerHTML='<section class="game"><h3>CONFRONTATIONS DIRECTES · '+matches.length+' MATCH(S)</h3>'+(matches.length?matches.map(m=>row(new Date(m.date_utc).toLocaleDateString("fr-FR",{timeZone:"Europe/Paris"}),escapeHTML(m.away.name)+" "+m.away.score,m.home.score+" "+escapeHTML(m.home.name))).join(""):'<p class="empty-h2h">Aucune confrontation cette saison avant ce match.</p>')+'</section>';
+}
+function openMatch(id){
+ const g=allGames.find(g=>String(g.id)===id);if(!g)return;activeGame=g;
+ el("matchContent").innerHTML=gameHTML(g)+'<div class="match-tabs"><button id="summaryTab" aria-current="page">Synthèse</button><button id="h2hTab">H2H</button><button disabled>Joueurs · à venir</button></div><div id="summaryPanel"><div class="filters"><select id="period" aria-label="Période"><option value="10000">Saison complète</option><option value="5">5 derniers matchs</option><option value="10" selected>10 derniers matchs</option><option value="20">20 derniers matchs</option></select><select id="venue" aria-label="Lieu"><option value="all">Tous terrains</option><option value="match">Conditions du match</option><option value="home">Domicile</option><option value="away">Extérieur</option></select></div><div id="historyBody">Chargement…</div></div><div id="h2hBody" hidden></div>';
+ for(const k of ["period","venue"])el(k).onchange=renderHistory;
+ function tab(h){el("summaryPanel").hidden=h;el("h2hBody").hidden=!h;el("summaryTab").classList.toggle("nav-active",!h);el("h2hTab").classList.toggle("nav-active",h)}
+ el("summaryTab").onclick=()=>tab(false);el("h2hTab").onclick=()=>tab(true);tab(false);page("match");historyReady.then(()=>{if(activeGame===g)renderHistory()});
+}
 el("games").addEventListener("click",e=>{const g=e.target.closest("[data-game]");if(g)openMatch(g.dataset.game)});
 el("games").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){const g=e.target.closest("[data-game]");if(g){e.preventDefault();openMatch(g.dataset.game)}}});
 loadGames();loadStandings();
