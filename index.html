@@ -238,6 +238,8 @@ footer {
     .brand { font-size: 20px; }
     h1 { font-size: 24px; }
 }
+
+button,select{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:10px;cursor:pointer} nav button{border:0;border-radius:0;background:transparent;padding:16px;margin-right:12px} .filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.rankrow{display:grid;grid-template-columns:30px 38px minmax(0,1fr) 90px;align-items:center;gap:10px;padding:10px;border-bottom:1px solid var(--border);background:var(--panel)}.rankrow img{width:34px;height:34px;object-fit:contain}.rankrow strong{text-align:right;font-variant-numeric:tabular-nums}.rankrow small{color:var(--muted)}.game{cursor:pointer}.compare{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:8px;align-items:center;text-align:center;padding:12px;border-bottom:1px solid var(--border)}.compare span{color:var(--muted);font-size:12px}.summary{display:none}.games{grid-template-columns:1fr}.matchup{padding:10px;grid-template-columns:1fr 65px 1fr}.team img{width:44px;height:44px}.team-code{font-size:16px;margin-top:2px}.game-top,.game-footer{padding:8px 12px}.nav-content{gap:8px} [hidden]{display:none!important}
 </style>
 </head>
 
@@ -246,17 +248,17 @@ footer {
 <header>
     <div class="header-content">
         <div class="brand">NBA<span>ANALYTICS</span></div>
-        <div class="version">V0.2.0</div>
+        <div class="version">V0.3.0</div>
     </div>
 </header>
 
 <nav>
     <div class="nav-content">
-        <div class="nav-active">ACCUEIL</div>
+        <button class="nav-active" data-page="home">ACCUEIL</button><button data-page="rank">CLASSEMENTS</button>
     </div>
 </nav>
 
-<main>
+<main id="home">
     <div class="eyebrow">NBA / MATCH CENTER</div>
     <h1>Les matchs de la nuit</h1>
     <div class="subtitle" id="night">Chargement...</div>
@@ -281,7 +283,7 @@ footer {
     <h2 class="section-title">PROGRAMME NBA</h2>
 
     <div class="games" id="games"></div>
-</main>
+</main><main id="rank" hidden><div class="eyebrow">NBA / RANKINGS</div><h1>Classements NBA</h1><p class="subtitle" id="rankUpdated"></p><div class="filters"><select id="metric" aria-label="Classement"></select><select id="conference" aria-label="Conférence"><option value="">NBA entière</option><option value="Eastern Conference">Est</option><option value="Western Conference">Ouest</option></select><select id="limit" aria-label="Nombre d’équipes"><option>5</option><option>10</option><option selected>30</option></select></div><div id="ranking"></div></main><main id="match" hidden><button id="back">← Retour aux matchs</button><div id="matchContent"></div></main>
 
 <footer>
     <div id="updated"></div>
@@ -344,7 +346,7 @@ function gameHTML(game) {
         game.status === "STATUS_HALFTIME";
 
     return `
-        <article class="game">
+        <article class="game" tabindex="0" role="button" data-game="${escapeHTML(game.id)}">
             <div class="game-top">
                 <div class="game-time">
                     ${escapeHTML(game.time_fr)}
@@ -388,6 +390,7 @@ async function loadGames() {
         if (!Array.isArray(data.games))
             throw new Error("Format JSON invalide");
 
+        allGames = data.games;
         const games = data.games.sort(
             (a, b) => new Date(a.date_utc) -
                       new Date(b.date_utc)
@@ -435,7 +438,36 @@ async function loadGames() {
     }
 }
 
-loadGames();
+
+let allGames=[], standings=[];
+const el=id=>document.getElementById(id);
+const pct=x=>(x*100).toLocaleString("fr-FR",{maximumFractionDigits:1})+" %";
+const num=x=>Number(x).toLocaleString("fr-FR",{minimumFractionDigits:1,maximumFractionDigits:1});
+function ratio(s){const [w,l]=String(s).split("-").map(Number);return w+l>0?w/(w+l):-1}
+const metrics=[
+["Général",t=>t.win_pct,pct,true],["Classement conférence",t=>t.conference_rank,x=>x,false],
+["Meilleures attaques",t=>t.points_for,num,true],["Moins bonnes attaques",t=>t.points_for,num,false],
+["Meilleures défenses",t=>t.points_against,num,false],["Moins bonnes défenses",t=>t.points_against,num,true],
+["Différentiel",t=>t.differential,num,true],["Forme · 10 matchs",t=>ratio(t.last10),pct,true],
+["Domicile",t=>ratio(t.home),pct,true],["Extérieur",t=>ratio(t.away),pct,true]];
+el("metric").innerHTML=metrics.map((m,i)=>'<option value="'+i+'">'+m[0]+'</option>').join("");
+function page(id){for(const p of ["home","rank","match"])el(p).hidden=p!==id;document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("nav-active",b.dataset.page===(id==="match"?"home":id)));window.scrollTo(0,0)}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>page(b.dataset.page));
+el("back").onclick=()=>page("home");
+function renderRanks(){
+if(!standings.length)return;
+const [label,get,fmt,desc]=metrics[Number(el("metric").value)];
+if(Number(el("metric").value)===1&&!el("conference").value)el("conference").value="Eastern Conference";
+const conf=el("conference").value;
+const rows=standings.filter(t=>!conf||t.conference===conf).sort((a,b)=>(desc?-1:1)*(get(a)-get(b)));
+el("ranking").innerHTML=rows.slice(0,Number(el("limit").value)).map((t,i)=>'<div class="rankrow"><small>'+ (i+1)+'</small><img alt="" src="'+escapeHTML(t.logo)+'"><div>'+escapeHTML(t.name)+'<br><small>'+t.wins+' V · '+t.losses+' D</small></div><strong>'+fmt(get(t))+'</strong></div>').join("");
+}
+for(const id of ["metric","conference","limit"])el(id).onchange=renderRanks;
+async function loadStandings(){try{const r=await fetch("data/standings.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error();const d=await r.json();if(!Array.isArray(d.teams)||d.teams.length!==30)throw Error();standings=d.teams;el("rankUpdated").textContent="Saison "+(d.season-1)+"-"+d.season+" · "+new Date(d.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris"});renderRanks()}catch{el("ranking").textContent="Classements indisponibles."}}
+function openMatch(id){const g=allGames.find(g=>String(g.id)===id);if(!g)return;const a=standings.find(t=>String(t.id)===String(g.away.id)),h=standings.find(t=>String(t.id)===String(g.home.id));let html=gameHTML(g);if(a&&h){const rows=[["Classement conférence",t=>t.conference_rank+"e"],["Bilan",t=>t.wins+"-"+t.losses],["Victoires",t=>pct(t.win_pct)],["Forme · 10 matchs",t=>t.last10],["Série",t=>t.streak],["Domicile",t=>t.home],["Extérieur",t=>t.away],["Points marqués",t=>num(t.points_for)+" · "+t.offense_rank+"e"],["Points encaissés",t=>num(t.points_against)+" · "+t.defense_rank+"e"],["Différentiel",t=>num(t.differential)]];html+='<h2>Comparatif équipes</h2><div class="game">'+rows.map(([label,f])=>'<div class="compare"><strong>'+escapeHTML(f(a))+'</strong><span>'+label+'</span><strong>'+escapeHTML(f(h))+'</strong></div>').join("")+'</div>'}else html+='<p>Classements indisponibles.</p>';html+='<p class="subtitle">Historique H2H et statistiques joueurs : à venir.</p>';el("matchContent").innerHTML=html;page("match")}
+el("games").addEventListener("click",e=>{const g=e.target.closest("[data-game]");if(g)openMatch(g.dataset.game)});
+el("games").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){const g=e.target.closest("[data-game]");if(g){e.preventDefault();openMatch(g.dataset.game)}}});
+loadGames();loadStandings();
 </script>
 
 </body>
