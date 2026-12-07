@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NBA Analytics</title>
+
+<style>
+:root {
+    --bg: #090e17;
+    --panel: #111a28;
+    --border: #233044;
+    --text: #f1f5f9;
+    --muted: #8b9bb1;
+    --accent: #ff914d;
+    --green: #34d399;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #101725;
+    border-bottom: 1px solid var(--border);
+    padding: 20px;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.brand span { color: var(--accent); }
+
+.version {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+nav {
+    border-bottom: 1px solid var(--border);
+    padding: 0 20px;
+}
+
+.nav-content {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+}
+
+.nav-active {
+    padding: 17px 4px;
+    color: var(--accent);
+    border-bottom: 3px solid var(--accent);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 24px 20px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 28px;
+    margin: 8px 0;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.stat {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.stat-label {
+    color: var(--muted);
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.stat-value {
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.online { color: var(--green); }
+
+.section-title {
+    font-size: 16px;
+    margin: 26px 0 15px;
+}
+
+.games {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.game {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: border-color .2s;
+}
+
+.game:hover {
+    border-color: var(--accent);
+}
+
+.game-top {
+    padding: 13px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.game-time {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.status {
+    font-size: 10px;
+    font-weight: bold;
+    color: var(--accent);
+    background: #ff914d15;
+    padding: 6px 9px;
+    border-radius: 6px;
+}
+
+.matchup {
+    display: grid;
+    grid-template-columns: 1fr 60px 1fr;
+    align-items: center;
+    padding: 25px 10px;
+}
+
+.team {
+    text-align: center;
+    min-width: 0;
+}
+
+.team img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.team-code {
+    font-size: 20px;
+    font-weight: 900;
+    margin-top: 8px;
+}
+
+.team-name {
+    font-size: 12px;
+    margin: 6px 0;
+}
+
+.team-location {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.versus {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.game-footer {
+    padding: 12px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    border-top: 1px solid var(--border);
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    padding: 30px 15px;
+}
+
+.error {
+    padding: 20px;
+    color: #f87171;
+}
+
+@media (max-width: 650px) {
+    main { padding: 20px 14px; }
+    .games { grid-template-columns: 1fr; }
+    .summary { gap: 8px; }
+    .stat { padding: 12px 9px; }
+    .stat-value { font-size: 19px; }
+    .stat-label { font-size: 9px; }
+    .brand { font-size: 20px; }
+    h1 { font-size: 24px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-content">
+        <div class="brand">NBA<span>ANALYTICS</span></div>
+        <div class="version">V0.2.0</div>
+    </div>
+</header>
+
+<nav>
+    <div class="nav-content">
+        <div class="nav-active">ACCUEIL</div>
+    </div>
+</nav>
+
+<main>
+    <div class="eyebrow">NBA / MATCH CENTER</div>
+    <h1>Les matchs de la nuit</h1>
+    <div class="subtitle" id="night">Chargement...</div>
+
+    <div class="summary">
+        <div class="stat">
+            <div class="stat-label">Rencontres</div>
+            <div class="stat-value" id="total">—</div>
+        </div>
+
+        <div class="stat">
+            <div class="stat-label">Premier match</div>
+            <div class="stat-value" id="first">—</div>
+        </div>
+
+        <div class="stat">
+            <div class="stat-label">Source</div>
+            <div class="stat-value" id="source">—</div>
+        </div>
+    </div>
+
+    <h2 class="section-title">PROGRAMME NBA</h2>
+
+    <div class="games" id="games"></div>
+</main>
+
+<footer>
+    <div id="updated"></div>
+    <p>NBA Analytics · Données ESPN · Heure française</p>
+</footer>
+
+<script>
+const escapeHTML = value => String(value ?? "").replace(
+    /[&<>"']/g,
+    char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[char]
+);
+
+function formatDate(date) {
+    return new Intl.DateTimeFormat("fr-FR", {
+        weekday: "long",
+        day: "numeric",
+        month: "long",
+        timeZone: "Europe/Paris"
+    }).format(date);
+}
+
+function getStatus(game) {
+    if (game.completed) return "TERMINÉ";
+    if (game.status === "STATUS_IN_PROGRESS")
+        return "EN DIRECT";
+    if (game.status === "STATUS_HALFTIME")
+        return "MI-TEMPS";
+    if (game.status === "STATUS_SCHEDULED")
+        return "À VENIR";
+    return game.status.replace("STATUS_", "");
+}
+
+function teamHTML(team, location) {
+    return `
+        <div class="team">
+            <img src="${escapeHTML(team.logo)}"
+                 alt="${escapeHTML(team.name)}">
+            <div class="team-code">
+                ${escapeHTML(team.abbreviation)}
+            </div>
+            <div class="team-name">
+                ${escapeHTML(team.name)}
+            </div>
+            <div class="team-location">
+                ${location}
+            </div>
+        </div>
+    `;
+}
+
+function gameHTML(game) {
+    const showScore = game.completed ||
+        game.status === "STATUS_IN_PROGRESS" ||
+        game.status === "STATUS_HALFTIME";
+
+    return `
+        <article class="game">
+            <div class="game-top">
+                <div class="game-time">
+                    ${escapeHTML(game.time_fr)}
+                </div>
+                <div class="status">
+                    ${escapeHTML(getStatus(game))}
+                </div>
+            </div>
+
+            <div class="matchup">
+                ${teamHTML(game.away, "EXTÉRIEUR")}
+                <div class="versus">
+                    ${showScore
+                        ? escapeHTML(game.away.score) +
+                          " - " +
+                          escapeHTML(game.home.score)
+                        : "VS"}
+                </div>
+                ${teamHTML(game.home, "DOMICILE")}
+            </div>
+
+            <div class="game-footer">
+                ${escapeHTML(game.venue || "")}
+            </div>
+        </article>
+    `;
+}
+
+async function loadGames() {
+    try {
+        const response = await fetch(
+            "data/games.json?t=" + Date.now(),
+            { cache: "no-store" }
+        );
+
+        if (!response.ok)
+            throw new Error("JSON indisponible");
+
+        const data = await response.json();
+
+        if (!Array.isArray(data.games))
+            throw new Error("Format JSON invalide");
+
+        const games = data.games.sort(
+            (a, b) => new Date(a.date_utc) -
+                      new Date(b.date_utc)
+        );
+
+        const start = new Date(data.night + "T12:00:00Z");
+        const end = new Date(start);
+        end.setUTCDate(end.getUTCDate() + 1);
+
+        document.getElementById("night").textContent =
+            formatDate(start) + " → " + formatDate(end);
+
+        document.getElementById("total").textContent =
+            games.length;
+
+        document.getElementById("first").textContent =
+            games.length ? games[0].time_fr : "—";
+
+        document.getElementById("source").textContent =
+            data.source;
+
+        document.getElementById("source")
+            .classList.add("online");
+
+        document.getElementById("games").innerHTML =
+            games.length
+                ? games.map(gameHTML).join("")
+                : "<p>Aucune rencontre programmée.</p>";
+
+        document.getElementById("updated").textContent =
+            "Dernière synchronisation : " +
+            new Date(data.updated_at).toLocaleString(
+                "fr-FR",
+                { timeZone: "Europe/Paris" }
+            );
+
+    } catch (error) {
+        document.getElementById("night").textContent =
+            "Données indisponibles";
+
+        document.getElementById("games").innerHTML =
+            '<div class="error">' +
+            "Impossible de charger les rencontres NBA." +
+            "</div>";
+    }
+}
+
+loadGames();
+</script>
+
+</body>
+</html>
