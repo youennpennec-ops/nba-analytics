@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-08T11:55:30.954926+01:00",
+  "updated_at": "2026-12-08T22:21:43.097364+01:00",
   "teams": [
     {
       "id": "1",
@@ -256,16 +256,16 @@
             "injury_updated_at": null
           },
           {
-            "id": "3146557",
-            "name": "Jock Landale",
+            "id": "5106262",
+            "name": "Zuby Ejiofor",
             "position": "C",
             "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "5106262",
-            "name": "Zuby Ejiofor",
+            "id": "3146557",
+            "name": "Jock Landale",
             "position": "C",
             "rank": 3,
             "status": null,
@@ -700,16 +700,16 @@
             "injury_updated_at": null
           },
           {
-            "id": "3134916",
-            "name": "Jordan McLaughlin",
+            "id": "5037871",
+            "name": "Dylan Harper",
             "position": "PG",
             "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "5037871",
-            "name": "Dylan Harper",
+            "id": "3134916",
+            "name": "Jordan McLaughlin",
             "position": "PG",
             "rank": 3,
             "status": null,
@@ -800,16 +800,16 @@
             "injury_updated_at": null
           },
           {
-            "id": "6578",
-            "name": "Harrison Barnes",
+            "id": "4395723",
+            "name": "Keldon Johnson",
             "position": "SF",
             "rank": 3,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4395723",
-            "name": "Keldon Johnson",
+            "id": "5061568",
+            "name": "Carter Bryant",
             "position": "SF",
             "rank": 4,
             "status": null,
@@ -824,8 +824,8 @@
             "injury_updated_at": null
           },
           {
-            "id": "5061568",
-            "name": "Carter Bryant",
+            "id": "6578",
+            "name": "Harrison Barnes",
             "position": "SF",
             "rank": 6,
             "status": null,
@@ -874,16 +874,16 @@
             "injury_updated_at": null
           },
           {
-            "id": "6578",
-            "name": "Harrison Barnes",
+            "id": "4395723",
+            "name": "Keldon Johnson",
             "position": "PF",
             "rank": 5,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4395723",
-            "name": "Keldon Johnson",
+            "id": "6578",
+            "name": "Harrison Barnes",
             "position": "PF",
             "rank": 6,
             "status": null,
@@ -894,8 +894,8 @@
             "name": "Luke Kornet",
             "position": "PF",
             "rank": 7,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-08T18:19Z"
           },
           {
             "id": "5105337",
@@ -928,8 +928,8 @@
             "name": "Luke Kornet",
             "position": "C",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-08T18:19Z"
           },
           {
             "id": "5105809",
@@ -1002,16 +1002,16 @@
             "name": "Ty Jerome",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-07T23:07Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-08T17:55Z"
           },
           {
-            "id": "4781746",
-            "name": "Javon Small",
+            "id": "4431785",
+            "name": "Scotty Pippen Jr.",
             "position": "PG",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-07T23:08Z"
           },
           {
             "id": "4433083",
@@ -1022,20 +1022,20 @@
             "injury_updated_at": null
           },
           {
-            "id": "4683934",
-            "name": "Jahmai Mashack",
+            "id": "4781746",
+            "name": "Javon Small",
             "position": "PG",
             "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4431785",
-            "name": "Scotty Pippen Jr.",
+            "id": "4683934",
+            "name": "Jahmai Mashack",
             "position": "PG",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T23:08Z"
+            "status": null,
+            "injury_updated_at": null
           }
         ],
         "sg": [
@@ -1056,18 +1056,10 @@
             "injury_updated_at": null
           },
           {
-            "id": "4065733",
-            "name": "Ty Jerome",
-            "position": "SG",
-            "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-07T23:07Z"
-          },
-          {
             "id": "4683934",
             "name": "Jahmai Mashack",
             "position": "SG",
-            "rank": 4,
+            "rank": 3,
             "status": null,
             "injury_updated_at": null
           },
@@ -1075,9 +1067,17 @@
             "id": "4781746",
             "name": "Javon Small",
             "position": "SG",
-            "rank": 5,
+            "rank": 4,
             "status": null,
             "injury_updated_at": null
+          },
+          {
+            "id": "4431785",
+            "name": "Scotty Pippen Jr.",
+            "position": "SG",
+            "rank": 5,
+            "status": "Out",
+            "injury_updated_at": "2026-12-07T23:08Z"
           },
           {
             "id": "5105462",
@@ -1086,14 +1086,6 @@
             "rank": 6,
             "status": "Out",
             "injury_updated_at": "2026-11-07T17:24Z"
-          },
-          {
-            "id": "4431785",
-            "name": "Scotty Pippen Jr.",
-            "position": "SG",
-            "rank": 7,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T23:08Z"
           }
         ],
         "sf": [
@@ -1106,10 +1098,18 @@
             "injury_updated_at": null
           },
           {
+            "id": "2991070",
+            "name": "Jerami Grant",
+            "position": "SF",
+            "rank": 2,
+            "status": "Out",
+            "injury_updated_at": "2026-12-07T23:09Z"
+          },
+          {
             "id": "4684806",
             "name": "Taylor Hendricks",
             "position": "SF",
-            "rank": 2,
+            "rank": 3,
             "status": null,
             "injury_updated_at": null
           },
@@ -1117,7 +1117,7 @@
             "id": "4595400",
             "name": "Olivier-Maxence Prosper",
             "position": "SF",
-            "rank": 3,
+            "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
@@ -1125,7 +1125,7 @@
             "id": "4433083",
             "name": "Cam Spencer",
             "position": "SF",
-            "rank": 4,
+            "rank": 5,
             "status": null,
             "injury_updated_at": null
           },
@@ -1133,7 +1133,7 @@
             "id": "4903027",
             "name": "Cedric Coward",
             "position": "SF",
-            "rank": 5,
+            "rank": 6,
             "status": "Day-To-Day",
             "injury_updated_at": "2026-12-07T23:14Z"
           },
@@ -1141,7 +1141,7 @@
             "id": "4594326",
             "name": "Kris Murray",
             "position": "SF",
-            "rank": 6,
+            "rank": 7,
             "status": null,
             "injury_updated_at": null
           },
@@ -1149,7 +1149,7 @@
             "id": "5231919",
             "name": "Karim Lopez",
             "position": "SF",
-            "rank": 7,
+            "rank": 8,
             "status": null,
             "injury_updated_at": null
           },
@@ -1157,17 +1157,9 @@
             "id": "4683934",
             "name": "Jahmai Mashack",
             "position": "SF",
-            "rank": 8,
+            "rank": 9,
             "status": null,
             "injury_updated_at": null
-          },
-          {
-            "id": "2991070",
-            "name": "Jerami Grant",
-            "position": "SF",
-            "rank": 9,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T23:09Z"
           },
           {
             "id": "5105550",
@@ -1188,18 +1180,26 @@
             "injury_updated_at": null
           },
           {
-            "id": "4595400",
-            "name": "Olivier-Maxence Prosper",
+            "id": "4684806",
+            "name": "Taylor Hendricks",
             "position": "PF",
             "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4684806",
-            "name": "Taylor Hendricks",
+            "id": "2991070",
+            "name": "Jerami Grant",
             "position": "PF",
             "rank": 3,
+            "status": "Out",
+            "injury_updated_at": "2026-12-07T23:09Z"
+          },
+          {
+            "id": "4595400",
+            "name": "Olivier-Maxence Prosper",
+            "position": "PF",
+            "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
@@ -1207,7 +1207,7 @@
             "id": "4432810",
             "name": "Isaiah Stewart",
             "position": "PF",
-            "rank": 4,
+            "rank": 5,
             "status": null,
             "injury_updated_at": null
           },
@@ -1215,7 +1215,7 @@
             "id": "5112087",
             "name": "Jaylen Wells",
             "position": "PF",
-            "rank": 5,
+            "rank": 6,
             "status": null,
             "injury_updated_at": null
           },
@@ -1223,7 +1223,7 @@
             "id": "5231919",
             "name": "Karim Lopez",
             "position": "PF",
-            "rank": 6,
+            "rank": 7,
             "status": null,
             "injury_updated_at": null
           },
@@ -1231,17 +1231,9 @@
             "id": "5041935",
             "name": "Cameron Boozer",
             "position": "PF",
-            "rank": 7,
-            "status": "Out",
-            "injury_updated_at": "2026-11-23T23:07Z"
-          },
-          {
-            "id": "2991070",
-            "name": "Jerami Grant",
-            "position": "PF",
             "rank": 8,
             "status": "Out",
-            "injury_updated_at": "2026-12-07T23:09Z"
+            "injury_updated_at": "2026-11-23T23:07Z"
           },
           {
             "id": "5105550",
@@ -1313,12 +1305,12 @@
       },
       "lineup": [
         {
-          "id": "4065733",
-          "name": "Ty Jerome",
+          "id": "4433083",
+          "name": "Cam Spencer",
           "position": "PG",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-07T23:07Z"
+          "rank": 3,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4903027",
