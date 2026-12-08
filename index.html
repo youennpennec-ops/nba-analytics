@@ -250,7 +250,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">NBA<span>ANALYTICS</span></div>
-        <div class="version">V0.11.16</div>
+        <div class="version">V0.11.17</div>
     </div>
 </header>
 
@@ -808,7 +808,7 @@ async function renderChanges(){
  const [sampleLabel,sampleColor]=sample(before,n);
  const metric=(k,q)=>{if(!q)return "";const big=Math.abs(q.d)>=radarThresholds[k];return '<div class="change-metric"><span>'+k+'</span><strong style="color:'+(big?(q.d>0?'#22d3ee':'#ffb454'):'#94a3b8')+'">'+(q.d>0?'↑ +':q.d<0?'↓ ':'')+num(q.d)+'</strong><small>'+num(q.a)+' → '+num(q.b)+' · '+q.na+'/'+q.nb+' MJ</small></div>'};
  const card=row=>{const [label,color]=sample(row.na,row.nb);const priority=["PTS","REB","AST","PRA","PR","PA","RA","3PM","STL","BLK"].filter(k=>row.stats[k]&&Math.abs(row.stats[k].d)>=radarThresholds[k]).sort((a,b)=>Math.abs(row.stats[b].d)/radarThresholds[b]-Math.abs(row.stats[a].d)/radarThresholds[a]);return '<details class="change-card"><summary><strong>'+escapeHTML(row.name)+' ›</strong><small style="color:'+color+'">'+label+' · '+row.na+'/'+row.nb+' MJ</small><div class="change-metrics">'+metric("MIN",row.stats.MIN)+priority.slice(0,2).map(k=>metric(k,row.stats[k])).join("")+'</div><small>Titularisations : '+row.startsA+'/'+row.na+' → '+row.startsB+'/'+row.nb+'</small></summary><div class="change-metrics">'+keys.map(k=>metric(k,row.stats[k])).join("")+'</div></details>'};
- blocks.push('<div class="change-event"><div class="change-event-head"><strong>'+escapeHTML(team.name)+' · '+escapeHTML(name)+'</strong><span style="color:'+(current?'#22d3ee':'#ffb454')+'">'+(current?'↩ Retour observé':'⊘ Non-participation observée')+' · '+date+'</span><small>'+before+' MJ avant / '+n+' MJ depuis'+(out.has(pid)?' · OUT actuellement':'')+' · <span style="color:'+sampleColor+'">'+sampleLabel+'</span></small></div><div class="change-grid">'+rows.slice(0,4).map(card).join("")+'</div>'+(rows.length>4?'<details class="change-more"><summary>Autres joueurs ('+(rows.length-4)+')</summary><div class="change-grid">'+rows.slice(4).map(card).join("")+'</div></details>':'')+(!rows.length?'<p class="subtitle">Aucun changement notable documenté.</p>':'')+'</div>');
+ blocks.push('<div class="change-event"><div class="change-event-head"><strong>'+escapeHTML(name)+'</strong><span style="color:'+(current?'#22d3ee':'#ffb454')+'">'+(current?'↩ Retour observé':'⊘ Non-participation observée')+' · '+date+'</span><small>'+before+' MJ avant / '+n+' MJ depuis'+(out.has(pid)?' · OUT actuellement':'')+' · <span style="color:'+sampleColor+'">'+sampleLabel+'</span></small></div><div class="change-grid">'+rows.slice(0,4).map(card).join("")+'</div>'+(rows.length>4?'<details class="change-more"><summary>Autres joueurs ('+(rows.length-4)+')</summary><div class="change-grid">'+rows.slice(4).map(card).join("")+'</div></details>':'')+(!rows.length?'<p class="subtitle">Aucun changement notable documenté.</p>':'')+'</div>');
 
  }
  }
