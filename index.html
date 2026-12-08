@@ -250,7 +250,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">NBA<span>ANALYTICS</span></div>
-        <div class="version">V0.11.6</div>
+        <div class="version">V0.11.7</div>
     </div>
 </header>
 
@@ -260,7 +260,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
     </div>
 </nav>
 
-<main id="home"><div class="eyebrow">NBA / RADAR</div><h1>Radar NBA</h1><div class="match-tabs"><button class="nav-active" id="radarAbs">Absences</button><button id="radarReg">Régularité</button><button id="radarForm">Forme</button></div><section id="radar"><h2 class="section-title">Impact des absences</h2><p class="subtitle" id="radarStatus">Chargement…</p><div class="filters"><select id="radarSample" aria-label="Échantillon minimum"><option value="1">Tous les échantillons</option><option value="5">5 matchs minimum</option><option value="10">10 matchs minimum</option></select><button id="radarRefresh">Actualiser</button></div><div id="absMatchTabs" class="game-selector" aria-label="Rencontres"></div><div id="radarCards"></div></section><section id="regularity" hidden><div class="filters"><select id="regVenue"><option value="all">Tous terrains</option><option value="match">Conditions du match</option></select><select id="regRole" aria-label="Rôle"><option value="all">Tous les joueurs</option><option value="starter">Titulaires estimés</option></select><select id="regFreq" aria-label="Fréquence"><option value="8">80 % minimum</option><option value="9">90 % minimum</option><option value="10">100 %</option></select><button id="regRefresh">Actualiser</button></div><p class="subtitle" id="regStatus"></p><div class="reg-legend">★ 10/10 : cyan · 9/10 : jaune · 8/10 : gris</div><div id="regMatchTabs" class="game-selector" aria-label="Rencontres"></div><div id="regCards"></div></section><section id="formRadar" hidden><div class="filters"><select id="formRole"><option value="all">Tous les joueurs</option><option value="starter">Titulaires estimés</option></select><select id="formDirection"><option value="all">Toutes les évolutions</option><option value="up">Hausses</option><option value="down">Baisses</option></select><button id="formRefresh">Actualiser</button></div><div id="formMatchTabs" class="game-selector"></div><p id="formStatus" class="subtitle"></p><div id="formCards"></div></section></main><main id="schedule" hidden>
+<main id="home"><div class="eyebrow">NBA / RADAR</div><h1>Radar NBA</h1><div class="match-tabs"><button class="nav-active" id="radarAbs">Absences</button><button id="radarReg">Régularité</button><button id="radarForm">Forme</button><button id="radarChanges">Effectif</button></div><section id="radar"><h2 class="section-title">Impact des absences</h2><p class="subtitle" id="radarStatus">Chargement…</p><div class="filters"><select id="radarSample" aria-label="Échantillon minimum"><option value="1">Tous les échantillons</option><option value="5">5 matchs minimum</option><option value="10">10 matchs minimum</option></select><button id="radarRefresh">Actualiser</button></div><div id="absMatchTabs" class="game-selector" aria-label="Rencontres"></div><div id="radarCards"></div></section><section id="regularity" hidden><div class="filters"><select id="regVenue"><option value="all">Tous terrains</option><option value="match">Conditions du match</option></select><select id="regRole" aria-label="Rôle"><option value="all">Tous les joueurs</option><option value="starter">Titulaires estimés</option></select><select id="regFreq" aria-label="Fréquence"><option value="8">80 % minimum</option><option value="9">90 % minimum</option><option value="10">100 %</option></select><button id="regRefresh">Actualiser</button></div><p class="subtitle" id="regStatus"></p><div class="reg-legend">★ 10/10 : cyan · 9/10 : jaune · 8/10 : gris</div><div id="regMatchTabs" class="game-selector" aria-label="Rencontres"></div><div id="regCards"></div></section><section id="formRadar" hidden><div class="filters"><select id="formRole"><option value="all">Tous les joueurs</option><option value="starter">Titulaires estimés</option></select><select id="formDirection"><option value="all">Toutes les évolutions</option><option value="up">Hausses</option><option value="down">Baisses</option></select><button id="formRefresh">Actualiser</button></div><div id="formMatchTabs" class="game-selector"></div><p id="formStatus" class="subtitle"></p><div id="formCards"></div></section><section id="changesRadar" hidden><div class="filters"><select id="changeType"><option value="all">Absences et retours</option><option value="absence">Absences</option><option value="return">Retours</option></select><select id="changeSample"><option value="1">1 match minimum</option><option value="3">3 matchs minimum</option><option value="5">5 matchs minimum</option></select><button id="changeRefresh">Actualiser</button></div><div id="changeMatchTabs" class="game-selector"></div><p id="changeStatus" class="subtitle"></p><div id="changeCards"></div></section></main><main id="schedule" hidden>
     <div class="eyebrow">NBA / MATCH CENTER</div>
     <h1>Les matchs de la nuit</h1>
     <div class="subtitle" id="night">Chargement...</div>
@@ -605,7 +605,7 @@ function upcomingRadarGames(){return allGames.filter(g=>!g.completed&&new Date(g
 function syncGameTabs(){
  const games=upcomingRadarGames();
  if(!games.some(g=>String(g.id)===selectedRadarGame))selectedRadarGame=String(games[0]?.id||"");
- for(const [tabs,cards] of [["absMatchTabs","radarCards"],["regMatchTabs","regCards"],["formMatchTabs","formCards"]]){
+ for(const [tabs,cards] of [["absMatchTabs","radarCards"],["regMatchTabs","regCards"],["formMatchTabs","formCards"],["changeMatchTabs","changeCards"]]){
  const node=el(tabs);const old=node.scrollLeft;
  node.innerHTML=games.map(g=>'<button type="button" data-select-game="'+escapeHTML(String(g.id))+'" aria-pressed="'+(String(g.id)===selectedRadarGame)+'"><span>'+escapeHTML(g.away.abbreviation)+' – '+escapeHTML(g.home.abbreviation)+'</span><small>'+escapeHTML(g.time_fr)+'</small></button>').join("");
  node.scrollLeft=old;
@@ -615,7 +615,7 @@ function syncGameTabs(){
  if(games.length&&!sections.some(x=>!x.hidden)){empty=document.createElement("p");empty.className="subtitle game-empty";empty.textContent="Aucune comparaison disponible pour cette rencontre et ces filtres.";el(cards).append(empty)}
  }
 }
-for(const id of ["absMatchTabs","regMatchTabs","formMatchTabs"])el(id).onclick=e=>{const b=e.target.closest("[data-select-game]");if(b){selectedRadarGame=b.dataset.selectGame;syncGameTabs()}};
+for(const id of ["absMatchTabs","regMatchTabs","formMatchTabs","changeMatchTabs"])el(id).onclick=e=>{const b=e.target.closest("[data-select-game]");if(b){selectedRadarGame=b.dataset.selectGame;syncGameTabs()}};
 let radarRows=[],radarBusy=false;
 const radarThresholds={PTS:3,REB:1.5,AST:1.5,PRA:4,PR:3,PA:3,RA:2,MIN:5,"3PM":1,STL:.5,BLK:.5};
 function renderRadar(){
@@ -743,7 +743,49 @@ async function renderForm(){
 }
 el("formRole").onchange=renderForm;el("formDirection").onchange=renderForm;el("formRefresh").onclick=renderForm;
 el("formCards").onclick=e=>{const d=e.target.closest("[data-form-detail]");if(d){const row=el(d.dataset.formDetail);row.hidden=!row.hidden;d.setAttribute("aria-expanded",String(!row.hidden));return}const b=e.target.closest("[data-form-game]");if(b){openMatch(b.dataset.formGame);el("playersTab").click()}};
-for(const id of ["radarAbs","radarReg","radarForm"])el(id).onclick=()=>{el("radar").hidden=id!=="radarAbs";el("regularity").hidden=id!=="radarReg";el("formRadar").hidden=id!=="radarForm";for(const x of ["radarAbs","radarReg","radarForm"])el(x).classList.toggle("nav-active",x===id);if(id==="radarReg")renderRegularity();if(id==="radarForm")renderForm()};
+let changeBusy=false;
+async function renderChanges(){
+ if(changeBusy)return;changeBusy=true;el("changeStatus").textContent="Chargement…";
+ try{
+ const [p,live]=await Promise.all([fetch("data/players.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json()}),loadLive(),historyReady]);if(!history)throw Error();
+ const keys=["MIN","PTS","REB","AST","PRA","PR","PA","RA","3PM","STL","BLK"],min=Number(el("changeSample").value),type=el("changeType").value,byId=new Map(p.games.map(m=>[String(m.game_id),m])),avg=a=>a.reduce((x,y)=>x+y,0)/a.length;
+ el("changeCards").innerHTML=upcomingRadarGames().map(g=>{
+ const blocks=[];
+ for(const team of [g.away,g.home]){
+ const id=String(team.id),inj=live.injuries.teams.find(t=>String(t.id)===id)?.players||[],out=new Set(inj.filter(q=>String(q.status).toLowerCase()==="out").map(q=>String(q.id)));
+ const hist=history.filter(m=>[m.home.id,m.away.id].some(x=>String(x)===id)&&new Date(m.date_utc)<new Date(g.date_utc)).sort((a,b)=>new Date(b.date_utc)-new Date(a.date_utc));
+ const games=[];for(const h of hist){const m=byId.get(String(h.id));if(!m||!m.players.some(q=>String(q.team_id)===id))break;games.push({date:m.date_utc,players:m.players.filter(q=>String(q.team_id)===id)})}
+ const roster=new Map();for(const m of games.slice(0,20))for(const q of m.players)roster.set(String(q.id),q.name);
+ for(const [pid,name] of roster){
+ const states=games.map(m=>{const q=m.players.find(q=>String(q.id)===pid);return q?!q.did_not_play:null});
+ // Unknown roster rows are not evidence of an absence.
+ if(states[0]===null||states[0]===undefined)continue;
+ const current=states[0],kind=current?"return":"absence";if(type!=="all"&&type!==kind)continue;
+ let n=0;while(n<states.length&&states[n]===current)n++;
+ if(n<min||n>10||states[n]!==!current)continue;
+ let before=0;while(n+before<states.length&&states[n+before]===!current&&before<5)before++;
+ if(before<min)continue;
+ const afterGames=games.slice(0,n),beforeGames=games.slice(n,n+before);
+ const rows=[];
+ for(const [other,otherName] of roster){if(other===pid||out.has(other))continue;
+ const get=ms=>ms.map(m=>m.players.find(q=>String(q.id)===other&&!q.did_not_play)).filter(Boolean);
+ const a=get(beforeGames),b=get(afterGames);if(a.length<min||b.length<min)continue;
+ const stats={};for(const k of keys){const x=a.map(q=>playerValue(q,k)).filter(v=>v!==null),y=b.map(q=>playerValue(q,k)).filter(v=>v!==null);if(x.length<min||y.length<min)continue;const av=avg(x),bv=avg(y);stats[k]={a:av,b:bv,d:bv-av,na:x.length,nb:y.length}}
+ const score=Math.max(0,...Object.entries(stats).map(([k,q])=>Math.abs(q.d)/radarThresholds[k]));if(score<1)continue;
+ rows.push({name:otherName,stats,score});
+ }
+ rows.sort((a,b)=>b.score-a.score);if(!rows.length)continue;
+ const date=new Date(afterGames[afterGames.length-1].date).toLocaleDateString("fr-FR",{timeZone:"Europe/Paris"});
+ blocks.push('<div class="reg-team">'+escapeHTML(team.abbreviation)+' · '+(current?'↩ Retour observé':'⊘ Non-participation observée')+' : '+escapeHTML(name)+' · '+date+'</div><p class="subtitle">'+before+' MJ avant / '+n+' MJ depuis'+(out.has(pid)?' · OUT actuellement':'')+(Math.min(before,n)<5?' · Échantillon limité':'')+'</p><div class="reg-matrix-scroll"><table class="reg-matrix"><thead><tr><th>Joueur</th>'+keys.map(k=>'<th>'+k+'</th>').join("")+'</tr></thead><tbody>'+rows.map(row=>'<tr><th>'+escapeHTML(row.name)+'</th>'+keys.map(k=>{const q=row.stats[k];if(!q)return '<td>—</td>';const big=Math.abs(q.d)>=radarThresholds[k];return '<td><div class="form-cell '+(big?(q.d>0?'form-up':'form-down'):'')+'"><strong>'+(big?(q.d>0?'↑ ':'↓ '):'')+(q.d>=0?'+':'')+num(q.d)+'</strong><small>'+num(q.a)+' → '+num(q.b)+'</small><small>'+q.na+'/'+q.nb+' MJ</small></div></td>'}).join("")+'</tr>').join("")+'</tbody></table></div>');
+ }
+ }
+ return '<section class="radar-group" data-game="'+escapeHTML(String(g.id))+'"><div class="radar-match"><strong>'+escapeHTML(g.away.abbreviation)+' – '+escapeHTML(g.home.abbreviation)+'</strong><span>'+escapeHTML(g.time_fr)+'</span></div>'+(blocks.join("")||'<p class="subtitle">Aucune transition documentée avec suffisamment de données.</p>')+'</section>';
+ }).join("");
+ el("changeStatus").textContent="Transitions récentes documentées : 1 à 10 matchs depuis, jusqu’à 5 avant. Non-participation ≠ blessure. Lignes manquantes exclues. Associations descriptives, pas de causalité.";syncGameTabs();
+ }catch(e){el("changeStatus").textContent="Données indisponibles."}finally{changeBusy=false}
+}
+el("changeType").onchange=renderChanges;el("changeSample").onchange=renderChanges;el("changeRefresh").onclick=renderChanges;
+for(const id of ["radarAbs","radarReg","radarForm","radarChanges"])el(id).onclick=()=>{el("radar").hidden=id!=="radarAbs";el("regularity").hidden=id!=="radarReg";el("formRadar").hidden=id!=="radarForm";el("changesRadar").hidden=id!=="radarChanges";for(const x of ["radarAbs","radarReg","radarForm","radarChanges"])el(x).classList.toggle("nav-active",x===id);if(id==="radarReg")renderRegularity();if(id==="radarForm")renderForm();if(id==="radarChanges")renderChanges()};
 el("radarSample").onchange=renderRadar;el("radarRefresh").onclick=refreshRadar;
 el("radarCards").onclick=e=>{const b=e.target.closest("[data-radar-game]");if(b){openMatch(b.dataset.radarGame);el("impactTab").click()}};
 loadGames().then(()=>{syncGameTabs();return refreshRadar()});loadStandings();setInterval(()=>{if(!document.hidden&&!el("home").hidden)refreshRadar()},60000);
