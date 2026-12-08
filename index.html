@@ -250,7 +250,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">NBA<span>ANALYTICS</span></div>
-        <div class="version">V0.7.0</div>
+        <div class="version">V0.9.0</div>
     </div>
 </header>
 
@@ -512,7 +512,7 @@ async function initPlayers(g){
  function render(){const period=el("pp").value,team=el("pt").value,venue=el("pv").value,key=el("ps").value,groups=new Map();
  for(const p of entries){if(team&&String(p.team_id)!==team||venue&&p.home!==(venue==="home")||period==="h"&&p.opp!==ids.find(id=>id!==String(p.team_id)))continue;const id=p.id+"-"+p.team_id;if(!groups.has(id))groups.set(id,[]);const rows=groups.get(id);if(period==="h"||rows.length<Number(period))rows.push(p)}
  const rows=[...groups.entries()].sort((a,b)=>(mean(b[1],key)??-1)-(mean(a[1],key)??-1));const cols=[...new Set(["MIN","PTS","REB","AST","PRA",key])];
- el("playerList").innerHTML='<div class="player-scroll"><table class="player-table"><thead><tr><th>Joueur</th><th>MJ</th>'+cols.map(k=>'<th>'+k+'</th>').join("")+'</tr></thead><tbody>'+rows.map(([id,a])=>'<tr><td><button data-player="'+escapeHTML(id)+'">'+escapeHTML(a[0].name)+'</button>'+((announced[String(g.id)]?.[String(a[0].team_id)]||[]).includes(a[0].name)?' <small class="adv">START</small>':"")+'<small> '+escapeHTML(String(a[0].team_id)===ids[0]?g.away.abbreviation:g.home.abbreviation)+'</small></td><td>'+a.length+'</td>'+cols.map(k=>'<td>'+fmt(mean(a,k))+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
+ el("playerList").innerHTML='<div class="player-scroll"><table class="player-table"><thead><tr><th>Joueur</th><th>MJ</th>'+cols.map(k=>'<th>'+k+'</th>').join("")+'</tr></thead><tbody>'+rows.map(([id,a])=>'<tr><td><button data-player="'+escapeHTML(id)+'">'+escapeHTML(a[0].name)+'</button>'+((liveCache?.lineups.teams.find(t=>String(t.id)===String(a[0].team_id))?.lineup||[]).some(p=>String(p.id)===String(a[0].id))?' <small class="adv">EST.</small>':"")+'<small> '+escapeHTML(String(a[0].team_id)===ids[0]?g.away.abbreviation:g.home.abbreviation)+'</small></td><td>'+a.length+'</td>'+cols.map(k=>'<td>'+fmt(mean(a,k))+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
  function detail(){const a=groups.get(selected);if(!a){el("playerDetail").innerHTML="";return}const values=a.map(p=>playerValue(p,key)).filter(v=>v!==null);const max=Math.max(1,...values);el("playerDetail").innerHTML='<section class="game"><h3>'+escapeHTML(a[0].name)+' · '+key+' · '+a.length+' matchs</h3><div class="player-bars">'+a.slice().reverse().map(p=>{const v=playerValue(p,key);return '<div><small>'+new Date(p.date).toLocaleDateString("fr-FR",{day:"2-digit",month:"2-digit",timeZone:"Europe/Paris"})+'</small><span style="width:'+((v??0)/max*100)+'%"></span><strong>'+fmt(v)+'</strong></div>'}).join("")+'</div><label>Seuil ≥ <input id="playerThreshold" type="number" min="0" value="'+Math.max(0,Math.round(mean(a,key)??0))+'"></label><p id="playerFreq"></p></section>';function freq(){const n=Number(el("playerThreshold").value),hits=values.filter(v=>v>=n).length;el("playerFreq").textContent=values.length?hits+"/"+values.length+" · "+pct(hits/values.length)+" — fréquence historique":"Données indisponibles"}el("playerThreshold").oninput=freq;freq()}
  el("playerList").querySelectorAll("button[data-player]").forEach(b=>b.onclick=()=>{selected=b.dataset.player;detail();el("playerDetail").scrollIntoView({block:"nearest"})});detail();
  }
@@ -521,19 +521,31 @@ async function initPlayers(g){
 }
 
 
-const announced={"401937103":{"14":["Davion Mitchell","Klay Thompson","Pelle Larsson","Bobby Portis","Bam Adebayo"],"11":["Tyrese Haliburton","Andrew Nembhard","Aaron Nesmith","Pascal Siakam","Ivica Zubac"]}};
+const liveURL="https://raw.githubusercontent.com/youennpennec-ops/nba-analytics/main/data/";
+let liveCache=null, liveAt=0;
+async function loadLive(){
+ if(liveCache&&Date.now()-liveAt<60000)return liveCache;
+ const read=async n=>{const r=await fetch(liveURL+n+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error(n);return r.json()};
+ const [lineups,injuries]=await Promise.all([read("lineups.json"),read("injuries.json")]);
+ liveCache={lineups,injuries};liveAt=Date.now();return liveCache;
+}
 async function initImpact(g){
- const panel=el("impactPanel");if(panel.dataset.game===String(g.id))return;panel.textContent="Chargement…";
+ const panel=el("impactPanel");if(panel.dataset.game===String(g.id)&&Date.now()-liveAt<60000)return;panel.textContent="Chargement…";
  try{
  playerDataPromise??=fetch("data/players.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json()}).catch(e=>{playerDataPromise=null;throw e});
  const [d]=await Promise.all([playerDataPromise,historyReady]);if(!panel.isConnected||activeGame!==g)return;
  const ids=[String(g.away.id),String(g.home.id)], hist=new Map(history.map(m=>[String(m.id),m]));
  const games=d.games.filter(m=>new Date(m.date_utc)<new Date(g.date_utc)&&hist.has(String(m.game_id)));
- const lineup=announced[String(g.id)]||{};
+ const live=await loadLive();if(!panel.isConnected||activeGame!==g)return;
+ const lineup=Object.fromEntries(live.lineups.teams.filter(t=>ids.includes(String(t.id))&&t.lineup.length===5).map(t=>[String(t.id),t.lineup.map(p=>p.name)]));
+ const injured=id=>live.injuries.teams.find(t=>String(t.id)===id)?.players||[];
+ const out=id=>injured(id).filter(p=>String(p.status).toLowerCase()==="out");
+ const injuryHTML=id=>injured(id).map(p=>'<div>'+escapeHTML(p.name)+' · <strong class="'+(String(p.status).toLowerCase()==="out"?"negative":"")+'">'+escapeHTML(p.status||"Inconnu")+'</strong></div>').join("")||"Aucun signalement dans le rapport";
+
  const names=new Map();for(const m of games)for(const p of m.players)if(ids.includes(String(p.team_id)))names.set(String(p.team_id)+":"+p.id,p);
  const teamName=id=>id===ids[0]?g.away.name:g.home.name;
  const roster=id=>[...names.values()].filter(p=>String(p.team_id)===id).sort((a,b)=>a.name.localeCompare(b.name));
- panel.innerHTML='<div class="match-grid">'+ids.map(id=>'<section class="game"><h3>'+escapeHTML(teamName(id))+' · CINQ MAJEUR</h3><div class="lineup-list">'+(lineup[id]?lineup[id].map(n=>'<div>'+escapeHTML(n)+'</div>').join(""):'Composition non renseignée')+'</div></section>').join("")+'</div><p class="subtitle">Compositions : Underdog NBA, saisie manuelle pour cette rencontre.</p><div class="filters"><select id="impactTeam">'+ids.map(id=>'<option value="'+escapeHTML(id)+'">'+escapeHTML(teamName(id))+'</option>').join("")+'</select><select id="impactAbsent"></select><select id="impactStat">'+playerKeys.map(k=>'<option>'+k+'</option>').join("")+'</select><label><input type="checkbox" id="impactStarters" checked> Titulaires annoncés uniquement</label></div><div id="impactResults"></div>';
+ panel.innerHTML='<div class="match-grid">'+ids.map(id=>'<section class="game"><h3>'+escapeHTML(teamName(id))+' · CINQ MAJEUR ESTIMÉ</h3><div class="lineup-list">'+(lineup[id]?lineup[id].map(n=>'<div>'+escapeHTML(n)+'</div>').join(""):'Composition non renseignée')+'</div><h3>BLESSURES</h3><div class="lineup-list">'+injuryHTML(id)+'</div></section>').join("")+'</div><p class="subtitle">ESPN · Estimation, non confirmée · MAJ '+escapeHTML(new Date(live.lineups.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris"}))+'</p><div class="filters"><select id="impactTeam">'+ids.map(id=>'<option value="'+escapeHTML(id)+'">'+escapeHTML(teamName(id))+'</option>').join("")+'</select><select id="impactAbsent"></select><select id="impactStat">'+playerKeys.map(k=>'<option>'+k+'</option>').join("")+'</select><label><input type="checkbox" id="impactStarters" checked> Titulaires estimés uniquement</label></div><div id="impactResults"></div>';
  el("impactStat").value="PRA";
  function options(){el("impactAbsent").innerHTML='<option value="">Choisir un absent</option>'+roster(el("impactTeam").value).map(p=>'<option value="'+escapeHTML(String(p.id))+'">'+escapeHTML(p.name)+'</option>').join("")}
  const mean=(a,k)=>{const v=a.map(p=>playerValue(p,k)).filter(x=>x!==null);return v.length?v.reduce((s,x)=>s+x,0)/v.length:null};
@@ -550,11 +562,12 @@ async function initImpact(g){
  }).sort((a,b)=>(b.delta??-Infinity)-(a.delta??-Infinity));
  const teamStats=ms=>{const a=ms.map(m=>{const h=hist.get(String(m.game_id)),home=String(h.home.id)===id;return [home?h.home.score:h.away.score,home?h.away.score:h.home.score]});return a.length?[a.filter(x=>x[0]>x[1]).length/a.length,a.reduce((s,x)=>s+x[0],0)/a.length,a.reduce((s,x)=>s+x[1],0)/a.length]:[null,null,null]};
  const a=teamStats(yes),b=teamStats(no);
- el("impactResults").innerHTML='<section class="game"><h3>AVEC : '+yes.length+' MATCHS · SANS : '+no.length+' MATCHS</h3><div class="lineup-list">'+(Math.min(yes.length,no.length)<5?'Échantillon faible : comparaison descriptive uniquement.':'Comparaison descriptive, sans causalité démontrée.')+'<br>Couverture : '+relevant.length+' / '+history.filter(m=>new Date(m.date_utc)<new Date(g.date_utc)&&[String(m.home.id),String(m.away.id)].includes(id)).length+' matchs historiques.</div>'+["Victoires","Points marqués","Points encaissés"].map((n,i)=>'<div class="compare"><strong>'+(i===0&&a[i]!==null?pct(a[i]):fmt(a[i]))+'</strong><span>'+n+'</span><strong>'+(i===0&&b[i]!==null?pct(b[i]):fmt(b[i]))+'</strong></div>').join("")+'</section><div class="player-scroll"><table class="player-table"><thead><tr><th>Joueur</th><th>MJ avec</th><th>'+key+' avec</th><th>MJ sans</th><th>'+key+' sans</th><th>Écart</th></tr></thead><tbody>'+rows.map(p=>'<tr><td>'+escapeHTML(p.name)+'</td><td>'+p.a+'</td><td>'+fmt(p.x)+'</td><td>'+p.b+'</td><td>'+fmt(p.y)+'</td><td class="'+(p.delta>0?"adv":p.delta<0?"negative":"")+'">'+(p.delta>0?"+":"")+fmt(p.delta)+'</td></tr>').join("")+'</tbody></table></div><p class="subtitle">Sans = aucune participation enregistrée. DNP exclus des moyennes individuelles. Simulation manuelle.</p>';
+ el("impactResults").innerHTML='<section class="game"><h3>AVEC : '+yes.length+' MATCHS · SANS : '+no.length+' MATCHS</h3><div class="lineup-list">'+(Math.min(yes.length,no.length)<5?'Échantillon faible : comparaison descriptive uniquement.':'Comparaison descriptive, sans causalité démontrée.')+'<br>Couverture : '+relevant.length+' / '+history.filter(m=>new Date(m.date_utc)<new Date(g.date_utc)&&[String(m.home.id),String(m.away.id)].includes(id)).length+' matchs historiques.</div>'+["Victoires","Points marqués","Points encaissés"].map((n,i)=>'<div class="compare"><strong>'+(i===0&&a[i]!==null?pct(a[i]):fmt(a[i]))+'</strong><span>'+n+'</span><strong>'+(i===0&&b[i]!==null?pct(b[i]):fmt(b[i]))+'</strong></div>').join("")+'</section><div class="player-scroll"><table class="player-table"><thead><tr><th>Joueur</th><th>MJ avec</th><th>'+key+' avec</th><th>MJ sans</th><th>'+key+' sans</th><th>Écart</th></tr></thead><tbody>'+rows.map(p=>'<tr><td>'+escapeHTML(p.name)+'</td><td>'+p.a+'</td><td>'+fmt(p.x)+'</td><td>'+p.b+'</td><td>'+fmt(p.y)+'</td><td class="'+(p.delta>0?"adv":p.delta<0?"negative":"")+'">'+(p.delta>0?"+":"")+fmt(p.delta)+'</td></tr>').join("")+'</tbody></table></div><p class="subtitle">Sans = aucune participation enregistrée. DNP exclus des moyennes individuelles. Comparaison historique descriptive.</p>';
  }
- el("impactTeam").onchange=()=>{options();render()};
+ el("impactTeam").onchange=()=>{options();autoAbsent();render()};
  for(const k of ["impactAbsent","impactStat","impactStarters"])el(k).onchange=render;
- options();if(String(g.id)==="401937103")el("impactAbsent").value="3032977";render();panel.dataset.game=String(g.id);
+ function autoAbsent(){const id=el("impactTeam").value;const p=out(id).find(p=>roster(id).some(q=>String(q.id)===String(p.id)));if(p)el("impactAbsent").value=String(p.id)}
+ options();if(!out(ids[0]).length&&out(ids[1]).length){el("impactTeam").value=ids[1];options()}autoAbsent();render();panel.dataset.game=String(g.id);
  }catch(e){if(panel.isConnected)panel.textContent="Données d’impact indisponibles."}
 }
 
