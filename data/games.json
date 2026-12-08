@@ -2,109 +2,59 @@
   "version": "0.1.0",
   "source": "ESPN",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-12-08T08:12:32.380226+01:00",
-  "night": "2026-12-07",
-  "total_games": 4,
+  "updated_at": "2026-12-08T08:18:49.530945+01:00",
+  "night": "2026-12-08",
+  "total_games": 2,
   "games": [
     {
-      "id": "401937103",
-      "date_utc": "2026-12-08T00:00:00+00:00",
-      "date_fr": "2026-12-08T01:00:00+01:00",
+      "id": "401937079",
+      "date_utc": "2026-12-09T00:00:00+00:00",
+      "date_fr": "2026-12-09T01:00:00+01:00",
       "time_fr": "01:00",
       "home": {
-        "id": "11",
-        "name": "Indiana Pacers",
-        "abbreviation": "IND",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-        "color": "0c2340",
-        "score": "138"
+        "id": "1",
+        "name": "Atlanta Hawks",
+        "abbreviation": "ATL",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+        "color": "c8102e",
+        "score": "0"
       },
       "away": {
-        "id": "14",
-        "name": "Miami Heat",
-        "abbreviation": "MIA",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "color": "98002e",
-        "score": "110"
+        "id": "2",
+        "name": "Boston Celtics",
+        "abbreviation": "BOS",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "color": "008348",
+        "score": "0"
       },
-      "status": "STATUS_FINAL",
-      "completed": true,
-      "venue": "Gainbridge Fieldhouse"
+      "status": "STATUS_SCHEDULED",
+      "completed": false,
+      "venue": "State Farm Arena"
     },
     {
-      "id": "401937104",
-      "date_utc": "2026-12-08T00:30:00+00:00",
-      "date_fr": "2026-12-08T01:30:00+01:00",
-      "time_fr": "01:30",
+      "id": "401937080",
+      "date_utc": "2026-12-09T02:30:00+00:00",
+      "date_fr": "2026-12-09T03:30:00+01:00",
+      "time_fr": "03:30",
       "home": {
-        "id": "28",
-        "name": "Toronto Raptors",
-        "abbreviation": "TOR",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "color": "d91244",
-        "score": "117"
+        "id": "29",
+        "name": "Memphis Grizzlies",
+        "abbreviation": "MEM",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "color": "5d76a9",
+        "score": "0"
       },
       "away": {
-        "id": "30",
-        "name": "Charlotte Hornets",
-        "abbreviation": "CHA",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-        "color": "008ca8",
-        "score": "111"
-      },
-      "status": "STATUS_FINAL",
-      "completed": true,
-      "venue": "Scotiabank Arena"
-    },
-    {
-      "id": "401937105",
-      "date_utc": "2026-12-08T01:00:00+00:00",
-      "date_fr": "2026-12-08T02:00:00+01:00",
-      "time_fr": "02:00",
-      "home": {
-        "id": "4",
-        "name": "Chicago Bulls",
-        "abbreviation": "CHI",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-        "color": "ce1141",
-        "score": "91"
-      },
-      "away": {
-        "id": "17",
-        "name": "Brooklyn Nets",
-        "abbreviation": "BKN",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "abbreviation": "SA",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
         "color": "000000",
-        "score": "118"
+        "score": "0"
       },
-      "status": "STATUS_FINAL",
-      "completed": true,
-      "venue": "United Center"
-    },
-    {
-      "id": "401937106",
-      "date_utc": "2026-12-08T01:00:00+00:00",
-      "date_fr": "2026-12-08T02:00:00+01:00",
-      "time_fr": "02:00",
-      "home": {
-        "id": "3",
-        "name": "New Orleans Pelicans",
-        "abbreviation": "NO",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "color": "0a2240",
-        "score": "119"
-      },
-      "away": {
-        "id": "9",
-        "name": "Golden State Warriors",
-        "abbreviation": "GS",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "color": "fdb927",
-        "score": "120"
-      },
-      "status": "STATUS_FINAL",
-      "completed": true,
-      "venue": "Smoothie King Center"
+      "status": "STATUS_SCHEDULED",
+      "completed": false,
+      "venue": "FedExForum"
     }
   ]
 }

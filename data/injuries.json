@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-08T01:08:32.339830+01:00",
+  "updated_at": "2026-12-08T08:20:26.469476+01:00",
   "teams": [
     {
       "id": "1",
@@ -115,8 +115,8 @@
         {
           "id": "4871145",
           "name": "Josh Giddey",
-          "status": "Out",
-          "updated_at": "2026-12-07T23:30Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-08T06:48Z",
           "injury": "Hamstring",
           "side": null,
           "return_date": "2026-12-10",
@@ -565,13 +565,24 @@
         {
           "id": "3032977",
           "name": "Giannis Antetokounmpo",
-          "status": "Out",
-          "updated_at": "2026-12-07T23:03Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-08T02:33Z",
           "injury": "Toe",
           "side": "Left",
           "return_date": "2026-12-10",
           "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
           "details": "Antetokounmpo will miss just his second game of the 2026-27 campaign due to left toe soreness. Bobby Portis is the likely candidate to join Miami's starting five, while Andrew Wiggins and Nikola Jovic should earn additional opportunities off the bench."
+        },
+        {
+          "id": "6475",
+          "name": "Klay Thompson",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-08T02:21Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-10",
+          "comment": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+          "details": "Thompson played 19 minutes prior to exiting due to a left ankle injury, tallying six points, one rebound, four assists and one block. Ryan Conwell, Nikola Jovic and Andrew Wiggins should all see an uptick in playing time with Thompson ruled out."
         }
       ]
     },

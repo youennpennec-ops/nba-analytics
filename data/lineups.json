@@ -1,485 +1,171 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-08T01:08:36.689490+01:00",
+  "updated_at": "2026-12-08T08:20:28.748923+01:00",
   "teams": [
     {
-      "id": "11",
+      "id": "1",
       "positions": {
         "pg": [
           {
-            "id": "4396993",
-            "name": "Tyrese Haliburton",
+            "id": "5149077",
+            "name": "Kingston Flemings",
             "position": "PG",
             "rank": 1,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "2530530",
-            "name": "T.J. McConnell",
+            "id": "4397183",
+            "name": "Aaron Wiggins",
             "position": "PG",
             "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4395712",
-            "name": "Andrew Nembhard",
+            "id": "4278039",
+            "name": "Nickeil Alexander-Walker",
             "position": "PG",
             "rank": 3,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "5105854",
-            "name": "Braden Smith",
+            "id": "4869342",
+            "name": "Dyson Daniels",
             "position": "PG",
             "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4592829",
-            "name": "Quenton Jackson",
+            "id": "4431941",
+            "name": "RayJ Dennis",
             "position": "PG",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-04T18:42Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
-            "id": "4433076",
-            "name": "Ben Sheppard",
+            "id": "2490149",
+            "name": "CJ McCollum",
             "position": "PG",
             "rank": 6,
             "status": "Out",
-            "injury_updated_at": "2026-10-28T21:41Z"
+            "injury_updated_at": "2026-11-17T21:08Z"
           }
         ],
         "sg": [
           {
-            "id": "4395712",
-            "name": "Andrew Nembhard",
+            "id": "4278039",
+            "name": "Nickeil Alexander-Walker",
             "position": "SG",
             "rank": 1,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "3133603",
-            "name": "Kelly Oubre Jr.",
+            "id": "4280151",
+            "name": "Corey Kispert",
             "position": "SG",
             "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4592829",
-            "name": "Quenton Jackson",
+            "id": "4869342",
+            "name": "Dyson Daniels",
             "position": "SG",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-04T18:42Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
-            "id": "5105854",
-            "name": "Braden Smith",
+            "id": "4397183",
+            "name": "Aaron Wiggins",
             "position": "SG",
             "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4396909",
-            "name": "Aaron Nesmith",
+            "id": "4397020",
+            "name": "Luguentz Dort",
             "position": "SG",
             "rank": 5,
+            "status": "Out",
+            "injury_updated_at": "2026-12-07T16:08Z"
+          },
+          {
+            "id": "4431714",
+            "name": "Jalen Wilson",
+            "position": "SG",
+            "rank": 6,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4433076",
-            "name": "Ben Sheppard",
-            "position": "SG",
-            "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-10-28T21:41Z"
-          },
-          {
-            "id": "5157066",
-            "name": "Johnny Furphy",
+            "id": "2490149",
+            "name": "CJ McCollum",
             "position": "SG",
             "rank": 7,
             "status": "Out",
-            "injury_updated_at": "2026-12-06T22:20Z"
+            "injury_updated_at": "2026-11-17T21:08Z"
           }
         ],
         "sf": [
           {
-            "id": "4396909",
-            "name": "Aaron Nesmith",
+            "id": "4869342",
+            "name": "Dyson Daniels",
             "position": "SF",
             "rank": 1,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "5106060",
-            "name": "Jarace Walker",
+            "id": "4397020",
+            "name": "Luguentz Dort",
             "position": "SF",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4592829",
-            "name": "Quenton Jackson",
-            "position": "SF",
-            "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-04T18:42Z"
+            "injury_updated_at": "2026-12-07T16:08Z"
           },
           {
-            "id": "3133603",
-            "name": "Kelly Oubre Jr.",
-            "position": "SF",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4398207",
-            "name": "Jalen Slawson",
-            "position": "SF",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4431752",
-            "name": "Kobe Brown",
-            "position": "SF",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4433076",
-            "name": "Ben Sheppard",
-            "position": "SF",
-            "rank": 7,
-            "status": "Out",
-            "injury_updated_at": "2026-10-28T21:41Z"
-          },
-          {
-            "id": "5157066",
-            "name": "Johnny Furphy",
-            "position": "SF",
-            "rank": 8,
-            "status": "Out",
-            "injury_updated_at": "2026-12-06T22:20Z"
-          }
-        ],
-        "pf": [
-          {
-            "id": "3149673",
-            "name": "Pascal Siakam",
-            "position": "PF",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4278355",
-            "name": "Obi Toppin",
-            "position": "PF",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3133603",
-            "name": "Kelly Oubre Jr.",
-            "position": "PF",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5106060",
-            "name": "Jarace Walker",
-            "position": "PF",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "2580365",
-            "name": "Larry Nance Jr.",
-            "position": "PF",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4398207",
-            "name": "Jalen Slawson",
-            "position": "PF",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4431752",
-            "name": "Kobe Brown",
-            "position": "PF",
-            "rank": 7,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ],
-        "c": [
-          {
-            "id": "4017837",
-            "name": "Ivica Zubac",
-            "position": "C",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "2580365",
-            "name": "Larry Nance Jr.",
-            "position": "C",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4065731",
-            "name": "Jay Huff",
-            "position": "C",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4278355",
-            "name": "Obi Toppin",
-            "position": "C",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3149673",
-            "name": "Pascal Siakam",
-            "position": "C",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4431752",
-            "name": "Kobe Brown",
-            "position": "C",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ]
-      },
-      "lineup": [
-        {
-          "id": "4396993",
-          "name": "Tyrese Haliburton",
-          "position": "PG",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4395712",
-          "name": "Andrew Nembhard",
-          "position": "SG",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4396909",
-          "name": "Aaron Nesmith",
-          "position": "SF",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "3149673",
-          "name": "Pascal Siakam",
-          "position": "PF",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4017837",
-          "name": "Ivica Zubac",
-          "position": "C",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        }
-      ],
-      "status": "estimated"
-    },
-    {
-      "id": "14",
-      "positions": {
-        "pg": [
-          {
-            "id": "4278053",
-            "name": "Davion Mitchell",
-            "position": "PG",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5107157",
-            "name": "Ryan Conwell",
-            "position": "PG",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4066993",
-            "name": "Dru Smith",
-            "position": "PG",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4837356",
-            "name": "Tre Donaldson",
-            "position": "PG",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ],
-        "sg": [
-          {
-            "id": "6475",
-            "name": "Klay Thompson",
-            "position": "SG",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4431772",
-            "name": "Myron Gardner",
-            "position": "SG",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5107157",
-            "name": "Ryan Conwell",
-            "position": "SG",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4601025",
-            "name": "Pelle Larsson",
-            "position": "SG",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "2528210",
-            "name": "Tim Hardaway Jr.",
-            "position": "SG",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3899664",
-            "name": "Simone Fontecchio",
-            "position": "SG",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4066993",
-            "name": "Dru Smith",
-            "position": "SG",
-            "rank": 7,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ],
-        "sf": [
-          {
-            "id": "4601025",
-            "name": "Pelle Larsson",
-            "position": "SF",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3059319",
-            "name": "Andrew Wiggins",
-            "position": "SF",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "6475",
-            "name": "Klay Thompson",
+            "id": "4397183",
+            "name": "Aaron Wiggins",
             "position": "SF",
             "rank": 3,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4431772",
-            "name": "Myron Gardner",
+            "id": "4280151",
+            "name": "Corey Kispert",
             "position": "SF",
             "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "3899664",
-            "name": "Simone Fontecchio",
+            "id": "4278039",
+            "name": "Nickeil Alexander-Walker",
             "position": "SF",
             "rank": 5,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "2528210",
-            "name": "Tim Hardaway Jr.",
+            "id": "2578185",
+            "name": "Dorian Finney-Smith",
             "position": "SF",
             "rank": 6,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4431786",
-            "name": "Keshad Johnson",
+            "id": "4431714",
+            "name": "Jalen Wilson",
             "position": "SF",
             "rank": 7,
             "status": null,
@@ -488,1376 +174,72 @@
         ],
         "pf": [
           {
-            "id": "3032977",
-            "name": "Giannis Antetokounmpo",
+            "id": "4701230",
+            "name": "Jalen Johnson",
             "position": "PF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T23:03Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
-            "id": "3064482",
-            "name": "Bobby Portis",
+            "id": "5106262",
+            "name": "Zuby Ejiofor",
             "position": "PF",
             "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4997528",
-            "name": "Nikola Jovic",
+            "id": "4397020",
+            "name": "Luguentz Dort",
             "position": "PF",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-07T16:08Z"
           },
           {
-            "id": "3059319",
-            "name": "Andrew Wiggins",
+            "id": "4397183",
+            "name": "Aaron Wiggins",
             "position": "PF",
             "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "3899664",
-            "name": "Simone Fontecchio",
+            "id": "4280151",
+            "name": "Corey Kispert",
             "position": "PF",
             "rank": 5,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4431772",
-            "name": "Myron Gardner",
+            "id": "2578185",
+            "name": "Dorian Finney-Smith",
             "position": "PF",
             "rank": 6,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4066261",
-            "name": "Bam Adebayo",
+            "id": "4712863",
+            "name": "Mouhamed Gueye",
             "position": "PF",
             "rank": 7,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-11-13T00:06Z"
           },
           {
-            "id": "4431786",
-            "name": "Keshad Johnson",
+            "id": "4873201",
+            "name": "Asa Newell",
             "position": "PF",
             "rank": 8,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ],
-        "c": [
-          {
-            "id": "4066261",
-            "name": "Bam Adebayo",
-            "position": "C",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3064482",
-            "name": "Bobby Portis",
-            "position": "C",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4278076",
-            "name": "Nick Richards",
-            "position": "C",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4997528",
-            "name": "Nikola Jovic",
-            "position": "C",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4700818",
-            "name": "Vladislav Goldin",
-            "position": "C",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ]
-      },
-      "lineup": [
-        {
-          "id": "4278053",
-          "name": "Davion Mitchell",
-          "position": "PG",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "6475",
-          "name": "Klay Thompson",
-          "position": "SG",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4601025",
-          "name": "Pelle Larsson",
-          "position": "SF",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "3064482",
-          "name": "Bobby Portis",
-          "position": "PF",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4066261",
-          "name": "Bam Adebayo",
-          "position": "C",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        }
-      ],
-      "status": "estimated"
-    },
-    {
-      "id": "17",
-      "positions": {
-        "pg": [
-          {
-            "id": "5101761",
-            "name": "Mikel Brown Jr.",
-            "position": "PG",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5175643",
-            "name": "Egor Demin",
-            "position": "PG",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4702177",
-            "name": "Keon Ellis",
-            "position": "PG",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3907823",
-            "name": "Terance Mann",
-            "position": "PG",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5242502",
-            "name": "Ben Saraf",
-            "position": "PG",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5279130",
-            "name": "Nolan Traore",
-            "position": "PG",
-            "rank": 6,
             "status": "Out",
-            "injury_updated_at": "2026-11-23T15:22Z"
-          }
-        ],
-        "sg": [
-          {
-            "id": "4278104",
-            "name": "Michael Porter Jr.",
-            "position": "SG",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4702177",
-            "name": "Keon Ellis",
-            "position": "SG",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5101761",
-            "name": "Mikel Brown Jr.",
-            "position": "SG",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5175643",
-            "name": "Egor Demin",
-            "position": "SG",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3907823",
-            "name": "Terance Mann",
-            "position": "SG",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5037873",
-            "name": "Drake Powell",
-            "position": "SG",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5279130",
-            "name": "Nolan Traore",
-            "position": "SG",
-            "rank": 7,
-            "status": "Out",
-            "injury_updated_at": "2026-11-23T15:22Z"
-          }
-        ],
-        "sf": [
-          {
-            "id": "5107173",
-            "name": "Danny Wolf",
-            "position": "SF",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4278104",
-            "name": "Michael Porter Jr.",
-            "position": "SF",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4712896",
-            "name": "Noah Clowney",
-            "position": "SF",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4702177",
-            "name": "Keon Ellis",
-            "position": "SF",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3907823",
-            "name": "Terance Mann",
-            "position": "SF",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4687718",
-            "name": "Josh Minott",
-            "position": "SF",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5174655",
-            "name": "Chaney Johnson",
-            "position": "SF",
-            "rank": 7,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5037873",
-            "name": "Drake Powell",
-            "position": "SF",
-            "rank": 8,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5279130",
-            "name": "Nolan Traore",
-            "position": "SF",
-            "rank": 9,
-            "status": "Out",
-            "injury_updated_at": "2026-11-23T15:22Z"
-          }
-        ],
-        "pf": [
-          {
-            "id": "3064514",
-            "name": "Julius Randle",
-            "position": "PF",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4712896",
-            "name": "Noah Clowney",
-            "position": "PF",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5107173",
-            "name": "Danny Wolf",
-            "position": "PF",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3907823",
-            "name": "Terance Mann",
-            "position": "PF",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4687718",
-            "name": "Josh Minott",
-            "position": "PF",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5174655",
-            "name": "Chaney Johnson",
-            "position": "PF",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4870564",
-            "name": "Joshua Jefferson",
-            "position": "PF",
-            "rank": 7,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5105626",
-            "name": "Tyler Bilodeau",
-            "position": "PF",
-            "rank": 8,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ],
-        "c": [
-          {
-            "id": "4432194",
-            "name": "Day'Ron Sharpe",
-            "position": "C",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3150844",
-            "name": "Moritz Wagner",
-            "position": "C",
-            "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-06T20:36Z"
-          },
-          {
-            "id": "5107173",
-            "name": "Danny Wolf",
-            "position": "C",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4702670",
-            "name": "Grant Nelson",
-            "position": "C",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4687718",
-            "name": "Josh Minott",
-            "position": "C",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5174655",
-            "name": "Chaney Johnson",
-            "position": "C",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ]
-      },
-      "lineup": [
-        {
-          "id": "5101761",
-          "name": "Mikel Brown Jr.",
-          "position": "PG",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4278104",
-          "name": "Michael Porter Jr.",
-          "position": "SG",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "5107173",
-          "name": "Danny Wolf",
-          "position": "SF",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "3064514",
-          "name": "Julius Randle",
-          "position": "PF",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4432194",
-          "name": "Day'Ron Sharpe",
-          "position": "C",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        }
-      ],
-      "status": "estimated"
-    },
-    {
-      "id": "28",
-      "positions": {
-        "pg": [
-          {
-            "id": "4395724",
-            "name": "Immanuel Quickley",
-            "position": "PG",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4432241",
-            "name": "Jamal Shead",
-            "position": "PG",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4433134",
-            "name": "Scottie Barnes",
-            "position": "PG",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4684272",
-            "name": "Ja'Kobe Walter",
-            "position": "PG",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4432737",
-            "name": "Jaden Bradley",
-            "position": "PG",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4397784",
-            "name": "Malachi Smith",
-            "position": "PG",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ],
-        "sg": [
-          {
-            "id": "4684272",
-            "name": "Ja'Kobe Walter",
-            "position": "SG",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4702656",
-            "name": "Alijah Martin",
-            "position": "SG",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4432241",
-            "name": "Jamal Shead",
-            "position": "SG",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4432737",
-            "name": "Jaden Bradley",
-            "position": "SG",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4397784",
-            "name": "Malachi Smith",
-            "position": "SG",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4395625",
-            "name": "RJ Barrett",
-            "position": "SG",
-            "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T22:57Z"
-          }
-        ],
-        "sf": [
-          {
-            "id": "4395625",
-            "name": "RJ Barrett",
-            "position": "SF",
-            "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T22:57Z"
-          },
-          {
-            "id": "5149115",
-            "name": "Allen Graves",
-            "position": "SF",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4431893",
-            "name": "Jamison Battle",
-            "position": "SF",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4684272",
-            "name": "Ja'Kobe Walter",
-            "position": "SF",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4433134",
-            "name": "Scottie Barnes",
-            "position": "SF",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "2993874",
-            "name": "Kyle Anderson",
-            "position": "SF",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4411057",
-            "name": "Kevin McCullar Jr.",
-            "position": "SF",
-            "rank": 7,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "6450",
-            "name": "Kawhi Leonard",
-            "position": "SF",
-            "rank": 8,
-            "status": "Out",
-            "injury_updated_at": "2026-12-04T20:43Z"
-          }
-        ],
-        "pf": [
-          {
-            "id": "4433134",
-            "name": "Scottie Barnes",
-            "position": "PF",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5093267",
-            "name": "Collin Murray-Boyles",
-            "position": "PF",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5149115",
-            "name": "Allen Graves",
-            "position": "PF",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4431893",
-            "name": "Jamison Battle",
-            "position": "PF",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "2993874",
-            "name": "Kyle Anderson",
-            "position": "PF",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4395625",
-            "name": "RJ Barrett",
-            "position": "PF",
-            "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T22:57Z"
-          }
-        ],
-        "c": [
-          {
-            "id": "3134908",
-            "name": "Jakob Poeltl",
-            "position": "C",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4431684",
-            "name": "Trayce Jackson-Davis",
-            "position": "C",
-            "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T15:38Z"
-          },
-          {
-            "id": "5093267",
-            "name": "Collin Murray-Boyles",
-            "position": "C",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4431893",
-            "name": "Jamison Battle",
-            "position": "C",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4432586",
-            "name": "Nate Bittle",
-            "position": "C",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ]
-      },
-      "lineup": [
-        {
-          "id": "4395724",
-          "name": "Immanuel Quickley",
-          "position": "PG",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4684272",
-          "name": "Ja'Kobe Walter",
-          "position": "SG",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "5149115",
-          "name": "Allen Graves",
-          "position": "SF",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4433134",
-          "name": "Scottie Barnes",
-          "position": "PF",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "3134908",
-          "name": "Jakob Poeltl",
-          "position": "C",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        }
-      ],
-      "status": "estimated"
-    },
-    {
-      "id": "3",
-      "positions": {
-        "pg": [
-          {
-            "id": "5144091",
-            "name": "Jeremiah Fears",
-            "position": "PG",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4277956",
-            "name": "Jordan Poole",
-            "position": "PG",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4437244",
-            "name": "Jalen Green",
-            "position": "PG",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5170947",
-            "name": "AJ Johnson",
-            "position": "PG",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ],
-        "sg": [
-          {
-            "id": "4397688",
-            "name": "Trey Murphy III",
-            "position": "SG",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4437244",
-            "name": "Jalen Green",
-            "position": "SG",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4397136",
-            "name": "Saddiq Bey",
-            "position": "SG",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4576086",
-            "name": "Bryce McGowens",
-            "position": "SG",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4683634",
-            "name": "Bennedict Mathurin",
-            "position": "SG",
-            "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T17:38Z"
-          },
-          {
-            "id": "4277956",
-            "name": "Jordan Poole",
-            "position": "SG",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4703115",
-            "name": "Jaron Pierre Jr.",
-            "position": "SG",
-            "rank": 7,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5170947",
-            "name": "AJ Johnson",
-            "position": "SG",
-            "rank": 8,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ],
-        "sf": [
-          {
-            "id": "4277813",
-            "name": "Herbert Jones",
-            "position": "SF",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4397136",
-            "name": "Saddiq Bey",
-            "position": "SF",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4397688",
-            "name": "Trey Murphy III",
-            "position": "SF",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4576086",
-            "name": "Bryce McGowens",
-            "position": "SF",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4703115",
-            "name": "Jaron Pierre Jr.",
-            "position": "SF",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4683634",
-            "name": "Bennedict Mathurin",
-            "position": "SF",
-            "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T17:38Z"
-          }
-        ],
-        "pf": [
-          {
-            "id": "4395628",
-            "name": "Zion Williamson",
-            "position": "PF",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4431675",
-            "name": "Trendon Watford",
-            "position": "PF",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4869780",
-            "name": "Derik Queen",
-            "position": "PF",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4397136",
-            "name": "Saddiq Bey",
-            "position": "PF",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4277813",
-            "name": "Herbert Jones",
-            "position": "PF",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4997538",
-            "name": "Karlo Matkovic",
-            "position": "PF",
-            "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T17:38Z"
-          },
-          {
-            "id": "4683742",
-            "name": "Julian Reese",
-            "position": "PF",
-            "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-11-25T16:11Z"
-          },
-          {
-            "id": "4712862",
-            "name": "Malik Dia",
-            "position": "PF",
-            "rank": 8,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ],
-        "c": [
-          {
-            "id": "5061589",
-            "name": "Yves Missi",
-            "position": "C",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4869780",
-            "name": "Derik Queen",
-            "position": "C",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3442",
-            "name": "DeAndre Jordan",
-            "position": "C",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4431675",
-            "name": "Trendon Watford",
-            "position": "C",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4395628",
-            "name": "Zion Williamson",
-            "position": "C",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4997538",
-            "name": "Karlo Matkovic",
-            "position": "C",
-            "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T17:38Z"
-          },
-          {
-            "id": "4683742",
-            "name": "Julian Reese",
-            "position": "C",
-            "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-11-25T16:11Z"
-          },
-          {
-            "id": "4712862",
-            "name": "Malik Dia",
-            "position": "C",
-            "rank": 8,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ]
-      },
-      "lineup": [
-        {
-          "id": "5144091",
-          "name": "Jeremiah Fears",
-          "position": "PG",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4397688",
-          "name": "Trey Murphy III",
-          "position": "SG",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4277813",
-          "name": "Herbert Jones",
-          "position": "SF",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4395628",
-          "name": "Zion Williamson",
-          "position": "PF",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "5061589",
-          "name": "Yves Missi",
-          "position": "C",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        }
-      ],
-      "status": "estimated"
-    },
-    {
-      "id": "30",
-      "positions": {
-        "pg": [
-          {
-            "id": "4395651",
-            "name": "Coby White",
-            "position": "PG",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3032979",
-            "name": "Dennis Schroder",
-            "position": "PG",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5060701",
-            "name": "Christian Anderson",
-            "position": "PG",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4684269",
-            "name": "Kylan Boswell",
-            "position": "PG",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ],
-        "sg": [
-          {
-            "id": "3135045",
-            "name": "Grayson Allen",
-            "position": "SG",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4602025",
-            "name": "Sion James",
-            "position": "SG",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4433287",
-            "name": "Brandon Miller",
-            "position": "SG",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4395651",
-            "name": "Coby White",
-            "position": "SG",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3032979",
-            "name": "Dennis Schroder",
-            "position": "SG",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5239590",
-            "name": "Liam McNeeley",
-            "position": "SG",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4684269",
-            "name": "Kylan Boswell",
-            "position": "SG",
-            "rank": 7,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5061575",
-            "name": "Kon Knueppel",
-            "position": "SG",
-            "rank": 8,
-            "status": "Out",
-            "injury_updated_at": "2026-11-08T22:31Z"
-          }
-        ],
-        "sf": [
-          {
-            "id": "4433287",
-            "name": "Brandon Miller",
-            "position": "SF",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4066218",
-            "name": "Grant Williams",
-            "position": "SF",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4602025",
-            "name": "Sion James",
-            "position": "SF",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "2583632",
-            "name": "Royce O'Neale",
-            "position": "SF",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3135045",
-            "name": "Grayson Allen",
-            "position": "SF",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5211176",
-            "name": "Tidjane Salaun",
-            "position": "SF",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5239590",
-            "name": "Liam McNeeley",
-            "position": "SF",
-            "rank": 7,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5176517",
-            "name": "Michael Ajayi",
-            "position": "SF",
-            "rank": 8,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ],
-        "pf": [
-          {
-            "id": "4396971",
-            "name": "Naz Reid",
-            "position": "PF",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5211176",
-            "name": "Tidjane Salaun",
-            "position": "PF",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "2583632",
-            "name": "Royce O'Neale",
-            "position": "PF",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4066218",
-            "name": "Grant Williams",
-            "position": "PF",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4602025",
-            "name": "Sion James",
-            "position": "PF",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5239590",
-            "name": "Liam McNeeley",
-            "position": "PF",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5281370",
-            "name": "Hannes Steinbach",
-            "position": "PF",
-            "rank": 7,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4701225",
-            "name": "PJ Hall",
-            "position": "PF",
-            "rank": 8,
-            "status": null,
-            "injury_updated_at": null
+            "injury_updated_at": "2026-11-17T21:16Z"
           },
           {
-            "id": "5176517",
-            "name": "Michael Ajayi",
+            "id": "4431714",
+            "name": "Jalen Wilson",
             "position": "PF",
             "rank": 9,
             "status": null,
@@ -1866,83 +248,107 @@
         ],
         "c": [
           {
-            "id": "4433249",
-            "name": "Moussa Diabate",
+            "id": "4431680",
+            "name": "Onyeka Okongwu",
             "position": "C",
             "rank": 1,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4576060",
-            "name": "Ryan Kalkbrenner",
+            "id": "3146557",
+            "name": "Jock Landale",
             "position": "C",
             "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4396971",
-            "name": "Naz Reid",
+            "id": "5106262",
+            "name": "Zuby Ejiofor",
             "position": "C",
             "rank": 3,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "5281370",
-            "name": "Hannes Steinbach",
+            "id": "2578185",
+            "name": "Dorian Finney-Smith",
             "position": "C",
             "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4701225",
-            "name": "PJ Hall",
+            "id": "5367349",
+            "name": "Rafael Castro",
             "position": "C",
             "rank": 5,
             "status": null,
             "injury_updated_at": null
+          },
+          {
+            "id": "4712863",
+            "name": "Mouhamed Gueye",
+            "position": "C",
+            "rank": 6,
+            "status": "Out",
+            "injury_updated_at": "2026-11-13T00:06Z"
+          },
+          {
+            "id": "4873201",
+            "name": "Asa Newell",
+            "position": "C",
+            "rank": 7,
+            "status": "Out",
+            "injury_updated_at": "2026-11-17T21:16Z"
+          },
+          {
+            "id": "5105571",
+            "name": "Henri Veesaar",
+            "position": "C",
+            "rank": 8,
+            "status": "Out",
+            "injury_updated_at": "2026-09-21T19:50Z"
           }
         ]
       },
       "lineup": [
         {
-          "id": "4395651",
-          "name": "Coby White",
+          "id": "5149077",
+          "name": "Kingston Flemings",
           "position": "PG",
           "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "3135045",
-          "name": "Grayson Allen",
+          "id": "4278039",
+          "name": "Nickeil Alexander-Walker",
           "position": "SG",
           "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "4433287",
-          "name": "Brandon Miller",
+          "id": "4869342",
+          "name": "Dyson Daniels",
           "position": "SF",
           "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "4396971",
-          "name": "Naz Reid",
+          "id": "4701230",
+          "name": "Jalen Johnson",
           "position": "PF",
           "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "4433249",
-          "name": "Moussa Diabate",
+          "id": "4431680",
+          "name": "Onyeka Okongwu",
           "position": "C",
           "rank": 1,
           "status": null,
@@ -1952,649 +358,995 @@
       "status": "estimated"
     },
     {
-      "id": "4",
+      "id": "2",
       "positions": {
         "pg": [
           {
-            "id": "4871145",
-            "name": "Josh Giddey",
+            "id": "3078576",
+            "name": "Derrick White",
             "position": "PG",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T23:30Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
-            "id": "4395626",
-            "name": "Tre Jones",
+            "id": "4066354",
+            "name": "Payton Pritchard",
             "position": "PG",
             "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4898010",
-            "name": "Jaylin Sellers",
+            "id": "3195",
+            "name": "Mike Conley",
             "position": "PG",
             "rank": 3,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4433188",
+            "name": "Devin Carter",
+            "position": "PG",
+            "rank": 4,
             "status": null,
             "injury_updated_at": null
           }
         ],
         "sg": [
           {
-            "id": "2595516",
-            "name": "Norman Powell",
+            "id": "4683689",
+            "name": "Jordan Walsh",
             "position": "SG",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T17:36Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
-            "id": "2990984",
-            "name": "Buddy Hield",
+            "id": "5175647",
+            "name": "Hugo Gonzalez",
             "position": "SG",
             "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4683750",
-            "name": "Jordan Hawkins",
+            "id": "4066354",
+            "name": "Payton Pritchard",
             "position": "SG",
             "rank": 3,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4432822",
-            "name": "Isaac Okoro",
+            "id": "4593841",
+            "name": "Baylor Scheierman",
             "position": "SG",
             "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4395626",
-            "name": "Tre Jones",
+            "id": "3078576",
+            "name": "Derrick White",
             "position": "SG",
             "rank": 5,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4898010",
-            "name": "Jaylin Sellers",
+            "id": "4397251",
+            "name": "Ron Harper Jr.",
             "position": "SG",
             "rank": 6,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4433188",
+            "name": "Devin Carter",
+            "position": "SG",
+            "rank": 7,
             "status": null,
             "injury_updated_at": null
           }
         ],
         "sf": [
           {
-            "id": "4432822",
-            "name": "Isaac Okoro",
+            "id": "4065648",
+            "name": "Jayson Tatum",
             "position": "SF",
             "rank": 1,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4431687",
-            "name": "Patrick Williams",
+            "id": "4593841",
+            "name": "Baylor Scheierman",
             "position": "SF",
             "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "2595516",
-            "name": "Norman Powell",
+            "id": "4065804",
+            "name": "Sam Hauser",
             "position": "SF",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T17:36Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
-            "id": "2990984",
-            "name": "Buddy Hield",
+            "id": "4251",
+            "name": "Paul George",
             "position": "SF",
             "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "5242496",
-            "name": "Noa Essengue",
+            "id": "5175647",
+            "name": "Hugo Gonzalez",
             "position": "SF",
             "rank": 5,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4848625",
-            "name": "Dailyn Swain",
+            "id": "4683689",
+            "name": "Jordan Walsh",
             "position": "SF",
             "rank": 6,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "5044385",
-            "name": "Leonard Miller",
+            "id": "4397251",
+            "name": "Ron Harper Jr.",
             "position": "SF",
             "rank": 7,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "5095151",
-            "name": "Caleb Wilson",
+            "id": "5106283",
+            "name": "Dillon Mitchell",
             "position": "SF",
             "rank": 8,
-            "status": "Out",
-            "injury_updated_at": "2026-11-12T21:35Z"
+            "status": null,
+            "injury_updated_at": null
           }
         ],
         "pf": [
           {
-            "id": "4711294",
-            "name": "Matas Buzelis",
+            "id": "4251",
+            "name": "Paul George",
             "position": "PF",
             "rank": 1,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "5242496",
-            "name": "Noa Essengue",
+            "id": "4065804",
+            "name": "Sam Hauser",
             "position": "PF",
             "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4431687",
-            "name": "Patrick Williams",
+            "id": "4065648",
+            "name": "Jayson Tatum",
             "position": "PF",
             "rank": 3,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4397189",
-            "name": "Jalen Smith",
+            "id": "4593841",
+            "name": "Baylor Scheierman",
             "position": "PF",
             "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4066650",
-            "name": "Zach Collins",
+            "id": "5175647",
+            "name": "Hugo Gonzalez",
             "position": "PF",
             "rank": 5,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4848625",
-            "name": "Dailyn Swain",
+            "id": "4277951",
+            "name": "Luka Garza",
             "position": "PF",
             "rank": 6,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "5044385",
-            "name": "Leonard Miller",
+            "id": "5142621",
+            "name": "Chris Cenac Jr.",
             "position": "PF",
             "rank": 7,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "5105555",
-            "name": "Tobe Awaka",
+            "id": "4397251",
+            "name": "Ron Harper Jr.",
             "position": "PF",
             "rank": 8,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "5095151",
-            "name": "Caleb Wilson",
+            "id": "4683689",
+            "name": "Jordan Walsh",
             "position": "PF",
             "rank": 9,
-            "status": "Out",
-            "injury_updated_at": "2026-11-12T21:35Z"
-          }
-        ],
-        "c": [
-          {
-            "id": "4397189",
-            "name": "Jalen Smith",
-            "position": "C",
-            "rank": 1,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4278067",
-            "name": "Nic Claxton",
-            "position": "C",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4066650",
-            "name": "Zach Collins",
-            "position": "C",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5105555",
-            "name": "Tobe Awaka",
-            "position": "C",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5044385",
-            "name": "Leonard Miller",
-            "position": "C",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ]
-      },
-      "lineup": [
-        {
-          "id": "4395626",
-          "name": "Tre Jones",
-          "position": "PG",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "2990984",
-          "name": "Buddy Hield",
-          "position": "SG",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4432822",
-          "name": "Isaac Okoro",
-          "position": "SF",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4711294",
-          "name": "Matas Buzelis",
-          "position": "PF",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        },
-        {
-          "id": "4397189",
-          "name": "Jalen Smith",
-          "position": "C",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
-        }
-      ],
-      "status": "estimated"
-    },
-    {
-      "id": "9",
-      "positions": {
-        "pg": [
-          {
-            "id": "3975",
-            "name": "Stephen Curry",
-            "position": "PG",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4066436",
-            "name": "De'Anthony Melton",
-            "position": "PG",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4397040",
-            "name": "Brandon Williams",
-            "position": "PG",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4709138",
-            "name": "Brandin Podziemski",
-            "position": "PG",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3134903",
-            "name": "Gary Payton II",
-            "position": "PG",
-            "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T14:59Z"
-          },
-          {
-            "id": "4897262",
-            "name": "Will Richard",
-            "position": "PG",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4433149",
-            "name": "LJ Cryer",
-            "position": "PG",
-            "rank": 7,
-            "status": null,
-            "injury_updated_at": null
-          }
-        ],
-        "sg": [
-          {
-            "id": "4709138",
-            "name": "Brandin Podziemski",
-            "position": "SG",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3134903",
-            "name": "Gary Payton II",
-            "position": "SG",
-            "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T14:59Z"
-          },
-          {
-            "id": "4897262",
-            "name": "Will Richard",
-            "position": "SG",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4066436",
-            "name": "De'Anthony Melton",
-            "position": "SG",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4997536",
-            "name": "Gui Santos",
-            "position": "SG",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4432171",
-            "name": "Moses Moody",
-            "position": "SG",
-            "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-10-16T16:14Z"
-          }
-        ],
-        "sf": [
-          {
-            "id": "5175737",
-            "name": "Yaxel Lendeborg",
-            "position": "SF",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4997536",
-            "name": "Gui Santos",
-            "position": "SF",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4897262",
-            "name": "Will Richard",
-            "position": "SF",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3134903",
-            "name": "Gary Payton II",
-            "position": "SF",
-            "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-07T14:59Z"
-          },
-          {
-            "id": "2990969",
-            "name": "Georges Niang",
-            "position": "SF",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4897449",
-            "name": "Malevy Leons",
-            "position": "SF",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "6430",
-            "name": "Jimmy Butler III",
-            "position": "SF",
-            "rank": 7,
-            "status": "Out",
-            "injury_updated_at": "2026-10-16T16:11Z"
-          },
-          {
-            "id": "4432171",
-            "name": "Moses Moody",
-            "position": "SF",
-            "rank": 8,
-            "status": "Out",
-            "injury_updated_at": "2026-10-16T16:14Z"
-          }
-        ],
-        "pf": [
-          {
-            "id": "6589",
-            "name": "Draymond Green",
-            "position": "PF",
-            "rank": 1,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "2990969",
-            "name": "Georges Niang",
-            "position": "PF",
-            "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4997536",
-            "name": "Gui Santos",
-            "position": "PF",
-            "rank": 3,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "5175737",
-            "name": "Yaxel Lendeborg",
-            "position": "PF",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3213",
-            "name": "Al Horford",
-            "position": "PF",
-            "rank": 5,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4703396",
-            "name": "Graham Ike",
-            "position": "PF",
-            "rank": 6,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4897449",
-            "name": "Malevy Leons",
-            "position": "PF",
-            "rank": 7,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "3102531",
-            "name": "Kristaps Porzingis",
-            "position": "PF",
-            "rank": 8,
-            "status": "Out",
-            "injury_updated_at": "2026-11-06T21:26Z"
-          },
-          {
-            "id": "6430",
-            "name": "Jimmy Butler III",
-            "position": "PF",
-            "rank": 9,
-            "status": "Out",
-            "injury_updated_at": "2026-10-16T16:11Z"
-          },
-          {
-            "id": "4432171",
-            "name": "Moses Moody",
+            "id": "5106283",
+            "name": "Dillon Mitchell",
             "position": "PF",
             "rank": 10,
-            "status": "Out",
-            "injury_updated_at": "2026-10-16T16:14Z"
+            "status": null,
+            "injury_updated_at": null
           }
         ],
         "c": [
           {
-            "id": "4397886",
-            "name": "Charles Bassey",
+            "id": "4397424",
+            "name": "Neemias Queta",
             "position": "C",
             "rank": 1,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "3213",
-            "name": "Al Horford",
+            "id": "4351852",
+            "name": "Mitchell Robinson",
             "position": "C",
             "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "6589",
-            "name": "Draymond Green",
+            "id": "4277951",
+            "name": "Luka Garza",
             "position": "C",
             "rank": 3,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4703396",
-            "name": "Graham Ike",
+            "id": "5142621",
+            "name": "Chris Cenac Jr.",
             "position": "C",
             "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "3102531",
-            "name": "Kristaps Porzingis",
+            "id": "4702745",
+            "name": "Amari Williams",
             "position": "C",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-11-06T21:26Z"
+            "status": null,
+            "injury_updated_at": null
           }
         ]
       },
       "lineup": [
         {
-          "id": "3975",
-          "name": "Stephen Curry",
+          "id": "3078576",
+          "name": "Derrick White",
           "position": "PG",
           "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "4709138",
-          "name": "Brandin Podziemski",
+          "id": "4683689",
+          "name": "Jordan Walsh",
           "position": "SG",
           "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "5175737",
-          "name": "Yaxel Lendeborg",
+          "id": "4065648",
+          "name": "Jayson Tatum",
           "position": "SF",
           "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "6589",
-          "name": "Draymond Green",
+          "id": "4251",
+          "name": "Paul George",
           "position": "PF",
           "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "4397886",
-          "name": "Charles Bassey",
+          "id": "4397424",
+          "name": "Neemias Queta",
+          "position": "C",
+          "rank": 1,
+          "status": null,
+          "injury_updated_at": null
+        }
+      ],
+      "status": "estimated"
+    },
+    {
+      "id": "24",
+      "positions": {
+        "pg": [
+          {
+            "id": "4066259",
+            "name": "De'Aaron Fox",
+            "position": "PG",
+            "rank": 1,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "3134916",
+            "name": "Jordan McLaughlin",
+            "position": "PG",
+            "rank": 2,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5037871",
+            "name": "Dylan Harper",
+            "position": "PG",
+            "rank": 3,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5107968",
+            "name": "Ja'Kobi Gillespie",
+            "position": "PG",
+            "rank": 4,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4713010",
+            "name": "David Jones Garcia",
+            "position": "PG",
+            "rank": 5,
+            "status": null,
+            "injury_updated_at": null
+          }
+        ],
+        "sg": [
+          {
+            "id": "4845367",
+            "name": "Stephon Castle",
+            "position": "SG",
+            "rank": 1,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4395723",
+            "name": "Keldon Johnson",
+            "position": "SG",
+            "rank": 2,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4592479",
+            "name": "Julian Champagnie",
+            "position": "SG",
+            "rank": 3,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5037871",
+            "name": "Dylan Harper",
+            "position": "SG",
+            "rank": 4,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "3134916",
+            "name": "Jordan McLaughlin",
+            "position": "SG",
+            "rank": 5,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4713010",
+            "name": "David Jones Garcia",
+            "position": "SG",
+            "rank": 6,
+            "status": null,
+            "injury_updated_at": null
+          }
+        ],
+        "sf": [
+          {
+            "id": "5037871",
+            "name": "Dylan Harper",
+            "position": "SF",
+            "rank": 1,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4592479",
+            "name": "Julian Champagnie",
+            "position": "SF",
+            "rank": 2,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "6578",
+            "name": "Harrison Barnes",
+            "position": "SF",
+            "rank": 3,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4395723",
+            "name": "Keldon Johnson",
+            "position": "SF",
+            "rank": 4,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4395630",
+            "name": "Devin Vassell",
+            "position": "SF",
+            "rank": 5,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5061568",
+            "name": "Carter Bryant",
+            "position": "SF",
+            "rank": 6,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4713010",
+            "name": "David Jones Garcia",
+            "position": "SF",
+            "rank": 7,
+            "status": null,
+            "injury_updated_at": null
+          }
+        ],
+        "pf": [
+          {
+            "id": "4395630",
+            "name": "Devin Vassell",
+            "position": "PF",
+            "rank": 1,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "6440",
+            "name": "Tobias Harris",
+            "position": "PF",
+            "rank": 2,
+            "status": "Out",
+            "injury_updated_at": "2026-12-07T22:59Z"
+          },
+          {
+            "id": "4592479",
+            "name": "Julian Champagnie",
+            "position": "PF",
+            "rank": 3,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5061568",
+            "name": "Carter Bryant",
+            "position": "PF",
+            "rank": 4,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "6578",
+            "name": "Harrison Barnes",
+            "position": "PF",
+            "rank": 5,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4395723",
+            "name": "Keldon Johnson",
+            "position": "PF",
+            "rank": 6,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "3064560",
+            "name": "Luke Kornet",
+            "position": "PF",
+            "rank": 7,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5105337",
+            "name": "Maliq Brown",
+            "position": "PF",
+            "rank": 8,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5101845",
+            "name": "Jayden Quaintance",
+            "position": "PF",
+            "rank": 9,
+            "status": "Out",
+            "injury_updated_at": "2026-12-03T23:20Z"
+          }
+        ],
+        "c": [
+          {
+            "id": "5104157",
+            "name": "Victor Wembanyama",
+            "position": "C",
+            "rank": 1,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "3064560",
+            "name": "Luke Kornet",
+            "position": "C",
+            "rank": 2,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5105809",
+            "name": "Tarris Reed Jr.",
+            "position": "C",
+            "rank": 3,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5101845",
+            "name": "Jayden Quaintance",
+            "position": "C",
+            "rank": 4,
+            "status": "Out",
+            "injury_updated_at": "2026-12-03T23:20Z"
+          }
+        ]
+      },
+      "lineup": [
+        {
+          "id": "4066259",
+          "name": "De'Aaron Fox",
+          "position": "PG",
+          "rank": 1,
+          "status": null,
+          "injury_updated_at": null
+        },
+        {
+          "id": "4845367",
+          "name": "Stephon Castle",
+          "position": "SG",
+          "rank": 1,
+          "status": null,
+          "injury_updated_at": null
+        },
+        {
+          "id": "5037871",
+          "name": "Dylan Harper",
+          "position": "SF",
+          "rank": 1,
+          "status": null,
+          "injury_updated_at": null
+        },
+        {
+          "id": "4395630",
+          "name": "Devin Vassell",
+          "position": "PF",
+          "rank": 1,
+          "status": null,
+          "injury_updated_at": null
+        },
+        {
+          "id": "5104157",
+          "name": "Victor Wembanyama",
+          "position": "C",
+          "rank": 1,
+          "status": null,
+          "injury_updated_at": null
+        }
+      ],
+      "status": "estimated"
+    },
+    {
+      "id": "29",
+      "positions": {
+        "pg": [
+          {
+            "id": "4065733",
+            "name": "Ty Jerome",
+            "position": "PG",
+            "rank": 1,
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-07T23:07Z"
+          },
+          {
+            "id": "4781746",
+            "name": "Javon Small",
+            "position": "PG",
+            "rank": 2,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4433083",
+            "name": "Cam Spencer",
+            "position": "PG",
+            "rank": 3,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4683934",
+            "name": "Jahmai Mashack",
+            "position": "PG",
+            "rank": 4,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4431785",
+            "name": "Scotty Pippen Jr.",
+            "position": "PG",
+            "rank": 5,
+            "status": "Out",
+            "injury_updated_at": "2026-12-07T23:08Z"
+          }
+        ],
+        "sg": [
+          {
+            "id": "4903027",
+            "name": "Cedric Coward",
+            "position": "SG",
+            "rank": 1,
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-07T23:14Z"
+          },
+          {
+            "id": "4433083",
+            "name": "Cam Spencer",
+            "position": "SG",
+            "rank": 2,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4065733",
+            "name": "Ty Jerome",
+            "position": "SG",
+            "rank": 3,
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-07T23:07Z"
+          },
+          {
+            "id": "4683934",
+            "name": "Jahmai Mashack",
+            "position": "SG",
+            "rank": 4,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4781746",
+            "name": "Javon Small",
+            "position": "SG",
+            "rank": 5,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5105462",
+            "name": "Richie Saunders",
+            "position": "SG",
+            "rank": 6,
+            "status": "Out",
+            "injury_updated_at": "2026-11-07T17:24Z"
+          },
+          {
+            "id": "4431785",
+            "name": "Scotty Pippen Jr.",
+            "position": "SG",
+            "rank": 7,
+            "status": "Out",
+            "injury_updated_at": "2026-12-07T23:08Z"
+          }
+        ],
+        "sf": [
+          {
+            "id": "5112087",
+            "name": "Jaylen Wells",
+            "position": "SF",
+            "rank": 1,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4684806",
+            "name": "Taylor Hendricks",
+            "position": "SF",
+            "rank": 2,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4595400",
+            "name": "Olivier-Maxence Prosper",
+            "position": "SF",
+            "rank": 3,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4433083",
+            "name": "Cam Spencer",
+            "position": "SF",
+            "rank": 4,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4903027",
+            "name": "Cedric Coward",
+            "position": "SF",
+            "rank": 5,
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-07T23:14Z"
+          },
+          {
+            "id": "4594326",
+            "name": "Kris Murray",
+            "position": "SF",
+            "rank": 6,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5231919",
+            "name": "Karim Lopez",
+            "position": "SF",
+            "rank": 7,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4683934",
+            "name": "Jahmai Mashack",
+            "position": "SF",
+            "rank": 8,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "2991070",
+            "name": "Jerami Grant",
+            "position": "SF",
+            "rank": 9,
+            "status": "Out",
+            "injury_updated_at": "2026-12-07T23:09Z"
+          },
+          {
+            "id": "5105550",
+            "name": "GG Jackson",
+            "position": "SF",
+            "rank": 10,
+            "status": "Out",
+            "injury_updated_at": "2026-11-17T23:18Z"
+          }
+        ],
+        "pf": [
+          {
+            "id": "4594326",
+            "name": "Kris Murray",
+            "position": "PF",
+            "rank": 1,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4595400",
+            "name": "Olivier-Maxence Prosper",
+            "position": "PF",
+            "rank": 2,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4684806",
+            "name": "Taylor Hendricks",
+            "position": "PF",
+            "rank": 3,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4432810",
+            "name": "Isaiah Stewart",
+            "position": "PF",
+            "rank": 4,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5112087",
+            "name": "Jaylen Wells",
+            "position": "PF",
+            "rank": 5,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5231919",
+            "name": "Karim Lopez",
+            "position": "PF",
+            "rank": 6,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5041935",
+            "name": "Cameron Boozer",
+            "position": "PF",
+            "rank": 7,
+            "status": "Out",
+            "injury_updated_at": "2026-11-23T23:07Z"
+          },
+          {
+            "id": "2991070",
+            "name": "Jerami Grant",
+            "position": "PF",
+            "rank": 8,
+            "status": "Out",
+            "injury_updated_at": "2026-12-07T23:09Z"
+          },
+          {
+            "id": "5105550",
+            "name": "GG Jackson",
+            "position": "PF",
+            "rank": 9,
+            "status": "Out",
+            "injury_updated_at": "2026-11-17T23:18Z"
+          }
+        ],
+        "c": [
+          {
+            "id": "4600663",
+            "name": "Zach Edey",
+            "position": "C",
+            "rank": 1,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4432810",
+            "name": "Isaiah Stewart",
+            "position": "C",
+            "rank": 2,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4596528",
+            "name": "Lawson Lovering",
+            "position": "C",
+            "rank": 3,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4593016",
+            "name": "Quinten Post",
+            "position": "C",
+            "rank": 4,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4684806",
+            "name": "Taylor Hendricks",
+            "position": "C",
+            "rank": 5,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "4595400",
+            "name": "Olivier-Maxence Prosper",
+            "position": "C",
+            "rank": 6,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
+            "id": "5041935",
+            "name": "Cameron Boozer",
+            "position": "C",
+            "rank": 7,
+            "status": "Out",
+            "injury_updated_at": "2026-11-23T23:07Z"
+          }
+        ]
+      },
+      "lineup": [
+        {
+          "id": "4065733",
+          "name": "Ty Jerome",
+          "position": "PG",
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-07T23:07Z"
+        },
+        {
+          "id": "4903027",
+          "name": "Cedric Coward",
+          "position": "SG",
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-07T23:14Z"
+        },
+        {
+          "id": "5112087",
+          "name": "Jaylen Wells",
+          "position": "SF",
+          "rank": 1,
+          "status": null,
+          "injury_updated_at": null
+        },
+        {
+          "id": "4594326",
+          "name": "Kris Murray",
+          "position": "PF",
+          "rank": 1,
+          "status": null,
+          "injury_updated_at": null
+        },
+        {
+          "id": "4600663",
+          "name": "Zach Edey",
           "position": "C",
           "rank": 1,
           "status": null,
