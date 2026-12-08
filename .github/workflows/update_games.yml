@@ -2,7 +2,9 @@ name: NBA - Import automatique
 on:
   workflow_dispatch:
   schedule:
-    - cron: "15 */3 * * *"
+    - cron: "0 6 * * *"
+    - cron: "0 7 * * *"
+    - cron: "15 9,12,15,18,21,0,3 * * *"
 permissions:
   contents: write
   pages: write
@@ -24,11 +26,17 @@ jobs:
         run: python scripts/import_standings.py
       - name: Import historique NBA
         run: python scripts/import_history.py
+      - name: Import des joueurs
+        run: python scripts/import_players.py
+      - name: Import des blessures et compositions
+        run: |
+          python scripts/import_injuries.py
+          python scripts/import_lineups.py
       - name: Enregistrement
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/games.json data/standings.json data/history.json
+          git add data/games.json data/standings.json data/history.json data/players.json data/injuries.json data/lineups.json
           if ! git diff --cached --quiet; then
             git commit -m "Update NBA data"
             git push
