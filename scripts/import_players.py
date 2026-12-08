@@ -7,12 +7,12 @@ ROOT = Path(__file__).resolve().parents[1]
 history = json.loads((ROOT / "data/history.json").read_text())
 schedule = json.loads((ROOT / "data/games.json").read_text())
 ids = {str(g[k]["id"]) for g in schedule["games"] for k in ("home", "away")}
-if not ids:
-    raise ValueError("No scheduled teams")
+from datetime import datetime, timedelta, timezone
+cutoff = datetime.now(timezone.utc) - timedelta(days=2)
 out = ROOT / "data/players.json"
 old = json.loads(out.read_text()) if out.exists() else {}
 cache = {str(g["game_id"]): g for g in old.get("games", [])} if old.get("season") == history["season"] else {}
-games = [g for g in history["games"] if any(str(g[k]["id"]) in ids for k in ("home", "away")) and str(g["id"]) not in cache]
+games = [g for g in history["games"] if (any(str(g[k]["id"]) in ids for k in ("home", "away")) or datetime.fromisoformat(g["date_utc"].replace("Z","+00:00")) >= cutoff) and str(g["id"]) not in cache]
 print("Priority teams:", sorted(ids), "Missing games:", len(games), flush=True)
 results = list(cache.values())
 for game in games:
