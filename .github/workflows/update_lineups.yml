@@ -1,0 +1,53 @@
+name: Update NBA lineups and injuries
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: nba-import
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check refresh interval
+        id: due
+        env:
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          from pathlib import Path
+          now=datetime.now(timezone.utc)
+          games=json.load(open("data/games.json"))["games"]
+          minutes=[(datetime.fromisoformat(g["date_utc"].replace("Z","+00:00"))-now).total_seconds()/60 for g in games]
+          upcoming=[m for m in minutes if m>=-10]
+          nearest=min(upcoming,default=9999)
+          interval=5 if nearest<=60 else 15 if nearest<=180 else 30
+          p=Path("data/lineups.json")
+          age=9999
+          if p.exists():
+              age=(now-datetime.fromisoformat(json.loads(p.read_text())["updated_at"])).total_seconds()/60
+          due=os.environ["MANUAL"]=="true" or (bool(upcoming) and age>=interval-0.5)
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              f.write("refresh="+str(due).lower()+"\n")
+          print("Nearest match:",nearest,"Interval:",interval,"Age:",age,"Refresh:",due)
+          PY
+      - if: steps.due.outputs.refresh == 'true'
+        run: |
+          python scripts/import_injuries.py
+          python scripts/import_lineups.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/injuries.json data/lineups.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh NBA injuries and estimated lineups"
+            git push
+          fi
