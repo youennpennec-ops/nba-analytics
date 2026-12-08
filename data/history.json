@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-08T01:11:57.425491+01:00",
+  "updated_at": "2026-12-08T08:12:33.227902+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -75,7 +75,7 @@
     "2026-12-08"
   ],
   "failed_dates": [],
-  "total_games": 336,
+  "total_games": 340,
   "games": [
     {
       "id": "401909088",
@@ -9514,6 +9514,118 @@
       },
       "total_points": 217,
       "margin": 13
+    },
+    {
+      "id": "401937103",
+      "date_utc": "2026-12-08T00:00Z",
+      "home": {
+        "id": "11",
+        "name": "Indiana Pacers",
+        "score": 138,
+        "periods": [
+          33.0,
+          41.0,
+          39.0,
+          25.0
+        ]
+      },
+      "away": {
+        "id": "14",
+        "name": "Miami Heat",
+        "score": 110,
+        "periods": [
+          34.0,
+          36.0,
+          24.0,
+          16.0
+        ]
+      },
+      "total_points": 248,
+      "margin": 28
+    },
+    {
+      "id": "401937104",
+      "date_utc": "2026-12-08T00:30Z",
+      "home": {
+        "id": "28",
+        "name": "Toronto Raptors",
+        "score": 117,
+        "periods": [
+          26.0,
+          35.0,
+          22.0,
+          34.0
+        ]
+      },
+      "away": {
+        "id": "30",
+        "name": "Charlotte Hornets",
+        "score": 111,
+        "periods": [
+          23.0,
+          30.0,
+          30.0,
+          28.0
+        ]
+      },
+      "total_points": 228,
+      "margin": 6
+    },
+    {
+      "id": "401937105",
+      "date_utc": "2026-12-08T01:00Z",
+      "home": {
+        "id": "4",
+        "name": "Chicago Bulls",
+        "score": 91,
+        "periods": [
+          27.0,
+          26.0,
+          14.0,
+          24.0
+        ]
+      },
+      "away": {
+        "id": "17",
+        "name": "Brooklyn Nets",
+        "score": 118,
+        "periods": [
+          38.0,
+          25.0,
+          35.0,
+          20.0
+        ]
+      },
+      "total_points": 209,
+      "margin": -27
+    },
+    {
+      "id": "401937106",
+      "date_utc": "2026-12-08T01:00Z",
+      "home": {
+        "id": "3",
+        "name": "New Orleans Pelicans",
+        "score": 119,
+        "periods": [
+          20.0,
+          34.0,
+          33.0,
+          32.0
+        ]
+      },
+      "away": {
+        "id": "9",
+        "name": "Golden State Warriors",
+        "score": 120,
+        "periods": [
+          23.0,
+          33.0,
+          35.0,
+          29.0
+        ]
+      },
+      "total_points": 239,
+      "margin": -1
     }
   ]
 }
