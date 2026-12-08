@@ -46,7 +46,7 @@ def extract_team(competitor):
 
 def main():
     now = datetime.now(PARIS)
-    today = now.date() - timedelta(days=1) if now.hour < 12 else now.date()
+    today = now.date() - timedelta(days=1) if now.hour < 8 else now.date()
     tomorrow = today + timedelta(days=1)
 
     start = datetime.combine(
