@@ -1,0 +1,30 @@
+name: Test ESPN lineups
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/import_lineups.py
+      - run: |
+          python - <<'PY'
+          import json
+          d=json.load(open("data/lineups.json"))
+          assert d["teams"], "No teams"
+          for t in d["teams"]:
+              a=t["lineup"]
+              assert len(a)==5, f"Incomplete lineup: {t['id']}"
+              assert len({p["id"] for p in a})==5
+              assert all(str(p["status"]).lower()!="out" for p in a)
+          print("Validated",len(d["teams"]),"lineups")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lineups-test
+          path: data/lineups.json
