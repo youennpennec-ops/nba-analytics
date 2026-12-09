@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Check NBA feed coverage
+      - name: Check NBL feed coverage
         env:
           PULSESCORE_API_KEY: ${{ secrets.PULSESCORE_API_KEY }}
         run: |
@@ -18,7 +18,7 @@ jobs:
           key = os.environ.get("PULSESCORE_API_KEY")
           if not key:
               raise SystemExit("Missing repository secret")
-          url = "https://api.pulsescore.net/api/betclic/basketball/leagues/NBA/events?limit=30"
+          url = "https://api.pulsescore.net/api/betclic/basketball/leagues/NBL/events?limit=30"
           req = urllib.request.Request(url, headers={"X-Secret": key, "Accept-Encoding": "gzip"})
           try:
               with urllib.request.urlopen(req, timeout=25) as r:
@@ -42,7 +42,7 @@ jobs:
                       walk(v)
           walk(data)
           print("Root type:", type(data).__name__)
-          print("NBA event objects detected:", len(events))
+          print("NBL event objects detected:", len(events))
           if isinstance(data, dict):
               print("Total pages:", data.get("totalPages", "unknown"))
           counts = Counter()
