@@ -1,5 +1,6 @@
 import struct
-from betclic_api import BetclicClient, MARKET_CODES
+from betclic_api import BetclicClient
+from betclic_api.client import MARKET_CODES
 from betclic_api.proto import (
     encode_varint, decode_varint, encode_field_varint,
     encode_field_string, decode_protobuf, grpc_frame,
@@ -8,8 +9,8 @@ from betclic_api.proto import (
 
 # Synthetic fixtures only. No client instance or network requests.
 assert callable(BetclicClient)
-assert "props" in MARKET_CODES
-print("PASS: imports and market category")
+assert MARKET_CODES["props"] == "ca_ftb_prp"  # football only
+print("PASS: imports and football market category (NBA not validated)")
 for n in (0, 1, 127, 128, 16384, 2**40):
     encoded = encode_varint(n)
     assert decode_varint(encoded, 0) == (n, len(encoded))
