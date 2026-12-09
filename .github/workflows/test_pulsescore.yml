@@ -8,28 +8,63 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Check API access without publishing data
+      - name: Check NBA feed coverage
         env:
           PULSESCORE_API_KEY: ${{ secrets.PULSESCORE_API_KEY }}
         run: |
           python3 - <<'PY'
           import os, json, urllib.request, urllib.error, gzip
+          from collections import Counter
           key = os.environ.get("PULSESCORE_API_KEY")
           if not key:
               raise SystemExit("Missing repository secret")
-          url = "https://api.pulsescore.net/api/betclic/basketball/leagues?limit=30"
+          url = "https://api.pulsescore.net/api/betclic/basketball/leagues/NBA/events?limit=30"
           req = urllib.request.Request(url, headers={"X-Secret": key, "Accept-Encoding": "gzip"})
           try:
-              with urllib.request.urlopen(req, timeout=20) as r:
-                  raw = r.read(2000000)
+              with urllib.request.urlopen(req, timeout=25) as r:
+                  raw = r.read(10000000)
                   if r.headers.get("Content-Encoding") == "gzip":
                       raw = gzip.decompress(raw)
                   data = json.loads(raw)
                   print("HTTP", r.status)
-                  print("JSON object:", isinstance(data, dict))
-                  if isinstance(data, dict):
-                      print("Pagination present:", "totalPages" in data)
-                  print("PASS: authenticated JSON response")
           except urllib.error.HTTPError as e:
               raise SystemExit(f"HTTP {e.code}: access test failed")
+          events = []
+          def walk(x):
+              if isinstance(x, dict):
+                  if isinstance(x.get("markets"), list) and ("home" in x or "eventId" in x):
+                      events.append(x)
+                      return
+                  for v in x.values():
+                      walk(v)
+              elif isinstance(x, list):
+                  for v in x:
+                      walk(v)
+          walk(data)
+          print("Root type:", type(data).__name__)
+          print("NBA event objects detected:", len(events))
+          if isinstance(data, dict):
+              print("Total pages:", data.get("totalPages", "unknown"))
+          counts = Counter()
+          board = 0
+          selections = 0
+          player_markets = 0
+          for event in events:
+              info = event.get("moreInfo") or {}
+              board += info.get("source") == "board"
+              for m in event["markets"]:
+                  category = str(m.get("canonicalMarket", ""))
+                  if category.startswith("PLAYER_"):
+                      counts[category] += 1
+                  ss = m.get("selections") or []
+                  selections += len(ss)
+                  if any(isinstance(s.get("metadata"), dict) and s["metadata"].get("team") for s in ss):
+                      player_markets += 1
+          print("Deep boards:", board)
+          print("Total selections:", selections)
+          print("Markets with player-team metadata:", player_markets)
+          print("Canonical player market counts:", dict(counts))
+          print("No raw odds or player names published")
+          if not events:
+              print("INCONCLUSIVE: empty board or unrecognized schema")
           PY
