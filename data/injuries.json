@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-09T12:17:37.432364+01:00",
+  "updated_at": "2026-12-09T20:31:01.800308+01:00",
   "teams": [
     {
       "id": "1",
@@ -113,26 +113,26 @@
       "name": "Chicago Bulls",
       "players": [
         {
-          "id": "4871145",
-          "name": "Josh Giddey",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-08T06:48Z",
-          "injury": "Hamstring",
-          "side": null,
-          "return_date": "2026-12-10",
-          "comment": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
-          "details": "Giddey will miss his second game of the season due to a hamstring injury after being listed as questionable earlier Monday. Tre Jones will earn another spot-start alongside Buddy Hield in Chicago's backcourt. Giddey's next chance to suit up will come Thursday in Orlando."
-        },
-        {
           "id": "2595516",
           "name": "Norman Powell",
           "status": "Out",
-          "updated_at": "2026-12-07T17:36Z",
+          "updated_at": "2026-12-09T17:58Z",
           "injury": "Hamstring",
           "side": "Right",
           "return_date": "2026-12-10",
-          "comment": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
-          "details": "As expected, Powell will remain sidelined Monday due to a right hamstring strain. He hasn't played since Nov. 20, though the veteran swingman participated in portions of Saturday's practice and appears to be inching closer to a return. His next chance to play will come Thursday at Orlando, and Buddy Hield will likely continue starting in Powell's absence."
+          "comment": "Powell (hamstring) was a full participant in Wednesday's practice, K.C. Johnson of Chicago Sports Network reports.",
+          "details": "Powell has missed Chicago's last seven games, but he's also been ramping up in practices. The Bulls should provide an update on the veteran swingman's status for Thursday's game at Orlando by Wednesday night. If he's cleared to return, fewer minutes will be available for Buddy Hield and Jordan Hawkins."
+        },
+        {
+          "id": "4871145",
+          "name": "Josh Giddey",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-09T17:54Z",
+          "injury": "Hamstring",
+          "side": null,
+          "return_date": "2026-12-10",
+          "comment": "Giddey (hamstring) participated in portions of Wednesday's practice, K.C. Johnson of Chicago Sports Network reports.",
+          "details": "Giddey was a late scratch for Monday's loss to Brooklyn and is considered day-to-day. His return to practice is encouraging ahead of Thursday's matchup against Orlando. Tre Jones should continue handling additional playmaking responsibilities if Giddey remains sidelined."
         },
         {
           "id": "5095151",
@@ -419,7 +419,7 @@
           "updated_at": "2026-12-04T18:42Z",
           "injury": "Foot",
           "side": null,
-          "return_date": "2027-02-26",
+          "return_date": "2027-03-02",
           "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
           "details": "After going down in Wednesday's win over the Hawks, Jackson has since been diagnosed with a Jones fracture in his left foot and will miss multiple months. The timeline for a return likely keeps Jackson out until sometime after the All-Star break in February. Until Johnny Furphy (knee) and Ben Sheppard (knee) are cleared to play, T.J. McConnell (hamstring) and Jalen Slawson should help pick up the slack for the Pacers."
         },
@@ -569,26 +569,26 @@
       "name": "Miami Heat",
       "players": [
         {
-          "id": "3032977",
-          "name": "Giannis Antetokounmpo",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-08T02:33Z",
-          "injury": "Toe",
-          "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
-          "details": "Antetokounmpo will miss just his second game of the 2026-27 campaign due to left toe soreness. Bobby Portis is the likely candidate to join Miami's starting five, while Andrew Wiggins and Nikola Jovic should earn additional opportunities off the bench."
-        },
-        {
           "id": "6475",
           "name": "Klay Thompson",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-08T02:21Z",
+          "updated_at": "2026-12-09T18:28Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-10",
-          "comment": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
-          "details": "Thompson played 19 minutes prior to exiting due to a left ankle injury, tallying six points, one rebound, four assists and one block. Ryan Conwell, Nikola Jovic and Andrew Wiggins should all see an uptick in playing time with Thompson ruled out."
+          "comment": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+          "details": "Thompson is now carrying a questionable tag after working on the side during Wednesday's practice. The veteran sharpshooter exited Monday's contest after rolling his left ankle, so a potential absence would leave the Heat needing Andrew Wiggins, Ryan Conwell and Myron Gardner to cover minutes on the wing."
+        },
+        {
+          "id": "3032977",
+          "name": "Giannis Antetokounmpo",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-09T18:26Z",
+          "injury": "Toe",
+          "side": "Left",
+          "return_date": "2026-12-10",
+          "comment": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+          "details": "Antetokounmpo is still managing toe soreness after working on the side during Wednesday's practice, and Miami appears set to take his status into Thursday. Another absence would again leave extra frontcourt minutes available for Bobby Portis at power forward."
         }
       ]
     },
@@ -714,15 +714,26 @@
       "name": "New York Knicks",
       "players": [
         {
+          "id": "2528426",
+          "name": "Jordan Clarkson",
+          "status": "Out",
+          "updated_at": "2026-12-09T17:58Z",
+          "injury": "Foot",
+          "side": "Right",
+          "return_date": "2026-12-10",
+          "comment": "Clarkson did not participate in Wednesday's practice in full, per Steve Popper of Newsday.",
+          "details": "Clarkson has missed three consecutive games due to right plantar fasciitis and appears to be in jeopardy of missing Thursday's matchup against Charlotte. Landry Shamet and Dalton Knecht could continue seeing additional opportunities if Clarkson remains sidelined."
+        },
+        {
           "id": "3934719",
           "name": "OG Anunoby",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-08T19:45Z",
+          "updated_at": "2026-12-09T17:55Z",
           "injury": "Hamstring",
           "side": "Right",
           "return_date": "2026-12-10",
-          "comment": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
-          "details": "Anunoby is a full participant in practice as well. Based on his progress, Anunoby can be tentatively deemed probable for Thursday's tilt in Charlotte until the Knicks release an official injury report."
+          "comment": "Anunoby (hamstring) was a full participant in Wednesday's practice, Steve Popper of Newsday reports.",
+          "details": "Anunoby was held out of Sunday's loss to the Wizards due to right hamstring soreness, though he's trending in the right direction ahead of Thursday's game at Charlotte. The veteran forward's return would likely push Mohamed Diawara to the bench."
         },
         {
           "id": "4897943",
@@ -734,17 +745,6 @@
           "return_date": "2026-12-11",
           "comment": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
           "details": "Knecht provided a spark off the bench, knocking down two triples while collecting seven rebounds in limited action. The second-year wing made efficient use of his opportunities, but his 16-minute workload highlights the challenges of carving out consistent production in New York's crowded rotation. He remains a situational fantasy option unless his role expands."
-        },
-        {
-          "id": "2528426",
-          "name": "Jordan Clarkson",
-          "status": "Out",
-          "updated_at": "2026-12-05T22:13Z",
-          "injury": "Foot",
-          "side": "Right",
-          "return_date": "2026-12-10",
-          "comment": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
-          "details": "Clarkson will be held out of a third consecutive contest due to plantar fasciitis. The veteran wing's next opportunity to play will come Thursday at Charlotte."
         }
       ]
     },
@@ -864,26 +864,26 @@
       "name": "Philadelphia 76ers",
       "players": [
         {
-          "id": "3912848",
-          "name": "Dean Wade",
-          "status": "Out",
-          "updated_at": "2026-12-08T17:50Z",
-          "injury": "Hamstring",
-          "side": "Not Specified",
-          "return_date": "2026-12-10",
-          "comment": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
-          "details": "Wade is still working his way back from a hamstring injury but is now under the weather as well. He worked out at the Sixers' facility over the weekend but has since missed back-to-back practices ahead of Thursday's game against Detroit."
-        },
-        {
           "id": "3917376",
           "name": "Jaylen Brown",
           "status": "Out",
-          "updated_at": "2026-12-08T17:45Z",
+          "updated_at": "2026-12-09T17:27Z",
           "injury": "Hamstring",
           "side": "Left",
           "return_date": "2026-12-10",
-          "comment": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
-          "details": "Brown didn't practice Monday but was able to participate in live action in a half-court setting Tuesday, though he has yet to advance to full-court scrimmaging. The star forward's next chance to play will come Thursday against Detroit. If he remains sidelined, Kentavious Caldwell-Pope and Jabari Walker could continue seeing increased burn."
+          "comment": "Brown (hamstring) was a full participant in Wednesday's practice, Ky Carlin of USA Today reports.",
+          "details": "Brown has missed Philadelphia's last five games with a left hamstring injury, though he's trending in the right direction after participating in portions of Tuesday's practice. The star forward can be considered questionable for Thursday's game against the Pistons until the 76ers offer an update on his status."
+        },
+        {
+          "id": "3912848",
+          "name": "Dean Wade",
+          "status": "Out",
+          "updated_at": "2026-12-09T17:26Z",
+          "injury": "Hamstring",
+          "side": "Not Specified",
+          "return_date": "2026-12-10",
+          "comment": "Wade (illness) missed Wednesday's practice, per Ky Carlin of USA Today",
+          "details": "Wade hasn't played since Nov. 25 due to a hamstring injury and has now missed three consecutive practices due to an illness. His availability for Thursday's game against Detroit remains uncertain, with Jabari Walker potentially benefiting from his absence."
         },
         {
           "id": "4871141",
@@ -1081,15 +1081,26 @@
       "name": "Toronto Raptors",
       "players": [
         {
+          "id": "6450",
+          "name": "Kawhi Leonard",
+          "status": "Out",
+          "updated_at": "2026-12-09T19:14Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-13",
+          "comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
+          "details": "Leonard is already expected to return in the coming weeks, and this assignment appears to be another step in his ramp-up process. The star forward has been progressing from left knee swelling, and getting extra work with Raptors 905 suggests he is entering the final stages of his rehab."
+        },
+        {
           "id": "4395625",
           "name": "RJ Barrett",
           "status": "Out",
-          "updated_at": "2026-12-07T22:57Z",
+          "updated_at": "2026-12-09T17:53Z",
           "injury": "Hamstring",
-          "side": "Not Specified",
+          "side": "Right",
           "return_date": "2026-12-10",
-          "comment": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-          "details": "As expected, Barrett will miss an eighth consecutive game due to a right hamstring strain and return to competition reconditioning. His next chance to suit up will come Thursday against the Bucks."
+          "comment": "Barrett (hamstring) was a full participant in Wednesday's practice, Ryan Wolstat of the Toronto Sun reports.",
+          "details": "Barrett hasn't played since Nov. 17 due to a right hamstring strain, though he appears to be nearing a return to game action. He can be considered questionable for Thursday's game at Milwaukee until the Raptors offer an update on his status."
         },
         {
           "id": "4431684",
@@ -1101,17 +1112,6 @@
           "return_date": "2026-12-22",
           "comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
           "details": "Jackson-Davis suffered a sprained left ankle in Wednesday's loss to the Spurs and will hit the inactive list for at least the next two weeks. Collin Murray-Boyles could see a slight bump in minutes in Jackson-Davis' stead."
-        },
-        {
-          "id": "6450",
-          "name": "Kawhi Leonard",
-          "status": "Out",
-          "updated_at": "2026-12-04T20:43Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-13",
-          "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
-          "details": "Leonard is ramping up his activity level at practice, and he should be cleared to come back from knee swelling at some point in December. Until the star forward makes his long-awaited return, Ja'Kobe Walter is worth holding onto in the majority of fantasy leagues."
         }
       ]
     },
