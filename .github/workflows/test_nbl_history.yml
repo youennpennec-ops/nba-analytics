@@ -1,0 +1,66 @@
+name: Test NBL History
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Audit historical player performances
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, datetime, time
+          from collections import defaultdict
+          base="https://site.api.espn.com/apis/site/v2/sports/basketball/nbl/"
+          def get(path):
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(base+path,timeout=15) as r:
+                          return json.load(r)
+                  except Exception:
+                      if attempt==2: raise
+                      time.sleep(2)
+          names=["Cheatham","Rakocevic","Bolden","Pinder","McVeigh","Lewis","Cameron","Cotton","Jenkins","Bruce","White","Smith"]
+          rows=defaultdict(list)
+          seen=set()
+          failures=[]
+          day=datetime.date(2026,9,1)
+          end=datetime.date(2026,12,8)
+          while day<=end:
+              try:
+                  events=get("scoreboard?dates="+day.strftime("%Y%m%d")).get("events",[])
+                  for e in events:
+                      if e["id"] in seen or not e.get("status",{}).get("type",{}).get("completed"): continue
+                      teams=e.get("competitions",[{}])[0].get("competitors",[])
+                      if not any(any(n in t.get("team",{}).get("displayName","").lower() for n in ("cairns","adelaide")) for t in teams): continue
+                      if e.get("season",{}).get("type") not in (None,2): continue
+                      try:
+                          s=get("summary?event="+e["id"])
+                          groups=s.get("boxscore",{}).get("players",[])
+                          if len(groups)!=2: raise ValueError("missing boxscore")
+                          batch=[]
+                          for g in groups:
+                              for st in g.get("statistics",[]):
+                                  for a in st.get("athletes",[]):
+                                      name=a.get("athlete",{}).get("displayName","")
+                                      if not any(name.endswith(n) for n in names) or a.get("didNotPlay"): continue
+                                      d=dict(zip(st.get("labels",[]),a.get("stats",[])))
+                                      if not all(k in d for k in ("PTS","REB","AST","MIN")): continue
+                                      if d["MIN"] in ("0","0:00","--"): continue
+                                      p,r,ast=[int(d[k]) for k in ("PTS","REB","AST")]
+                                      batch.append((name,(e["date"],g.get("team",{}).get("displayName",""),d["MIN"],p,r,ast)))
+                          for name,row in batch: rows[name].append(row)
+                          seen.add(e["id"])
+                      except Exception as ex: failures.append((e["id"],str(ex)))
+                      time.sleep(.25)
+              except Exception as ex: failures.append((str(day),str(ex)))
+              day+=datetime.timedelta(days=1)
+              time.sleep(.2)
+          print("Games:",len(seen),"Failures:",failures)
+          for name,items in sorted(rows.items()):
+              print(name, "appearances:",len(items))
+              for row in sorted(items,reverse=True)[:20]: print(*row)
+          if failures or not rows: raise SystemExit("Incomplete historical audit")
+          PY
