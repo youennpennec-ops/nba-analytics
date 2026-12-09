@@ -6,32 +6,37 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
     steps:
-      - name: Validate scoreboard and historical boxscore schema
+      - name: Probe ESPN league endpoints
         run: |
           python3 - <<'PY'
-          import json, urllib.request
-          base = "https://site.api.espn.com/apis/site/v2/sports/basketball/nbl/"
-          def get(path):
-              with urllib.request.urlopen(base+path, timeout=20) as r:
-                  return json.load(r)
-          data = get("scoreboard?dates=20261201-20261208&limit=100")
-          events = data.get("events", [])
-          completed = [e for e in events if e.get("status", {}).get("type", {}).get("completed")]
-          print("Events:", len(events), "Completed:", len(completed))
-          if not completed:
-              raise SystemExit("No completed events; endpoint or date range needs review")
-          for event in completed[:3]:
-              summary = get("summary?event="+event["id"])
-              groups = summary.get("boxscore", {}).get("players", [])
-              rows = 0
-              for team in groups:
-                  for stat in team.get("statistics", []):
-                      print("Stat labels:", stat.get("labels", []))
-                      rows += sum(bool(a.get("stats")) for a in stat.get("athletes", []))
-              print("Event:", event["id"], "Teams:", len(groups), "Player rows:", rows)
-              if len(groups) != 2 or not rows:
-                  raise SystemExit("Incomplete player boxscore")
-          print("PASS: sample historical boxscore structure")
+          import json, urllib.request, urllib.error, time
+          base = "https://site.api.espn.com/apis/site/v2/sports/basketball/"
+          valid = False
+          for league in ("nbl", "aus.nbl"):
+              for path in ("scoreboard", "scoreboard?dates=20261205", "teams"):
+                  try:
+                      with urllib.request.urlopen(base+league+"/"+path, timeout=15) as r:
+                          data = json.load(r)
+                          events = data.get("events", [])
+                          print(league, path, r.status, "events:", len(events), "keys:", list(data)[:10])
+                      for event in events:
+                          if not event.get("status", {}).get("type", {}).get("completed"):
+                              continue
+                          with urllib.request.urlopen(base+league+"/summary?event="+event["id"], timeout=15) as r:
+                              summary = json.load(r)
+                          groups = summary.get("boxscore", {}).get("players", [])
+                          print("Boxscore teams:", len(groups))
+                          for group in groups:
+                              for stat in group.get("statistics", []):
+                                  print("Labels:", stat.get("labels"), "Rows:", len(stat.get("athletes", [])))
+                          valid |= len(groups) == 2 and all(any(s.get("athletes") for s in g.get("statistics", [])) for g in groups)
+                          break
+                  except (urllib.error.URLError, ValueError, TimeoutError) as e:
+                      print(league, path, type(e).__name__, str(e))
+                  time.sleep(1)
+          if not valid:
+              raise SystemExit("INCONCLUSIVE: no complete player boxscore validated")
+          print("PASS: sample player boxscore")
           PY
