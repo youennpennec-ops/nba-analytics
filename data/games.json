@@ -2,59 +2,8 @@
   "version": "0.1.0",
   "source": "ESPN",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-12-09T00:06:15.616773+01:00",
-  "night": "2026-12-08",
-  "total_games": 2,
-  "games": [
-    {
-      "id": "401937079",
-      "date_utc": "2026-12-09T00:00:00+00:00",
-      "date_fr": "2026-12-09T01:00:00+01:00",
-      "time_fr": "01:00",
-      "home": {
-        "id": "1",
-        "name": "Atlanta Hawks",
-        "abbreviation": "ATL",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "color": "c8102e",
-        "score": "0"
-      },
-      "away": {
-        "id": "2",
-        "name": "Boston Celtics",
-        "abbreviation": "BOS",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "color": "008348",
-        "score": "0"
-      },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
-      "venue": "State Farm Arena"
-    },
-    {
-      "id": "401937080",
-      "date_utc": "2026-12-09T02:30:00+00:00",
-      "date_fr": "2026-12-09T03:30:00+01:00",
-      "time_fr": "03:30",
-      "home": {
-        "id": "29",
-        "name": "Memphis Grizzlies",
-        "abbreviation": "MEM",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "color": "5d76a9",
-        "score": "0"
-      },
-      "away": {
-        "id": "24",
-        "name": "San Antonio Spurs",
-        "abbreviation": "SA",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "color": "000000",
-        "score": "0"
-      },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
-      "venue": "FedExForum"
-    }
-  ]
+  "updated_at": "2026-12-09T12:17:32.025504+01:00",
+  "night": "2026-12-09",
+  "total_games": 0,
+  "games": []
 }

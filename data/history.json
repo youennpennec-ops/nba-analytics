@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-09T00:06:16.389097+01:00",
+  "updated_at": "2026-12-09T12:17:32.471687+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -76,7 +76,7 @@
     "2026-12-09"
   ],
   "failed_dates": [],
-  "total_games": 340,
+  "total_games": 342,
   "games": [
     {
       "id": "401909088",
@@ -9627,6 +9627,62 @@
       },
       "total_points": 239,
       "margin": -1
+    },
+    {
+      "id": "401937079",
+      "date_utc": "2026-12-09T00:00Z",
+      "home": {
+        "id": "1",
+        "name": "Atlanta Hawks",
+        "score": 97,
+        "periods": [
+          23.0,
+          22.0,
+          38.0,
+          14.0
+        ]
+      },
+      "away": {
+        "id": "2",
+        "name": "Boston Celtics",
+        "score": 111,
+        "periods": [
+          32.0,
+          30.0,
+          27.0,
+          22.0
+        ]
+      },
+      "total_points": 208,
+      "margin": -14
+    },
+    {
+      "id": "401937080",
+      "date_utc": "2026-12-09T02:30Z",
+      "home": {
+        "id": "29",
+        "name": "Memphis Grizzlies",
+        "score": 91,
+        "periods": [
+          19.0,
+          30.0,
+          21.0,
+          21.0
+        ]
+      },
+      "away": {
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "score": 109,
+        "periods": [
+          28.0,
+          34.0,
+          26.0,
+          21.0
+        ]
+      },
+      "total_points": 200,
+      "margin": -18
     }
   ]
 }
