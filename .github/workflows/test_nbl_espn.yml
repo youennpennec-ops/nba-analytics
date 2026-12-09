@@ -1,0 +1,37 @@
+name: Test ESPN NBL
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Validate scoreboard and historical boxscore schema
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          base = "https://site.api.espn.com/apis/site/v2/sports/basketball/nbl/"
+          def get(path):
+              with urllib.request.urlopen(base+path, timeout=20) as r:
+                  return json.load(r)
+          data = get("scoreboard?dates=20261201-20261208&limit=100")
+          events = data.get("events", [])
+          completed = [e for e in events if e.get("status", {}).get("type", {}).get("completed")]
+          print("Events:", len(events), "Completed:", len(completed))
+          if not completed:
+              raise SystemExit("No completed events; endpoint or date range needs review")
+          for event in completed[:3]:
+              summary = get("summary?event="+event["id"])
+              groups = summary.get("boxscore", {}).get("players", [])
+              rows = 0
+              for team in groups:
+                  for stat in team.get("statistics", []):
+                      print("Stat labels:", stat.get("labels", []))
+                      rows += sum(bool(a.get("stats")) for a in stat.get("athletes", []))
+              print("Event:", event["id"], "Teams:", len(groups), "Player rows:", rows)
+              if len(groups) != 2 or not rows:
+                  raise SystemExit("Incomplete player boxscore")
+          print("PASS: sample historical boxscore structure")
+          PY
