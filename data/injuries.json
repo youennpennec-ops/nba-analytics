@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-09T20:31:01.800308+01:00",
+  "updated_at": "2026-12-09T23:16:14.158318+01:00",
   "teams": [
     {
       "id": "1",
@@ -71,12 +71,12 @@
           "id": "3150844",
           "name": "Moritz Wagner",
           "status": "Out",
-          "updated_at": "2026-12-06T20:36Z",
+          "updated_at": "2026-12-09T21:34Z",
           "injury": "Knee",
           "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
-          "details": "Wagner will miss his fifth straight game due to left knee injury management. His next chance to take the court will come Thursday against the Pelicans."
+          "return_date": "2026-12-18",
+          "comment": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
+          "details": "The Nets are holding the big man out for a sixth consecutive game due to left knee injury management. Wagner can be considered out indefinitely until Brooklyn suggests otherwise."
         },
         {
           "id": "5279130",
@@ -113,26 +113,15 @@
       "name": "Chicago Bulls",
       "players": [
         {
-          "id": "2595516",
-          "name": "Norman Powell",
-          "status": "Out",
-          "updated_at": "2026-12-09T17:58Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2026-12-10",
-          "comment": "Powell (hamstring) was a full participant in Wednesday's practice, K.C. Johnson of Chicago Sports Network reports.",
-          "details": "Powell has missed Chicago's last seven games, but he's also been ramping up in practices. The Bulls should provide an update on the veteran swingman's status for Thursday's game at Orlando by Wednesday night. If he's cleared to return, fewer minutes will be available for Buddy Hield and Jordan Hawkins."
-        },
-        {
           "id": "4871145",
           "name": "Josh Giddey",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-09T17:54Z",
+          "updated_at": "2026-12-09T19:35Z",
           "injury": "Hamstring",
           "side": null,
           "return_date": "2026-12-10",
-          "comment": "Giddey (hamstring) participated in portions of Wednesday's practice, K.C. Johnson of Chicago Sports Network reports.",
-          "details": "Giddey was a late scratch for Monday's loss to Brooklyn and is considered day-to-day. His return to practice is encouraging ahead of Thursday's matchup against Orlando. Tre Jones should continue handling additional playmaking responsibilities if Giddey remains sidelined."
+          "comment": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
+          "details": "Following a one-game absence with hamstring tightness, the star guard appears primed to rejoin the lineup Thursday. Giddey's anticipated return means fewer minutes and playmaking duties should fall into Tre Jones' hands."
         },
         {
           "id": "5095151",
@@ -152,15 +141,37 @@
       "name": "Cleveland Cavaliers",
       "players": [
         {
+          "id": "4701233",
+          "name": "Craig Porter Jr.",
+          "status": "Out",
+          "updated_at": "2026-12-09T22:09Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-12",
+          "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
+          "details": "Porter is an inconsistent part of the Cavs' rotation, so his absence from the active roster won't impact fantasy leagues. His next chance to play will come Saturday against the Warriors."
+        },
+        {
           "id": "5041951",
           "name": "Meleek Thomas",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-07T03:09Z",
+          "updated_at": "2026-12-09T22:05Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-10",
-          "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-          "details": "Thomas has provided a spark off the Cavaliers' bench to begin his NBA career, but he'll be forced to miss his second contest of the season due to an illness. Sam Merrill, Tyrese Proctor and Craig Porter should all see a boost in minutes with Thomas sidelined."
+          "comment": "Thomas (illness) is questionable for Thursday's game in Miami.",
+          "details": "Thomas is in danger of missing his second straight game, but we'll have a better idea of his status based on his activity level at Thursday's shootaround. If he's out again, Jaylon Tyson could see a slight bump in minutes."
+        },
+        {
+          "id": "4432158",
+          "name": "Evan Mobley",
+          "status": "Out",
+          "updated_at": "2026-12-09T21:49Z",
+          "injury": "Toe",
+          "side": "Left",
+          "return_date": "2026-12-10",
+          "comment": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+          "details": "With Mobley having missed Cleveland's last 11 games, a probable designation puts him on track to return to the lineup Thursday. His availability would likely force Jaylon Tyson to the bench and also give the Cavaliers a key frontcourt piece back after an extended absence, during which the Cavs went just 4-7."
         },
         {
           "id": "4702134",
@@ -183,17 +194,6 @@
           "return_date": "2026-12-15",
           "comment": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
           "details": "Tomlin was diagnosed with a lower-back stress reaction Oct. 20 after not playing in the preseason. He has yet to make his season debut and can still be considered week-to-week."
-        },
-        {
-          "id": "4432158",
-          "name": "Evan Mobley",
-          "status": "Out",
-          "updated_at": "2026-11-30T18:11Z",
-          "injury": "Toe",
-          "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
-          "details": "Mobley hasn't played since Nov. 11 due to a left great toe sprain, though he's making progress in his recovery and could return to game action as soon as Dec. 10 against the Heat. Jaylon Tyson, Thomas Bryant and Mario Hezonja are all candidates for increased burn in Mobley's stead."
         }
       ]
     },
@@ -319,7 +319,7 @@
           "updated_at": "2026-12-04T22:19Z",
           "injury": "Knee",
           "side": "Right",
-          "return_date": "2026-12-10",
+          "return_date": "2026-12-13",
           "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
           "details": "This will be Cunningham's sixth straight game on the sidelines, and it's not a great sign that he continues to get ruled out a full day in advance of tipoff. Daniss Jenkins, Isaiah Joe and Javonte Green will continue to help pick up the slack in Cunningham's absence."
         },
@@ -355,12 +355,12 @@
           "id": "3134903",
           "name": "Gary Payton II",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-08T15:41Z",
+          "updated_at": "2026-12-09T21:32Z",
           "injury": "Knee",
           "side": "Left",
           "return_date": "2026-12-10",
-          "comment": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
-          "details": "Payton is dealing with swelling in his left knee and will miss his first game since Nov. 11. With the veteran guard sidelined, Brandon Williams and Will Richard could see a slight bump in minutes. Payton's next opportunity to suit up will come Thursday against Denver."
+          "comment": "Payton (knee) is questionable for Thursday's game against the Nuggets.",
+          "details": "Payton continues to battle left knee swelling, which cost him Monday's tilt against the Pelicans. Georges Niang and De'Anthony Melton would likely pick up a few extra minutes if Payton is downgraded to out."
         },
         {
           "id": "3102531",
@@ -675,26 +675,26 @@
       "name": "New Orleans Pelicans",
       "players": [
         {
-          "id": "4997538",
-          "name": "Karlo Matkovic",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-08T15:13Z",
-          "injury": "Achilles",
-          "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
-          "details": "Matkovic was initially listed as probable but has since been downgraded to out due to left Achilles soreness. His next opportunity to play will come Thursday at Brooklyn."
-        },
-        {
           "id": "4683634",
           "name": "Bennedict Mathurin",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-08T15:13Z",
+          "updated_at": "2026-12-09T22:00Z",
           "injury": "Foot",
           "side": "Left",
           "return_date": "2026-12-10",
-          "comment": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
-          "details": "Mathurin will miss a second consecutive game due to left plantar fasciitis. Jordan Poole and Jeremiah Fears should continue to handle significant minutes in the backcourt. Mathurin's next opportunity to return will come Thursday against Brooklyn."
+          "comment": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
+          "details": "Mathurin is trying to end a two-game absence with lingering plantar fasciitis. Jordan Poole would likely see a bit more playing time for the Pelicans on Thursday if Mathurin isn't healthy enough to suit up."
+        },
+        {
+          "id": "4997538",
+          "name": "Karlo Matkovic",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-09T21:57Z",
+          "injury": "Achilles",
+          "side": "Left",
+          "return_date": "2026-12-10",
+          "comment": "Matkovic (Achilles) is probable for Thursday's game against the Nets.",
+          "details": "Matkovic is expected to be available off the bench for the Pelicans on Thursday after missing Monday's tilt against the Warriors. The struggling Yves Missi could see a downtick in playing time with Matkovic back in the frontcourt mix."
         },
         {
           "id": "4683742",
@@ -714,26 +714,26 @@
       "name": "New York Knicks",
       "players": [
         {
+          "id": "3934719",
+          "name": "OG Anunoby",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-09T21:52Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2026-12-10",
+          "comment": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
+          "details": "Despite logging back-to-back full practices, Anunoby is unlikely to suit up Thursday due to hamstring soreness. Mohamed Diawara could draw a second straight start, although Landry Shamet could see the larger boost in playing time off the bench."
+        },
+        {
           "id": "2528426",
           "name": "Jordan Clarkson",
           "status": "Out",
           "updated_at": "2026-12-09T17:58Z",
           "injury": "Foot",
           "side": "Right",
-          "return_date": "2026-12-10",
+          "return_date": "2026-12-12",
           "comment": "Clarkson did not participate in Wednesday's practice in full, per Steve Popper of Newsday.",
           "details": "Clarkson has missed three consecutive games due to right plantar fasciitis and appears to be in jeopardy of missing Thursday's matchup against Charlotte. Landry Shamet and Dalton Knecht could continue seeing additional opportunities if Clarkson remains sidelined."
-        },
-        {
-          "id": "3934719",
-          "name": "OG Anunoby",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T17:55Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2026-12-10",
-          "comment": "Anunoby (hamstring) was a full participant in Wednesday's practice, Steve Popper of Newsday reports.",
-          "details": "Anunoby was held out of Sunday's loss to the Wizards due to right hamstring soreness, though he's trending in the right direction ahead of Thursday's game at Charlotte. The veteran forward's return would likely push Mohamed Diawara to the bench."
         },
         {
           "id": "4897943",
@@ -902,17 +902,6 @@
       "id": "21",
       "name": "Phoenix Suns",
       "players": [
-        {
-          "id": "3907497",
-          "name": "Dejounte Murray",
-          "status": "Out",
-          "updated_at": "2026-12-08T21:00Z",
-          "injury": "Not Injury Related",
-          "side": null,
-          "return_date": "2026-12-10",
-          "comment": "Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, Duane Rankin of The Arizona Republic reports",
-          "details": "Murray missed Sunday's game against Houston while ramping up, but this is an encouraging step toward his first appearance with Phoenix. Head coach Jordan Ott's comments Tuesday suggest the veteran point guard is progressing in his return-to-competition work, though his availability still appears contingent on how he responds before Thursday. Collin Gillespie would likely revert back to a bench role if Murray is given the green light to play."
-        },
         {
           "id": "4701232",
           "name": "Mark Williams",
@@ -1087,7 +1076,7 @@
           "updated_at": "2026-12-09T19:14Z",
           "injury": "Knee",
           "side": "Left",
-          "return_date": "2026-12-13",
+          "return_date": "2026-12-22",
           "comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
           "details": "Leonard is already expected to return in the coming weeks, and this assignment appears to be another step in his ramp-up process. The star forward has been progressing from left knee swelling, and getting extra work with Raptors 905 suggests he is entering the final stages of his rehab."
         },
@@ -1169,17 +1158,6 @@
       "id": "27",
       "name": "Washington Wizards",
       "players": [
-        {
-          "id": "4278129",
-          "name": "Deandre Ayton",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-07T03:10Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-10",
-          "comment": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
-          "details": "The veteran center will miss his first game of the season due to an illness, leaving additional minutes available for guys like Alex Sarr, Anthony Gill and Will Riley. Ayton's next opportunity to suit up will come Thursday against the Pacers."
-        },
         {
           "id": "4997537",
           "name": "Tristan Vukcevic",
