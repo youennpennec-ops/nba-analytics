@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-11T00:27:28.391293+01:00",
+  "updated_at": "2026-12-11T00:31:09.853836+01:00",
   "teams": [
     {
       "id": "10",
@@ -7100,8 +7100,8 @@
             "name": "Evan Mobley",
             "position": "PF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-10T23:14Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4683747",
@@ -7182,8 +7182,8 @@
             "name": "Evan Mobley",
             "position": "C",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-10T23:14Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4997530",
@@ -7229,10 +7229,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "4683747",
-          "name": "Jaylon Tyson",
+          "id": "4432158",
+          "name": "Evan Mobley",
           "position": "PF",
-          "rank": 2,
+          "rank": 1,
           "status": null,
           "injury_updated_at": null
         },

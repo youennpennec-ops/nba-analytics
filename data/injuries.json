@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-11T00:27:16.228266+01:00",
+  "updated_at": "2026-12-11T00:30:57.432804+01:00",
   "teams": [
     {
       "id": "1",
@@ -130,26 +130,15 @@
       "name": "Cleveland Cavaliers",
       "players": [
         {
-          "id": "4432158",
-          "name": "Evan Mobley",
-          "status": "Out",
-          "updated_at": "2026-12-10T23:14Z",
-          "injury": "Toe",
-          "side": "Not Specified",
-          "return_date": "2026-12-10",
-          "comment": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-          "details": "With Mobley having missed Cleveland's last 11 games, a probable designation puts him on track to return to the lineup Thursday. His availability would likely force Jaylon Tyson to the bench and also give the Cavaliers a key frontcourt piece back after an extended absence, during which the Cavs went just 4-7."
-        },
-        {
           "id": "5041951",
           "name": "Meleek Thomas",
           "status": "Out",
-          "updated_at": "2026-12-10T23:12Z",
+          "updated_at": "2026-12-10T23:15Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-12",
-          "comment": "Thomas (illness) is doubtful for Thursday's game in Miami.",
-          "details": "After initially being deemed questionable, Thomas is now unlikely to be able to play through an illness Thursday. His expected absence should free up a few extra minutes for the likes of Jaylon Tyson, Mario Hezonja and Tyrese Proctor."
+          "comment": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
+          "details": "Thomas will miss his second straight game due to an illness, which should allow Tyrese Proctor and Jaylon Tyson to earn additional minutes off the Cavaliers' bench."
         },
         {
           "id": "4701233",
