@@ -1,0 +1,61 @@
+name: Test EuroLeague
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate EuroLeague calendar and boxscore
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.error
+          base = "https://api-live.euroleague.net/v2"
+          season = "E2026"
+          def get(path):
+              req = urllib.request.Request(base + path, headers={"Accept":"application/json"})
+              with urllib.request.urlopen(req, timeout=20) as r:
+                  data = json.load(r)
+                  print(path, "HTTP", r.status, "type", type(data).__name__)
+                  return data
+          def objects(data):
+              if isinstance(data, dict):
+                  yield data
+                  for v in data.values():
+                      yield from objects(v)
+              elif isinstance(data, list):
+                  for v in data:
+                      yield from objects(v)
+          games = get("/competitions/E/seasons/"+season+"/games")
+          candidates = {}
+          for obj in objects(games):
+              code = obj.get("gameCode")
+              if code is not None:
+                  candidates[str(code)] = obj
+          print("Distinct game codes:", len(candidates))
+          print("Calendar root keys:", list(games)[:20] if isinstance(games,dict) else "list")
+          if not candidates:
+              raise SystemExit("Calendar schema not recognized")
+          completed = [(c,g) for c,g in candidates.items() if g.get("played") is True or g.get("finished") is True or str(g.get("status","")).lower() in ("finished","final","played")]
+          print("Explicitly completed games:",len(completed))
+          if not completed:
+              print("Calendar sample keys:",list(next(iter(candidates.values()))))
+              raise SystemExit("Completion field needs validation")
+          valid = 0
+          for code,game in completed[:3]:
+              try:
+                  stats = get("/competitions/E/seasons/"+season+"/games/"+code+"/stats")
+                  print("Stats root keys:",list(stats)[:20] if isinstance(stats,dict) else "list")
+                  players = [o for o in objects(stats) if any(k.lower() in ("player","playercode","playerid","person") for k in o)]
+                  print("Game",code,"candidate player objects",len(players))
+                  if players:
+                      print("Sample player field names:",list(players[0])[:30])
+                      valid += 1
+              except (urllib.error.URLError,ValueError) as e:
+                  print("Stats error:",str(e))
+          if not valid:
+              raise SystemExit("Player statistics schema not validated")
+          print("PASS: sample EuroLeague player statistics structure; completeness not audited")
+          PY
