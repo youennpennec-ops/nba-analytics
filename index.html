@@ -266,6 +266,8 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 #euroleague.el-detail-mode>#elStatus{font-size:11px;color:#8b9bb1}
 #euroleague .el-pane{min-width:0}
 @media(max-width:600px){#euroleague .el-cards{grid-template-columns:1fr 1fr;gap:6px}#euroleague .el-card{padding:9px}#euroleague .el-form{flex-wrap:wrap}#euroleague .el-big{font-size:16px}}
+
+.radar-odds-detail{display:block!important;min-width:0;max-width:100%;margin:8px 0}.radar-odds-detail .reg-matrix-scroll{display:block!important;overflow-x:auto;max-width:100%}.radar-odds-detail th,.radar-odds-detail td{white-space:nowrap;font-size:11px;padding:5px}
 </style>
 </head>
 
@@ -749,6 +751,43 @@ function radarInjuries(g){
  return '<div class="radar-injury-team">'+ (list.length?list.map(p=>{const status=String(p.status).toLowerCase(),t=absenceTimeline(g,team,p),label=t?(t.last?(t.n<=2?'Nouvelle absence':t.n<=5?'Récente':t.n<=10?'Prolongée':'Longue durée'):'Aucune participation observée'):'Historique indisponible',key='inj-'+g.id+'-'+team.id+'-'+p.id;return '<details class="injury-detail" data-radar-key="'+escapeHTML(key)+'"><summary><div class="radar-injury-row"><span>'+escapeHTML(p.name)+' ›</span><span class="inj-'+status+'">'+labels[status]+'</span></div><small>'+ (t?(t.complete?'':'≥ ')+t.n+' MJ sans participation · '+label:label)+(p.return_date?' · Retour estimé '+escapeHTML(p.return_date):'')+'</small></summary><div class="injury-expanded">'+absenceDetails(t)+'</div></details>'}).join(""):'<small>'+ (report?'Aucune indisponibilité signalée dans ces statuts':'Aucun rapport équipe disponible')+'</small>')+'</div>';
  }).join("")+'</div>';
 }
+
+let radarOdds=null;
+const radarMarketKeys={PLAYER_POINTS:"PTS",PLAYER_REBOUNDS:"REB",PLAYER_ASSISTS:"AST",PLAYER_THREES_MADE:"3PM",PLAYER_POINTS_REBOUNDS:"PR",PLAYER_POINTS_ASSISTS:"PA",PLAYER_REBOUNDS_ASSISTS:"RA",PLAYER_POINTS_REBOUNDS_ASSISTS:"PRA"};
+function radarNorm(x){return String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"")}
+function radarLines(g,name,key){
+ const team=(a,b)=>[b.name,b.displayName,b.abbreviation].some(v=>v&&radarNorm(a)===radarNorm(v));
+ const events=(radarOdds?.events||[]).filter(e=>team(e.home,g.home)&&team(e.away,g.away)&&Math.abs(Date.parse(e.startTime)-Date.parse(g.date_utc))<=3600000);
+ if(events.length!==1)return [];
+ const lines=new Map();
+ for(const m of events[0].markets||[]){
+ if(m.period!=="FULL_TIME"||m.isActive!==true||m.suspended!==false||radarMarketKeys[m.canonicalMarket]!==key||radarNorm(m.moreInfo?.player)!==radarNorm(name))continue;
+ for(const t of m.selections||[]){
+ if(t.isActive!==true||t.suspended!==false||!Number.isFinite(t.odds))continue;
+ const match=String(t.rawName||"").match(/([+-])\s*de\s*(\d+(?:[,.]\d+)?)\s*$/i);if(!match)continue;
+ const line=Number(match[2].replace(",","."));if(!lines.has(line))lines.set(line,{line,plus:new Set(),minus:new Set()});
+ lines.get(line)[match[1]==="+"?"plus":"minus"].add(t.odds);
+ }}
+ return [...lines.values()].sort((a,b)=>a.line-b.line);
+}
+function radarFrequency(values,line,plus){
+ if(!values.length)return "— (0 MJ)";
+ const n=values.filter(v=>plus?v>line:v<line).length;
+ return Math.round(100*n/values.length)+"% ("+n+"/"+values.length+")";
+}
+function radarOddsHTML(g,rows){
+ const body=[];
+ for(const q of rows){
+ for(const l of radarLines(g,q.name,q.key)){
+ for(const [plus,odds] of [[true,l.plus],[false,l.minus]]){
+ if(!odds.size)continue;
+ const f=v=>radarFrequency(v,l.line,plus);
+ body.push("<tr>"+[q.key,(plus?"+ de ":"− de ")+l.line.toLocaleString("fr-FR"),[...odds].map(v=>v.toFixed(2)).join(" / "),f(q.recent.slice(0,5)),f(q.recent.slice(0,10)),f(q.withValues),f(q.withoutValues)].map(v=>"<td>"+escapeHTML(String(v))+"</td>").join("")+"</tr>");
+ }}}
+ if(!body.length)return '<p class="subtitle">Aucun palier Betclic correspondant disponible.</p>';
+ return '<section class="radar-odds-detail"><strong>Betclic · PulseScore</strong><p class="subtitle">Fréquences historiques · '+escapeHTML(radarOdds.updated_at?new Date(radarOdds.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris"}):"date inconnue")+'</p><div class="reg-matrix-scroll"><table class="player-table"><thead><tr>'+["Stat","Palier","Cote","5 MJ","10 MJ","Avec","Sans"].map(v=>"<th>"+v+"</th>").join("")+'</tr></thead><tbody>'+body.join("")+'</tbody></table></div></section>';
+}
+
 function renderRadar(){
  const min=Number(el("radarSample").value),diff=r=>r.withoutMean-r.withMean,score=r=>Math.abs(diff(r))/radarThresholds[r.key];
  const rows=radarRows.filter(r=>Math.min(r.nWith,r.nWithout)>=min).sort((a,b)=>Math.min(b.nWith,b.nWithout,5)-Math.min(a.nWith,a.nWithout,5)||score(b)-score(a));
@@ -761,7 +800,7 @@ function renderRadar(){
  const significant=rs.filter(r=>score(r)>=1);if(!significant.length)return "";
  const primary=significant[0],same=significant.filter(r=>r.aid===primary.aid),top=same.slice(0,4),key=id+":"+pid;
  const absences=[...new Set(rs.map(r=>r.aid))];
- return '<details class="radar-mini" data-radar-key="'+escapeHTML(key)+'" '+(opened.has(key)?"open":"")+'><summary><div class="mini-name">'+escapeHTML(primary.name)+'</div><small>'+'Sans '+escapeHTML(primary.absent)+'</small><div class="mini-stats">'+top.map(q=>'<div><span>'+q.key+'</span>'+delta(q)+'</div>').join("")+'</div><small>'+primary.nWith+'/'+primary.nWithout+' MJ'+(Math.min(primary.nWith,primary.nWithout)<5?' · faible':'')+' · '+(absences.length>1?'+'+(absences.length-1)+' abs. · ':'')+'Détails ›</small></summary><div class="mini-detail">'+absences.map(aid=>{const list=rs.filter(q=>q.aid===aid);return '<strong>'+escapeHTML(list[0].absent)+'</strong>'+list.map(q=>'<div><span>'+q.key+' · '+q.nWith+'/'+q.nWithout+' MJ</span><span>'+num(q.withMean)+' → '+num(q.withoutMean)+'</span>'+delta(q)+'</div>').join("")}).join("")+'</div></details>';
+ return '<details class="radar-mini" data-radar-key="'+escapeHTML(key)+'" '+(opened.has(key)?"open":"")+'><summary><div class="mini-name">'+escapeHTML(primary.name)+'</div><small>'+'Sans '+escapeHTML(primary.absent)+'</small><div class="mini-stats">'+top.map(q=>'<div><span>'+q.key+'</span>'+delta(q)+'</div>').join("")+'</div><small>'+primary.nWith+'/'+primary.nWithout+' MJ'+(Math.min(primary.nWith,primary.nWithout)<5?' · faible':'')+' · '+(absences.length>1?'+'+(absences.length-1)+' abs. · ':'')+'Détails ›</small></summary><div class="mini-detail">'+absences.map(aid=>{const list=rs.filter(q=>q.aid===aid);return '<strong>'+escapeHTML(list[0].absent)+'</strong>'+list.map(q=>'<div><span>'+q.key+' · '+q.nWith+'/'+q.nWithout+' MJ</span><span>'+num(q.withMean)+' → '+num(q.withoutMean)+'</span>'+delta(q)+'</div>').join("")+radarOddsHTML(g,list)}).join("")+'</div></details>';
  }).filter(Boolean);
 
  return '<section class="radar-group" data-game="'+escapeHTML(String(g.id))+'"><div class="radar-match"><img src="'+escapeHTML(g.away.logo)+'" alt=""><strong>'+escapeHTML(g.away.abbreviation)+'</strong><span>'+escapeHTML(g.time_fr)+'</span><strong>'+escapeHTML(g.home.abbreviation)+'</strong><img src="'+escapeHTML(g.home.logo)+'" alt=""><button data-radar-game="'+escapeHTML(id)+'">Match ›</button></div>'+radarInjuries(g)+'<div class="radar-mini-grid">'+cards.join("")+'</div>'+(cards.length?"":'<p class="subtitle">Aucun impact statistique notable pour ces filtres.</p>')+'</section>';
@@ -772,13 +811,13 @@ function renderRadar(){
 async function refreshRadar(){
  if(radarBusy)return;radarBusy=true;
  try{
- const [live,p]=await Promise.all([loadLive(),fetch("data/players.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json()}),historyReady]);radarPlayerHistory=new Map(p.games.map(m=>[String(m.game_id),m]));
+ const [live,p,_,odds]=await Promise.all([loadLive(),fetch("data/players.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json()}),historyReady,fetch("data/odds.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json()}).catch(()=>null)]);radarOdds=odds;radarPlayerHistory=new Map(p.games.map(m=>[String(m.game_id),m]));
  const rows=[];
  for(const g of allGames.filter(g=>!g.completed&&new Date(g.date_utc)>new Date())){
  for(const team of [g.home,g.away]){
  const id=String(team.id),lineup=live.lineups.teams.find(t=>String(t.id)===id)?.lineup||[],starters=new Set(lineup.map(p=>String(p.id)));
  const injured=(live.injuries.teams.find(t=>String(t.id)===id)?.players||[]).filter(p=>String(p.status).toLowerCase()==="out");
- const games=p.games.filter(m=>new Date(m.date_utc)<new Date(g.date_utc)&&m.players.some(q=>String(q.team_id)===id));
+ const games=p.games.filter(m=>new Date(m.date_utc)<new Date(g.date_utc)&&new Date(m.date_utc)<new Date()&&m.players.some(q=>String(q.team_id)===id)).sort((a,b)=>Date.parse(b.date_utc)-Date.parse(a.date_utc));
  for(const absent of injured){
  const aid=String(absent.id),played=m=>m.players.some(q=>String(q.team_id)===id&&String(q.id)===aid&&!q.did_not_play);
  const yes=games.filter(played),no=games.filter(m=>!played(m));if(!yes.length||!no.length)continue;
@@ -788,7 +827,7 @@ async function refreshRadar(){
  const values=ms=>ms.flatMap(m=>m.players.filter(q=>String(q.team_id)===id&&String(q.id)===pid&&!q.did_not_play).map(q=>playerValue(q,key))).filter(v=>v!==null);
  const a=values(yes),b=values(no);if(!a.length||!b.length)continue;
  const x=a.reduce((s,v)=>s+v,0)/a.length,y=b.reduce((s,v)=>s+v,0)/b.length;
- rows.push({game:String(g.id),pid,aid,team:team.abbreviation,name,absent:absent.name,key,nWith:a.length,nWithout:b.length,withMean:x,withoutMean:y,delta:x?(y-x)/x:null,starter:starters.has(pid),match:g.away.abbreviation+" – "+g.home.abbreviation,time:g.time_fr});
+ rows.push({game:String(g.id),pid,aid,team:team.abbreviation,name,absent:absent.name,key,nWith:a.length,nWithout:b.length,withMean:x,withoutMean:y,withValues:a,withoutValues:b,recent:values(games),delta:x?(y-x)/x:null,starter:starters.has(pid),match:g.away.abbreviation+" – "+g.home.abbreviation,time:g.time_fr});
  }
  }
  }
