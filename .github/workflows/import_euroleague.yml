@@ -15,7 +15,18 @@ jobs:
       - name: Import and validate
         env:
           SPORTAPI_API_KEY: ${{ secrets.SPORTAPI_API_KEY }}
-        run: python3 scripts/import_euroleague.py
+        run: |
+          SPORTAPI_REQUEST_LIMIT=400 python3 scripts/import_euroleague.py
+          cp data/euroleague/audit.json /tmp/initial-audit.json
+          SPORTAPI_REQUEST_LIMIT=100 python3 scripts/import_euroleague.py
+          python3 - <<'PY'
+          import json
+          a=json.load(open("/tmp/initial-audit.json"))
+          b=json.load(open("data/euroleague/audit.json"))
+          assert b["reused"]==a["validated"], "Cache reuse mismatch"
+          assert b["requests"]==2 and b["downloaded"]==0, "Unexpected downloads"
+          print("PASS incremental cache: ",b["reused"],"games reused,",b["requests"],"requests")
+          PY
       - name: Upload audit only
         if: always()
         uses: actions/upload-artifact@v4
