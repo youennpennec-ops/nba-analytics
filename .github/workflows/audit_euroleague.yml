@@ -8,14 +8,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Audit calendar and sample boxscores
+      - name: Validate historical filters and player totals
         env:
           SPORTAPI_API_KEY: ${{ secrets.SPORTAPI_API_KEY }}
         run: |
           python3 - <<'PY'
-          import os,json,urllib.request,urllib.error
-          key=os.environ["SPORTAPI_API_KEY"]
+          import os,json,urllib.request,urllib.error,collections
           base="https://sportapi.ai/api/basketball"
+          key=os.environ["SPORTAPI_API_KEY"]
           calls=0
           def get(path):
               global calls
@@ -29,45 +29,39 @@ jobs:
                   print(path,"HTTP",e.code)
                   return {}
           path="/leagues/euroleague/games?season=2026-27"
-          pages=[]
-          for suffix in ("","&limit=100","&limit=100&offset=100","&limit=100&page=2","&limit=100&offset=200","&limit=100&offset=300"):
+          allgames={}
+          for suffix in ("&limit=500","&limit=100&date=2026-10-08","&limit=100&date_from=2026-10-01&date_to=2026-10-31","&limit=100&from=2026-10-01&to=2026-10-31","&limit=100&start_date=2026-10-01&end_date=2026-10-31","&limit=100&round=1","&limit=100&status=scheduled","&limit=100&status=NS"):
               d=get(path+suffix)
-              games=d.get("data",[])
-              if not isinstance(games,list): continue
-              ids=[g.get("id") for g in games]
-              print("Page",suffix,"rows",len(ids),"unique",len(set(ids)),"first",ids[:2],"last",ids[-2:])
-              pages.append((suffix,games))
-          games={g["id"]:g for _,page in pages for g in page if g.get("id") is not None}
-          print("Distinct games across probes",len(games))
-          if not games: raise SystemExit("No games")
-          print("Calendar sample",json.dumps(next(iter(games.values())),ensure_ascii=False)[:3000])
-          finals=[g for g in games.values() if g.get("status") in ("FT","AOT")]
-          print("Completed games in retrieved set",len(finals))
+              rows=d.get("data",[])
+              if not isinstance(rows,list): continue
+              dates=[g.get("start","") for g in rows]
+              ids={g["id"] for g in rows if g.get("id") is not None}
+              print("Probe",suffix,"rows",len(rows),"unique",len(ids),"date range",min(dates,default=""),max(dates,default=""),"statuses",dict(collections.Counter(g.get("status") for g in rows)),"new IDs",len(ids-allgames.keys()))
+              allgames.update({g["id"]:g for g in rows if g.get("id") is not None})
+          finals=sorted([g for g in allgames.values() if g.get("status") in ("FT","AOT")],key=lambda g:g.get("start",""))
+          print("Unique games",len(allgames),"completed",len(finals))
           valid=0
-          for g in finals[:3]:
+          sample=finals[:3]+finals[-3:] if len(finals)>=6 else finals
+          for g in sample:
               d=get("/games/"+str(g["id"])+"/players")
               data=d.get("data",{})
-              print("Boxscore game metadata",json.dumps(d.get("game"),ensure_ascii=False)[:1500])
-              def walk(x,p="data"):
-                  if isinstance(x,dict):
-                      if all(k in x for k in ("pts","reb","ast")): yield p,x
-                      else:
-                          for k,v in x.items(): yield from walk(v,p+"/"+k)
-                  elif isinstance(x,list):
-                      for i,v in enumerate(x): yield from walk(v,p+"/"+str(i))
-              rows=list(walk(data))
-              groups={}
-              for p,r in rows:
-                  group=p.rsplit("/",1)[0]
-                  groups.setdefault(group,[]).append(r)
-              for group,rs in groups.items():
-                  ids=[r.get("player",{}).get("id") if isinstance(r.get("player"),dict) else r.get("player") for r in rs]
-                  played=[r for r in rs if r.get("dnp") is False]
+              checks=[]
+              for side in ("home","away"):
+                  rows=data.get(side,[])
+                  if not isinstance(rows,list) or not rows:
+                      checks.append(False)
+                      continue
+                  ids=[r.get("player",{}).get("id") for r in rows]
+                  played=[r for r in rows if r.get("dnp") in (None,False) and isinstance(r.get("minutes"),(int,float)) and r["minutes"]>0]
+                  unknown=[r for r in rows if r not in played and r.get("dnp") is not True]
                   points=sum(r["pts"] for r in played if isinstance(r.get("pts"),(int,float)))
-                  print("Group",group,"rows",len(rs),"played",len(played),"points",points,"missing IDs",ids.count(None),"duplicate IDs",len(ids)-len(set(ids)))
-                  print("Sample row",json.dumps(rs[0],ensure_ascii=False)[:1500])
-              if len(groups)==2 and all(groups.values()): valid+=1
-          print("Structured two-team samples",valid,"requests",calls)
-          if not valid: raise SystemExit("No structured two-team boxscore")
-          print("Schema audit only: compare group totals with game scores and confirm pagination before full import")
+                  expected=g[side].get("score")
+                  missing=sum(not all(isinstance(r.get(k),(int,float)) for k in ("pts","reb","ast")) for r in played)
+                  ok=bool(played) and points==expected and None not in ids and len(ids)==len(set(ids)) and missing==0
+                  checks.append(ok)
+                  print("Game",g["id"],side,"played",len(played),"explicit DNP",sum(r.get("dnp") is True for r in rows),"uncertain",len(unknown),"points",points,"expected",expected,"missing stats",missing,"valid",ok,"minutes total",round(sum(r["minutes"] for r in played),2))
+              if len(checks)==2 and all(checks): valid+=1
+          print("Validated games",valid,"of",len(sample),"requests",calls)
+          if not sample or valid!=len(sample): raise SystemExit("Score reconciliation failed")
+          print("PASS sample score reconciliation; calendar completeness and date filter behavior require review")
           PY
