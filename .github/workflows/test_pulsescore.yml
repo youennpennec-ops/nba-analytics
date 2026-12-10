@@ -11,6 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
+      - uses: actions/checkout@v4
       - name: Check NBA feed coverage
         env:
           PULSESCORE_API_KEY: ${{ secrets.PULSESCORE_API_KEY }}
@@ -76,6 +77,22 @@ jobs:
           print("Selection field types:", {k:sorted({type(s[k]).__name__ for s in ss if k in s}) for k in sorted({k for s in ss for k in s})})
           print("Outcome counts:", dict(Counter(str(s.get("canonicalOutcome")) for s in ss)))
           print("Active selection count:",sum(s.get("isActive") is True and s.get("suspended") is False for s in ss))
+          import unicodedata,re
+          from pathlib import Path
+          def norm(s):
+              return ' '.join(re.findall(r'[a-z0-9]+',unicodedata.normalize('NFKD',str(s)).encode('ascii','ignore').decode().lower()))
+          players=json.loads(Path('data/players.json').read_text())
+          names={str(p['id']):norm(p['name']) for g in players['games'] for p in g['players']}
+          match_counts=Counter()
+          for m in pm:
+              fields=[m.get('rawName',''),str(m.get('moreInfo',{}))]
+              fields += [s.get('rawName','') for s in m.get('selections',[])]
+              hay=' '+norm(' '.join(fields))+' '
+              hits={pid for pid,name in names.items() if name and ' '+name+' ' in hay}
+              match_counts['unique' if len(hits)==1 else 'ambiguous' if hits else 'unmatched']+=1
+          print("Player name candidate mapping:",dict(match_counts))
+          print("Event team field types:",{k:sorted({type(e.get(k)).__name__ for e in events}) for k in ('home','away','startTime')})
+          print("Market moreInfo keys:",sorted({k for m in pm for k in m.get('moreInfo',{})}))
           print("No raw odds or player names published")
           if not events:
               print("INCONCLUSIVE: empty board or unrecognized schema")
