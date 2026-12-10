@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-11T00:31:09.853836+01:00",
+  "updated_at": "2026-12-11T00:42:17.583474+01:00",
   "teams": [
     {
       "id": "10",
@@ -1507,7 +1507,7 @@
             "position": "PF",
             "rank": 1,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T23:05Z"
+            "injury_updated_at": "2026-12-10T23:23Z"
           },
           {
             "id": "3064482",
@@ -1640,7 +1640,7 @@
           "position": "PF",
           "rank": 1,
           "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-10T23:05Z"
+          "injury_updated_at": "2026-12-10T23:23Z"
         },
         {
           "id": "4066261",
@@ -3667,7 +3667,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T23:23Z"
+            "injury_updated_at": "2026-12-10T23:35Z"
           },
           {
             "id": "4278402",
@@ -3717,7 +3717,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T23:23Z"
+            "injury_updated_at": "2026-12-10T23:35Z"
           },
           {
             "id": "4278402",
@@ -3783,7 +3783,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T23:23Z"
+            "injury_updated_at": "2026-12-10T23:35Z"
           },
           {
             "id": "4888725",
@@ -5768,8 +5768,8 @@
             "name": "RJ Barrett",
             "position": "SG",
             "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-09T22:32Z"
+            "status": null,
+            "injury_updated_at": null
           }
         ],
         "sf": [
@@ -5778,8 +5778,8 @@
             "name": "RJ Barrett",
             "position": "SF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-09T22:32Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5149115",
@@ -5884,8 +5884,8 @@
             "name": "RJ Barrett",
             "position": "PF",
             "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-09T22:32Z"
+            "status": null,
+            "injury_updated_at": null
           }
         ],
         "c": [
@@ -5949,10 +5949,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "5149115",
-          "name": "Allen Graves",
+          "id": "4395625",
+          "name": "RJ Barrett",
           "position": "SF",
-          "rank": 2,
+          "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
@@ -6058,8 +6058,8 @@
             "name": "Bennedict Mathurin",
             "position": "SG",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T22:00Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-10T23:34Z"
           },
           {
             "id": "4703115",
@@ -6124,8 +6124,8 @@
             "name": "Bennedict Mathurin",
             "position": "SF",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T22:00Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-10T23:34Z"
           }
         ],
         "pf": [
@@ -6174,8 +6174,8 @@
             "name": "Karlo Matkovic",
             "position": "PF",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T15:39Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-10T23:35Z"
           },
           {
             "id": "4683742",
@@ -6240,8 +6240,8 @@
             "name": "Karlo Matkovic",
             "position": "C",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T15:39Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-10T23:35Z"
           },
           {
             "id": "4683742",
