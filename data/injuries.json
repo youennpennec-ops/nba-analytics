@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-10T23:52:32.631332+01:00",
+  "updated_at": "2026-12-11T00:00:59.279137+01:00",
   "teams": [
     {
       "id": "1",
@@ -884,7 +884,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-10T22:22Z",
+          "updated_at": "2026-12-10T22:45Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-10",
@@ -1152,9 +1152,9 @@
           "name": "AJ Dybantsa",
           "status": "Day-To-Day",
           "updated_at": "2026-12-10T17:36Z",
-          "injury": "Illness",
+          "injury": null,
           "side": null,
-          "return_date": "2026-12-10",
+          "return_date": null,
           "comment": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
           "details": "Dybantsa was a late addition to the injury report and could miss his first game since Oct. 26. The rookie No. 1 overall pick has supplied at least 20 points in six of his last 10 appearances, averaging 19.6 points, 8.7 rebounds, 3.7 assists and 1.1 steals in 35.0 minutes per showing during that span. His absence would leave additional minutes available for the likes of Bilal Coulibaly, Will Riley and Khris Middleton."
         },
