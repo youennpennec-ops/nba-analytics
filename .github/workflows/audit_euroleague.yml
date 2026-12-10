@@ -1,0 +1,73 @@
+name: Audit EuroLeague
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Audit calendar and sample boxscores
+        env:
+          SPORTAPI_API_KEY: ${{ secrets.SPORTAPI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os,json,urllib.request,urllib.error
+          key=os.environ["SPORTAPI_API_KEY"]
+          base="https://sportapi.ai/api/basketball"
+          calls=0
+          def get(path):
+              global calls
+              calls+=1
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(base+path,headers={"X-Api-Key":key,"Accept":"application/json"}),timeout=15) as r:
+                      d=json.load(r)
+                      print(path,"HTTP",r.status,"count",d.get("count"),flush=True)
+                      return d
+              except urllib.error.HTTPError as e:
+                  print(path,"HTTP",e.code)
+                  return {}
+          path="/leagues/euroleague/games?season=2026-27"
+          pages=[]
+          for suffix in ("","&limit=100","&limit=100&offset=100","&limit=100&page=2","&limit=100&offset=200","&limit=100&offset=300"):
+              d=get(path+suffix)
+              games=d.get("data",[])
+              if not isinstance(games,list): continue
+              ids=[g.get("id") for g in games]
+              print("Page",suffix,"rows",len(ids),"unique",len(set(ids)),"first",ids[:2],"last",ids[-2:])
+              pages.append((suffix,games))
+          games={g["id"]:g for _,page in pages for g in page if g.get("id") is not None}
+          print("Distinct games across probes",len(games))
+          if not games: raise SystemExit("No games")
+          print("Calendar sample",json.dumps(next(iter(games.values())),ensure_ascii=False)[:3000])
+          finals=[g for g in games.values() if g.get("status") in ("FT","AOT")]
+          print("Completed games in retrieved set",len(finals))
+          valid=0
+          for g in finals[:3]:
+              d=get("/games/"+str(g["id"])+"/players")
+              data=d.get("data",{})
+              print("Boxscore game metadata",json.dumps(d.get("game"),ensure_ascii=False)[:1500])
+              def walk(x,p="data"):
+                  if isinstance(x,dict):
+                      if all(k in x for k in ("pts","reb","ast")): yield p,x
+                      else:
+                          for k,v in x.items(): yield from walk(v,p+"/"+k)
+                  elif isinstance(x,list):
+                      for i,v in enumerate(x): yield from walk(v,p+"/"+str(i))
+              rows=list(walk(data))
+              groups={}
+              for p,r in rows:
+                  group=p.rsplit("/",1)[0]
+                  groups.setdefault(group,[]).append(r)
+              for group,rs in groups.items():
+                  ids=[r.get("player",{}).get("id") if isinstance(r.get("player"),dict) else r.get("player") for r in rs]
+                  played=[r for r in rs if r.get("dnp") is False]
+                  points=sum(r["pts"] for r in played if isinstance(r.get("pts"),(int,float)))
+                  print("Group",group,"rows",len(rs),"played",len(played),"points",points,"missing IDs",ids.count(None),"duplicate IDs",len(ids)-len(set(ids)))
+                  print("Sample row",json.dumps(rs[0],ensure_ascii=False)[:1500])
+              if len(groups)==2 and all(groups.values()): valid+=1
+          print("Structured two-team samples",valid,"requests",calls)
+          if not valid: raise SystemExit("No structured two-team boxscore")
+          print("Schema audit only: compare group totals with game scores and confirm pagination before full import")
+          PY
