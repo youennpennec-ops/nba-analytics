@@ -630,15 +630,35 @@ async function renderMatchOdds(g){
    const grouped=[...groups.values()].sort((a,b)=>a.player.localeCompare(b.player,"fr")||a.market.localeCompare(b.market,"fr")||(a.line??0)-(b.line??0));
    count.textContent=grouped.length+" lignes regroupées · "+filtered.length+" sélections";
    wrap.replaceChildren();
-   const table=add("table","",wrap);table.className="player-table";
-   const head=add("tr","",add("thead","",table));
-   for(const t of ["Joueur","Marché","Palier","Cote +","Cote −","Autre cote"])add("th",t,head);
-   const body=add("tbody","",table);
    const fmt=a=>a.length?a.map(v=>v.toFixed(2)).join(" / "):"—";
+   const sections=new Map();
    for(const r of grouped){
-    const tr=add("tr","",body);
-    const label=r.player?r.market.replace(" - "+r.player,"").replace(" du joueur (+/-)",""):r.market;
-    for(const v of [r.player||"—",label,r.line===null?r.selection:r.line.toLocaleString("fr-FR"),fmt(r.plus),fmt(r.minus),fmt(r.other)])add("td",v,tr);
+    const label=r.player?"Joueurs":/1er QT|2e QT|3e QT|4e QT|quart.temps/i.test(r.market)?"Quarts-temps":/mi.temps/i.test(r.market)?"Mi-temps":"Match et équipes";
+    if(!sections.has(label))sections.set(label,new Map());
+    const markets=sections.get(label), key=r.player||r.market;
+    if(!markets.has(key))markets.set(key,[]);
+    markets.get(key).push(r);
+   }
+   wrap.style.maxHeight="none";
+   for(const name of ["Match et équipes","Joueurs","Mi-temps","Quarts-temps"]){
+    const markets=sections.get(name);if(!markets)continue;
+    const section=add("details","",wrap);section.className="game";section.style.marginBottom="8px";
+    section.open=!!q||!!k;
+    add("summary",name+" · "+markets.size+" groupes",section).style.padding="12px";
+    for(const [name,items] of markets){
+     const detail=add("details","",section);detail.style.padding="6px 12px";detail.open=!!q;
+     add("summary",name+" · "+items.length+" paliers",detail);
+     const scroll=add("div","",detail);scroll.style.overflowX="auto";
+     const table=add("table","",scroll);table.className="player-table";
+     const head=add("tr","",add("thead","",table));
+     for(const t of ["Marché","Palier","Cote +","Cote −","Autre cote"])add("th",t,head);
+     const body=add("tbody","",table);
+     for(const r of items){
+      const tr=add("tr","",body);
+      const label=r.player?r.market.replace(" - "+r.player,"").replace(" du joueur (+/-)",""):r.market;
+      for(const v of [label,r.line===null?r.selection:r.line.toLocaleString("fr-FR"),fmt(r.plus),fmt(r.minus),fmt(r.other)])add("td",v,tr);
+     }
+    }
    }
   };
   search.oninput=draw;select.onchange=draw;draw();
