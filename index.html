@@ -595,13 +595,37 @@ async function initImpact(g){
  }catch(e){if(panel.isConnected)panel.textContent="Données d’impact indisponibles."}
 }
 
+let oddsSnapshotPromise;
+async function renderMatchOdds(g){
+ const root=el("oddsPanel");root.textContent="Chargement des cotes Betclic…";
+ try{
+  if(!oddsSnapshotPromise)oddsSnapshotPromise=fetch("data/odds.json?t="+Date.now()).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).catch(e=>{oddsSnapshotPromise=null;throw e});
+  const data=await oddsSnapshotPromise;if(activeGame!==g||!root.isConnected)return;
+  const norm=x=>String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
+  const team=(a,b)=>norm(a)===norm(b.name)||norm(a)===norm(b.displayName)||norm(a)===norm(b.abbreviation);
+  const hits=(data.events||[]).filter(e=>team(e.home,g.home)&&team(e.away,g.away)&&Math.abs(Date.parse(e.startTime)-Date.parse(g.date_utc))<=3600000);
+  root.replaceChildren();
+  const add=(tag,t,parent=root)=>{const n=document.createElement(tag);n.textContent=t;parent.append(n);return n};
+  add("h3","Cotes Betclic · PulseScore");
+  add("p","Actualisation : "+(data.updated_at?new Date(data.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris"}):"indisponible"));
+  if(hits.length!==1){add("p",hits.length?"Correspondance ambiguë : aucune cote affichée.":"Aucune correspondance fiable pour cette rencontre.");return}
+  const rows=hits[0].markets.flatMap(m=>(m.selections||[]).filter(s=>s.isActive===true&&s.suspended===false&&Number.isFinite(s.odds)).map(s=>({market:m.rawName||m.canonicalMarket,category:m.canonicalMarket||"OTHER",player:typeof m.moreInfo?.player==="string"?m.moreInfo.player:"",selection:s.rawName||s.canonicalOutcome,odds:s.odds})));
+  const controls=add("div","");controls.className="filters";
+  const search=add("input","",controls);search.placeholder="Joueur ou palier";search.setAttribute("aria-label","Rechercher un joueur ou palier");
+  const select=add("select","",controls);select.setAttribute("aria-label","Type de marché");
+  for(const [v,t] of [["","Tous les marchés"],["PLAYER","Joueurs"],...Array.from(new Set(rows.map(r=>r.category))).sort().map(v=>[v,v])]){const o=add("option",t,select);o.value=v}
+  const count=add("p","");const wrap=add("div","");wrap.className="player-scroll";
+  const draw=()=>{const q=norm(search.value),k=select.value;const filtered=rows.filter(r=>(!k||(k==="PLAYER"?r.category.startsWith("PLAYER_"):r.category===k))&&(!q||norm([r.player,r.market,r.selection].join(" ")).includes(q)));count.textContent=filtered.length+" sélections · affichage des 300 premières";wrap.replaceChildren();const table=add("table","",wrap);table.className="player-table";const head=add("tr","",add("thead","",table));for(const t of ["Joueur","Marché / palier","Sélection","Cote"])add("th",t,head);const body=add("tbody","",table);for(const r of filtered.slice(0,300)){const tr=add("tr","",body);for(const v of [r.player||"—",r.market,r.selection,r.odds.toFixed(2)])add("td",v,tr)}};
+  search.oninput=draw;select.onchange=draw;draw();
+ }catch(e){if(root.isConnected)root.textContent="Cotes indisponibles : "+e.message}
+}
 function openMatch(id){
  const g=allGames.find(g=>String(g.id)===id);if(!g)return;activeGame=g;
- el("matchContent").innerHTML=gameHTML(g)+'<div class="match-tabs"><button id="summaryTab" aria-current="page">Synthèse</button><button id="h2hTab">H2H</button><button id="playersTab">Joueurs</button><button id="impactTab">Absences</button></div><div id="summaryPanel"><div class="filters"><select id="period" aria-label="Période"><option value="10000">Saison complète</option><option value="5">5 derniers matchs</option><option value="10" selected>10 derniers matchs</option><option value="20">20 derniers matchs</option></select><select id="venue" aria-label="Lieu"><option value="all">Tous terrains</option><option value="match">Conditions du match</option><option value="home">Domicile</option><option value="away">Extérieur</option></select></div><div id="historyBody">Chargement…</div></div><div id="h2hBody" hidden></div><div id="playersPanel" hidden></div><div id="impactPanel" hidden></div>';
+ el("matchContent").innerHTML=gameHTML(g)+'<div class="match-tabs"><button id="summaryTab" aria-current="page">Synthèse</button><button id="h2hTab">H2H</button><button id="playersTab">Joueurs</button><button id="impactTab">Absences</button><button id="oddsTab">Cotes</button></div><div id="summaryPanel"><div class="filters"><select id="period" aria-label="Période"><option value="10000">Saison complète</option><option value="5">5 derniers matchs</option><option value="10" selected>10 derniers matchs</option><option value="20">20 derniers matchs</option></select><select id="venue" aria-label="Lieu"><option value="all">Tous terrains</option><option value="match">Conditions du match</option><option value="home">Domicile</option><option value="away">Extérieur</option></select></div><div id="historyBody">Chargement…</div></div><div id="h2hBody" hidden></div><div id="playersPanel" hidden></div><div id="impactPanel" hidden></div><div id="oddsPanel" hidden></div>';
  const p=el("period");p.hidden=true;const buttons=document.createElement("div");buttons.className="period-buttons";for(const o of p.options){const b=document.createElement("button");b.textContent=o.value==="10000"?"Saison":o.value+" matchs";b.classList.toggle("selected",o.selected);b.onclick=()=>{p.value=o.value;for(const x of buttons.children)x.classList.toggle("selected",x===b);renderHistory()};buttons.append(b)}p.before(buttons);el("venue").onchange=renderHistory;
  el("matchContent").querySelectorAll(".team").forEach((node,i)=>{const t=standings.find(t=>String(t.id)===String((i?g.home:g.away).id));if(t){const rank=document.createElement("div");rank.className="team-rank";rank.textContent=t.conference_rank+"e · "+(t.conference==="Eastern Conference"?"Est":"Ouest");node.append(rank)}});
- function tab(name){for(const [panel,button,key] of [["summaryPanel","summaryTab","s"],["h2hBody","h2hTab","h"],["playersPanel","playersTab","p"],["impactPanel","impactTab","i"]]){el(panel).hidden=name!==key;el(button).classList.toggle("nav-active",name===key)}if(name==="p")initPlayers(g);if(name==="i")initImpact(g)}
- el("summaryTab").onclick=()=>tab("s");el("h2hTab").onclick=()=>tab("h");el("playersTab").onclick=()=>tab("p");el("impactTab").onclick=()=>tab("i");tab("s");page("match");historyReady.then(()=>{if(activeGame===g)renderHistory()});
+ function tab(name){for(const [panel,button,key] of [["summaryPanel","summaryTab","s"],["h2hBody","h2hTab","h"],["playersPanel","playersTab","p"],["impactPanel","impactTab","i"],["oddsPanel","oddsTab","o"]]){el(panel).hidden=name!==key;el(button).classList.toggle("nav-active",name===key)}if(name==="p")initPlayers(g);if(name==="i")initImpact(g);if(name==="o")renderMatchOdds(g)}
+ el("summaryTab").onclick=()=>tab("s");el("h2hTab").onclick=()=>tab("h");el("playersTab").onclick=()=>tab("p");el("impactTab").onclick=()=>tab("i");el("oddsTab").onclick=()=>tab("o");tab("s");page("match");historyReady.then(()=>{if(activeGame===g)renderHistory()});
 }
 el("games").addEventListener("click",e=>{const g=e.target.closest("[data-game]");if(g)openMatch(g.dataset.game)});
 el("games").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){const g=e.target.closest("[data-game]");if(g){e.preventDefault();openMatch(g.dataset.game)}}});
