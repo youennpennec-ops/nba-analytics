@@ -274,7 +274,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">BASKETBALL<span>ANALYTICS</span></div><div class="game-selector" aria-label="Compétition"><button id="leagueNBA" aria-pressed="true">NBA</button><button id="leagueEL" aria-pressed="false">EuroLeague</button></div>
-        <div class="version">V0.12.9</div>
+        <div class="version">V0.12.10</div>
     </div>
 </header>
 
@@ -905,9 +905,22 @@ function recent(){lists.forEach((l,i)=>{make("h3",names[i],pane);table(pane,["Da
 function direct(){if(h2h.length)table(pane,["Date","Domicile","Score","Extérieur"],h2h.map(h=>[h.date_fr,h.home.name,h.home.score+" – "+h.away.score,h.away.name]));else make("p","Aucune confrontation disponible cette saison.",pane)}
 const views=[["Synthèse",summary],["Paliers",paliers],["Quart-temps",quarters],["Historique",recent],["H2H",direct]];function show(i){elView=i;pane.replaceChildren();[...tabs.children].forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));views[i][1]()}views.forEach(([label],i)=>tabs.append(elButton(label,()=>show(i))));show(elView);
 }
-async function elRefresh(){if(elBusy)return;elBusy=true;const status=document.getElementById("elStatus");status.textContent="Chargement sécurisé…";try{const results=await Promise.all([["games","games"],["rank","standings"],["history","history"]].map(async ([k,p])=>{const r=await fetch(elAPI+"/euroleague/"+p,{credentials:"include",cache:"no-store"});if(!r.ok)throw Error("HTTP "+r.status);return [k,await r.json()]}));for(const [k,d] of results)elAccept(d,k);elLoaded=true;elRender();status.textContent="Données chargées · "+new Date(results[0][1].updated_at).toLocaleString("fr-FR")}catch(e){status.textContent="Connexion impossible : ouvre Connexion Cloudflare, authentifie-toi puis actualise. Si le navigateur bloque la requête, utilise l’import local."}finally{elBusy=false}}
+const elRefreshInterval=300000;let elLastSuccess=0,elLastAttempt=0,elSourceDate="";
+async function elRefresh(force=false){
+ if(elBusy||(!force&&elLoaded&&Date.now()-elLastSuccess<elRefreshInterval))return;
+ elBusy=true;elLastAttempt=Date.now();const status=document.getElementById("elStatus");const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),15000);
+ status.textContent=elLoaded?"Données affichées · synchronisation en arrière-plan…":"Chargement sécurisé…";
+ try{
+ const results=await Promise.all([["games","games"],["rank","standings"],["history","history"]].map(async ([k,p])=>{const r=await fetch(elAPI+"/euroleague/"+p,{credentials:"include",cache:"no-store",signal:controller.signal});if(!r.ok)throw Error("HTTP "+r.status);const d=await r.json();if(d.competition!=="euroleague"||d.season!=="2026-27"||!Array.isArray(d[k==="rank"?"teams":"games"]))throw Error("Format invalide");return [k,d]}));
+ for(const [k,d] of results)elAccept(d,k);elLoaded=true;elLastSuccess=Date.now();elSourceDate=new Date(results[0][1].updated_at).toLocaleString("fr-FR");elRender();status.textContent="Données source : "+elSourceDate+" · synchronisation automatique";
+ }catch(e){status.textContent=elLoaded?"Dernières données conservées · "+elSourceDate+" · nouvelle tentative automatique.":"Connexion indisponible : vérifie la connexion Cloudflare. Nouvelle tentative automatique."}finally{clearTimeout(timer);controller.abort();elBusy=false}
+}
+function elAutoRefresh(){if(!document.hidden&&!elPanel.hidden&&Date.now()-elLastAttempt>=(elLoaded?elRefreshInterval:30000))elRefresh()}
+setInterval(elAutoRefresh,15000);
+document.addEventListener("visibilitychange",elAutoRefresh);
+window.addEventListener("focus",elAutoRefresh);
 async function elLoad(input,k){try{if(!input.files[0])return;elAccept(JSON.parse(await input.files[0].text()),k);elRender();document.getElementById("elStatus").textContent="Import local : "+k}catch(e){document.getElementById("elStatus").textContent="Import refusé : "+e.message}}
-document.getElementById("elRefresh").onclick=elRefresh;elEL.onclick=()=>{switchLeague(true);if(!elLoaded)elRefresh()};[["elGamesFile","games"],["elRankFile","rank"],["elHistoryFile","history"]].forEach(([id,k])=>document.getElementById(id).onchange=e=>elLoad(e.target,k));
+document.getElementById("elRefresh").onclick=()=>elRefresh(true);elEL.onclick=()=>{switchLeague(true);elRefresh()};[["elGamesFile","games"],["elRankFile","rank"],["elHistoryFile","history"]].forEach(([id,k])=>document.getElementById(id).onchange=e=>elLoad(e.target,k));
 if(elMatchId){elPanel.classList.add("el-detail-mode");switchLeague(true);for(const id of ["elCalendarTitle","elCalendar","elRankingTitle","elRanking"])document.getElementById(id).hidden=true;const back=document.createElement("a");const u=new URL(location.href);u.searchParams.delete("elMatch");back.href=u.href;back.textContent="← Retour aux rencontres";back.style.color="#22d3ee";elPanel.prepend(back);elNBA.onclick=()=>{location.href=u.href};elRefresh();}
 </script>
 
