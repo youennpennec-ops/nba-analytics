@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-10T21:51:49.111223+01:00",
+  "updated_at": "2026-12-10T21:56:32.475020+01:00",
   "teams": [
     {
       "id": "1",
@@ -552,6 +552,17 @@
       "id": "15",
       "name": "Milwaukee Bucks",
       "players": [
+        {
+          "id": "4277843",
+          "name": "Gary Trent Jr.",
+          "status": "Out",
+          "updated_at": "2026-12-10T20:48Z",
+          "injury": "Groin",
+          "side": null,
+          "return_date": "2026-12-12",
+          "comment": "Trent (adductor) is out for Thursday's game against Toronto.",
+          "details": "With Trent sidelined, Milwaukee will be without a depth wing for Thursday's matchup. He has mostly worked in a limited role this season, so his absence is unlikely to result in a major fantasy ripple besides potentially leading to a few extra reserve minutes elsewhere in the rotation."
+        },
         {
           "id": "3133628",
           "name": "Myles Turner",
