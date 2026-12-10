@@ -274,7 +274,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">BASKETBALL<span>ANALYTICS</span></div><div class="game-selector" aria-label="Compétition"><button id="leagueNBA" aria-pressed="true">NBA</button><button id="leagueEL" aria-pressed="false">EuroLeague</button></div>
-        <div class="version">V0.12.12</div>
+        <div class="version">V0.12.13</div>
     </div>
 </header>
 
@@ -917,9 +917,20 @@ function players(){
  const t=table(pane,["Joueur","N","MIN","PTS","REB","AST","PRA",elPlayerMetric+" moy.","Détail"],rows.map(x=>[x.name,x.l.length,...["MIN","PTS","REB","AST","PRA"].map(k=>elFmt(elMean(x.l.map(y=>y.p.stats?.[k]).filter(Number.isFinite)))),elFmt(x.avg),""]));
  t.querySelectorAll("tbody tr").forEach((tr,i)=>tr.lastElementChild.append(elButton("Voir",()=>{elPlayerId=rows[i].id;elPlayerCut=null;show(elView);document.getElementById("elPlayerDetail")?.scrollIntoView({block:"start",behavior:"smooth"})})));
  const x=rows.find(x=>x.id===elPlayerId);if(!x)return;
- const detail=make("section",null,pane);detail.id="elPlayerDetail";detail.className="el-card";detail.style.margin="12px 0";detail.style.scrollMarginTop="80px";pane.insertBefore(detail,t);detail.append(elButton("Fermer la fiche",()=>{elPlayerId="";elPlayerCut=null;show(elView)}));make("h3",x.name+" · "+elPlayerMetric,detail);const input=make("input",null,detail);input.type="number";input.min="0";input.step="1";input.value=String(elPlayerCut??Math.max(0,Math.round(x.avg??0)));const out=make("p",null,detail);
- function freq(){const n=Number(input.value);if(input.value===""||!Number.isFinite(n)||n<0){out.textContent="Palier invalide";return}elPlayerCut=n;const hits=x.v.filter(v=>v>=n).length;out.textContent=x.v.length?"≥ "+n+" : "+hits+"/"+x.v.length+" · "+elFmt(100*hits/x.v.length)+" %":"Aucune valeur disponible"}input.oninput=freq;freq();
- table(detail,["Date","Adversaire","MIN",elPlayerMetric],x.l.map(y=>[y.h.date_fr,String(y.h.home.id)===tid?y.h.away.name:y.h.home.name,elFmt(y.p.stats?.MIN),elFmt(y.p.stats?.[elPlayerMetric])]));
+ const detail=make("section",null,pane);detail.id="elPlayerDetail";detail.className="el-card";detail.style.margin="12px 0";detail.style.scrollMarginTop="80px";pane.insertBefore(detail,t);detail.append(elButton("Fermer la fiche",()=>{elPlayerId="";elPlayerCut=null;show(elView)}));make("h3",x.name+" · "+elPlayerMetric,detail);const all=[...x.rows.values()].sort((a,b)=>Date.parse(b.h.date_utc)-Date.parse(a.h.date_utc));
+ const values=l=>l.map(y=>y.p.stats?.[elPlayerMetric]).filter(Number.isFinite);
+ const controls2=make("div",null,detail);controls2.className="match-tabs";
+ const input=make("input",null,controls2);input.type="number";input.min="0";input.step="1";input.value=String(elPlayerCut??Math.max(0,Math.round(x.avg??0)));
+ controls2.prepend(elButton("−",()=>{input.value=String(Math.max(0,Number(input.value)-1));freq()}));controls2.append(elButton("+",()=>{input.value=String(Number(input.value)+1);freq()}));
+ const out=make("div",null,detail);const chart=make("div",null,detail);
+ function freq(){const n=Number(input.value);out.replaceChildren();chart.replaceChildren();if(input.value===""||!Number.isFinite(n)||n<0){make("p","Palier invalide",out);return}elPlayerCut=n;
+ const grid=make("div",null,out);grid.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0";
+ for(const w of [5,10,20,0]){const v=values(w?all.slice(0,w):all),hits=v.filter(z=>z>=n).length,c=make("div",null,grid);c.className="el-card";make("strong",w?w+" matchs":"Saison",c);make("p","Moy. "+elFmt(elMean(v)),c);const p=make("strong",v.length?elFmt(100*hits/v.length)+" %":"—",c);p.style.color="#22d3ee";make("p",hits+"/"+v.length+(v.length<5?" · Échantillon limité":w&&v.length<w?" · Incomplet":""),c);
+ if(w){const prev=values(all.slice(w,2*w));make("small",v.length===w&&prev.length===w?"Écart vs période précédente : "+elFmt(elMean(v)-elMean(prev)):"Comparaison insuffisante",c)}}
+ const v=values(x.l).reverse(),max=Math.max(1,n,...v);make("h4","Performances · du plus ancien au plus récent",chart);const bars=make("div",null,chart);bars.style.cssText="display:flex;align-items:end;gap:4px;height:150px;overflow-x:auto";v.forEach(z=>{const col=make("div",null,bars);col.style.cssText="flex:1;min-width:18px;text-align:center;font-size:11px";make("span",String(z),col);const bar=make("div",null,col);bar.style.cssText="height:"+Math.max(2,110*z/max)+"px;background:"+(z>=n?"#22d3ee":"#ffb454")+";border-radius:3px"});make("small","Cyan : palier atteint · Orange : non atteint · Fréquences descriptives",chart)}
+ input.oninput=freq;freq();
+ const history=make("details",null,detail);make("summary","Historique détaillé",history);table(history,["Date","Adversaire","MIN",elPlayerMetric],x.l.map(y=>[y.h.date_fr,String(y.h.home.id)===tid?y.h.away.name:y.h.home.name,elFmt(y.p.stats?.MIN),elFmt(y.p.stats?.[elPlayerMetric])]));
+
 }
 const views=[["Synthèse",summary],["Paliers",paliers],["Quart-temps",quarters],["Historique",recent],["H2H",direct],["Joueurs",players]];function show(i){elView=i;pane.replaceChildren();[...tabs.children].forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));views[i][1]();if(i===5&&!elPlayerBusy&&(!elPlayerData||Date.now()-elPlayerTime>300000))elFetchPlayers()}views.forEach(([label],i)=>tabs.append(elButton(label,()=>show(i))));show(elView);
 }
