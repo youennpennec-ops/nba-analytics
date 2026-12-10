@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-10T19:06:32.056486+01:00",
+  "updated_at": "2026-12-10T21:27:24.004478+01:00",
   "teams": [
     {
       "id": "10",
@@ -1174,8 +1174,8 @@
             "name": "Adou Thiero",
             "position": "SF",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T01:28Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4868423",
@@ -1248,8 +1248,8 @@
             "name": "Adou Thiero",
             "position": "PF",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T01:28Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4433599",
@@ -1390,8 +1390,8 @@
             "name": "Klay Thompson",
             "position": "SG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T18:28Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4431772",
@@ -1464,8 +1464,8 @@
             "name": "Klay Thompson",
             "position": "SF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T18:28Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4431772",
@@ -1623,8 +1623,8 @@
           "name": "Klay Thompson",
           "position": "SG",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-09T18:28Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4601025",
@@ -2040,8 +2040,8 @@
             "name": "Terrence Shannon Jr.",
             "position": "PG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T01:39Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4592492",
@@ -2106,8 +2106,8 @@
             "name": "Terrence Shannon Jr.",
             "position": "SG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T01:39Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4895758",
@@ -2180,8 +2180,8 @@
             "name": "Terrence Shannon Jr.",
             "position": "SF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T01:39Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4895758",
@@ -2238,8 +2238,8 @@
             "name": "Terrence Shannon Jr.",
             "position": "PF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T01:39Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4895758",
@@ -2272,8 +2272,8 @@
             "name": "Joan Beringer",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T01:43Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-10T19:51Z"
           },
           {
             "id": "3136196",
@@ -2307,8 +2307,8 @@
           "name": "Terrence Shannon Jr.",
           "position": "PG",
           "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-10T01:39Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4397002",
@@ -3666,8 +3666,8 @@
             "name": "Luke Kennard",
             "position": "PG",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-10T20:26Z"
           },
           {
             "id": "4278402",
@@ -3716,8 +3716,8 @@
             "name": "Luke Kennard",
             "position": "SG",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-10T20:26Z"
           },
           {
             "id": "4278402",
@@ -3782,8 +3782,8 @@
             "name": "Luke Kennard",
             "position": "SF",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-10T20:26Z"
           },
           {
             "id": "4888725",
@@ -6967,7 +6967,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T22:05Z"
+            "injury_updated_at": "2026-12-10T18:04Z"
           },
           {
             "id": "4701233",
@@ -7009,7 +7009,7 @@
             "position": "SG",
             "rank": 4,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T22:05Z"
+            "injury_updated_at": "2026-12-10T18:04Z"
           },
           {
             "id": "5023693",
@@ -7043,7 +7043,7 @@
             "position": "SF",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T22:05Z"
+            "injury_updated_at": "2026-12-10T18:04Z"
           },
           {
             "id": "4683747",

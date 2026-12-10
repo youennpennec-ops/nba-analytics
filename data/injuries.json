@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-10T19:06:22.352987+01:00",
+  "updated_at": "2026-12-10T21:27:11.724681+01:00",
   "teams": [
     {
       "id": "1",
@@ -130,6 +130,17 @@
       "name": "Cleveland Cavaliers",
       "players": [
         {
+          "id": "5041951",
+          "name": "Meleek Thomas",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-10T18:04Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-10",
+          "comment": "Thomas (illness) is doubtful for Thursday's game in Miami.",
+          "details": "After initially being deemed questionable, Thomas is now unlikely to be able to play through an illness Thursday. His expected absence should free up a few extra minutes for the likes of Jaylon Tyson, Mario Hezonja and Tyrese Proctor."
+        },
+        {
           "id": "4701233",
           "name": "Craig Porter Jr.",
           "status": "Out",
@@ -139,17 +150,6 @@
           "return_date": "2026-12-12",
           "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
           "details": "Porter is an inconsistent part of the Cavs' rotation, so his absence from the active roster won't impact fantasy leagues. His next chance to play will come Saturday against the Warriors."
-        },
-        {
-          "id": "5041951",
-          "name": "Meleek Thomas",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T22:05Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-10",
-          "comment": "Thomas (illness) is questionable for Thursday's game in Miami.",
-          "details": "Thomas is in danger of missing his second straight game, but we'll have a better idea of his status based on his activity level at Thursday's shootaround. If he's out again, Jaylon Tyson could see a slight bump in minutes."
         },
         {
           "id": "4432158",
@@ -458,17 +458,6 @@
       "name": "Los Angeles Lakers",
       "players": [
         {
-          "id": "5060631",
-          "name": "Adou Thiero",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-10T01:28Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-10",
-          "comment": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
-          "details": "Thiero is battling an illness, leaving his status for Thursday's home tilt up in the air. Luka Doncic (calf) has already been ruled out, so if Thiero is able to suit up, he could get more burn off the Lakers' bench. If he can't play, his next opportunity to do so will come Monday against the Pelicans."
-        },
-        {
           "id": "3945274",
           "name": "Luka Doncic",
           "status": "Out",
@@ -488,13 +477,13 @@
         {
           "id": "4065733",
           "name": "Ty Jerome",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T05:33Z",
+          "status": "Out",
+          "updated_at": "2026-12-10T19:22Z",
           "injury": "Hamstring",
           "side": "Right",
-          "return_date": "2026-12-12",
-          "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-          "details": "Jerome will miss his first game since Nov. 19 due to a right hamstring strain. With the 29-year-old guard unavailable for this NBA Cup semifinals matchup, Cam Spencer figures to see a sizable workload, while Javon Small and Jahmai Mashack could also see increased playing time."
+          "return_date": "2027-01-03",
+          "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
+          "details": "The upstart point guard was sidelined by the issue earlier this week, but Memphis now has a clearer timeline for his absence. A multi-week layoff leaves the Grizzlies, who are also still waiting for Cameron Boozer (ankle) to return, without one of their key backcourt options for the foreseeable future. Jerome's absence should keep Cam Spencer in must-roster fantasy territory, while Jaylen Wells could see an uptick in usage as well."
         },
         {
           "id": "2991070",
@@ -547,17 +536,6 @@
       "name": "Miami Heat",
       "players": [
         {
-          "id": "6475",
-          "name": "Klay Thompson",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T18:28Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-          "details": "Thompson is now carrying a questionable tag after working on the side during Wednesday's practice. The veteran sharpshooter exited Monday's contest after rolling his left ankle, so a potential absence would leave the Heat needing Andrew Wiggins, Ryan Conwell and Myron Gardner to cover minutes on the wing."
-        },
-        {
           "id": "3032977",
           "name": "Giannis Antetokounmpo",
           "status": "Day-To-Day",
@@ -594,24 +572,13 @@
         {
           "id": "5279133",
           "name": "Joan Beringer",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-10T01:43Z",
+          "status": "Out",
+          "updated_at": "2026-12-10T19:51Z",
           "injury": "Knee",
           "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
-          "details": "Beringer has yet to miss a contest this season, but a sore left knee is threatening to change that for the 20-year-old Frenchman. If he's unable to suit up, Trey Lyles and Johni Broome could see an uptick in minutes, with the former likely to absorb the majority of them."
-        },
-        {
-          "id": "4432847",
-          "name": "Terrence Shannon Jr.",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-10T01:39Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
-          "details": "Shannon started the last five games with LaMelo Ball (ankle) sidelined, but the former is iffy to play in Sacramento due to a left knee contusion. Trey Lyles and Cody Williams could benefit from additional playing time if Shannon is forced to sit out. Over the five-game stretch as a starter, he's averaging 16.4 points, 3.0 rebounds, 3.2 assists, 1.0 steals and 1.8 triples in 31.0 minutes."
+          "return_date": "2026-12-12",
+          "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
+          "details": "With Beringer unavailable after previously being listed as questionable for Thursday, Minnesota will be without its backup center. His absence could open up extra frontcourt minutes for Trey Lyles behind Rudy Gobert."
         },
         {
           "id": "4432247",
