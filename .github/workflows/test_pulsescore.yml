@@ -68,6 +68,14 @@ jobs:
           print("Markets with player-team metadata:", player_markets)
           print("Canonical player market counts:", dict(counts))
           print("Player selection schema:", sorted({k for e in events for m in e["markets"] if str(m.get("canonicalMarket","")).startswith("PLAYER_") for s in (m.get("selections") or []) for k in s}))
+          pm=[m for e in events for m in e["markets"] if str(m.get("canonicalMarket","")).startswith("PLAYER_")]
+          print("Event schema:", sorted({k for e in events for k in e}))
+          print("Market schema:", sorted({k for m in pm for k in m}))
+          print("Market field types:", {k:sorted({type(m[k]).__name__ for m in pm if k in m}) for k in sorted({k for m in pm for k in m})})
+          ss=[s for m in pm for s in (m.get("selections") or [])]
+          print("Selection field types:", {k:sorted({type(s[k]).__name__ for s in ss if k in s}) for k in sorted({k for s in ss for k in s})})
+          print("Outcome counts:", dict(Counter(str(s.get("canonicalOutcome")) for s in ss)))
+          print("Active selection count:",sum(s.get("isActive") is True and s.get("suspended") is False for s in ss))
           print("No raw odds or player names published")
           if not events:
               print("INCONCLUSIVE: empty board or unrecognized schema")
