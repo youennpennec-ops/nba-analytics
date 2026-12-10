@@ -615,7 +615,32 @@ async function renderMatchOdds(g){
   const select=add("select","",controls);select.setAttribute("aria-label","Type de marché");
   for(const [v,t] of [["","Tous les marchés"],["PLAYER","Joueurs"],...Array.from(new Set(rows.map(r=>r.category))).sort().map(v=>[v,v])]){const o=add("option",t,select);o.value=v}
   const count=add("p","");const wrap=add("div","");wrap.className="player-scroll";
-  const draw=()=>{const q=norm(search.value),k=select.value;const filtered=rows.filter(r=>(!k||(k==="PLAYER"?r.category.startsWith("PLAYER_"):r.category===k))&&(!q||norm([r.player,r.market,r.selection].join(" ")).includes(q)));count.textContent=filtered.length+" sélections · affichage des 300 premières";wrap.replaceChildren();const table=add("table","",wrap);table.className="player-table";const head=add("tr","",add("thead","",table));for(const t of ["Joueur","Marché / palier","Sélection","Cote"])add("th",t,head);const body=add("tbody","",table);for(const r of filtered.slice(0,300)){const tr=add("tr","",body);for(const v of [r.player||"—",r.market,r.selection,r.odds.toFixed(2)])add("td",v,tr)}};
+  const draw=()=>{
+   const q=norm(search.value),k=select.value;
+   const filtered=rows.filter(r=>(!k||(k==="PLAYER"?r.category.startsWith("PLAYER_"):r.category===k))&&(!q||norm([r.player,r.market,r.selection].join(" ")).includes(q)));
+   const groups=new Map();
+   for(const r of filtered){
+    const m=String(r.selection).match(/([+-])\s*de\s*(\d+(?:[,.]\d+)?)\s*$/i);
+    const line=m?Number(m[2].replace(",",".")):null;
+    const key=JSON.stringify([r.player,r.category,r.market,line,m?"":r.selection]);
+    if(!groups.has(key))groups.set(key,{...r,line,plus:[],minus:[],other:[]});
+    const a=groups.get(key),dest=m?(m[1]==="+"?a.plus:a.minus):a.other;
+    if(!dest.includes(r.odds))dest.push(r.odds);
+   }
+   const grouped=[...groups.values()].sort((a,b)=>a.player.localeCompare(b.player,"fr")||a.market.localeCompare(b.market,"fr")||(a.line??0)-(b.line??0));
+   count.textContent=grouped.length+" lignes regroupées · "+filtered.length+" sélections";
+   wrap.replaceChildren();
+   const table=add("table","",wrap);table.className="player-table";
+   const head=add("tr","",add("thead","",table));
+   for(const t of ["Joueur","Marché","Palier","Cote +","Cote −","Autre cote"])add("th",t,head);
+   const body=add("tbody","",table);
+   const fmt=a=>a.length?a.map(v=>v.toFixed(2)).join(" / "):"—";
+   for(const r of grouped){
+    const tr=add("tr","",body);
+    const label=r.player?r.market.replace(" - "+r.player,"").replace(" du joueur (+/-)",""):r.market;
+    for(const v of [r.player||"—",label,r.line===null?r.selection:r.line.toLocaleString("fr-FR"),fmt(r.plus),fmt(r.minus),fmt(r.other)])add("td",v,tr);
+   }
+  };
   search.oninput=draw;select.onchange=draw;draw();
  }catch(e){if(root.isConnected)root.textContent="Cotes indisponibles : "+e.message}
 }
