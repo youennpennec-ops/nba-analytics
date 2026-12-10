@@ -274,7 +274,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">BASKETBALL<span>ANALYTICS</span></div><div class="game-selector" aria-label="Compétition"><button id="leagueNBA" aria-pressed="true">NBA</button><button id="leagueEL" aria-pressed="false">EuroLeague</button></div>
-        <div class="version">V0.12.13</div>
+        <div class="version">V0.12.14</div>
     </div>
 </header>
 
@@ -916,8 +916,8 @@ function players(){
  make("p","Matchs effectivement joués · saison EuroLeague · aucune absence déduite des lignes manquantes.",pane).className="subtitle";
  const t=table(pane,["Joueur","N","MIN","PTS","REB","AST","PRA",elPlayerMetric+" moy.","Détail"],rows.map(x=>[x.name,x.l.length,...["MIN","PTS","REB","AST","PRA"].map(k=>elFmt(elMean(x.l.map(y=>y.p.stats?.[k]).filter(Number.isFinite)))),elFmt(x.avg),""]));
  t.querySelectorAll("tbody tr").forEach((tr,i)=>tr.lastElementChild.append(elButton("Voir",()=>{elPlayerId=rows[i].id;elPlayerCut=null;show(elView);document.getElementById("elPlayerDetail")?.scrollIntoView({block:"start",behavior:"smooth"})})));
- const x=rows.find(x=>x.id===elPlayerId);if(!x)return;
- const detail=make("section",null,pane);detail.id="elPlayerDetail";detail.className="el-card";detail.style.margin="12px 0";detail.style.scrollMarginTop="80px";pane.insertBefore(detail,t);detail.append(elButton("Fermer la fiche",()=>{elPlayerId="";elPlayerCut=null;show(elView)}));make("h3",x.name+" · "+elPlayerMetric,detail);const all=[...x.rows.values()].sort((a,b)=>Date.parse(b.h.date_utc)-Date.parse(a.h.date_utc));
+ const x=rows.find(x=>x.id===elPlayerId);if(!x)return;t.hidden=true;t.style.display="none";
+ const detail=make("section",null,pane);detail.id="elPlayerDetail";detail.className="el-card";detail.style.margin="12px 0";detail.style.scrollMarginTop="80px";pane.insertBefore(detail,t);detail.append(elButton("← Retour aux joueurs",()=>{elPlayerId="";elPlayerCut=null;show(elView)}));make("h3",x.name+" · "+elPlayerMetric,detail);const all=[...x.rows.values()].sort((a,b)=>Date.parse(b.h.date_utc)-Date.parse(a.h.date_utc));
  const values=l=>l.map(y=>y.p.stats?.[elPlayerMetric]).filter(Number.isFinite);
  const controls2=make("div",null,detail);controls2.className="match-tabs";
  const input=make("input",null,controls2);input.type="number";input.min="0";input.step="1";input.value=String(elPlayerCut??Math.max(0,Math.round(x.avg??0)));
