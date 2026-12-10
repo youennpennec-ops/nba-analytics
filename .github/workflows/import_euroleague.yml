@@ -1,0 +1,25 @@
+name: Import EuroLeague
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: euroleague-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import and validate
+        env:
+          SPORTAPI_API_KEY: ${{ secrets.SPORTAPI_API_KEY }}
+        run: python3 scripts/import_euroleague.py
+      - name: Upload audit only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: euroleague-audit
+          path: data/euroleague/audit.json
+          retention-days: 1
