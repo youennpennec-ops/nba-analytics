@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-11T00:00:59.279137+01:00",
+  "updated_at": "2026-12-11T00:27:16.228266+01:00",
   "teams": [
     {
       "id": "1",
@@ -130,13 +130,24 @@
       "name": "Cleveland Cavaliers",
       "players": [
         {
+          "id": "4432158",
+          "name": "Evan Mobley",
+          "status": "Out",
+          "updated_at": "2026-12-10T23:14Z",
+          "injury": "Toe",
+          "side": "Not Specified",
+          "return_date": "2026-12-10",
+          "comment": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+          "details": "With Mobley having missed Cleveland's last 11 games, a probable designation puts him on track to return to the lineup Thursday. His availability would likely force Jaylon Tyson to the bench and also give the Cavaliers a key frontcourt piece back after an extended absence, during which the Cavs went just 4-7."
+        },
+        {
           "id": "5041951",
           "name": "Meleek Thomas",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-10T18:04Z",
+          "status": "Out",
+          "updated_at": "2026-12-10T23:12Z",
           "injury": "Illness",
           "side": null,
-          "return_date": "2026-12-10",
+          "return_date": "2026-12-12",
           "comment": "Thomas (illness) is doubtful for Thursday's game in Miami.",
           "details": "After initially being deemed questionable, Thomas is now unlikely to be able to play through an illness Thursday. His expected absence should free up a few extra minutes for the likes of Jaylon Tyson, Mario Hezonja and Tyrese Proctor."
         },
@@ -150,17 +161,6 @@
           "return_date": "2026-12-12",
           "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
           "details": "Porter is an inconsistent part of the Cavs' rotation, so his absence from the active roster won't impact fantasy leagues. His next chance to play will come Saturday against the Warriors."
-        },
-        {
-          "id": "4432158",
-          "name": "Evan Mobley",
-          "status": "Out",
-          "updated_at": "2026-12-09T21:49Z",
-          "injury": "Toe",
-          "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-          "details": "With Mobley having missed Cleveland's last 11 games, a probable designation puts him on track to return to the lineup Thursday. His availability would likely force Jaylon Tyson to the bench and also give the Cavaliers a key frontcourt piece back after an extended absence, during which the Cavs went just 4-7."
         },
         {
           "id": "4702134",
@@ -190,28 +190,6 @@
       "id": "6",
       "name": "Dallas Mavericks",
       "players": [
-        {
-          "id": "4896372",
-          "name": "Walter Clayton Jr.",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T22:21Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
-          "details": "Clayton has been questionable for the past two games, but has played in each of them, so he feels a bit closer to probable for Thursday's game. Clayton is averaging 6.8 points and 3.0 assists per game this season."
-        },
-        {
-          "id": "4278078",
-          "name": "P.J. Washington",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T22:19Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-10",
-          "comment": "Washington (illness) is questionable for Thursday's game against Portland.",
-          "details": "Washington is under the weather Wednesday, so Dallas could take his status all the way down the tipoff Thursday. Daniel Gafford and Zaccharie Risacher would be in line for more playing time in the frontcourt if Washington isn't feeling well enough to give it a go."
-        },
         {
           "id": "4683688",
           "name": "Dereck Lively II",
@@ -539,12 +517,12 @@
           "id": "3032977",
           "name": "Giannis Antetokounmpo",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-09T18:26Z",
+          "updated_at": "2026-12-10T23:05Z",
           "injury": "Toe",
           "side": "Left",
           "return_date": "2026-12-10",
-          "comment": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-          "details": "Antetokounmpo is still managing toe soreness after working on the side during Wednesday's practice, and Miami appears set to take his status into Thursday. Another absence would again leave extra frontcourt minutes available for Bobby Portis at power forward."
+          "comment": "Antetokounmpo (toe) was spotted participating in pregame warmups ahead of Thursday's game against Cleveland, Zachary Weinberger of ClutchPoints.com reports.",
+          "details": "Antetokounmpo sat out of Monday's matchup against Indiana due to left toe soreness, and after working off to the side during Wednesday's practice, it appears he'll have a chance to suit up Thursday. The Heat will presumably make a final determination on his availability after he makes it through his pregame routine."
         }
       ]
     },
@@ -884,7 +862,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-10T22:45Z",
+          "updated_at": "2026-12-10T23:23Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-10",
@@ -1147,17 +1125,6 @@
       "id": "27",
       "name": "Washington Wizards",
       "players": [
-        {
-          "id": "5142718",
-          "name": "AJ Dybantsa",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-10T17:36Z",
-          "injury": null,
-          "side": null,
-          "return_date": null,
-          "comment": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
-          "details": "Dybantsa was a late addition to the injury report and could miss his first game since Oct. 26. The rookie No. 1 overall pick has supplied at least 20 points in six of his last 10 appearances, averaging 19.6 points, 8.7 rebounds, 3.7 assists and 1.1 steals in 35.0 minutes per showing during that span. His absence would leave additional minutes available for the likes of Bilal Coulibaly, Will Riley and Khris Middleton."
-        },
         {
           "id": "4997537",
           "name": "Tristan Vukcevic",

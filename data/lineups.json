@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-11T00:01:08.158364+01:00",
+  "updated_at": "2026-12-11T00:27:28.391293+01:00",
   "teams": [
     {
       "id": "10",
@@ -1507,7 +1507,7 @@
             "position": "PF",
             "rank": 1,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T18:26Z"
+            "injury_updated_at": "2026-12-10T23:05Z"
           },
           {
             "id": "3064482",
@@ -1640,7 +1640,7 @@
           "position": "PF",
           "rank": 1,
           "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-09T18:26Z"
+          "injury_updated_at": "2026-12-10T23:05Z"
         },
         {
           "id": "4066261",
@@ -3667,7 +3667,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T22:57Z"
+            "injury_updated_at": "2026-12-10T23:23Z"
           },
           {
             "id": "4278402",
@@ -3717,7 +3717,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T22:57Z"
+            "injury_updated_at": "2026-12-10T23:23Z"
           },
           {
             "id": "4278402",
@@ -3783,7 +3783,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T22:57Z"
+            "injury_updated_at": "2026-12-10T23:23Z"
           },
           {
             "id": "4888725",
@@ -5424,8 +5424,8 @@
             "name": "AJ Dybantsa",
             "position": "SF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T17:36Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "6609",
@@ -5514,8 +5514,8 @@
             "name": "AJ Dybantsa",
             "position": "PF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T17:36Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5104155",
@@ -5647,8 +5647,8 @@
           "name": "AJ Dybantsa",
           "position": "SF",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-10T17:36Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "6583",
@@ -6966,8 +6966,8 @@
             "name": "Meleek Thomas",
             "position": "PG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T18:04Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-10T23:15Z"
           },
           {
             "id": "4701233",
@@ -7008,8 +7008,8 @@
             "name": "Meleek Thomas",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T18:04Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-10T23:15Z"
           },
           {
             "id": "5023693",
@@ -7042,8 +7042,8 @@
             "name": "Meleek Thomas",
             "position": "SF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T18:04Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-10T23:15Z"
           },
           {
             "id": "4683747",
@@ -7101,7 +7101,7 @@
             "position": "PF",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-09T21:49Z"
+            "injury_updated_at": "2026-12-10T23:14Z"
           },
           {
             "id": "4683747",
@@ -7183,7 +7183,7 @@
             "position": "C",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-09T21:49Z"
+            "injury_updated_at": "2026-12-10T23:14Z"
           },
           {
             "id": "4997530",
@@ -7264,8 +7264,8 @@
             "name": "Walter Clayton Jr.",
             "position": "PG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T22:21Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432107",
@@ -7396,8 +7396,8 @@
             "name": "P.J. Washington",
             "position": "SF",
             "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T22:19Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5106040",
@@ -7430,8 +7430,8 @@
             "name": "P.J. Washington",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T22:19Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4593125",
@@ -7528,8 +7528,8 @@
             "name": "P.J. Washington",
             "position": "C",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T22:19Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4701208",
@@ -7579,8 +7579,8 @@
           "name": "P.J. Washington",
           "position": "PF",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-09T22:19Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4278049",
