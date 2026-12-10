@@ -1,0 +1,62 @@
+name: Test SportAPI
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check league coverage and player statistics
+        env:
+          SPORTAPI_API_KEY: ${{ secrets.SPORTAPI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os,json,urllib.request,urllib.error
+          key=os.environ.get("SPORTAPI_API_KEY")
+          if not key: raise SystemExit("Missing API secret")
+          base="https://sportapi.ai/api/basketball"
+          def get(path):
+              try:
+                  req=urllib.request.Request(base+path,headers={"X-Api-Key":key,"Accept":"application/json"})
+                  with urllib.request.urlopen(req,timeout=20) as r:
+                      d=json.load(r)
+                      print(path,"HTTP",r.status,"success",d.get("success"),flush=True)
+                      return d
+              except urllib.error.HTTPError as e:
+                  print(path,"HTTP",e.code,flush=True)
+              except Exception as e:
+                  print(path,type(e).__name__,flush=True)
+              return {}
+          leagues=get("/leagues").get("data",[])
+          if isinstance(leagues,list):
+              for l in leagues:
+                  if l.get("slug") in ("nba","nbl","euroleague","eurocup"):
+                      print("League",l.get("slug"),"season",l.get("current_season"),"teams",l.get("teams"),"games",l.get("games"),"box_scores",l.get("box_scores"))
+          valid=0
+          for slug in ("euroleague","eurocup","nbl","nba"):
+              d=get("/leagues/"+slug+"/games?season=2026-27")
+              games=d.get("data",[])
+              if not isinstance(games,list):
+                  print("Unexpected games schema",type(games).__name__)
+                  continue
+              print(slug,"games returned",len(games),"root keys",list(d))
+              finals=[g for g in games if g.get("status") in ("FT","AOT") and g.get("has_boxscore") is not False and g.get("id") is not None]
+              print(slug,"eligible completed games",len(finals))
+              for g in finals[:2]:
+                  p=get("/games/"+str(g["id"])+"/players")
+                  data=p.get("data")
+                  print(slug,"boxscore data type",type(data).__name__,"root keys",list(p))
+                  def rows(x):
+                      if isinstance(x,dict):
+                          if all(k in x for k in ("pts","reb","ast")): yield x
+                          for v in x.values(): yield from rows(v)
+                      elif isinstance(x,list):
+                          for v in x: yield from rows(v)
+                  found=list(rows(data))
+                  print("Candidate player rows",len(found),"fields",list(found[0]) if found else [])
+                  if slug=="euroleague" and found: valid+=1
+          if not valid: raise SystemExit("EuroLeague player schema not yet validated")
+          print("PASS: EuroLeague sample player schema; completeness and score reconciliation pending")
+          PY
