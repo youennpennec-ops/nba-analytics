@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-10T22:30:46.452734+01:00",
+  "updated_at": "2026-12-10T23:52:42.918500+01:00",
   "teams": [
     {
       "id": "10",
@@ -2874,8 +2874,8 @@
             "name": "OG Anunoby",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T21:52Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-10T21:45Z"
           },
           {
             "id": "5289900",
@@ -2971,12 +2971,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "3934719",
-          "name": "OG Anunoby",
+          "id": "5289900",
+          "name": "Mohamed Diawara",
           "position": "PF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-09T21:52Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "3136195",
@@ -3453,7 +3453,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-09T22:22Z"
+            "injury_updated_at": "2026-12-10T22:32Z"
           },
           {
             "id": "2581018",
@@ -3503,7 +3503,7 @@
             "position": "PF",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-09T22:22Z"
+            "injury_updated_at": "2026-12-10T22:32Z"
           },
           {
             "id": "4870562",
@@ -3526,8 +3526,8 @@
             "name": "Adem Bona",
             "position": "PF",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T22:14Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5099752",
@@ -3560,8 +3560,8 @@
             "name": "Adem Bona",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T22:14Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4870562",
@@ -3667,7 +3667,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T21:01Z"
+            "injury_updated_at": "2026-12-10T22:45Z"
           },
           {
             "id": "4278402",
@@ -3717,7 +3717,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T21:01Z"
+            "injury_updated_at": "2026-12-10T22:45Z"
           },
           {
             "id": "4278402",
@@ -3783,7 +3783,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T21:01Z"
+            "injury_updated_at": "2026-12-10T22:45Z"
           },
           {
             "id": "4888725",
@@ -6405,7 +6405,7 @@
             "position": "SG",
             "rank": 8,
             "status": "Out",
-            "injury_updated_at": "2026-12-08T20:35Z"
+            "injury_updated_at": "2026-12-10T22:44Z"
           }
         ],
         "sf": [

@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-10T22:30:34.680745+01:00",
+  "updated_at": "2026-12-10T23:52:32.631332+01:00",
   "teams": [
     {
       "id": "1",
@@ -99,12 +99,12 @@
           "id": "5061575",
           "name": "Kon Knueppel",
           "status": "Out",
-          "updated_at": "2026-12-08T20:35Z",
+          "updated_at": "2026-12-10T22:44Z",
           "injury": "Hamstring",
           "side": "Left",
-          "return_date": "2026-12-16",
-          "comment": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
-          "details": "With Knueppel still working back from the left hamstring strain he suffered in November, this update from the Hornets points to positive movement in his recovery but doesn't quite establish a return date. His progression to individual work suggests he remains in the rehab phase rather than being close to game action, so Charlotte may still be without him for multiple weeks. Grayson Allen should be rostered in most fantasy leagues while Knueppel is on the mend."
+          "return_date": "2026-12-18",
+          "comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
+          "details": "Knueppel was cleared to resume individual basketball activities earlier in the week, but it appears he's not yet close to appearing in a game. He'll presumably need to progress to 5-on-5 work before the team considers clearing him."
         }
       ]
     },
@@ -692,6 +692,17 @@
       "name": "New York Knicks",
       "players": [
         {
+          "id": "3934719",
+          "name": "OG Anunoby",
+          "status": "Out",
+          "updated_at": "2026-12-10T21:45Z",
+          "injury": "Hamstring",
+          "side": null,
+          "return_date": "2026-12-12",
+          "comment": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
+          "details": "Despite logging back-to-back full practices, Anunoby won't suit up Thursday due to hamstring soreness. Mohamed Diawara could draw a second consecutive start, though Landry Shamet could see the larger rise in playing time off the bench."
+        },
+        {
           "id": "2528426",
           "name": "Jordan Clarkson",
           "status": "Out",
@@ -701,17 +712,6 @@
           "return_date": "2026-12-12",
           "comment": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
           "details": "Clarkson will miss his fourth consecutive game due to right plantar fasciitis Thursday. Landry Shamet will continue earning more minutes with Clarkson on the shelf."
-        },
-        {
-          "id": "3934719",
-          "name": "OG Anunoby",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T21:52Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2026-12-10",
-          "comment": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
-          "details": "Despite logging back-to-back full practices, Anunoby is unlikely to suit up Thursday due to hamstring soreness. Mohamed Diawara could draw a second straight start, although Landry Shamet could see the larger boost in playing time off the bench."
         },
         {
           "id": "4897943",
@@ -845,23 +845,12 @@
           "id": "3912848",
           "name": "Dean Wade",
           "status": "Out",
-          "updated_at": "2026-12-09T22:22Z",
+          "updated_at": "2026-12-10T22:32Z",
           "injury": "Hamstring",
           "side": "Not Specified",
           "return_date": "2026-12-12",
-          "comment": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
-          "details": "Wade is set to miss his sixth consecutive game due to left hamstring injury management and an illness. Jabari Walker and Justin Edwards should continue seeing additional minutes off the bench. Wade's next chance to suit up will come Saturday against Orlando."
-        },
-        {
-          "id": "5105637",
-          "name": "Adem Bona",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T22:14Z",
-          "injury": "Back",
-          "side": null,
-          "return_date": "2026-12-10",
-          "comment": "Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
-          "details": "Despite nursing cervical spine soreness, Bona appears on track to remain available in a reserve center role. The big man most recently recorded two rebounds and three blocks in 13 minutes Friday, but his fantasy relevance is bolstered by the fact that Jaylen Brown (hamstring) and Dean Wade (hamstring) are out for the 76ers."
+          "comment": "Wade (hamstring/illness) completed an on-court workout Thursday, Noah Levick of NBC Sports Philadelphia reports.",
+          "details": "This is a step in the right direction for Wade, who'd been down the last few days while fighting off an illness. However, he's also on the mend from a hamstring injury and has already been ruled out for Thursday's matchup against Detroit. The team has yet to provide a concrete timetable for Wade's return."
         },
         {
           "id": "3917376",
@@ -895,7 +884,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-10T21:01Z",
+          "updated_at": "2026-12-10T22:22Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-10",
