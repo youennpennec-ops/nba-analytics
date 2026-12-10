@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-10T17:00:23.099556+01:00",
+  "updated_at": "2026-12-10T17:36:55.193764+01:00",
   "teams": [
     {
       "id": "10",
@@ -5114,10 +5114,18 @@
         ],
         "sf": [
           {
+            "id": "4873138",
+            "name": "Ace Bailey",
+            "position": "SF",
+            "rank": 1,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
             "id": "4432811",
             "name": "Josh Green",
             "position": "SF",
-            "rank": 1,
+            "rank": 2,
             "status": "Out",
             "injury_updated_at": "2026-12-05T21:34Z"
           },
@@ -5125,7 +5133,7 @@
             "id": "5105839",
             "name": "Brice Sensabaugh",
             "position": "SF",
-            "rank": 2,
+            "rank": 3,
             "status": null,
             "injury_updated_at": null
           },
@@ -5133,21 +5141,13 @@
             "id": "3133602",
             "name": "Svi Mykhailiuk",
             "position": "SF",
-            "rank": 3,
+            "rank": 4,
             "status": "Out",
             "injury_updated_at": "2026-12-10T01:34Z"
           },
           {
             "id": "4065663",
             "name": "Josh Okogie",
-            "position": "SF",
-            "rank": 4,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4873138",
-            "name": "Ace Bailey",
             "position": "SF",
             "rank": 5,
             "status": null,
@@ -5172,10 +5172,18 @@
         ],
         "pf": [
           {
-            "id": "4873138",
-            "name": "Ace Bailey",
+            "id": "4066336",
+            "name": "Lauri Markkanen",
             "position": "PF",
             "rank": 1,
+            "status": "Out",
+            "injury_updated_at": "2026-12-10T01:57Z"
+          },
+          {
+            "id": "4684793",
+            "name": "Kyle Filipowski",
+            "position": "PF",
+            "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
@@ -5183,7 +5191,7 @@
             "id": "4065663",
             "name": "Josh Okogie",
             "position": "PF",
-            "rank": 2,
+            "rank": 3,
             "status": null,
             "injury_updated_at": null
           },
@@ -5191,15 +5199,15 @@
             "id": "5105839",
             "name": "Brice Sensabaugh",
             "position": "PF",
-            "rank": 3,
+            "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
           {
-            "id": "4684793",
-            "name": "Kyle Filipowski",
+            "id": "4873138",
+            "name": "Ace Bailey",
             "position": "PF",
-            "rank": 4,
+            "rank": 5,
             "status": null,
             "injury_updated_at": null
           },
@@ -5207,7 +5215,7 @@
             "id": "4433618",
             "name": "Harrison Ingram",
             "position": "PF",
-            "rank": 5,
+            "rank": 6,
             "status": null,
             "injury_updated_at": null
           },
@@ -5215,17 +5223,9 @@
             "id": "4277961",
             "name": "Jaren Jackson Jr.",
             "position": "PF",
-            "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-08T19:08Z"
-          },
-          {
-            "id": "4066336",
-            "name": "Lauri Markkanen",
-            "position": "PF",
             "rank": 7,
             "status": "Out",
-            "injury_updated_at": "2026-12-10T01:57Z"
+            "injury_updated_at": "2026-12-08T19:08Z"
           }
         ],
         "c": [
@@ -5297,18 +5297,18 @@
           "injury_updated_at": null
         },
         {
-          "id": "5105839",
-          "name": "Brice Sensabaugh",
+          "id": "4873138",
+          "name": "Ace Bailey",
           "position": "SF",
-          "rank": 2,
+          "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "4873138",
-          "name": "Ace Bailey",
+          "id": "4684793",
+          "name": "Kyle Filipowski",
           "position": "PF",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         },

@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-10T17:00:13.207007+01:00",
+  "updated_at": "2026-12-10T17:36:45.791929+01:00",
   "teams": [
     {
       "id": "1",
@@ -1009,6 +1009,17 @@
       "name": "San Antonio Spurs",
       "players": [
         {
+          "id": "4395723",
+          "name": "Keldon Johnson",
+          "status": "Out",
+          "updated_at": "2026-12-10T16:22Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2027-01-01",
+          "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+          "details": "Johnson sustained the hamstring injury in the final quarter of Tuesday's win over Memphis and is set to miss an extended period. The 2025-26 Sixth Man of the Year has averaged 8.3 points, 5.2 rebounds and 2.2 assists in 23.3 minutes per game this season, and his absence will leave more minutes for guys like Julian Champagnie, Jordan McLaughlin and Carter Bryant, especially if Dylan Harper (ankle) misses additional time."
+        },
+        {
           "id": "3064560",
           "name": "Luke Kornet",
           "status": "Day-To-Day",
@@ -1018,17 +1029,6 @@
           "return_date": "2026-12-11",
           "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
           "details": "San Antonio is losing its backup center for Tuesday's contest, leaving the frontcourt a bit thinner behind the starters. Tarris Reed should step into a larger role off the bench in Kornet's absence."
-        },
-        {
-          "id": "4395723",
-          "name": "Keldon Johnson",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T05:03Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2026-12-11",
-          "comment": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
-          "details": "Johnson sustained a right hamstring injury early in the fourth quarter and won't return. If he's forced to miss additional time, Carter Bryant and Julian Champagnie would be candidates for increased burn."
         },
         {
           "id": "5037871",
