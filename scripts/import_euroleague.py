@@ -7,7 +7,7 @@ OUT.mkdir(parents=True,exist_ok=True)
 calls=0
 def get(path):
     global calls
-    if calls>=400: raise RuntimeError("Request safety limit")
+    if calls>=int(os.environ.get("SPORTAPI_REQUEST_LIMIT","100")): raise RuntimeError("Request safety limit")
     calls+=1
     with urllib.request.urlopen(urllib.request.Request(BASE+path,headers={"X-Api-Key":KEY,"Accept":"application/json"}),timeout=20) as r:
         d=json.load(r)
@@ -27,12 +27,29 @@ raw=get(path)
 scheduled=get(path+"&status=scheduled")
 finals=[g for g in raw if g["status"] in ("FT","AOT")]
 if not finals or len({g["id"] for g in finals})!=len(finals): raise ValueError("Invalid calendar")
-history=[]; players=[]; failures=[]; uncertain=0
+def load_cache(name):
+    p=OUT/(name+".json")
+    if not p.exists(): return []
+    d=json.loads(p.read_text())
+    if d.get("season")!="2026-27" or d.get("competition")!="euroleague": raise ValueError("Invalid cache metadata")
+    return d["games"]
+oldh=load_cache("history"); oldp=load_cache("players")
+cached_h={g["id"]:g for g in oldh}
+cached_p={g["game_id"]:g for g in oldp}
+if len(cached_h)!=len(oldh) or len(cached_p)!=len(oldp) or cached_h.keys()!=cached_p.keys(): raise ValueError("Inconsistent cache")
+if not cached_h.keys() <= {str(g["id"]) for g in finals}: raise ValueError("Calendar coverage regressed")
+history=[]; players=[]; failures=[]; uncertain=0; reused=0
 table=collections.defaultdict(lambda:{"wins":0,"losses":0,"pf":0,"pa":0})
 mapping={"pts":"PTS","reb":"REB","ast":"AST","stl":"STL","blk":"BLK","tpm":"3PM","tov":"TO","oreb":"OREB","dreb":"DREB","pf":"PF"}
 for g in finals:
     try:
-        data=get("/games/"+str(g["id"])+"/players")
+        gid=str(g["id"])
+        if gid in cached_h and all(cached_h[gid][side]["score"]==g[side]["score"] and cached_h[gid][side]["periods"]==g[side].get("periods") for side in ("home","away")):
+            history.append(cached_h[gid]); players.append(cached_p[gid])
+            uncertain+=sum(r.get("participation")=="unknown" for r in cached_p[gid]["players"])
+            reused+=1
+            continue
+        data=get("/games/"+gid+"/players")
         batch=[]; seen=set(); local_unknown=0
         for side in ("home","away"):
             rows=data[side]; pts=0; minutes=0
@@ -62,25 +79,27 @@ for g in finals:
             if abs(minutes-expected)>.5: raise ValueError("Minutes mismatch "+side)
         h=game(g); h.update(total_points=g["home"]["score"]+g["away"]["score"],margin=abs(g["home"]["score"]-g["away"]["score"]))
         history.append(h); players.append({"game_id":h["id"],"date_utc":h["date_utc"],"players":batch}); uncertain+=local_unknown
-        for side,other in (("home","away"),("away","home")):
-            t=g[side]; o=g[other]; row=table[str(t["id"])]
-            row.update(id=str(t["id"]),name=t["name"])
-            row["wins"]+=int(t["score"]>o["score"]); row["losses"]+=int(t["score"]<o["score"]); row["pf"]+=t["score"]; row["pa"]+=o["score"]
     except Exception as e:
         failures.append({"game_id":g["id"],"error":type(e).__name__+": "+str(e)[:150]})
         print("Rejected",g["id"],type(e).__name__)
 meta={"season":"2026-27","source":"SportAPI","updated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"competition":"euroleague"}
 standings=[]
+for g in history:
+    for side,other in (("home","away"),("away","home")):
+        t=g[side]; o=g[other]; row=table[str(t["id"])]
+        row.update(id=str(t["id"]),name=t["name"])
+        row["wins"]+=int(t["score"]>o["score"]); row["losses"]+=int(t["score"]<o["score"]); row["pf"]+=t["score"]; row["pa"]+=o["score"]
 for row in table.values():
     n=row["wins"]+row["losses"]
     standings.append(dict(row,win_pct=row["wins"]/n,points_for=row["pf"]/n,points_against=row["pa"]/n))
 standings.sort(key=lambda r:(r["win_pct"],r["points_for"]-r["points_against"]),reverse=True)
 future={str(g["id"]):game(g) for g in scheduled if g["status"]=="NS"}
-save("games",dict(meta,games=sorted(future.values(),key=lambda g:g["date_utc"]),total_games=len(future)))
-save("history",dict(meta,games=history,total_games=len(history)))
-save("players",dict(meta,games=players,total_games=len(players)))
-save("standings",dict(meta,teams=standings,ranking_method="derived from validated games; not official tiebreakers"))
-audit=dict(meta,requests=calls,calendar_completed=len(finals),validated=len(history),scheduled=len(future),player_rows=sum(len(g["players"]) for g in players),uncertain=uncertain,failures=failures)
+if not failures:
+    save("games",dict(meta,games=sorted(future.values(),key=lambda g:g["date_utc"]),total_games=len(future)))
+    save("history",dict(meta,games=history,total_games=len(history)))
+    save("players",dict(meta,games=players,total_games=len(players)))
+    save("standings",dict(meta,teams=standings,ranking_method="derived from validated games; not official tiebreakers"))
+audit=dict(meta,requests=calls,reused=reused,downloaded=len(history)-reused,calendar_completed=len(finals),validated=len(history),scheduled=len(future),player_rows=sum(len(g["players"]) for g in players),uncertain=uncertain,failures=failures)
 save("audit",audit)
 print(json.dumps({k:v for k,v in audit.items() if k!="failures"}))
 if failures: raise SystemExit("Some games rejected; inspect audit artifact")
