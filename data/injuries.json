@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-10T03:59:02.692426+01:00",
+  "updated_at": "2026-12-10T12:31:24.748362+01:00",
   "teams": [
     {
       "id": "1",
@@ -870,7 +870,7 @@
           "updated_at": "2026-12-09T22:22Z",
           "injury": "Hamstring",
           "side": "Not Specified",
-          "return_date": "2026-12-10",
+          "return_date": "2026-12-12",
           "comment": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
           "details": "Wade is set to miss his sixth consecutive game due to left hamstring injury management and an illness. Jabari Walker and Justin Edwards should continue seeing additional minutes off the bench. Wade's next chance to suit up will come Saturday against Orlando."
         },
