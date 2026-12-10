@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-10T16:16:56.273135+01:00",
+  "updated_at": "2026-12-10T17:00:13.207007+01:00",
   "teams": [
     {
       "id": "1",
@@ -391,17 +391,6 @@
       "name": "Indiana Pacers",
       "players": [
         {
-          "id": "5157066",
-          "name": "Johnny Furphy",
-          "status": "Out",
-          "updated_at": "2026-12-09T22:17Z",
-          "injury": "Knee",
-          "side": null,
-          "return_date": "2026-12-13",
-          "comment": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
-          "details": "Furphy has yet to debut for the Pacers this season. His next chance to play will come Sunday against the Pistons."
-        },
-        {
           "id": "4592829",
           "name": "Quenton Jackson",
           "status": "Out",
@@ -675,6 +664,28 @@
       "name": "New Orleans Pelicans",
       "players": [
         {
+          "id": "3442",
+          "name": "DeAndre Jordan",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-10T15:43Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-10",
+          "comment": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
+          "details": "Jordan was a late addition to the injury report due to an illness. Considering the veteran center has made just one appearance over New Orleans' last eight games, his potential absence wouldn't affect the rotation."
+        },
+        {
+          "id": "4997538",
+          "name": "Karlo Matkovic",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-10T15:39Z",
+          "injury": "Achilles",
+          "side": "Left",
+          "return_date": "2026-12-10",
+          "comment": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+          "details": "Matkovic was initially listed as probable but is now trending in the wrong direction for Thursday's tilt after sitting out Monday's loss to the Warriors. His potential absence wouldn't cause any significant waves in the rotation, though Derik Queen could see a slight uptick in playing time."
+        },
+        {
           "id": "4683634",
           "name": "Bennedict Mathurin",
           "status": "Day-To-Day",
@@ -684,17 +695,6 @@
           "return_date": "2026-12-10",
           "comment": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
           "details": "Mathurin is trying to end a two-game absence with lingering plantar fasciitis. Jordan Poole would likely see a bit more playing time for the Pelicans on Thursday if Mathurin isn't healthy enough to suit up."
-        },
-        {
-          "id": "4997538",
-          "name": "Karlo Matkovic",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T21:57Z",
-          "injury": "Achilles",
-          "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Matkovic (Achilles) is probable for Thursday's game against the Nets.",
-          "details": "Matkovic is expected to be available off the bench for the Pelicans on Thursday after missing Monday's tilt against the Warriors. The struggling Yves Missi could see a downtick in playing time with Matkovic back in the frontcourt mix."
         },
         {
           "id": "4683742",
@@ -951,17 +951,6 @@
           "return_date": "2026-12-12",
           "comment": "Lillard (calf) is out for Thursday's game against Dallas.",
           "details": "The Trail Blazers appear to be playing the long game with the 36-year-old point guard, who's missing a sixth consecutive game after sitting out all of last season due to Achilles recovery. Portland's offense should run through Ja Morant on Thursday, while Scoot Henderson and Sidy Cissoko are worthy of streaming consideration in most fantasy settings."
-        },
-        {
-          "id": "5217746",
-          "name": "Yang Hansen",
-          "status": "Out",
-          "updated_at": "2026-12-05T01:11Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-11",
-          "comment": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
-          "details": "This will be Hansen's fourth consecutive game on the inactive list, and it's not a great sign that he continues to get ruled out 24 hours in advance of tipoff. His next chance to play will come next Saturday against the Hawks."
         },
         {
           "id": "4578893",

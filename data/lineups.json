@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-10T16:17:07.903835+01:00",
+  "updated_at": "2026-12-10T17:00:23.099556+01:00",
   "teams": [
     {
       "id": "10",
@@ -416,8 +416,8 @@
             "name": "Johnny Furphy",
             "position": "SG",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-09T22:17Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4433076",
@@ -482,8 +482,8 @@
             "name": "Johnny Furphy",
             "position": "SF",
             "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-09T22:17Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4433076",
@@ -4260,8 +4260,8 @@
             "name": "Yang Hansen",
             "position": "C",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-05T01:11Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4066399",
@@ -6175,7 +6175,7 @@
             "position": "PF",
             "rank": 6,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T21:57Z"
+            "injury_updated_at": "2026-12-10T15:39Z"
           },
           {
             "id": "4683742",
@@ -6216,8 +6216,8 @@
             "name": "DeAndre Jordan",
             "position": "C",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-10T15:43Z"
           },
           {
             "id": "4431675",
@@ -6241,7 +6241,7 @@
             "position": "C",
             "rank": 6,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T21:57Z"
+            "injury_updated_at": "2026-12-10T15:39Z"
           },
           {
             "id": "4683742",
