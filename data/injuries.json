@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-10T21:34:39.551710+01:00",
+  "updated_at": "2026-12-10T21:39:17.601043+01:00",
   "teams": [
     {
       "id": "1",
@@ -319,7 +319,7 @@
           "updated_at": "2026-11-24T18:33Z",
           "injury": "Knee",
           "side": "Right",
-          "return_date": "2026-12-27",
+          "return_date": "2026-12-26",
           "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
           "details": "Prince last appeared in a game for Detroit on Nov. 14 and is now set to miss an extended period as he recovers from knee surgery. However, the veteran forward's absence shouldn't significantly impact Detroit's rotation."
         }
@@ -880,6 +880,17 @@
       "id": "21",
       "name": "Phoenix Suns",
       "players": [
+        {
+          "id": "3913174",
+          "name": "Luke Kennard",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-10T20:26Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-10",
+          "comment": "Kennard produced nine points (4-6 FG, 1-2 3Pt), five rebounds, one assist and one steal over 24 minutes during Tuesday's 104-94 loss to the Clippers.",
+          "details": "Kennard saw 20-plus minutes of action for the first time since Nov. 15 and bounced back after being held scoreless in Sunday's loss to Utah. The veteran sharpshooter has had his fair share of struggles from beyond the arc of late, averaging 5.0 points on 28.6 percent shooting from downtown across 16.3 minutes per game in his last seven outings."
+        },
         {
           "id": "4701232",
           "name": "Mark Williams",
