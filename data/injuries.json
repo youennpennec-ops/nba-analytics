@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-10T21:27:11.724681+01:00",
+  "updated_at": "2026-12-10T21:34:39.551710+01:00",
   "teams": [
     {
       "id": "1",
@@ -269,6 +269,17 @@
       "name": "Detroit Pistons",
       "players": [
         {
+          "id": "4432166",
+          "name": "Cade Cunningham",
+          "status": "Out",
+          "updated_at": "2026-12-10T20:24Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2026-12-27",
+          "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
+          "details": "Cunningham has already piled up seven consecutive absences for the Pistons, and he'll remain sidelined for another extended period of time. The superstar point guard's continued absence should keep more backcourt playmaking responsibilities available particularly for Daniss Jenkins and Ausar Thompson."
+        },
+        {
           "id": "4433621",
           "name": "Jalen Duren",
           "status": "Out",
@@ -302,24 +313,13 @@
           "details": "Reed left Saturday's 117-103 loss to Boston with an ankle injury, and he'll be forced to miss his second contest of the season due to a sprained right ankle. John Collins and Tolu Smith will split time at the five while Jalen Duren (ankle) remains sidelined."
         },
         {
-          "id": "4432166",
-          "name": "Cade Cunningham",
-          "status": "Out",
-          "updated_at": "2026-12-09T22:08Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-13",
-          "comment": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
-          "details": "With Cunningham set to miss another game, Detroit will again be without its primary ball-handler and offensive engine. His continued absence should keep more backcourt playmaking duties available for the rest of the guard rotation, especially Daniss Jenkins and Ausar Thompson."
-        },
-        {
           "id": "2990962",
           "name": "Taurean Prince",
           "status": "Out",
           "updated_at": "2026-11-24T18:33Z",
           "injury": "Knee",
           "side": "Right",
-          "return_date": "2026-12-26",
+          "return_date": "2026-12-27",
           "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
           "details": "Prince last appeared in a game for Detroit on Nov. 14 and is now set to miss an extended period as he recovers from knee surgery. However, the veteran forward's absence shouldn't significantly impact Detroit's rotation."
         }
