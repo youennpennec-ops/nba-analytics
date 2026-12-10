@@ -268,6 +268,8 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 @media(max-width:600px){#euroleague .el-cards{grid-template-columns:1fr 1fr;gap:6px}#euroleague .el-card{padding:9px}#euroleague .el-form{flex-wrap:wrap}#euroleague .el-big{font-size:16px}}
 
 .radar-odds-detail{display:block!important;min-width:0;max-width:100%;margin:8px 0}.radar-odds-detail .reg-matrix-scroll{display:block!important;overflow-x:auto;max-width:100%}.radar-odds-detail th,.radar-odds-detail td{white-space:nowrap;font-size:11px;padding:5px}
+
+.radar-compact-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:11px}.radar-compact-table th,.radar-compact-table td{white-space:normal!important;overflow-wrap:anywhere;padding:5px 3px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}.radar-compact-table th:nth-child(1){width:29%}.radar-compact-table th:nth-child(2){width:17%}.radar-compact-table th:nth-child(3){width:29%}.radar-compact-table th:nth-child(4){width:25%}.radar-compact-table small,.radar-compact-table strong{display:block;font-size:inherit;line-height:1.4}.radar-compact-table small{color:var(--muted)}.radar-compact-table td:nth-child(3)>strong{color:var(--accent)}.radar-compact-table td:first-child small strong{display:inline}.radar-odds-detail{width:100%;min-width:0;box-sizing:border-box}
 </style>
 </head>
 
@@ -776,16 +778,21 @@ function radarFrequency(values,line,plus){
  return Math.round(100*n/values.length)+"% ("+n+"/"+values.length+")";
 }
 function radarOddsHTML(g,rows){
- const body=[];
- for(const q of rows){
- for(const l of radarLines(g,q.name,q.key)){
- for(const [plus,odds] of [[true,l.plus],[false,l.minus]]){
+ const body=[],esc=v=>escapeHTML(String(v)),cell=v=>"<td>"+esc(v)+"</td>";
+ const keys=["PTS","REB","AST","3PM","PR","PA","RA","PRA","MIN","STL","BLK"];
+ for(const q of [...rows].sort((a,b)=>keys.indexOf(a.key)-keys.indexOf(b.key))){
+ const lines=radarLines(g,q.name,q.key);
+ const mean= num(q.withMean)+" → "+num(q.withoutMean);
+ const d=q.withoutMean-q.withMean;
+ const impact='<strong class="'+(d>=0?"radar-up":"radar-down")+'">'+esc((d>0?"+":"")+num(d))+'</strong>';
+ const label='<strong>'+esc(q.key)+'</strong><small>'+esc(mean)+'</small><small>'+impact+' · '+q.nWith+'/'+q.nWithout+' MJ</small>';
+ if(!lines.length){body.push('<tr><td>'+label+'</td><td colspan="3">—</td></tr>');continue}
+ for(const l of lines)for(const [plus,odds] of [[true,l.plus],[false,l.minus]]){
  if(!odds.size)continue;
  const f=v=>radarFrequency(v,l.line,plus);
- body.push("<tr>"+[q.key,(plus?"+ de ":"− de ")+l.line.toLocaleString("fr-FR"),[...odds].map(v=>v.toFixed(2)).join(" / "),f(q.recent.slice(0,5)),f(q.recent.slice(0,10)),f(q.withValues),f(q.withoutValues)].map(v=>"<td>"+escapeHTML(String(v))+"</td>").join("")+"</tr>");
- }}}
- if(!body.length)return '<p class="subtitle">Aucun palier Betclic correspondant disponible.</p>';
- return '<section class="radar-odds-detail"><strong>Betclic · PulseScore</strong><p class="subtitle">Fréquences historiques · '+escapeHTML(radarOdds.updated_at?new Date(radarOdds.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris"}):"date inconnue")+'</p><div class="reg-matrix-scroll"><table class="player-table"><thead><tr>'+["Stat","Palier","Cote","5 MJ","10 MJ","Avec","Sans"].map(v=>"<th>"+v+"</th>").join("")+'</tr></thead><tbody>'+body.join("")+'</tbody></table></div></section>';
+ body.push('<tr><td>'+label+'</td><td><strong>'+esc((plus?"+":"−")+l.line.toLocaleString("fr-FR"))+'</strong><small>'+esc([...odds].map(v=>v.toFixed(2)).join(" / "))+'</small></td><td><small>Avec '+esc(f(q.withValues))+'</small><strong>Sans '+esc(f(q.withoutValues))+'</strong></td><td><small>5 : '+esc(f(q.recent.slice(0,5)))+'</small><small>10 : '+esc(f(q.recent.slice(0,10)))+'</small></td></tr>');
+ }}
+ return '<section class="radar-odds-detail"><small>Betclic · PulseScore · '+esc(radarOdds?.updated_at?new Date(radarOdds.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris"}):"cotes indisponibles")+'</small><table class="radar-compact-table"><thead><tr><th>Stat · moy.</th><th>Palier · cote</th><th>Avec / Sans</th><th>5 / 10 MJ</th></tr></thead><tbody>'+body.join("")+'</tbody></table><small>Avec → sans · fréquences historiques · — : aucun palier disponible</small></section>';
 }
 
 function renderRadar(){
@@ -800,7 +807,7 @@ function renderRadar(){
  const significant=rs.filter(r=>score(r)>=1);if(!significant.length)return "";
  const primary=significant[0],same=significant.filter(r=>r.aid===primary.aid),top=same.slice(0,4),key=id+":"+pid;
  const absences=[...new Set(rs.map(r=>r.aid))];
- return '<details class="radar-mini" data-radar-key="'+escapeHTML(key)+'" '+(opened.has(key)?"open":"")+'><summary><div class="mini-name">'+escapeHTML(primary.name)+'</div><small>'+'Sans '+escapeHTML(primary.absent)+'</small><div class="mini-stats">'+top.map(q=>'<div><span>'+q.key+'</span>'+delta(q)+'</div>').join("")+'</div><small>'+primary.nWith+'/'+primary.nWithout+' MJ'+(Math.min(primary.nWith,primary.nWithout)<5?' · faible':'')+' · '+(absences.length>1?'+'+(absences.length-1)+' abs. · ':'')+'Détails ›</small></summary><div class="mini-detail">'+absences.map(aid=>{const list=rs.filter(q=>q.aid===aid);return '<strong>'+escapeHTML(list[0].absent)+'</strong>'+list.map(q=>'<div><span>'+q.key+' · '+q.nWith+'/'+q.nWithout+' MJ</span><span>'+num(q.withMean)+' → '+num(q.withoutMean)+'</span>'+delta(q)+'</div>').join("")+radarOddsHTML(g,list)}).join("")+'</div></details>';
+ return '<details class="radar-mini" data-radar-key="'+escapeHTML(key)+'" '+(opened.has(key)?"open":"")+'><summary><div class="mini-name">'+escapeHTML(primary.name)+'</div><small>'+'Sans '+escapeHTML(primary.absent)+'</small><div class="mini-stats">'+top.map(q=>'<div><span>'+q.key+'</span>'+delta(q)+'</div>').join("")+'</div><small>'+primary.nWith+'/'+primary.nWithout+' MJ'+(Math.min(primary.nWith,primary.nWithout)<5?' · faible':'')+' · '+(absences.length>1?'+'+(absences.length-1)+' abs. · ':'')+'Détails ›</small></summary><div class="mini-detail">'+absences.map(aid=>{const list=rs.filter(q=>q.aid===aid);return '<strong>'+escapeHTML(list[0].absent)+'</strong>'+radarOddsHTML(g,list)}).join("")+'</div></details>';
  }).filter(Boolean);
 
  return '<section class="radar-group" data-game="'+escapeHTML(String(g.id))+'"><div class="radar-match"><img src="'+escapeHTML(g.away.logo)+'" alt=""><strong>'+escapeHTML(g.away.abbreviation)+'</strong><span>'+escapeHTML(g.time_fr)+'</span><strong>'+escapeHTML(g.home.abbreviation)+'</strong><img src="'+escapeHTML(g.home.logo)+'" alt=""><button data-radar-game="'+escapeHTML(id)+'">Match ›</button></div>'+radarInjuries(g)+'<div class="radar-mini-grid">'+cards.join("")+'</div>'+(cards.length?"":'<p class="subtitle">Aucun impact statistique notable pour ces filtres.</p>')+'</section>';
