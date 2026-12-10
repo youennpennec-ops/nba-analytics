@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-11T00:42:08.055483+01:00",
+  "updated_at": "2026-12-11T00:56:09.920370+01:00",
   "teams": [
     {
       "id": "1",
@@ -612,34 +612,23 @@
           "id": "4997538",
           "name": "Karlo Matkovic",
           "status": "Out",
-          "updated_at": "2026-12-10T23:33Z",
+          "updated_at": "2026-12-10T23:35Z",
           "injury": "Achilles",
           "side": "Left",
           "return_date": "2026-12-13",
-          "comment": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
-          "details": "Matkovic was initially listed as probable but is now trending in the wrong direction for Thursday's tilt after sitting out Monday's loss to the Warriors. His potential absence wouldn't cause any significant waves in the rotation, though Derik Queen could see a slight uptick in playing time."
-        },
-        {
-          "id": "3442",
-          "name": "DeAndre Jordan",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-10T15:43Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-10",
-          "comment": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
-          "details": "Jordan was a late addition to the injury report due to an illness. Considering the veteran center has made just one appearance over New Orleans' last eight games, his potential absence wouldn't affect the rotation."
+          "comment": "Matkovic (Achilles) has been ruled out for Thursday's game against the Nets.",
+          "details": "Matkovic will now miss his third consecutive game due to left Achilles soreness. Derik Queen could earn additional opportunities off the bench in the meantime."
         },
         {
           "id": "4683634",
           "name": "Bennedict Mathurin",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T22:00Z",
+          "status": "Out",
+          "updated_at": "2026-12-10T23:34Z",
           "injury": "Foot",
           "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
-          "details": "Mathurin is trying to end a two-game absence with lingering plantar fasciitis. Jordan Poole would likely see a bit more playing time for the Pelicans on Thursday if Mathurin isn't healthy enough to suit up."
+          "return_date": "2026-12-13",
+          "comment": "Mathurin (foot) is out for Thursday's game against the Nets.",
+          "details": "Mathurin will miss a third straight game due to lingering plantar fasciitis, which has limited him to just six minutes in the Pelicans' last 11 games. His next chance to play will come against the Kings on Sunday."
         },
         {
           "id": "4683742",
@@ -851,7 +840,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-10T23:23Z",
+          "updated_at": "2026-12-10T23:41Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-10",
