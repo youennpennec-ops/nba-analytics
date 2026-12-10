@@ -274,7 +274,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">BASKETBALL<span>ANALYTICS</span></div><div class="game-selector" aria-label="Compétition"><button id="leagueNBA" aria-pressed="true">NBA</button><button id="leagueEL" aria-pressed="false">EuroLeague</button></div>
-        <div class="version">V0.12.10</div>
+        <div class="version">V0.12.11</div>
     </div>
 </header>
 
@@ -884,7 +884,7 @@ const today=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Paris",year:"numer
 elTable("elCalendar",["Date","Heure FR","Domicile","Extérieur","Analyse"],games.map(g=>[g.date_fr,g.time_fr,g.home.name,g.away.name,""]));
 const rows=document.querySelectorAll("#elCalendar tbody tr");games.forEach((g,i)=>rows[i].lastElementChild.append(elButton("Analyser",()=>{const u=new URL(location.href);u.searchParams.set("elMatch",String(g.id));window.open(u.href,"_blank","noopener")})));
 elTable("elRanking",["#","Équipe","V","D","% V","PTS +","PTS −"],elData.rank.map((t,i)=>[i+1,t.name,t.wins,t.losses,elFmt(100*t.win_pct),elFmt(t.points_for),elFmt(t.points_against)]));if(elMatchId){elSelected=elData.games.find(g=>String(g.id)===elMatchId)||elData.history.find(g=>String(g.id)===elMatchId);if(elSelected)elAnalyze();else document.getElementById("elStatus").textContent="Rencontre introuvable dans les données chargées."}else if(!games.length)document.getElementById("elCalendar").textContent="Aucune rencontre EuroLeague aujourd’hui.";}
-let elView=0,elPalKind=0,elPalPeriod=0,elPalDir=0,elTableSeq=0;
+let elPlayerSide=0,elPlayerMetric="PTS",elPlayerId="",elPlayerCut=null,elPlayerData=null,elPlayerBusy=false,elPlayerTime=0;let elView=0,elPalKind=0,elPalPeriod=0,elPalDir=0,elTableSeq=0;
 function elAnalyze(){const g=elSelected;if(!g)return;document.getElementById("elDetail").hidden=false;document.getElementById("elMatchTitle").textContent=g.home.name+" – "+g.away.name;
 const filters=document.getElementById("elFilters");filters.replaceChildren();[5,10,20,0].forEach(n=>{const b=elButton(n?n+" matchs":"Saison",()=>{elWindow=n;elAnalyze()});b.setAttribute("aria-pressed",String(n===elWindow));filters.append(b)});const split=elButton(elSplit?"Domicile / extérieur":"Tous terrains",()=>{elSplit=!elSplit;elAnalyze()});split.setAttribute("aria-pressed",String(elSplit));filters.append(split);
 const hist=[...new Map(elData.history.filter(h=>h.completed&&Date.parse(h.date_utc)<Math.min(Date.now(),Date.parse(g.date_utc))&&Number.isFinite(h.home?.score)&&Number.isFinite(h.away?.score)).map(h=>[h.id,h])).values()].sort((a,b)=>Date.parse(b.date_utc)-Date.parse(a.date_utc));
@@ -903,8 +903,27 @@ function paliers(){const controls=make("div",null,pane);controls.className="matc
 function quarters(){for(let q=0;q<4;q++){make("h3","Q"+(q+1),pane);for(const [label,key] of [["Marqués","t"],["Encaissés","o"]])compare(pane,label,lists.map(l=>elMean(l.map(p=>p[key].periods?.[q]).filter(Number.isFinite))));make("small",lists.map((l,i)=>names[i]+" : "+l.filter(p=>Number.isFinite(p.t.periods?.[q])&&Number.isFinite(p.o.periods?.[q])).length+" matchs").join(" · "),pane)}}
 function recent(){lists.forEach((l,i)=>{make("h3",names[i],pane);table(pane,["Date","Adversaire","Score","Terrain","Rés."],l.map(p=>[p.h.date_fr,p.o.name,p.t.score+" – "+p.o.score,String(p.h.home.id)===String(p.t.id)?"Dom.":"Ext.",p.t.score>p.o.score?"V":"D"]))})}
 function direct(){if(h2h.length)table(pane,["Date","Domicile","Score","Extérieur"],h2h.map(h=>[h.date_fr,h.home.name,h.home.score+" – "+h.away.score,h.away.name]));else make("p","Aucune confrontation disponible cette saison.",pane)}
-const views=[["Synthèse",summary],["Paliers",paliers],["Quart-temps",quarters],["Historique",recent],["H2H",direct]];function show(i){elView=i;pane.replaceChildren();[...tabs.children].forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));views[i][1]()}views.forEach(([label],i)=>tabs.append(elButton(label,()=>show(i))));show(elView);
+function players(){
+ const controls=make("div",null,pane);controls.className="match-tabs";
+ names.forEach((name,i)=>{const b=elButton(name,()=>{elPlayerSide=i;elPlayerId="";elPlayerCut=null;show(elView)});b.setAttribute("aria-pressed",String(i===elPlayerSide));controls.append(b)});
+ if(!elPlayerData){make("p",elPlayerBusy?"Chargement des joueurs…":"Données joueurs indisponibles.",pane);if(!elPlayerBusy)controls.append(elButton("Charger les joueurs",()=>elFetchPlayers(true)));return}
+ const keys=["PTS","REB","AST","PRA","PR","PA","RA","MIN","3PM","STL","BLK","TO","OREB","DREB","PF","DD","TD"];
+ const sel=make("select",null,controls);keys.forEach(k=>{const o=make("option",k,sel);o.value=k});sel.value=elPlayerMetric;sel.onchange=()=>{elPlayerMetric=sel.value;elPlayerCut=null;show(elView)};
+ const side=elPlayerSide?"away":"home",tid=String(g[side].id),allowed=new Map(hist.filter(h=>[h.home.id,h.away.id].map(String).includes(tid)&&(!elSplit||String(h[side].id)===tid)).map(h=>[String(h.id),h]));
+ const grouped=new Map();
+ for(const pg of elPlayerData.games){const h=allowed.get(String(pg.game_id));if(!h)continue;for(const p of pg.players||[]){if(String(p.team_id)!==tid||p.participation!=="played"||p.did_not_play)continue;const id=String(p.id);if(!grouped.has(id))grouped.set(id,{id,name:p.name,rows:new Map()});grouped.get(id).rows.set(String(pg.game_id),{p,h})}}
+ const rows=[...grouped.values()].map(x=>{let l=[...x.rows.values()].sort((a,b)=>Date.parse(b.h.date_utc)-Date.parse(a.h.date_utc));if(elWindow)l=l.slice(0,elWindow);const v=l.map(x=>x.p.stats?.[elPlayerMetric]).filter(Number.isFinite);return {...x,l,v,avg:elMean(v)}}).sort((a,b)=>(b.avg??-1)-(a.avg??-1));
+ make("p","Matchs effectivement joués · saison EuroLeague · aucune absence déduite des lignes manquantes.",pane).className="subtitle";
+ const t=table(pane,["Joueur","N","MIN","PTS","REB","AST","PRA",elPlayerMetric+" moy.","Détail"],rows.map(x=>[x.name,x.l.length,...["MIN","PTS","REB","AST","PRA"].map(k=>elFmt(elMean(x.l.map(y=>y.p.stats?.[k]).filter(Number.isFinite)))),elFmt(x.avg),""]));
+ t.querySelectorAll("tbody tr").forEach((tr,i)=>tr.lastElementChild.append(elButton("Voir",()=>{elPlayerId=rows[i].id;elPlayerCut=null;show(elView)})));
+ const x=rows.find(x=>x.id===elPlayerId);if(!x)return;
+ make("h3",x.name+" · "+elPlayerMetric,pane);const input=make("input",null,pane);input.type="number";input.min="0";input.step="1";input.value=String(elPlayerCut??Math.max(0,Math.round(x.avg??0)));const out=make("p",null,pane);
+ function freq(){const n=Number(input.value);if(input.value===""||!Number.isFinite(n)||n<0){out.textContent="Palier invalide";return}elPlayerCut=n;const hits=x.v.filter(v=>v>=n).length;out.textContent=x.v.length?"≥ "+n+" : "+hits+"/"+x.v.length+" · "+elFmt(100*hits/x.v.length)+" %":"Aucune valeur disponible"}input.oninput=freq;freq();
+ table(pane,["Date","Adversaire","MIN",elPlayerMetric],x.l.map(y=>[y.h.date_fr,String(y.h.home.id)===tid?y.h.away.name:y.h.home.name,elFmt(y.p.stats?.MIN),elFmt(y.p.stats?.[elPlayerMetric])]));
 }
+const views=[["Synthèse",summary],["Paliers",paliers],["Quart-temps",quarters],["Historique",recent],["H2H",direct],["Joueurs",players]];function show(i){elView=i;pane.replaceChildren();[...tabs.children].forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));views[i][1]();if(i===5&&!elPlayerBusy&&(!elPlayerData||Date.now()-elPlayerTime>300000))elFetchPlayers()}views.forEach(([label],i)=>tabs.append(elButton(label,()=>show(i))));show(elView);
+}
+async function elFetchPlayers(force=false){if(elPlayerBusy||(!force&&Date.now()-elPlayerTime<300000))return;elPlayerBusy=true;elPlayerTime=Date.now();const c=new AbortController(),timer=setTimeout(()=>c.abort(),20000);try{const r=await fetch(elAPI+"/euroleague/players",{credentials:"include",cache:"no-store",signal:c.signal});if(!r.ok)throw Error("HTTP "+r.status);const d=await r.json();if(d.competition!=="euroleague"||d.season!=="2026-27"||!Array.isArray(d.games))throw Error("Format invalide");elPlayerData=d}catch(e){}finally{clearTimeout(timer);elPlayerBusy=false;if(elView===5&&elSelected)elAnalyze()}}
 const elRefreshInterval=300000;let elLastSuccess=0,elLastAttempt=0,elSourceDate="";
 async function elRefresh(force=false){
  if(elBusy||(!force&&elLoaded&&Date.now()-elLastSuccess<elRefreshInterval))return;
