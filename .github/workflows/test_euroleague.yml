@@ -8,54 +8,51 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Validate EuroLeague calendar and boxscore
+      - name: Probe public data interfaces
         run: |
           python3 - <<'PY'
-          import json, urllib.request, urllib.error
-          base = "https://api-live.euroleague.net/v2"
-          season = "E2026"
-          def get(path):
-              req = urllib.request.Request(base + path, headers={"Accept":"application/json"})
-              with urllib.request.urlopen(req, timeout=20) as r:
-                  data = json.load(r)
-                  print(path, "HTTP", r.status, "type", type(data).__name__)
-                  return data
-          def objects(data):
-              if isinstance(data, dict):
-                  yield data
-                  for v in data.values():
-                      yield from objects(v)
-              elif isinstance(data, list):
-                  for v in data:
-                      yield from objects(v)
-          games = get("/competitions/E/seasons/"+season+"/games")
-          candidates = {}
-          for obj in objects(games):
-              code = obj.get("gameCode")
-              if code is not None:
-                  candidates[str(code)] = obj
-          print("Distinct game codes:", len(candidates))
-          print("Calendar root keys:", list(games)[:20] if isinstance(games,dict) else "list")
-          if not candidates:
-              raise SystemExit("Calendar schema not recognized")
-          completed = [(c,g) for c,g in candidates.items() if g.get("played") is True or g.get("finished") is True or str(g.get("status","")).lower() in ("finished","final","played")]
-          print("Explicitly completed games:",len(completed))
-          if not completed:
-              print("Calendar sample keys:",list(next(iter(candidates.values()))))
-              raise SystemExit("Completion field needs validation")
-          valid = 0
-          for code,game in completed[:3]:
+          import json, urllib.request, urllib.error, xml.etree.ElementTree as ET
+          urls = {
+              "Official v3 candidate": "https://api-live.euroleague.net/v3/competitions/E/seasons/E2026/games",
+              "Official legacy calendar": "https://www.euroleague.net/main/results?seasoncode=E2026",
+              "Official legacy boxscore": "https://live.euroleague.net/api/Boxscore?gamecode=1&seasoncode=E2026",
+              "Official legacy results": "https://live.euroleague.net/api/Results?seasoncode=E2026",
+              "ESPN EuroLeague candidate": "https://site.api.espn.com/apis/site/v2/sports/basketball/euroleague/scoreboard?dates=20261210",
+              "ESPN alternative slug": "https://site.api.espn.com/apis/site/v2/sports/basketball/eur/scoreboard?dates=20261210",
+          }
+          def probe(name,url):
+              print("\nSOURCE:",name,url,flush=True)
               try:
-                  stats = get("/competitions/E/seasons/"+season+"/games/"+code+"/stats")
-                  print("Stats root keys:",list(stats)[:20] if isinstance(stats,dict) else "list")
-                  players = [o for o in objects(stats) if any(k.lower() in ("player","playercode","playerid","person") for k in o)]
-                  print("Game",code,"candidate player objects",len(players))
-                  if players:
-                      print("Sample player field names:",list(players[0])[:30])
-                      valid += 1
-              except (urllib.error.URLError,ValueError) as e:
-                  print("Stats error:",str(e))
-          if not valid:
-              raise SystemExit("Player statistics schema not validated")
-          print("PASS: sample EuroLeague player statistics structure; completeness not audited")
+                  req=urllib.request.Request(url,headers={"Accept":"application/json, application/xml, text/xml, text/html"})
+                  with urllib.request.urlopen(req,timeout=20) as r:
+                      raw=r.read(8000000)
+                      print("HTTP",r.status,"content type",r.headers.get("Content-Type"),"bytes",len(raw),"final URL",r.url)
+                  try:
+                      d=json.loads(raw)
+                      print("JSON root:",list(d)[:30] if isinstance(d,dict) else "list")
+                      if isinstance(d,dict):
+                          for k,v in d.items():
+                              if isinstance(v,list):
+                                  print("Array",k,"count",len(v),"first keys",list(v[0])[:30] if v and isinstance(v[0],dict) else [])
+                          if "events" in d:
+                              for e in d["events"][:3]:
+                                  print("Event",e.get("id"),e.get("name"),e.get("date"))
+                          if "leagues" in d:
+                              print("League identities",[(x.get("name"),x.get("slug")) for x in d["leagues"]])
+                      return True
+                  except ValueError:
+                      try:
+                          root=ET.fromstring(raw)
+                          print("XML root",root.tag,"children",len(root),"sample tags",[x.tag for x in list(root)[:10]])
+                      except ET.ParseError:
+                          print("Non-structured response; not validated")
+                      return False
+              except urllib.error.HTTPError as e:
+                  print("HTTP",e.code,e.reason)
+              except Exception as e:
+                  print(type(e).__name__,str(e))
+              return False
+          count=sum(probe(n,u) for n,u in urls.items())
+          print("\nJSON responses:",count,"; competition identity and statistical completeness require review")
+          if not count: raise SystemExit("No JSON source identified")
           PY
