@@ -274,7 +274,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">BASKETBALL<span>ANALYTICS</span></div><div class="game-selector" aria-label="Compétition"><button id="leagueNBA" aria-pressed="true">NBA</button><button id="leagueEL" aria-pressed="false">EuroLeague</button></div>
-        <div class="version">V0.12.11</div>
+        <div class="version">V0.12.12</div>
     </div>
 </header>
 
@@ -915,11 +915,11 @@ function players(){
  const rows=[...grouped.values()].map(x=>{let l=[...x.rows.values()].sort((a,b)=>Date.parse(b.h.date_utc)-Date.parse(a.h.date_utc));if(elWindow)l=l.slice(0,elWindow);const v=l.map(x=>x.p.stats?.[elPlayerMetric]).filter(Number.isFinite);return {...x,l,v,avg:elMean(v)}}).sort((a,b)=>(b.avg??-1)-(a.avg??-1));
  make("p","Matchs effectivement joués · saison EuroLeague · aucune absence déduite des lignes manquantes.",pane).className="subtitle";
  const t=table(pane,["Joueur","N","MIN","PTS","REB","AST","PRA",elPlayerMetric+" moy.","Détail"],rows.map(x=>[x.name,x.l.length,...["MIN","PTS","REB","AST","PRA"].map(k=>elFmt(elMean(x.l.map(y=>y.p.stats?.[k]).filter(Number.isFinite)))),elFmt(x.avg),""]));
- t.querySelectorAll("tbody tr").forEach((tr,i)=>tr.lastElementChild.append(elButton("Voir",()=>{elPlayerId=rows[i].id;elPlayerCut=null;show(elView)})));
+ t.querySelectorAll("tbody tr").forEach((tr,i)=>tr.lastElementChild.append(elButton("Voir",()=>{elPlayerId=rows[i].id;elPlayerCut=null;show(elView);document.getElementById("elPlayerDetail")?.scrollIntoView({block:"start",behavior:"smooth"})})));
  const x=rows.find(x=>x.id===elPlayerId);if(!x)return;
- make("h3",x.name+" · "+elPlayerMetric,pane);const input=make("input",null,pane);input.type="number";input.min="0";input.step="1";input.value=String(elPlayerCut??Math.max(0,Math.round(x.avg??0)));const out=make("p",null,pane);
+ const detail=make("section",null,pane);detail.id="elPlayerDetail";detail.className="el-card";detail.style.margin="12px 0";detail.style.scrollMarginTop="80px";pane.insertBefore(detail,t);detail.append(elButton("Fermer la fiche",()=>{elPlayerId="";elPlayerCut=null;show(elView)}));make("h3",x.name+" · "+elPlayerMetric,detail);const input=make("input",null,detail);input.type="number";input.min="0";input.step="1";input.value=String(elPlayerCut??Math.max(0,Math.round(x.avg??0)));const out=make("p",null,detail);
  function freq(){const n=Number(input.value);if(input.value===""||!Number.isFinite(n)||n<0){out.textContent="Palier invalide";return}elPlayerCut=n;const hits=x.v.filter(v=>v>=n).length;out.textContent=x.v.length?"≥ "+n+" : "+hits+"/"+x.v.length+" · "+elFmt(100*hits/x.v.length)+" %":"Aucune valeur disponible"}input.oninput=freq;freq();
- table(pane,["Date","Adversaire","MIN",elPlayerMetric],x.l.map(y=>[y.h.date_fr,String(y.h.home.id)===tid?y.h.away.name:y.h.home.name,elFmt(y.p.stats?.MIN),elFmt(y.p.stats?.[elPlayerMetric])]));
+ table(detail,["Date","Adversaire","MIN",elPlayerMetric],x.l.map(y=>[y.h.date_fr,String(y.h.home.id)===tid?y.h.away.name:y.h.home.name,elFmt(y.p.stats?.MIN),elFmt(y.p.stats?.[elPlayerMetric])]));
 }
 const views=[["Synthèse",summary],["Paliers",paliers],["Quart-temps",quarters],["Historique",recent],["H2H",direct],["Joueurs",players]];function show(i){elView=i;pane.replaceChildren();[...tabs.children].forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));views[i][1]();if(i===5&&!elPlayerBusy&&(!elPlayerData||Date.now()-elPlayerTime>300000))elFetchPlayers()}views.forEach(([label],i)=>tabs.append(elButton(label,()=>show(i))));show(elView);
 }
