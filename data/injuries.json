@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-10T17:36:45.791929+01:00",
+  "updated_at": "2026-12-10T19:06:22.352987+01:00",
   "teams": [
     {
       "id": "1",
@@ -113,26 +113,15 @@
       "name": "Chicago Bulls",
       "players": [
         {
-          "id": "4871145",
-          "name": "Josh Giddey",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T19:35Z",
-          "injury": "Hamstring",
-          "side": null,
-          "return_date": "2026-12-10",
-          "comment": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
-          "details": "Following a one-game absence with hamstring tightness, the star guard appears primed to rejoin the lineup Thursday. Giddey's anticipated return means fewer minutes and playmaking duties should fall into Tre Jones' hands."
-        },
-        {
           "id": "5095151",
           "name": "Caleb Wilson",
           "status": "Out",
-          "updated_at": "2026-11-12T21:35Z",
+          "updated_at": "2026-12-10T16:41Z",
           "injury": "Hand",
           "side": "Right",
-          "return_date": "2026-12-13",
-          "comment": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
-          "details": "The rookie forward went down during Wednesday's loss to the Spurs, and he now needs surgery to repair a fractured right hand. More pressure will likely fall on Josh Giddey going forward, while the likes of Tre Jones and Isaac Okoro will have a chance for added streaming value."
+          "return_date": "2026-12-21",
+          "comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+          "details": "Wilson hasn't played since Nov. 11 due to a fractured right hand. Considering he has yet to advance to contact work, the rookie No. 4 overall pick can be considered week-to-week until the Bulls provide an update on his progress. Patrick Williams and Noa Essengue will likely continue seeing increased roles for as long as Wilson is sidelined."
         }
       ]
     },
@@ -390,6 +379,17 @@
       "id": "11",
       "name": "Indiana Pacers",
       "players": [
+        {
+          "id": "5157066",
+          "name": "Johnny Furphy",
+          "status": "Out",
+          "updated_at": "2026-12-10T16:43Z",
+          "injury": "Knee",
+          "side": null,
+          "return_date": "2026-12-13",
+          "comment": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
+          "details": "Furphy has yet to debut for the Pacers this season. His next chance to play will come Sunday against the Pistons."
+        },
         {
           "id": "4592829",
           "name": "Quenton Jackson",
@@ -1009,6 +1009,50 @@
       "name": "San Antonio Spurs",
       "players": [
         {
+          "id": "3064560",
+          "name": "Luke Kornet",
+          "status": "Out",
+          "updated_at": "2026-12-10T17:35Z",
+          "injury": "Personal",
+          "side": null,
+          "return_date": "2026-12-13",
+          "comment": "Kornet (personal) has been ruled out for Friday's NBA Cup championship game against Boston.",
+          "details": "Kornet will miss his second consecutive contest, leaving Tarris Reed Jr. in line for increased playing time. The veteran big man's next opportunity to return will come Sunday against the Clippers."
+        },
+        {
+          "id": "6440",
+          "name": "Tobias Harris",
+          "status": "Out",
+          "updated_at": "2026-12-10T17:28Z",
+          "injury": "Calf",
+          "side": "Left",
+          "return_date": "2026-12-13",
+          "comment": "Harris (calf) has been ruled out for Friday's game against Boston.",
+          "details": "Harris appears to be nearing a return to game action after logging a full practice Sunday, though he won't play in Friday's NBA Cup Championship. The veteran forward's next opportunity to make his Spurs debut will come Sunday against the Clippers."
+        },
+        {
+          "id": "5037871",
+          "name": "Dylan Harper",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-10T17:26Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2026-12-11",
+          "comment": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
+          "details": "Harper sprained his right ankle in the first quarter of Tuesday's win over the Grizzlies but has a chance to play in Friday's NBA Cup Championship. The second-year guard had posted 31 points in each of his last two games entering Tuesday's contest, and his absence would be a significant loss for a San Antonio team that's already without Keldon Johnson (hamstring), Tobias Harris (calf) and Luke Kornet (personal). Moreover, Victor Wembanyama is also listed as questionable due to a left knee contusion. If Harper is unable to give it a go, Julian Champagnie and Jordan McLaughlin would likely see increased playing time."
+        },
+        {
+          "id": "5104157",
+          "name": "Victor Wembanyama",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-10T17:25Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-11",
+          "comment": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
+          "details": "Wembanyama posted 35 points, 14 rebounds and three blocks in Tuesday's semifinal win over Memphis. With Luke Kornet (personal) ruled out, Tarris Reed and Carter Bryant could see increased playing time if Wembanyama is unavailable."
+        },
+        {
           "id": "4395723",
           "name": "Keldon Johnson",
           "status": "Out",
@@ -1018,39 +1062,6 @@
           "return_date": "2027-01-01",
           "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
           "details": "Johnson sustained the hamstring injury in the final quarter of Tuesday's win over Memphis and is set to miss an extended period. The 2025-26 Sixth Man of the Year has averaged 8.3 points, 5.2 rebounds and 2.2 assists in 23.3 minutes per game this season, and his absence will leave more minutes for guys like Julian Champagnie, Jordan McLaughlin and Carter Bryant, especially if Dylan Harper (ankle) misses additional time."
-        },
-        {
-          "id": "3064560",
-          "name": "Luke Kornet",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T05:33Z",
-          "injury": "Personal",
-          "side": null,
-          "return_date": "2026-12-11",
-          "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-          "details": "San Antonio is losing its backup center for Tuesday's contest, leaving the frontcourt a bit thinner behind the starters. Tarris Reed should step into a larger role off the bench in Kornet's absence."
-        },
-        {
-          "id": "5037871",
-          "name": "Dylan Harper",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T03:43Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2026-12-11",
-          "comment": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
-          "details": "Harper turned his right ankle in the opening quarter and slowly limped to the locker room. According to Richardson, the second-year guard had his ankle re-taped and switched shoes before testing his ankle out, though he ultimately was unable to return. With the 20-year-old sidelined, Julian Champagnie, Keldon Johnson and Jordan McLaughlin are all candidates to see a bump in minutes."
-        },
-        {
-          "id": "6440",
-          "name": "Tobias Harris",
-          "status": "Out",
-          "updated_at": "2026-12-07T22:59Z",
-          "injury": "Calf",
-          "side": "Left",
-          "return_date": "2026-12-11",
-          "comment": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
-          "details": "Harris is still sidelined by the preseason calf strain that has delayed his Spurs debut. However, he was a full participant in Sunday's practice, so the veteran forward appears to be closing in on making his return to action. Meanwhile, Julian Champagnie remains worth holding in most fantasy leagues."
         },
         {
           "id": "5101845",
@@ -1158,6 +1169,17 @@
       "id": "27",
       "name": "Washington Wizards",
       "players": [
+        {
+          "id": "5142718",
+          "name": "AJ Dybantsa",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-10T17:36Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-10",
+          "comment": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
+          "details": "Dybantsa was a late addition to the injury report and could miss his first game since Oct. 26. The rookie No. 1 overall pick has supplied at least 20 points in six of his last 10 appearances, averaging 19.6 points, 8.7 rebounds, 3.7 assists and 1.1 steals in 35.0 minutes per showing during that span. His absence would leave additional minutes available for the likes of Bilal Coulibaly, Will Riley and Khris Middleton."
+        },
         {
           "id": "4997537",
           "name": "Tristan Vukcevic",

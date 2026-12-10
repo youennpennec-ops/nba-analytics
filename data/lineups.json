@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-10T17:36:55.193764+01:00",
+  "updated_at": "2026-12-10T19:06:32.056486+01:00",
   "teams": [
     {
       "id": "10",
@@ -416,8 +416,8 @@
             "name": "Johnny Furphy",
             "position": "SG",
             "rank": 5,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-10T16:43Z"
           },
           {
             "id": "4433076",
@@ -482,8 +482,8 @@
             "name": "Johnny Furphy",
             "position": "SF",
             "rank": 6,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-10T16:43Z"
           },
           {
             "id": "4433076",
@@ -5424,8 +5424,8 @@
             "name": "AJ Dybantsa",
             "position": "SF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-10T17:36Z"
           },
           {
             "id": "6609",
@@ -5514,8 +5514,8 @@
             "name": "AJ Dybantsa",
             "position": "PF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-10T17:36Z"
           },
           {
             "id": "5104155",
@@ -5647,8 +5647,8 @@
           "name": "AJ Dybantsa",
           "position": "SF",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-10T17:36Z"
         },
         {
           "id": "6583",
@@ -6644,8 +6644,8 @@
             "name": "Josh Giddey",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T19:35Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4395626",
@@ -6777,7 +6777,7 @@
             "position": "SF",
             "rank": 8,
             "status": "Out",
-            "injury_updated_at": "2026-11-12T21:35Z"
+            "injury_updated_at": "2026-12-10T16:41Z"
           }
         ],
         "pf": [
@@ -6851,7 +6851,7 @@
             "position": "PF",
             "rank": 9,
             "status": "Out",
-            "injury_updated_at": "2026-11-12T21:35Z"
+            "injury_updated_at": "2026-12-10T16:41Z"
           }
         ],
         "c": [
@@ -6903,8 +6903,8 @@
           "name": "Josh Giddey",
           "position": "PG",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-09T19:35Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "2595516",
