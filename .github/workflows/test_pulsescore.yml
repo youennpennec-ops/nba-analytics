@@ -1,6 +1,9 @@
 name: Test PulseScore Betclic
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/test_pulsescore.yml']
 permissions:
   contents: read
 jobs:
@@ -8,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Check NBL feed coverage
+      - name: Check NBA feed coverage
         env:
           PULSESCORE_API_KEY: ${{ secrets.PULSESCORE_API_KEY }}
         run: |
@@ -18,7 +21,7 @@ jobs:
           key = os.environ.get("PULSESCORE_API_KEY")
           if not key:
               raise SystemExit("Missing repository secret")
-          url = "https://api.pulsescore.net/api/betclic/basketball/leagues/NBL/events?limit=30"
+          url = "https://api.pulsescore.net/api/betclic/basketball/leagues/NBA/events?limit=30"
           req = urllib.request.Request(url, headers={"X-Secret": key, "Accept-Encoding": "gzip"})
           try:
               with urllib.request.urlopen(req, timeout=25) as r:
@@ -42,7 +45,7 @@ jobs:
                       walk(v)
           walk(data)
           print("Root type:", type(data).__name__)
-          print("NBL event objects detected:", len(events))
+          print("NBA event objects detected:", len(events))
           if isinstance(data, dict):
               print("Total pages:", data.get("totalPages", "unknown"))
           counts = Counter()
@@ -64,6 +67,7 @@ jobs:
           print("Total selections:", selections)
           print("Markets with player-team metadata:", player_markets)
           print("Canonical player market counts:", dict(counts))
+          print("Player selection schema:", sorted({k for e in events for m in e["markets"] if str(m.get("canonicalMarket","")).startswith("PLAYER_") for s in (m.get("selections") or []) for k in s}))
           print("No raw odds or player names published")
           if not events:
               print("INCONCLUSIVE: empty board or unrecognized schema")
