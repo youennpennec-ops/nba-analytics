@@ -317,14 +317,22 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
     <div class="games" id="games"></div>
 </main><main id="rank" hidden><div class="eyebrow">NBA / RANKINGS</div><h1>Classements NBA</h1><p class="subtitle" id="rankUpdated"></p><div class="filters"><select id="metric" aria-label="Classement"></select><select id="conference" aria-label="Conférence"><option value="">NBA entière</option><option value="Eastern Conference">Est</option><option value="Western Conference">Ouest</option></select><select id="limit" aria-label="Nombre d’équipes"><option>5</option><option>10</option><option selected>30</option></select></div><div id="ranking"></div></main><main id="match" hidden><button id="back">← Retour aux matchs</button><div id="matchContent"></div></main>
 
-<main id="performance" hidden><div class="eyebrow">NBA / ÉVALUATION</div><h1>Suivi &amp; Performance</h1><p class="subtitle">Journal personnel et évaluation descriptive du site.</p><div id="perfMetrics" class="perf-grid"></div><h2 class="section-title">Bilan cumulé par nuit</h2><div id="perfChart"></div><h2 class="section-title">Journal des tickets</h2><div id="perfTable" class="player-scroll"></div><h2 class="section-title">Ajouter un résultat</h2><form id="perfForm" class="filters"><input name="date" type="date" required aria-label="Date"><input name="player" placeholder="Joueur" required><input name="market" placeholder="Statistique et seuil" required><input name="stake" type="number" min=".01" step=".01" placeholder="Mise €" required><input name="returned" type="number" min="0" step=".01" placeholder="Retour total €" required><select name="source"><option value="unknown">Origine non renseignée</option><option value="impact">Analyse absences</option><option value="other">Autre analyse</option></select><button type="submit">Enregistrer</button></form><button id="perfExport">Exporter CSV</button><p class="subtitle">Stockage local sur cet appareil. Aucun ticket personnel envoyé au dépôt. Les cinq tickets initiaux sont un exemple prérempli issu du bilan du 8 décembre.</p><details id="betifyReview" data-sport="basket">
+<main id="performance" hidden><div class="eyebrow">NBA / ÉVALUATION</div><h1>Suivi &amp; Performance</h1><p class="subtitle">Journal personnel et évaluation descriptive du site.</p><details id="betifyReview" open>
   <summary>Bilan Betify</summary>
-  <p>Importer les tickets sur cet appareil.</p>
-  <input id="betifyFile" type="file" accept=".json,application/json" aria-label="Importer le bilan Betify">
-  <p id="betifyStatus" role="status"></p>
-  <div id="betifyTickets"></div>
+  <h3>Soirée du 10 au 11 décembre 2026</h3>
+  <h4>NBA</h4>
+  <ul>
+    <li><strong>Gagné · Milwaukee Bucks – Toronto Raptors</strong><br>Scottie Barnes · 39+ points + rebonds + passes · Cote 1,56</li>
+    <li><strong>Perdu · Charlotte Hornets – New York Knicks / Milwaukee Bucks – Toronto Raptors</strong><br>Combiné · Jalen Brunson plus de 2,5 rebonds (1,59, perdu) + RJ Barrett plus de 4,5 rebonds (1,87, perdu) · Cote 2,973</li>
+    <li><strong>Perdu · Charlotte Hornets – New York Knicks</strong><br>Josh Hart · 12+ rebonds + passes · Cote 1,62</li>
+  </ul>
+  <h4>EuroLeague</h4>
+  <ul>
+    <li><strong>À confirmer · Žalgiris Kaunas – Baskonia</strong><br>Žalgiris · plus de 24,5 points au 3e quart-temps · Cote 1,95</li>
+    <li><strong>À confirmer · Žalgiris Kaunas – Baskonia</strong><br>Carsen Edwards · plus de 17,5 points · Cote 1,81</li>
+  </ul>
 </details>
-<h2 class="section-title">Évaluation du module Absences</h2><div id="perfAudit"></div><p class="subtitle">Observations rétrospectives, non représentatives de toutes les analyses. Le backtesting prospectif automatique reste à développer.</p></main><footer>
+<div id="perfMetrics" class="perf-grid"></div><h2 class="section-title">Bilan cumulé par nuit</h2><div id="perfChart"></div><h2 class="section-title">Journal des tickets</h2><div id="perfTable" class="player-scroll"></div><h2 class="section-title">Ajouter un résultat</h2><form id="perfForm" class="filters"><input name="date" type="date" required aria-label="Date"><input name="player" placeholder="Joueur" required><input name="market" placeholder="Statistique et seuil" required><input name="stake" type="number" min=".01" step=".01" placeholder="Mise €" required><input name="returned" type="number" min="0" step=".01" placeholder="Retour total €" required><select name="source"><option value="unknown">Origine non renseignée</option><option value="impact">Analyse absences</option><option value="other">Autre analyse</option></select><button type="submit">Enregistrer</button></form><button id="perfExport">Exporter CSV</button><p class="subtitle">Stockage local sur cet appareil. Les tickets saisis ici restent dans ce navigateur.</p><h2 class="section-title">Évaluation du module Absences</h2><div id="perfAudit"></div><p class="subtitle">Observations rétrospectives, non représentatives de toutes les analyses. Le backtesting prospectif automatique reste à développer.</p></main><footer>
     <div id="updated"></div>
     <p id="leagueFooter">Basketball Analytics · NBA : ESPN · EuroLeague : SportAPI · Heure française</p>
 </footer>
@@ -688,7 +696,7 @@ function openMatch(id){
 el("games").addEventListener("click",e=>{const g=e.target.closest("[data-game]");if(g)openMatch(g.dataset.game)});
 el("games").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){const g=e.target.closest("[data-game]");if(g){e.preventDefault();openMatch(g.dataset.game)}}});
 const perfKey="nba-performance-v1";
-const initialTickets=[["2026-12-08","Pelle Larsson","13+ PTS",15,27.75,"impact"],["2026-12-08","Jakob Poeltl","10+ RA",15,30.15,"impact"],["2026-12-08","Scottie Barnes","38+ PRA",20,37,"impact"],["2026-12-08","Charles Bassey","8+ REB",20,34.8,"unknown"],["2026-12-08","Yves Missi","14+ REB",5,0,"unknown"]];
+const initialTickets=[];
 let perfTickets;
 try{perfTickets=JSON.parse(localStorage.getItem(perfKey)||"null")||initialTickets}catch{perfTickets=initialTickets}
 const eur=n=>n.toLocaleString("fr-FR",{style:"currency",currency:"EUR"});
@@ -1111,99 +1119,5 @@ if(!elMatchId){const p=new URLSearchParams(location.search).get("elPage");if(["r
 if(elMatchId){document.getElementById("elHeading").textContent="EuroLeague";document.getElementById("elEyebrow").textContent="EUROLEAGUE / MATCH";elPanel.classList.add("el-detail-mode");switchLeague(true);for(const id of ["elCalendarTitle","elCalendar","elRankingTitle","elRanking"])document.getElementById(id).hidden=true;const back=document.createElement("a");const u=new URL(location.href);u.searchParams.delete("elMatch");back.href=u.href;back.textContent="← Retour aux rencontres";back.style.color="#22d3ee";elPanel.prepend(back);elNBA.onclick=()=>{location.href=u.href};elRefresh();}
 </script>
 
-<script>
-(() => {
-  const panel = document.getElementById("betifyReview");
-  const input = document.getElementById("betifyFile");
-  const status = document.getElementById("betifyStatus");
-  const journal = document.getElementById("betifyTickets");
-  const sports = panel.dataset.sport === "basket" ? ["nba", "euroleague"] : ["soccer"];
-  const league = {nba: "NBA", euroleague: "EuroLeague", soccer: "Football"};
-  const key = "betify-review-" + panel.dataset.sport + "-v1";
-  const formatMoney = new Intl.NumberFormat("fr-FR", {style: "currency", currency: "EUR"});
-  const formatOdds = new Intl.NumberFormat("fr-FR", {maximumFractionDigits: 3});
-  const money = cents => formatMoney.format(cents / 100);
-  const valid = ticket => ticket && ["id", "date", "match", "selection", "sport"].every(
-    field => typeof ticket[field] === "string" && ticket[field].trim()
-  ) && /^\d{4}-\d{2}-\d{2}$/.test(ticket.date)
-    && Object.hasOwn(league, ticket.sport)
-    && Number.isFinite(ticket.odds) && ticket.odds >= 1
-    && Number.isSafeInteger(ticket.stake) && ticket.stake > 0
-    && (ticket.returned === null || (Number.isSafeInteger(ticket.returned) && ticket.returned >= 0));
-  const read = () => {
-    const saved = JSON.parse(localStorage.getItem(key) || "[]");
-    return saved.filter(ticket => valid(ticket) && sports.includes(ticket.sport));
-  };
-  function add(parent, tag, content) {
-    const element = document.createElement(tag);
-    element.textContent = content;
-    parent.append(element);
-    return element;
-  }
-  function render(tickets) {
-    journal.replaceChildren();
-    if (!tickets.length) {
-      add(journal, "p", "Aucun bilan importé.");
-      return;
-    }
-    const dates = [...new Set(tickets.map(ticket => ticket.date))].sort().reverse();
-    for (const date of dates) {
-      const session = tickets.filter(ticket => ticket.date === date);
-      add(journal, "h3", date.split("-").reverse().join("/"));
-      for (const sport of sports) {
-        const rows = session.filter(ticket => ticket.sport === sport);
-        if (!rows.length) continue;
-        add(journal, "h4", league[sport]);
-        const settled = rows.filter(ticket => ticket.returned !== null);
-        const stake = settled.reduce((sum, ticket) => sum + ticket.stake, 0);
-        const returned = settled.reduce((sum, ticket) => sum + ticket.returned, 0);
-        if (settled.length) {
-          add(journal, "p", "Mises réglées " + money(stake) + " · Retours " + money(returned) + " · Net " + money(returned - stake));
-        }
-        const list = add(journal, "ul", "");
-        for (const ticket of rows) {
-          const item = add(list, "li", "");
-          const outcome = ticket.returned === null ? "À confirmer"
-            : ticket.returned === 0 ? "Perdu"
-            : ticket.returned === ticket.stake ? "Remboursé" : "Gagné";
-          add(item, "strong", outcome + " · " + ticket.match);
-          add(item, "div", ticket.selection + " · Cote " + formatOdds.format(ticket.odds) + " · Mise " + money(ticket.stake)
-            + (ticket.returned === null ? "" : " · Retour " + money(ticket.returned)));
-        }
-      }
-    }
-  }
-  try {
-    render(read());
-  } catch {
-    status.textContent = "Le journal local est inaccessible.";
-  }
-  input.addEventListener("change", async () => {
-    const file = input.files[0];
-    if (!file) return;
-    try {
-      const data = JSON.parse(await file.text());
-      if (data.version !== 1 || !Array.isArray(data.tickets) || !data.tickets.every(valid)) {
-        throw new Error("Format invalide");
-      }
-      const imported = data.tickets.filter(ticket => sports.includes(ticket.sport));
-      if (!imported.length) {
-        status.textContent = "Ce fichier ne contient aucun ticket pour cette application.";
-        return;
-      }
-      const merged = new Map(read().map(ticket => [ticket.id, ticket]));
-      for (const ticket of imported) merged.set(ticket.id, ticket);
-      const tickets = [...merged.values()];
-      localStorage.setItem(key, JSON.stringify(tickets));
-      render(tickets);
-      status.textContent = imported.length + " ticket(s) importé(s) ou mis à jour.";
-    } catch {
-      status.textContent = "Import impossible. Vérifie le fichier et l’accès au stockage local.";
-    } finally {
-      input.value = "";
-    }
-  });
-})();
-</script>
 </body>
 </html>
