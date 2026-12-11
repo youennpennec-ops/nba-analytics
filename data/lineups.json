@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-11T00:56:23.797782+01:00",
+  "updated_at": "2026-12-11T04:32:57.925375+01:00",
   "teams": [
     {
       "id": "10",
@@ -953,7 +953,7 @@
             "position": "C",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-10T01:26Z"
+            "injury_updated_at": "2026-12-11T01:50Z"
           },
           {
             "id": "5075626",
@@ -1506,8 +1506,8 @@
             "name": "Giannis Antetokounmpo",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T23:23Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3064482",
@@ -1639,8 +1639,8 @@
           "name": "Giannis Antetokounmpo",
           "position": "PF",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-10T23:23Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4066261",
@@ -2626,8 +2626,8 @@
             "name": "Grant Nelson",
             "position": "C",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-11T02:40Z"
           },
           {
             "id": "4687718",
@@ -3666,8 +3666,8 @@
             "name": "Luke Kennard",
             "position": "PG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T23:41Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-11T03:27Z"
           },
           {
             "id": "4278402",
@@ -3716,8 +3716,8 @@
             "name": "Luke Kennard",
             "position": "SG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T23:41Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-11T03:27Z"
           },
           {
             "id": "4278402",
@@ -3782,8 +3782,8 @@
             "name": "Luke Kennard",
             "position": "SF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-10T23:41Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-11T03:27Z"
           },
           {
             "id": "4888725",
@@ -5158,8 +5158,8 @@
             "name": "Lauri Markkanen",
             "position": "SF",
             "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-10T01:57Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4433618",
@@ -5176,8 +5176,8 @@
             "name": "Lauri Markkanen",
             "position": "PF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-10T01:57Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4684793",
@@ -5305,10 +5305,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "4684793",
-          "name": "Kyle Filipowski",
+          "id": "4066336",
+          "name": "Lauri Markkanen",
           "position": "PF",
-          "rank": 2,
+          "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
@@ -8056,8 +8056,8 @@
             "name": "Javonte Green",
             "position": "SF",
             "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-09T22:19Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-11T03:25Z"
           },
           {
             "id": "4700852",
@@ -8098,8 +8098,8 @@
             "name": "Javonte Green",
             "position": "PF",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-09T22:19Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-11T03:25Z"
           },
           {
             "id": "3908845",
@@ -8140,8 +8140,8 @@
             "name": "Paul Reed",
             "position": "C",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-09T22:14Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-11T03:25Z"
           },
           {
             "id": "4397882",
@@ -8296,8 +8296,8 @@
             "name": "Gary Payton II",
             "position": "SG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T21:32Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4897262",
@@ -8321,7 +8321,7 @@
             "position": "SG",
             "rank": 6,
             "status": "Out",
-            "injury_updated_at": "2026-10-16T16:14Z"
+            "injury_updated_at": "2026-12-11T01:09Z"
           }
         ],
         "sf": [
@@ -8354,8 +8354,8 @@
             "name": "Gary Payton II",
             "position": "SF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-09T21:32Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "2990969",
@@ -8379,7 +8379,7 @@
             "position": "SF",
             "rank": 7,
             "status": "Out",
-            "injury_updated_at": "2026-10-16T16:11Z"
+            "injury_updated_at": "2026-12-11T01:02Z"
           },
           {
             "id": "4432171",
@@ -8387,7 +8387,7 @@
             "position": "SF",
             "rank": 8,
             "status": "Out",
-            "injury_updated_at": "2026-10-16T16:14Z"
+            "injury_updated_at": "2026-12-11T01:09Z"
           }
         ],
         "pf": [
@@ -8412,8 +8412,8 @@
             "name": "Draymond Green",
             "position": "PF",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-11T03:19Z"
           },
           {
             "id": "4997536",
@@ -8461,7 +8461,7 @@
             "position": "PF",
             "rank": 9,
             "status": "Out",
-            "injury_updated_at": "2026-10-16T16:11Z"
+            "injury_updated_at": "2026-12-11T01:02Z"
           },
           {
             "id": "4432171",
@@ -8469,7 +8469,7 @@
             "position": "PF",
             "rank": 10,
             "status": "Out",
-            "injury_updated_at": "2026-10-16T16:14Z"
+            "injury_updated_at": "2026-12-11T01:09Z"
           }
         ],
         "c": [
@@ -8478,8 +8478,8 @@
             "name": "Draymond Green",
             "position": "C",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-11T03:19Z"
           },
           {
             "id": "4397886",
@@ -8549,10 +8549,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "6589",
-          "name": "Draymond Green",
+          "id": "4397886",
+          "name": "Charles Bassey",
           "position": "C",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         }

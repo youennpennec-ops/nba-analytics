@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-11T00:56:09.920370+01:00",
+  "updated_at": "2026-12-11T04:32:47.174876+01:00",
   "teams": [
     {
       "id": "1",
@@ -67,6 +67,17 @@
       "id": "17",
       "name": "Brooklyn Nets",
       "players": [
+        {
+          "id": "4702670",
+          "name": "Grant Nelson",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T02:40Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2026-12-13",
+          "comment": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes.",
+          "details": "Nelson was spotted hobbling to the locker room early in the fourth quarter, and he was quickly downgraded to out after being diagnosed with an ankle sprain. Josh Minott could pick up additional minutes if Nelson is forced to miss time beyond Thursday."
+        },
         {
           "id": "3150844",
           "name": "Moritz Wagner",
@@ -297,15 +308,37 @@
       "name": "Golden State Warriors",
       "players": [
         {
-          "id": "3134903",
-          "name": "Gary Payton II",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-09T21:32Z",
+          "id": "6589",
+          "name": "Draymond Green",
+          "status": "Out",
+          "updated_at": "2026-12-11T03:18Z",
+          "injury": "Neck",
+          "side": "Not Specified",
+          "return_date": "2026-12-12",
+          "comment": "Green notched five points (2-4 FG, 1-4 FT), 10 rebounds and nine assists in 26 minutes before fouling out of Monday's 120-119 victory over the Pelicans.",
+          "details": "After totaling five assists in his previous three appearances, Green dished out a game-high nine dimes while leading Golden State's starting five in rebounds. The veteran big man has yet to score in double figures in a game this season and is shooting just 37.8 percent from the field. However, he continues to be a solid source of assists, averaging 5.9 dimes per game."
+        },
+        {
+          "id": "4432171",
+          "name": "Moses Moody",
+          "status": "Out",
+          "updated_at": "2026-12-11T01:09Z",
           "injury": "Knee",
           "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Payton (knee) is questionable for Thursday's game against the Nuggets.",
-          "details": "Payton continues to battle left knee swelling, which cost him Monday's tilt against the Pelicans. Georges Niang and De'Anthony Melton would likely pick up a few extra minutes if Payton is downgraded to out."
+          "return_date": "2027-01-15",
+          "comment": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
+          "details": "Moody's practice participation Wednesday marked his first such outing since he suffered a torn left patellar tendon on Mar. 23, 2026. It's certainly a positive step in his recovery process, although the Warriors confirmed there is still no timetable for Moody's return to game action. The team will provide another update on his progress and status again in January."
+        },
+        {
+          "id": "6430",
+          "name": "Jimmy Butler III",
+          "status": "Out",
+          "updated_at": "2026-12-11T01:02Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2027-01-15",
+          "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
+          "details": "This is a promising development for the veteran forward, who underwent ALC surgery in February of 2026. The Warriors stated that another update on Butler's recovery will be provided in January, at which point a timetable for his return could begin to come into focus."
         },
         {
           "id": "3102531",
@@ -317,28 +350,6 @@
           "return_date": "2027-01-02",
           "comment": "Porzingis announced on his social media that he's stepping away from basketball.",
           "details": "Porzingis said he was looking forward to joining the Warriors, but his body didn't respond the way he wanted it too during his ramp-up process before the season. Additionally, he said he will work with the Warriors on a solution that \"makes sense.\" Porzingis is making this decision to prioritize his health and will hopefully turn a corner soon on that front."
-        },
-        {
-          "id": "4432171",
-          "name": "Moses Moody",
-          "status": "Out",
-          "updated_at": "2026-10-16T16:14Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-30",
-          "comment": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
-          "details": "Moody has been limited to individual court work, but team sources indicate he's ahead of Jimmy Butler (knee) in the rehabilitation process and is expected to return before the veteran forward. The 24-year-old still has several recovery checkpoints to complete, and Golden State has not established an official timetable. His eventual return would help replenish a Warriors wing rotation that will open the season without both Moody and Butler."
-        },
-        {
-          "id": "6430",
-          "name": "Jimmy Butler III",
-          "status": "Out",
-          "updated_at": "2026-10-16T16:11Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2027-01-02",
-          "comment": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
-          "details": "Butler, who underwent surgery after suffering the injury Jan. 19, has progressed to individual court work but still has several rehabilitation milestones to clear. His next step involves landing comfortably after a game-speed jump. Coach Steve Kerr is hopeful Butler can rejoin Golden State for the latter portion of the season, though no official return date has been announced. The 37-year-old forward remains a significant part of the Warriors' plans and could provide a substantial boost during the second half of the campaign."
         }
       ]
     },
@@ -351,9 +362,9 @@
           "name": "Johnny Furphy",
           "status": "Out",
           "updated_at": "2026-12-10T16:43Z",
-          "injury": "Knee",
+          "injury": null,
           "side": null,
-          "return_date": "2026-12-13",
+          "return_date": null,
           "comment": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
           "details": "Furphy has yet to debut for the Pacers this season. His next chance to play will come Sunday against the Pistons."
         },
@@ -389,12 +400,12 @@
           "id": "5108024",
           "name": "Yanic Konan Niederhauser",
           "status": "Out",
-          "updated_at": "2026-12-10T01:26Z",
+          "updated_at": "2026-12-11T01:50Z",
           "injury": "Toe",
           "side": "Right",
-          "return_date": "2026-12-10",
-          "comment": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
-          "details": "Niederhauser has missed the past four games, but there's a chance he could get back out there for Thursday's contest. He's averaging 3.2 points and 2.8 rebounds per game this season."
+          "return_date": "2026-12-13",
+          "comment": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
+          "details": "Niederhauser will now miss his fifth consecutive game due to right toe soreness. Brook Lopez will continue handling the majority of minutes at center, while Isaiah Jackson should keep earning additional opportunities off the bench."
         },
         {
           "id": "6580",
@@ -495,23 +506,6 @@
           "return_date": "2027-01-18",
           "comment": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
           "details": "Saunders is still on the mend from a torn right ACL that he suffered during his final year at BYU. However, he has been cleared for on-court activities and will be allowed to practice with the Grizzlies now that he's officially signed with the team."
-        }
-      ]
-    },
-    {
-      "id": "14",
-      "name": "Miami Heat",
-      "players": [
-        {
-          "id": "3032977",
-          "name": "Giannis Antetokounmpo",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-10T23:23Z",
-          "injury": "Toe",
-          "side": "Left",
-          "return_date": "2026-12-10",
-          "comment": "Antetokounmpo (toe) has been upgraded to probable for Thursday's game against the Cavaliers, Zachary Weinberger of ClutchPoints.com reports.",
-          "details": "Antetokounmpo evidently felt comfortable during his pregame warmups, as the team now expects him to suit up Thursday night. Expect confirmation on his availability as tipoff approaches."
         }
       ]
     },
@@ -839,13 +833,13 @@
         {
           "id": "3913174",
           "name": "Luke Kennard",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-10T23:41Z",
+          "status": "Out",
+          "updated_at": "2026-12-11T03:18Z",
           "injury": "Back",
           "side": null,
-          "return_date": "2026-12-10",
-          "comment": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",
-          "details": "After not appearing on Phoenix's original injury report, Kennard's status is worth monitoring ahead of the Suns' next tipoff. If he's unavailable, the team could ask Jordan Goodwin to step up."
+          "return_date": "2026-12-12",
+          "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
+          "details": "Kennard was a late addition to the injury report, and, at the end of the day, this back problem will keep him off the hardwood against the Thunder. Kennard, who's averaging 7.3 points per game while shooting 38.8 percent from three this season, will aim to return to action when the Suns take on the Timberwolves on Saturday."
         },
         {
           "id": "4701232",
@@ -1042,17 +1036,6 @@
       "id": "26",
       "name": "Utah Jazz",
       "players": [
-        {
-          "id": "4066336",
-          "name": "Lauri Markkanen",
-          "status": "Out",
-          "updated_at": "2026-12-10T01:57Z",
-          "injury": "Hand",
-          "side": "Right",
-          "return_date": "2026-12-10",
-          "comment": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
-          "details": "Markkanen was a limited participant during practice this week, and Utah has upgraded him to questionable for Thursday's road tilt in Los Angeles as a result. He's missed a little over a month of action due to a fractured right hand, as the talented forward last played against Dallas on Nov. 6. Markkanen should still be considered a long shot to play, however, but the questionable designation is undoubtedly a step in the right direction following a lengthy 15-game absence. We'll have to wait for the Jazz to provide a formal update on his recovery and potential return."
-        },
         {
           "id": "3133602",
           "name": "Svi Mykhailiuk",
