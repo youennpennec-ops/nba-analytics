@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-11T04:32:47.174876+01:00",
+  "updated_at": "2026-12-11T10:14:34.728140+01:00",
   "teams": [
     {
       "id": "1",
@@ -143,8 +143,8 @@
         {
           "id": "5041951",
           "name": "Meleek Thomas",
-          "status": "Out",
-          "updated_at": "2026-12-10T23:15Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T04:14Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-12",
@@ -154,8 +154,8 @@
         {
           "id": "4701233",
           "name": "Craig Porter Jr.",
-          "status": "Out",
-          "updated_at": "2026-12-09T22:09Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T04:14Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-12",
@@ -247,6 +247,28 @@
       "name": "Detroit Pistons",
       "players": [
         {
+          "id": "4278562",
+          "name": "Paul Reed",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T03:25Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2026-12-13",
+          "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
+          "details": "Reed left Saturday's 117-103 loss to Boston with an ankle injury, and he'll be forced to miss his second contest of the season due to a sprained right ankle. John Collins and Tolu Smith will split time at the five while Jalen Duren (ankle) remains sidelined."
+        },
+        {
+          "id": "2596112",
+          "name": "Javonte Green",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T03:25Z",
+          "injury": "Groin",
+          "side": "Left",
+          "return_date": "2026-12-13",
+          "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
+          "details": "Green played just three minutes in Saturday's loss to Boston before exiting with an injury, and he'll be forced to miss his first outing of the season now due to a strained left groin. Ronald Holland and Elijah Harkless should see an uptick in minutes with the Pistons short-handed in Philadelphia."
+        },
+        {
           "id": "4432166",
           "name": "Cade Cunningham",
           "status": "Out",
@@ -269,28 +291,6 @@
           "details": "As of Dec. 2, the star big man was expected to stay sidelined for at least one more week due to a left ankle sprain suffered during rehab for a right hamstring strain. Until the Pistons offer up another update on Duren's rehab, he can be deemed week-to-week. Meanwhile, Detroit should continue to lean more heavily upon John Collins for the center minutes."
         },
         {
-          "id": "2596112",
-          "name": "Javonte Green",
-          "status": "Out",
-          "updated_at": "2026-12-09T22:19Z",
-          "injury": "Groin",
-          "side": "Left",
-          "return_date": "2026-12-13",
-          "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
-          "details": "Green played just three minutes in Saturday's loss to Boston before exiting with an injury, and he'll be forced to miss his first outing of the season now due to a strained left groin. Ronald Holland and Elijah Harkless should see an uptick in minutes with the Pistons short-handed in Philadelphia."
-        },
-        {
-          "id": "4278562",
-          "name": "Paul Reed",
-          "status": "Out",
-          "updated_at": "2026-12-09T22:14Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2026-12-13",
-          "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
-          "details": "Reed left Saturday's 117-103 loss to Boston with an ankle injury, and he'll be forced to miss his second contest of the season due to a sprained right ankle. John Collins and Tolu Smith will split time at the five while Jalen Duren (ankle) remains sidelined."
-        },
-        {
           "id": "2990962",
           "name": "Taurean Prince",
           "status": "Out",
@@ -308,15 +308,26 @@
       "name": "Golden State Warriors",
       "players": [
         {
+          "id": "4066436",
+          "name": "De'Anthony Melton",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T05:54Z",
+          "injury": "Back",
+          "side": "Not Specified",
+          "return_date": "2026-12-12",
+          "comment": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
+          "details": "Melton wasn't listed on the injury report leading up to tipoff, but he evidently had a back issue emerge. Gary Payton and Will Richard should see more playing time in Melton's absence."
+        },
+        {
           "id": "6589",
           "name": "Draymond Green",
-          "status": "Out",
-          "updated_at": "2026-12-11T03:18Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T05:54Z",
           "injury": "Neck",
           "side": "Not Specified",
           "return_date": "2026-12-12",
-          "comment": "Green notched five points (2-4 FG, 1-4 FT), 10 rebounds and nine assists in 26 minutes before fouling out of Monday's 120-119 victory over the Pelicans.",
-          "details": "After totaling five assists in his previous three appearances, Green dished out a game-high nine dimes while leading Golden State's starting five in rebounds. The veteran big man has yet to score in double figures in a game this season and is shooting just 37.8 percent from the field. However, he continues to be a solid source of assists, averaging 5.9 dimes per game."
+          "comment": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
+          "details": "Green went through pregame warmups and evidently felt something pop up, preventing him from taking the court Thursday. Charles Bassey will draw the start at center and Al Horford could also slot in for more chances given Green's absence."
         },
         {
           "id": "4432171",
@@ -357,17 +368,6 @@
       "id": "11",
       "name": "Indiana Pacers",
       "players": [
-        {
-          "id": "5157066",
-          "name": "Johnny Furphy",
-          "status": "Out",
-          "updated_at": "2026-12-10T16:43Z",
-          "injury": null,
-          "side": null,
-          "return_date": null,
-          "comment": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
-          "details": "Furphy has yet to debut for the Pacers this season. His next chance to play will come Sunday against the Pistons."
-        },
         {
           "id": "4592829",
           "name": "Quenton Jackson",
@@ -438,8 +438,8 @@
         {
           "id": "3945274",
           "name": "Luka Doncic",
-          "status": "Out",
-          "updated_at": "2026-12-10T01:16Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T05:55Z",
           "injury": "Calf",
           "side": "Right",
           "return_date": "2026-12-14",
@@ -516,8 +516,8 @@
         {
           "id": "4277843",
           "name": "Gary Trent Jr.",
-          "status": "Out",
-          "updated_at": "2026-12-10T20:48Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T04:19Z",
           "injury": "Groin",
           "side": null,
           "return_date": "2026-12-12",
@@ -544,8 +544,8 @@
         {
           "id": "5279133",
           "name": "Joan Beringer",
-          "status": "Out",
-          "updated_at": "2026-12-10T19:51Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T05:53Z",
           "injury": "Knee",
           "side": "Left",
           "return_date": "2026-12-12",
@@ -644,8 +644,8 @@
         {
           "id": "3934719",
           "name": "OG Anunoby",
-          "status": "Out",
-          "updated_at": "2026-12-10T21:45Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T07:03Z",
           "injury": "Hamstring",
           "side": null,
           "return_date": "2026-12-12",
@@ -745,12 +745,12 @@
           "id": "5107251",
           "name": "Izaiyah Nelson",
           "status": "Out",
-          "updated_at": "2026-12-05T17:16Z",
+          "updated_at": "2026-12-11T04:48Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
-          "details": "Nelson underwent surgery in the offseason to address a left ankle fracture, and it remains unknown when he'll be cleared to make his season debut."
+          "return_date": "2027-01-01",
+          "comment": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
+          "details": "Nelson went under the knife during the offseason due to a fractured left ankle, and this second procedure will only push his timeline for a return further into the future. The team has yet to reveal additional information on when the big man is expected to make his NBA debut."
         },
         {
           "id": "5214637",
@@ -833,8 +833,8 @@
         {
           "id": "3913174",
           "name": "Luke Kennard",
-          "status": "Out",
-          "updated_at": "2026-12-11T03:18Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T09:01Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-12",
@@ -861,8 +861,8 @@
         {
           "id": "3995",
           "name": "Jrue Holiday",
-          "status": "Out",
-          "updated_at": "2026-12-09T22:59Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T04:17Z",
           "injury": "Shoulder",
           "side": "Left",
           "return_date": "2026-12-12",
@@ -1012,12 +1012,12 @@
           "id": "6450",
           "name": "Kawhi Leonard",
           "status": "Out",
-          "updated_at": "2026-12-09T19:14Z",
+          "updated_at": "2026-12-11T04:28Z",
           "injury": "Knee",
           "side": "Left",
           "return_date": "2026-12-22",
-          "comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
-          "details": "Leonard is already expected to return in the coming weeks, and this assignment appears to be another step in his ramp-up process. The star forward has been progressing from left knee swelling, and getting extra work with Raptors 905 suggests he is entering the final stages of his rehab."
+          "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports.",
+          "details": "Leonard was assigned to Toronto's G League squad Wednesday to get some work in. The Raptors don't have another scheduled game until Sunday, so he'll return to the NBA club to presumably log a workout or two over the weekend."
         },
         {
           "id": "4431684",
