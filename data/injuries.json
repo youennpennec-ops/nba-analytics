@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-11T10:14:34.728140+01:00",
+  "updated_at": "2026-12-11T21:04:27.819520+01:00",
   "teams": [
     {
       "id": "1",
@@ -141,26 +141,26 @@
       "name": "Cleveland Cavaliers",
       "players": [
         {
-          "id": "5041951",
-          "name": "Meleek Thomas",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T04:14Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-12",
-          "comment": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
-          "details": "Thomas will miss his second straight game due to an illness, which should allow Tyrese Proctor and Jaylon Tyson to earn additional minutes off the Cavaliers' bench."
-        },
-        {
           "id": "4701233",
           "name": "Craig Porter Jr.",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-11T04:14Z",
+          "updated_at": "2026-12-11T19:49Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-12",
-          "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
-          "details": "Porter is an inconsistent part of the Cavs' rotation, so his absence from the active roster won't impact fantasy leagues. His next chance to play will come Saturday against the Warriors."
+          "comment": "Porter (illness) is questionable for Saturday's game against the Warriors.",
+          "details": "Porter joins Meleek Thomas on the Cavaliers' injury report due to an illness. Cleveland is essentially at full strength as it pertains to its key contributors, so Porter may not be part of the rotation once healthy."
+        },
+        {
+          "id": "5041951",
+          "name": "Meleek Thomas",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T19:47Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-12",
+          "comment": "Thomas (illness) is questionable for Saturday's game against the Warriors.",
+          "details": "Thomas is trying to avoid a third consecutive absence with an illness. Now that Evan Mobley is back in the fold for Cleveland, it's unknown if Thomas has a rotation role awaiting him once healthy enough to play."
         },
         {
           "id": "4702134",
@@ -311,23 +311,34 @@
           "id": "4066436",
           "name": "De'Anthony Melton",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-11T05:54Z",
+          "updated_at": "2026-12-11T18:39Z",
           "injury": "Back",
           "side": "Not Specified",
           "return_date": "2026-12-12",
-          "comment": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
-          "details": "Melton wasn't listed on the injury report leading up to tipoff, but he evidently had a back issue emerge. Gary Payton and Will Richard should see more playing time in Melton's absence."
+          "comment": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
+          "details": "Melton could go through pregame warmups before Golden State makes a final decision on his playing status. The likes of Georges Niang, Gui Santos and Brandon Williams would all have an opportunity to step up if Melton sits out."
+        },
+        {
+          "id": "4397886",
+          "name": "Charles Bassey",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T18:36Z",
+          "injury": "Quadriceps",
+          "side": null,
+          "return_date": "2026-12-12",
+          "comment": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
+          "details": "The Warriors are likely to re-evaluate Bassey closer to tipoff Saturday. With Draymond Green (neck) also a question mark for Saturday, Al Horford could log the lion's share of the center minutes for Golden State."
         },
         {
           "id": "6589",
           "name": "Draymond Green",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-11T05:54Z",
+          "updated_at": "2026-12-11T18:33Z",
           "injury": "Neck",
           "side": "Not Specified",
           "return_date": "2026-12-12",
-          "comment": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
-          "details": "Green went through pregame warmups and evidently felt something pop up, preventing him from taking the court Thursday. Charles Bassey will draw the start at center and Al Horford could also slot in for more chances given Green's absence."
+          "comment": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
+          "details": "Green wound up being a late scratch for Thursday's tilt against Denver with the issue. With Charles Bassey (quad) also uncertain for Saturday, Al Horford could play the bulk of the center minutes for the Warriors."
         },
         {
           "id": "4432171",
@@ -834,7 +845,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-11T09:01Z",
+          "updated_at": "2026-12-11T20:01Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-12",
@@ -937,6 +948,28 @@
       "name": "San Antonio Spurs",
       "players": [
         {
+          "id": "5037871",
+          "name": "Dylan Harper",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T19:09Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2026-12-11",
+          "comment": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
+          "details": "Harper turned his right ankle during Tuesday's matchup with Memphis, but it sounds like he'll avoid missing time with the issue. Before going down Tuesday, the second-year guard had dropped 31 points in back-to-back appearances and will be looking to get back on track Friday."
+        },
+        {
+          "id": "5104157",
+          "name": "Victor Wembanyama",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T19:05Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-11",
+          "comment": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
+          "details": "After going through morning shootaround, the superstar big man is on track to suit up Friday. Wembanyama is aiming for his 11th consecutive 25-point game Friday and 10th double-double during that stretch."
+        },
+        {
           "id": "3064560",
           "name": "Luke Kornet",
           "status": "Out",
@@ -957,28 +990,6 @@
           "return_date": "2026-12-13",
           "comment": "Harris (calf) has been ruled out for Friday's game against Boston.",
           "details": "Harris appears to be nearing a return to game action after logging a full practice Sunday, though he won't play in Friday's NBA Cup Championship. The veteran forward's next opportunity to make his Spurs debut will come Sunday against the Clippers."
-        },
-        {
-          "id": "5037871",
-          "name": "Dylan Harper",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-10T17:26Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2026-12-11",
-          "comment": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
-          "details": "Harper sprained his right ankle in the first quarter of Tuesday's win over the Grizzlies but has a chance to play in Friday's NBA Cup Championship. The second-year guard had posted 31 points in each of his last two games entering Tuesday's contest, and his absence would be a significant loss for a San Antonio team that's already without Keldon Johnson (hamstring), Tobias Harris (calf) and Luke Kornet (personal). Moreover, Victor Wembanyama is also listed as questionable due to a left knee contusion. If Harper is unable to give it a go, Julian Champagnie and Jordan McLaughlin would likely see increased playing time."
-        },
-        {
-          "id": "5104157",
-          "name": "Victor Wembanyama",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-10T17:25Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-11",
-          "comment": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
-          "details": "Wembanyama posted 35 points, 14 rebounds and three blocks in Tuesday's semifinal win over Memphis. With Luke Kornet (personal) ruled out, Tarris Reed and Carter Bryant could see increased playing time if Wembanyama is unavailable."
         },
         {
           "id": "4395723",
