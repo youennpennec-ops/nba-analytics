@@ -1,11 +1,22 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-11T21:04:27.819520+01:00",
+  "updated_at": "2026-12-11T23:32:17.481465+01:00",
   "teams": [
     {
       "id": "1",
       "name": "Atlanta Hawks",
       "players": [
+        {
+          "id": "4712863",
+          "name": "Mouhamed Gueye",
+          "status": "Out",
+          "updated_at": "2026-12-11T20:12Z",
+          "injury": "Foot",
+          "side": "Left",
+          "return_date": "2027-01-07",
+          "comment": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
+          "details": "With Gueye still working through recovery from the fractured left foot he sustained July 8, the big man remains several weeks out from his season debut. Meanwhile, Zuby Ejiofor is serving as Atlanta's clear-cut backup center behind Onyeka Okongwu."
+        },
         {
           "id": "4397020",
           "name": "Luguentz Dort",
@@ -38,17 +49,6 @@
           "return_date": "2026-12-19",
           "comment": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
           "details": "The veteran combo guard has been diagnosed with a left calf strain, and he's in line to miss the next month or so. Once rookie first-rounder Kingston Flemings (back) is healthy, he'll have a long runway as Atlanta's top point guard. Aaron Wiggins remains worth holding in nearly all fantasy leagues as well."
-        },
-        {
-          "id": "4712863",
-          "name": "Mouhamed Gueye",
-          "status": "Out",
-          "updated_at": "2026-11-13T00:06Z",
-          "injury": "Foot",
-          "side": "Left",
-          "return_date": "2026-12-19",
-          "comment": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
-          "details": "The team stated in July that the big man would remain sidelined for the next 3-to-4 months after undergoing surgery to repair a fractured left foot, and he's continuing to make progress in his rehab. A timetable for Gueye's 2026-27 debut has yet to be established, thought a date could come into focus following his next evaluation in mid-December."
         },
         {
           "id": "5105571",
@@ -247,6 +247,17 @@
       "name": "Detroit Pistons",
       "players": [
         {
+          "id": "4433621",
+          "name": "Jalen Duren",
+          "status": "Out",
+          "updated_at": "2026-12-11T20:19Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-13",
+          "comment": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports.",
+          "details": "With Duren advancing in his recovery, Detroit's starting center appears to be moving closer to a return after also missing time with a hamstring issue. The Pistons are stopping short of confirming his availability for Sunday's game in Indiana, but this does signal that the star big man has progressed beyond the rehab stage and is nearing a return to the lineup."
+        },
+        {
           "id": "4278562",
           "name": "Paul Reed",
           "status": "Day-To-Day",
@@ -278,17 +289,6 @@
           "return_date": "2026-12-27",
           "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
           "details": "Cunningham has already piled up seven consecutive absences for the Pistons, and he'll remain sidelined for another extended period of time. The superstar point guard's continued absence should keep more backcourt playmaking responsibilities available particularly for Daniss Jenkins and Ausar Thompson."
-        },
-        {
-          "id": "4433621",
-          "name": "Jalen Duren",
-          "status": "Out",
-          "updated_at": "2026-12-09T22:35Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-16",
-          "comment": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
-          "details": "As of Dec. 2, the star big man was expected to stay sidelined for at least one more week due to a left ankle sprain suffered during rehab for a right hamstring strain. Until the Pistons offer up another update on Duren's rehab, he can be deemed week-to-week. Meanwhile, Detroit should continue to lean more heavily upon John Collins for the center minutes."
         },
         {
           "id": "2990962",
@@ -521,6 +521,23 @@
       ]
     },
     {
+      "id": "14",
+      "name": "Miami Heat",
+      "players": [
+        {
+          "id": "4601025",
+          "name": "Pelle Larsson",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T21:52Z",
+          "injury": "Ankle",
+          "side": null,
+          "return_date": "2026-12-12",
+          "comment": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
+          "details": "Larsson is unlikely to play Saturday due to a lingering ankle sprain. Ryan Conwell and Andrew Wiggins are logical candidates for increased run, though the Heat deployed Myron Gardner as a nominal starter in Larsson's previous absences earlier this year."
+        }
+      ]
+    },
+    {
       "id": "15",
       "name": "Milwaukee Bucks",
       "players": [
@@ -528,12 +545,23 @@
           "id": "4277843",
           "name": "Gary Trent Jr.",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-11T04:19Z",
+          "updated_at": "2026-12-11T21:38Z",
           "injury": "Groin",
           "side": null,
           "return_date": "2026-12-12",
-          "comment": "Trent (adductor) is out for Thursday's game against Toronto.",
-          "details": "With Trent sidelined, Milwaukee will be without a depth wing for Thursday's matchup. He has mostly worked in a limited role this season, so his absence is unlikely to result in a major fantasy ripple besides potentially leading to a few extra reserve minutes elsewhere in the rotation."
+          "comment": "Trent (adductor) is listed as questionable for Saturday's game at Memphis.",
+          "details": "With Trent having already missed Thursday's game due to an adductor issue, his status remains uncertain for Milwaukee's next contest. He has mostly filled a limited depth role this season, so his potential absence would be unlikely to create a major fantasy ripple beyond a few extra reserve minutes elsewhere in the rotation."
+        },
+        {
+          "id": "3134907",
+          "name": "Kyle Kuzma",
+          "status": "Out",
+          "updated_at": "2026-12-11T21:36Z",
+          "injury": "Groin",
+          "side": "Not Specified",
+          "return_date": "2026-12-14",
+          "comment": "Kuzma (adductor) is out for Saturday's game at Memphis.",
+          "details": "Kuzma will be unavailable for the Bucks' matchup at Memphis due to right adductor soreness. His absence removes a regular frontcourt option from the lineup, which could lead to a starting assignment for Ousmane Dieng."
         },
         {
           "id": "3133628",
@@ -653,37 +681,37 @@
       "name": "New York Knicks",
       "players": [
         {
-          "id": "3934719",
-          "name": "OG Anunoby",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T07:03Z",
-          "injury": "Hamstring",
+          "id": "4431823",
+          "name": "Miles McBride",
+          "status": "Out",
+          "updated_at": "2026-12-11T21:58Z",
+          "injury": "Groin",
           "side": null,
-          "return_date": "2026-12-12",
-          "comment": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
-          "details": "Despite logging back-to-back full practices, Anunoby won't suit up Thursday due to hamstring soreness. Mohamed Diawara could draw a second consecutive start, though Landry Shamet could see the larger rise in playing time off the bench."
+          "return_date": "2026-12-14",
+          "comment": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+          "details": "McBride is sidelined again after previously dealing with a groin issue, leaving New York without one of its reserve guards for Saturday's matchup. His absence could leave extra backcourt minutes available off the bench for Tyler Kolek."
         },
         {
           "id": "2528426",
           "name": "Jordan Clarkson",
           "status": "Out",
-          "updated_at": "2026-12-09T22:10Z",
+          "updated_at": "2026-12-11T21:56Z",
           "injury": "Foot",
           "side": "Right",
-          "return_date": "2026-12-12",
-          "comment": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
-          "details": "Clarkson will miss his fourth consecutive game due to right plantar fasciitis Thursday. Landry Shamet will continue earning more minutes with Clarkson on the shelf."
+          "return_date": "2026-12-14",
+          "comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+          "details": "With Clarkson set to remain sidelined, he'll miss another game while dealing with the same foot issue that has cost him multiple recent contests. His absence keeps him off the Knicks' bench mix and preserves extra backcourt minutes for Jose Alvarado."
         },
         {
-          "id": "4897943",
-          "name": "Dalton Knecht",
+          "id": "3934719",
+          "name": "OG Anunoby",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-07T16:31Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-11",
-          "comment": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
-          "details": "Knecht provided a spark off the bench, knocking down two triples while collecting seven rebounds in limited action. The second-year wing made efficient use of his opportunities, but his 16-minute workload highlights the challenges of carving out consistent production in New York's crowded rotation. He remains a situational fantasy option unless his role expands."
+          "updated_at": "2026-12-11T21:49Z",
+          "injury": "Hamstring",
+          "side": null,
+          "return_date": "2026-12-12",
+          "comment": "Anunoby (hamstring) is questionable for Saturday's game against the Heat.",
+          "details": "Anunoby is looking to put a two-game absence with a hamstring strain behind him. Landry Shamet would lose streaming appeal in fantasy leagues if Anunoby makes his return Saturday."
         }
       ]
     },
@@ -806,23 +834,23 @@
           "id": "3912848",
           "name": "Dean Wade",
           "status": "Out",
-          "updated_at": "2026-12-10T22:32Z",
+          "updated_at": "2026-12-11T22:13Z",
           "injury": "Hamstring",
           "side": "Not Specified",
-          "return_date": "2026-12-12",
-          "comment": "Wade (hamstring/illness) completed an on-court workout Thursday, Noah Levick of NBC Sports Philadelphia reports.",
-          "details": "This is a step in the right direction for Wade, who'd been down the last few days while fighting off an illness. However, he's also on the mend from a hamstring injury and has already been ruled out for Thursday's matchup against Detroit. The team has yet to provide a concrete timetable for Wade's return."
+          "return_date": "2026-12-14",
+          "comment": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",
+          "details": "Wade is set to miss a seventh consecutive game due to an illness and a hamstring injury. He did complete an on-court workout Thursday, per Noah Levick of NBC Sports Philadelphia, but Wade needs more time to recover before returning to game action. His next chance to suit up will arrive Monday in Orlando."
         },
         {
           "id": "3917376",
           "name": "Jaylen Brown",
           "status": "Out",
-          "updated_at": "2026-12-09T22:11Z",
+          "updated_at": "2026-12-11T22:06Z",
           "injury": "Hamstring",
           "side": "Left",
-          "return_date": "2026-12-12",
-          "comment": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports.",
-          "details": "With Brown set to miss another game, Philadelphia will remain without its star forward despite his full participation in Wednesday's practice. His absence extends a recent run on the sidelines due to a left hamstring issue and keeps minutes available for replacement options in the frontcourt and on the wing, particularly Kentavious Caldwell-Pope and Dominick Barlow."
+          "return_date": "2026-12-14",
+          "comment": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.",
+          "details": "This will be Brown's seventh straight game on the sidelines, although he has been ramping up his workload at recent practices, so he does appear to be getting close to a return. His next chance to suit up will come Monday in Orlando."
         },
         {
           "id": "4871141",
@@ -845,7 +873,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-11T20:01Z",
+          "updated_at": "2026-12-11T22:12Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-12",
