@@ -273,6 +273,9 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 
 #spotsCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px;align-items:start}#spotsCards>.subtitle{grid-column:1/-1}.spot-card{min-width:0;background:#111a26;border:1px solid var(--border);border-radius:10px;padding:10px;display:grid;gap:6px}.spot-match,.spot-absent,.spot-name small,.spot-mean small{font-size:11px;color:var(--muted)}.spot-name{font-size:16px;font-weight:700;line-height:1.2}.spot-market,.spot-mean{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap}.spot-market{background:#192535;padding:6px 8px;border-radius:5px;font-size:13px}.spot-market span{font-size:11px}.spot-market b{font-size:15px}.spot-frequencies{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.spot-freq{background:#192535;border-radius:5px;padding:5px 3px;text-align:center;min-width:0}.spot-freq small,.spot-freq strong{display:block;font-size:10px;line-height:1.4;overflow-wrap:anywhere}.spot-freq small{color:var(--muted)}.spot-highlight strong{color:#22d3ee}.spot-mean{border-top:1px solid var(--border);padding-top:5px;font-size:12px}.spot-mean b{font-size:12px}@media(max-width:600px){#spotsCards{grid-template-columns:1fr}}
 </style>
+<style>
+#radarCards .mini-stats>div{align-items:center;min-width:0}#radarCards .mini-stats strong{text-align:right;min-width:0}#radarCards .radar-pct{display:block;font-size:.9em;white-space:nowrap;font-weight:600}
+</style>
 </head>
 
 <body>
@@ -817,7 +820,7 @@ function renderRadar(){
  const rows=radarRows.filter(r=>Math.min(r.nWith,r.nWithout)>=min).sort((a,b)=>Math.min(b.nWith,b.nWithout,5)-Math.min(a.nWith,a.nWithout,5)||score(b)-score(a));
  const opened=new Set([...el("radarCards").querySelectorAll("details[open]")].map(d=>d.dataset.radarKey));
  const groups=new Map();for(const r of rows){if(!groups.has(r.game))groups.set(r.game,new Map());const players=groups.get(r.game),id=r.team+":"+r.pid;if(!players.has(id))players.set(id,[]);players.get(id).push(r)}
- const delta=r=>'<strong class="'+(diff(r)>=0?"radar-up":"radar-down")+'">'+(diff(r)>=0?'↑ +':'↓ ')+num(diff(r))+'</strong>';
+ const delta=r=>{const d=diff(r),p=Number.isFinite(r.withMean)&&r.withMean!==0&&Number.isFinite(d)?d/r.withMean*100:null;const pct=p===null?"—":(p>0?"+":"")+p.toLocaleString("fr-FR",{minimumFractionDigits:1,maximumFractionDigits:1})+" %";return '<strong class="'+(d>=0?"radar-up":"radar-down")+'">'+(d>0?'↑ +':d<0?'↓ ':'')+num(d)+'<span class="radar-pct"> ('+pct+')</span></strong>';};
  el("radarCards").innerHTML=upcomingRadarGames().map(g=>{
  const id=String(g.id),players=groups.get(id)||new Map();
  const cards=[...players].filter(([pid,rs])=>rs[0]?.team===g[absSide].abbreviation).map(([pid,rs])=>{
