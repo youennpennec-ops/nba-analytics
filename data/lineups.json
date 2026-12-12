@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-12T19:08:20.075310+01:00",
+  "updated_at": "2026-12-12T22:09:14.238419+01:00",
   "teams": [
     {
       "id": "1",
@@ -1050,8 +1050,8 @@
             "name": "Terrence Shannon Jr.",
             "position": "PG",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-12T18:10Z"
           },
           {
             "id": "4592492",
@@ -1116,8 +1116,8 @@
             "name": "Terrence Shannon Jr.",
             "position": "SG",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-12T18:10Z"
           },
           {
             "id": "4895758",
@@ -1190,8 +1190,8 @@
             "name": "Terrence Shannon Jr.",
             "position": "SF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-12T18:10Z"
           },
           {
             "id": "4895758",
@@ -1248,8 +1248,8 @@
             "name": "Terrence Shannon Jr.",
             "position": "PF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-12T18:10Z"
           },
           {
             "id": "4895758",
@@ -1317,8 +1317,8 @@
           "name": "Terrence Shannon Jr.",
           "position": "PG",
           "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-12T18:10Z"
         },
         {
           "id": "4397002",
@@ -2331,7 +2331,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T18:05Z"
+            "injury_updated_at": "2026-12-12T21:01Z"
           },
           {
             "id": "4278402",
@@ -2381,7 +2381,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T18:05Z"
+            "injury_updated_at": "2026-12-12T21:01Z"
           },
           {
             "id": "4278402",
@@ -2447,7 +2447,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T18:05Z"
+            "injury_updated_at": "2026-12-12T21:01Z"
           },
           {
             "id": "4888725",
@@ -3584,8 +3584,8 @@
             "name": "Felix Okpara",
             "position": "C",
             "rank": 5,
-            "status": "Suspension",
-            "injury_updated_at": "2026-11-29T22:24Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4997537",

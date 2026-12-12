@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-12T19:08:14.166746+01:00",
+  "updated_at": "2026-12-12T22:09:07.724284+01:00",
   "teams": [
     {
       "id": "1",
@@ -124,6 +124,28 @@
       "name": "Chicago Bulls",
       "players": [
         {
+          "id": "5044385",
+          "name": "Leonard Miller",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T20:40Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-13",
+          "comment": "Miller is questionable for Sunday's game against the Rockets due to illness.",
+          "details": "Miller has appeared in just two of Chicago's last nine games, so the team likely wouldn't feel his absence much if he were to sit out Sunday's contest."
+        },
+        {
+          "id": "2595516",
+          "name": "Norman Powell",
+          "status": "Out",
+          "updated_at": "2026-12-12T20:37Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2026-12-14",
+          "comment": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
+          "details": "Powell will sit out the first leg of this upcoming back-to-back set, but he should return for Monday's meeting with Miami. With Powell on the inactive list, Buddy Hield could get a start, and there will be more minutes available for Tre Jones and Jordan Hawkins."
+        },
+        {
           "id": "5095151",
           "name": "Caleb Wilson",
           "status": "Out",
@@ -190,6 +212,17 @@
       "id": "6",
       "name": "Dallas Mavericks",
       "players": [
+        {
+          "id": "6442",
+          "name": "Kyrie Irving",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T18:25Z",
+          "injury": "Thumb",
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Mavericks head coach Dusty May stated Irving suffered a fractured left thumb in Thursday's 129-95 win over Phoenix, Mike Curtis of The Dallas Morning News reports.",
+          "details": "May added that Irving will not undergo surgery and will try to play through it, though he will need to wear a thumb splint. The veteran is considered day-to-day, so he should be viewed as questionable for Monday's game versus the Bucks. If Irving can't suit up for that contest, it could lead to more minutes for Max Christie and Walter Clayton."
+        },
         {
           "id": "4683688",
           "name": "Dereck Lively II",
@@ -516,13 +549,13 @@
         {
           "id": "4601025",
           "name": "Pelle Larsson",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T21:52Z",
+          "status": "Out",
+          "updated_at": "2026-12-12T17:58Z",
           "injury": "Ankle",
           "side": null,
           "return_date": "2026-12-14",
-          "comment": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
-          "details": "Larsson is unlikely to play Saturday due to a lingering ankle sprain. Ryan Conwell and Andrew Wiggins are logical candidates for increased run, though the Heat deployed Myron Gardner as a nominal starter in Larsson's previous absences earlier this year."
+          "comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+          "details": "Larsson was listed as doubtful, though he has since been downgraded to out. His next opportunity to play will come Monday in Chicago. In the meantime, Myron Gardner should be considered the favorite to replace Larsson in the starting lineup versus the defending champs."
         }
       ]
     },
@@ -569,6 +602,17 @@
       "id": "16",
       "name": "Minnesota Timberwolves",
       "players": [
+        {
+          "id": "4432847",
+          "name": "Terrence Shannon Jr.",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T18:10Z",
+          "injury": "Wrist",
+          "side": "Left",
+          "return_date": "2026-12-12",
+          "comment": "Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix.",
+          "details": "Shannon recently appeared on the injury report because of a knee issue. While he has been on the floor, he is now in jeopardy of missing Saturday's meeting with the Suns due to a left wrist contusion. With Anthony Edwards (knee) and LaMelo Ball (ankle) both sidelined, Shannon has played a pivotal role for Minnesota, starting in the Timberwolves' last six contests. However, if the 26-year-old can't suit up against Phoenix, Bones Hyland would likely replace him in the starting lineup."
+        },
         {
           "id": "5279133",
           "name": "Joan Beringer",
@@ -651,17 +695,6 @@
           "return_date": "2026-12-13",
           "comment": "Mathurin (foot) is out for Thursday's game against the Nets.",
           "details": "Mathurin will miss a third straight game due to lingering plantar fasciitis, which has limited him to just six minutes in the Pelicans' last 11 games. His next chance to play will come against the Kings on Sunday."
-        },
-        {
-          "id": "4683742",
-          "name": "Julian Reese",
-          "status": "Day-To-Day",
-          "updated_at": "2026-11-25T16:11Z",
-          "injury": null,
-          "side": null,
-          "return_date": null,
-          "comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
-          "details": "Reese dropped a 15-point, 15-rebound double-double in the Squadron's win over the Mexico City Capitanes on Saturday and will return to the parent club ahead of its game Monday. Through five regular-season appearances at the NBA level this season, the big man is averaging 1.2 points and 1.0 rebounds in 5.4 minutes per tilt."
         }
       ]
     },
@@ -873,7 +906,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-12T18:05Z",
+          "updated_at": "2026-12-12T21:01Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-12",
@@ -1135,17 +1168,6 @@
           "return_date": "2026-12-14",
           "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
           "details": "Vukcevic has yet to make his season debut due to a left hip injury and remains without a clear timetable to return to game action. He can be considered week-to-week moving forward."
-        },
-        {
-          "id": "5105841",
-          "name": "Felix Okpara",
-          "status": "Suspension",
-          "updated_at": "2026-11-29T22:24Z",
-          "injury": "Suspension",
-          "side": null,
-          "return_date": "2026-12-12",
-          "comment": "Okpara (illness) is available for Friday's game against Toronto.",
-          "details": "Okpara will shed his questionable tag due to an illness and suit up Friday. However, the two-way player isn't guaranteed to see the floor."
         },
         {
           "id": "4432907",
