@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-12T03:33:20.035098+01:00",
+  "updated_at": "2026-12-12T19:08:14.166746+01:00",
   "teams": [
     {
       "id": "1",
@@ -311,12 +311,23 @@
           "id": "4066436",
           "name": "De'Anthony Melton",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-11T18:39Z",
+          "updated_at": "2026-12-12T17:50Z",
           "injury": "Back",
           "side": "Not Specified",
           "return_date": "2026-12-12",
-          "comment": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
-          "details": "Melton could go through pregame warmups before Golden State makes a final decision on his playing status. The likes of Georges Niang, Gui Santos and Brandon Williams would all have an opportunity to step up if Melton sits out."
+          "comment": "Melton (back) is listed as probable for Saturday's game versus the Cavaliers.",
+          "details": "Melton didn't suit up for Thursday's 142-117 win over the Nuggets. He was initially listed as questionable for Saturday's meeting with Cleveland, though it now seems he will be back on the floor after missing one game due to low back tightness. The 28-year-old veteran has appeared in 22 regular-season games for the Warriors in 2026-27, including nine starts, averaging 9.6 points, 3.9 rebounds, 3.2 assists and 1.5 steals over 23.2 minutes per outing."
+        },
+        {
+          "id": "6589",
+          "name": "Draymond Green",
+          "status": "Out",
+          "updated_at": "2026-12-12T17:43Z",
+          "injury": "Shoulder",
+          "side": "Right",
+          "return_date": "2026-12-14",
+          "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+          "details": "Green was initially listed as questionable for this contest because of a neck issue but has since been downgraded to out due to right shoulder impingement. Charles Bassey (quadriceps), who is questionable, could find himself in the starting lineup for the ninth time this season. However, if Bassey can't suit up, Al Horford and Georges Niang would be the favorites to split time in the middle."
         },
         {
           "id": "4397886",
@@ -328,17 +339,6 @@
           "return_date": "2026-12-12",
           "comment": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
           "details": "The Warriors are likely to re-evaluate Bassey closer to tipoff Saturday. With Draymond Green (neck) also a question mark for Saturday, Al Horford could log the lion's share of the center minutes for Golden State."
-        },
-        {
-          "id": "6589",
-          "name": "Draymond Green",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T18:33Z",
-          "injury": "Neck",
-          "side": "Not Specified",
-          "return_date": "2026-12-12",
-          "comment": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
-          "details": "Green wound up being a late scratch for Thursday's tilt against Denver with the issue. With Charles Bassey (quad) also uncertain for Saturday, Al Horford could play the bulk of the center minutes for the Warriors."
         },
         {
           "id": "4432171",
@@ -520,7 +520,7 @@
           "updated_at": "2026-12-11T21:52Z",
           "injury": "Ankle",
           "side": null,
-          "return_date": "2026-12-12",
+          "return_date": "2026-12-14",
           "comment": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
           "details": "Larsson is unlikely to play Saturday due to a lingering ankle sprain. Ryan Conwell and Andrew Wiggins are logical candidates for increased run, though the Heat deployed Myron Gardner as a nominal starter in Larsson's previous absences earlier this year."
         }
@@ -657,9 +657,9 @@
           "name": "Julian Reese",
           "status": "Day-To-Day",
           "updated_at": "2026-11-25T16:11Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-11",
+          "injury": null,
+          "side": null,
+          "return_date": null,
           "comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
           "details": "Reese dropped a 15-point, 15-rebound double-double in the Squadron's win over the Mexico City Capitanes on Saturday and will return to the parent club ahead of its game Monday. Through five regular-season appearances at the NBA level this season, the big man is averaging 1.2 points and 1.0 rebounds in 5.4 minutes per tilt."
         }
@@ -776,7 +776,7 @@
           "updated_at": "2026-12-11T22:36Z",
           "injury": "Thumb",
           "side": "Left",
-          "return_date": "2026-12-12",
+          "return_date": "2026-12-13",
           "comment": "Morales is questionable for Saturday's game against the 76ers due to a sprained left thumb.",
           "details": "Morales is dealing with a sprained thumb on his non-shooting hand, which may force him to the inactive list for Saturday's game. That said, he's a negligible part of Orlando's rotation, so his playing status won't impact fantasy leagues."
         },
@@ -873,7 +873,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-12T02:01Z",
+          "updated_at": "2026-12-12T18:05Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-12",
@@ -976,6 +976,17 @@
       "name": "San Antonio Spurs",
       "players": [
         {
+          "id": "4066259",
+          "name": "De'Aaron Fox",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T06:43Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2026-12-13",
+          "comment": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
+          "details": "Fox came up lame on a layup attempt, retreated to the locker room, and was ruled out shortly after. For now, he should be considered questionable for Sunday's game against the Clippers. If he needs to miss time, Stephon Castle and Dylan Harper would see an uptick in usage and there will be more minutes available for Julian Champagnie and Carter Bryant."
+        },
+        {
           "id": "3064560",
           "name": "Luke Kornet",
           "status": "Out",
@@ -1029,12 +1040,12 @@
           "id": "6450",
           "name": "Kawhi Leonard",
           "status": "Out",
-          "updated_at": "2026-12-11T04:28Z",
+          "updated_at": "2026-12-12T17:10Z",
           "injury": "Knee",
           "side": "Left",
           "return_date": "2026-12-22",
-          "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports.",
-          "details": "Leonard was assigned to Toronto's G League squad Wednesday to get some work in. The Raptors don't have another scheduled game until Sunday, so he'll return to the NBA club to presumably log a workout or two over the weekend."
+          "comment": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
+          "details": "Leonard recently spent time with the G League's Raptors 905 but was mostly limited to drills with the coaching staff. The multi-time All-Star appears to be trending favorably, though he still has some hurdles to clear before getting on the court for the first time since the 112-102 victory over Washington on Oct. 23. Toronto doesn't practice again until Thursday, so there should be another update on his condition by then."
         },
         {
           "id": "4431684",
@@ -1103,6 +1114,17 @@
       "id": "27",
       "name": "Washington Wizards",
       "players": [
+        {
+          "id": "4278129",
+          "name": "Deandre Ayton",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T17:33Z",
+          "injury": "Achilles",
+          "side": null,
+          "return_date": "2026-12-12",
+          "comment": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets.",
+          "details": "Ayton has been battling an illness. While he was recently removed from the injury report, it appears he's now in jeopardy of missing the meeting with Charlotte. If that happens, Khris Middleton, Will Riley and Tre Johnson could see more minutes."
+        },
         {
           "id": "4997537",
           "name": "Tristan Vukcevic",
