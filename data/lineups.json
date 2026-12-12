@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-12T22:09:14.238419+01:00",
+  "updated_at": "2026-12-13T00:00:01.295862+01:00",
   "teams": [
     {
       "id": "1",
@@ -786,8 +786,8 @@
             "name": "Gary Trent Jr.",
             "position": "SG",
             "rank": 8,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-11T21:38Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-12T21:18Z"
           },
           {
             "id": "4397114",
@@ -860,8 +860,8 @@
             "name": "Gary Trent Jr.",
             "position": "SF",
             "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-11T21:38Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-12T21:18Z"
           },
           {
             "id": "4397233",
@@ -2331,7 +2331,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T21:01Z"
+            "injury_updated_at": "2026-12-12T22:15Z"
           },
           {
             "id": "4278402",
@@ -2381,7 +2381,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T21:01Z"
+            "injury_updated_at": "2026-12-12T22:15Z"
           },
           {
             "id": "4278402",
@@ -2447,7 +2447,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T21:01Z"
+            "injury_updated_at": "2026-12-12T22:15Z"
           },
           {
             "id": "4888725",

@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-12T22:09:07.724284+01:00",
+  "updated_at": "2026-12-12T23:59:54.999843+01:00",
   "teams": [
     {
       "id": "1",
@@ -64,19 +64,69 @@
       ]
     },
     {
+      "id": "2",
+      "name": "Boston Celtics",
+      "players": [
+        {
+          "id": "4251",
+          "name": "Paul George",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T21:20Z",
+          "injury": "Rest",
+          "side": null,
+          "return_date": "2026-12-13",
+          "comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
+          "details": "After dropping 22 points to help the Celtics beat out the Spurs for the NBA Cup on Friday, George could sit out Sunday's contest to help manage his workload -- something he's already done multiple times this year. Baylor Scheierman and Sam Hauser would be in line for more playing time if George is ruled out."
+        },
+        {
+          "id": "4397424",
+          "name": "Neemias Queta",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T21:16Z",
+          "injury": "Rest",
+          "side": null,
+          "return_date": "2026-12-13",
+          "comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
+          "details": "The Celtics are considering resting Queta on the front end of this upcoming back-to-back set, and we'll get official confirmation on his status closer to Sunday's tipoff. If he is forced to the sidelines, Mitchell Robinson would likely draw the start and there would be more minutes available for Luka Garza."
+        }
+      ]
+    },
+    {
       "id": "17",
       "name": "Brooklyn Nets",
       "players": [
         {
+          "id": "4277956",
+          "name": "Jordan Poole",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T21:59Z",
+          "injury": "Not Injury Related",
+          "side": null,
+          "return_date": "2026-12-13",
+          "comment": "Poole (trade pending) is considered questionable for Sunday's game against the Celtics, C.J. Holmes of the New York Daily News reports.",
+          "details": "Although he carries a questionable tag, Poole is still expected to make his Nets debut Sunday as indicated by earlier reports. The 27-year-old guard has averaged just 12.6 points this season -- his lowest mark since his sophomore campaign with the Warriors -- but he could benefit from a change of scenery."
+        },
+        {
+          "id": "4397688",
+          "name": "Trey Murphy III",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T21:53Z",
+          "injury": "Undisclosed",
+          "side": null,
+          "return_date": "2026-12-13",
+          "comment": "Murphy (trade pending) is being listed as questionable for Sunday's tilt with the Celtics, C.J. Holmes of the New York Daily News reports.",
+          "details": "An earlier report indicated that Murphy was expected to play Sunday, so he feels a bit closer to probable than questionable. Murphy should get all the shots he can handle with the Nets, but he'll also likely face tighter defensive coverages with fewer players around him to help spread the floor in Brooklyn."
+        },
+        {
           "id": "4702670",
           "name": "Grant Nelson",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T02:40Z",
+          "status": "Out",
+          "updated_at": "2026-12-12T21:49Z",
           "injury": "Ankle",
           "side": "Right",
-          "return_date": "2026-12-13",
-          "comment": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes.",
-          "details": "Nelson was spotted hobbling to the locker room early in the fourth quarter, and he was quickly downgraded to out after being diagnosed with an ankle sprain. Josh Minott could pick up additional minutes if Nelson is forced to miss time beyond Thursday."
+          "return_date": "2026-12-14",
+          "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
+          "details": "Nelson suffered a right ankle sprain during Brooklyn's most recent game against the Pelicans, and he won't be fully healthy in time to contribute in Sunday's contest. Josh Minott will be the next man up for more minutes while Nelson is out."
         },
         {
           "id": "3150844",
@@ -280,37 +330,37 @@
       "name": "Detroit Pistons",
       "players": [
         {
-          "id": "4433621",
-          "name": "Jalen Duren",
-          "status": "Out",
-          "updated_at": "2026-12-11T20:19Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-13",
-          "comment": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports.",
-          "details": "With Duren advancing in his recovery, Detroit's starting center appears to be moving closer to a return after also missing time with a hamstring issue. The Pistons are stopping short of confirming his availability for Sunday's game in Indiana, but this does signal that the star big man has progressed beyond the rehab stage and is nearing a return to the lineup."
-        },
-        {
           "id": "4278562",
           "name": "Paul Reed",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T03:25Z",
+          "status": "Out",
+          "updated_at": "2026-12-12T21:43Z",
           "injury": "Ankle",
           "side": "Right",
-          "return_date": "2026-12-13",
-          "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
-          "details": "Reed left Saturday's 117-103 loss to Boston with an ankle injury, and he'll be forced to miss his second contest of the season due to a sprained right ankle. John Collins and Tolu Smith will split time at the five while Jalen Duren (ankle) remains sidelined."
+          "return_date": "2026-12-14",
+          "comment": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
+          "details": "Reed was forced out of last Saturday's game against the Celtics with a right ankle sprain, and the injury will now officially keep him out for a second consecutive contest. With Jalen Duren (hamstring/ankle) also sidelined, John Collins and Tolu Smith will continue splitting time at the five."
         },
         {
           "id": "2596112",
           "name": "Javonte Green",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T03:25Z",
+          "status": "Out",
+          "updated_at": "2026-12-12T21:42Z",
           "injury": "Groin",
           "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Green (groin) is out for Sunday's game in Indiana.",
+          "details": "This will be Green's second straight game on the sidelines, which should lead to more minutes for Kevin Huerter and Ronald Holland. Green's next chance to play will come Monday against the Nets."
+        },
+        {
+          "id": "4433621",
+          "name": "Jalen Duren",
+          "status": "Out",
+          "updated_at": "2026-12-12T21:40Z",
+          "injury": "Ankle",
+          "side": "Left",
           "return_date": "2026-12-13",
-          "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
-          "details": "Green played just three minutes in Saturday's loss to Boston before exiting with an injury, and he'll be forced to miss his first outing of the season now due to a strained left groin. Ronald Holland and Elijah Harkless should see an uptick in minutes with the Pistons short-handed in Philadelphia."
+          "comment": "Duren (ankle) won't play Sunday against the Pacers.",
+          "details": "Duren was recently cleared for on-court work and will be listed as day-to-day moving forward, so while he won't play Sunday, his return appears to be imminent. Paul Reed (ankle) will also miss Sunday's game, so John Collins should get all the run he can handle, and there will be more minutes available for Ronald Holland and Tolu Smith."
         },
         {
           "id": "4432166",
@@ -412,6 +462,17 @@
       "id": "11",
       "name": "Indiana Pacers",
       "players": [
+        {
+          "id": "4396993",
+          "name": "Tyrese Haliburton",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T22:11Z",
+          "injury": "Calf",
+          "side": "Right",
+          "return_date": "2026-12-13",
+          "comment": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
+          "details": "We'll have a better idea of Haliburton's status based on his activity level at Sunday's shootaround, but if he's not able to give it a go, Kelly Oubre could return to the starting lineup. There would also be more minutes available for T.J. McConnell."
+        },
         {
           "id": "4592829",
           "name": "Quenton Jackson",
@@ -566,13 +627,13 @@
         {
           "id": "4277843",
           "name": "Gary Trent Jr.",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T21:38Z",
+          "status": "Out",
+          "updated_at": "2026-12-12T21:18Z",
           "injury": "Groin",
-          "side": null,
-          "return_date": "2026-12-12",
-          "comment": "Trent (adductor) is listed as questionable for Saturday's game at Memphis.",
-          "details": "With Trent having already missed Thursday's game due to an adductor issue, his status remains uncertain for Milwaukee's next contest. He has mostly filled a limited depth role this season, so his potential absence would be unlikely to create a major fantasy ripple beyond a few extra reserve minutes elsewhere in the rotation."
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Trent (groin) won't play Saturday against the Grizzlies.",
+          "details": "Trent has been an inconsistent part of the Bucks' rotation this season, so his absence from the active roster won't influence fantasy leagues. His next chance to play will come Monday in Dallas."
         },
         {
           "id": "3134907",
@@ -906,7 +967,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-12T21:01Z",
+          "updated_at": "2026-12-12T22:15Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-12",
@@ -1069,6 +1130,17 @@
       "id": "28",
       "name": "Toronto Raptors",
       "players": [
+        {
+          "id": "5093267",
+          "name": "Collin Murray-Boyles",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T22:18Z",
+          "injury": "Lower Leg",
+          "side": "Not Specified",
+          "return_date": "2026-12-13",
+          "comment": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports.",
+          "details": "Murray-Boyles battled shin problems earlier in the month before returning to action Monday against the Hornets, though he now seems to be at risk of missing more time. Jamison Battle and Allen Graves would stand to benefit from heightened playing time if Murray-Boyles sits."
+        },
         {
           "id": "6450",
           "name": "Kawhi Leonard",
