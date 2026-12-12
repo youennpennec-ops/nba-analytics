@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-11T23:32:17.481465+01:00",
+  "updated_at": "2026-12-12T01:21:50.013320+01:00",
   "teams": [
     {
       "id": "1",
@@ -475,17 +475,6 @@
           "details": "The upstart point guard was sidelined by the issue earlier this week, but Memphis now has a clearer timeline for his absence. A multi-week layoff leaves the Grizzlies, who are also still waiting for Cameron Boozer (ankle) to return, without one of their key backcourt options for the foreseeable future. Jerome's absence should keep Cam Spencer in must-roster fantasy territory, while Jaylen Wells could see an uptick in usage as well."
         },
         {
-          "id": "2991070",
-          "name": "Jerami Grant",
-          "status": "Out",
-          "updated_at": "2026-12-09T01:36Z",
-          "injury": "Calf",
-          "side": "Left",
-          "return_date": "2026-12-12",
-          "comment": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
-          "details": "Grant was upgraded to questionable on Memphis' initial report, though he'll still miss a ninth consecutive contest due to a left calf strain. With the veteran forward remaining sidelined, Kris Murray, Olivier-Maxence Prosper and Taylor Hendricks will likely continue seeing increased burn."
-        },
-        {
           "id": "5041935",
           "name": "Cameron Boozer",
           "status": "Out",
@@ -581,6 +570,28 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
+          "id": "4432247",
+          "name": "Jaylen Clark",
+          "status": "Out",
+          "updated_at": "2026-12-11T23:45Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2026-12-12",
+          "comment": "Clark (hamstring) is listed as questionable for Saturday's game against the Suns, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+          "details": "Clark has missed the last 12 games due to a hamstring injury, though it's worth noting he's been cleared for full-contact, 5-on-5 basketball activities, per Moore. If Clark is ultimately ruled out for Saturday, his next chance to take the court will come Monday against the Jazz."
+        },
+        {
+          "id": "4432816",
+          "name": "LaMelo Ball",
+          "status": "Out",
+          "updated_at": "2026-12-11T23:40Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+          "details": "Ball getting cleared for full-contact, 5-on-5 activities means he's getting close to a return, so perhaps he'll be able to get back out there for Monday's matchup with the Jazz. Terrence Shannon and Bones Hyland will continue to split the point guard responsibilities in Ball's absence."
+        },
+        {
           "id": "5279133",
           "name": "Joan Beringer",
           "status": "Day-To-Day",
@@ -590,28 +601,6 @@
           "return_date": "2026-12-12",
           "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
           "details": "With Beringer unavailable after previously being listed as questionable for Thursday, Minnesota will be without its backup center. His absence could open up extra frontcourt minutes for Trey Lyles behind Rudy Gobert."
-        },
-        {
-          "id": "4432247",
-          "name": "Jaylen Clark",
-          "status": "Out",
-          "updated_at": "2026-12-10T01:23Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2026-12-12",
-          "comment": "Clark (hamstring) is out for Thursday's game in Sacramento.",
-          "details": "Clark recently got in a practice with Minnesota's G League affiliate, but he's still not quite ready for game-time action. His next chance to play will come Saturday against the Suns."
-        },
-        {
-          "id": "4432816",
-          "name": "LaMelo Ball",
-          "status": "Out",
-          "updated_at": "2026-12-10T01:21Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-12",
-          "comment": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
-          "details": "This will be Ball's sixth straight game on the sidelines, and for now, he should be considered questionable for Saturday's game in Phoenix. Terrence Shannon and Bones Hyland will continue to help pick up the slack in Ball's absence."
         },
         {
           "id": "3934673",
@@ -781,6 +770,17 @@
       "name": "Orlando Magic",
       "players": [
         {
+          "id": "4593034",
+          "name": "Alex Morales",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-11T22:36Z",
+          "injury": "Thumb",
+          "side": "Left",
+          "return_date": "2026-12-12",
+          "comment": "Morales is questionable for Saturday's game against the 76ers due to a sprained left thumb.",
+          "details": "Morales is dealing with a sprained thumb on his non-shooting hand, which may force him to the inactive list for Saturday's game. That said, he's a negligible part of Orlando's rotation, so his playing status won't impact fantasy leagues."
+        },
+        {
           "id": "5107251",
           "name": "Izaiyah Nelson",
           "status": "Out",
@@ -873,7 +873,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-11T22:12Z",
+          "updated_at": "2026-12-12T00:12Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-12",
@@ -1079,12 +1079,23 @@
           "id": "3133602",
           "name": "Svi Mykhailiuk",
           "status": "Out",
-          "updated_at": "2026-12-10T01:34Z",
+          "updated_at": "2026-12-12T00:14Z",
           "injury": "Calf",
           "side": "Left",
           "return_date": "2026-12-12",
-          "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
-          "details": "This will be Mykhailiuk's fifth consecutive game on the inactive list. His next chance to suit up will come Saturday against the Nuggets."
+          "comment": "Mykhailiuk (calf) is listed as questionable for Saturday's game against the Nuggets.",
+          "details": "Mykhailiuk has been upgraded to questionable for the first time since he picked up a left calf strain on Nov. 28. He's missed five consecutive outings due to the injury, and if he's forced to miss a sixth one Saturday, Mykhailiuk's next chance to play will come against the Timberwolves on Monday."
+        },
+        {
+          "id": "3102530",
+          "name": "Jusuf Nurkic",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T00:10Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-12",
+          "comment": "Nurkic is questionable for Saturday's game against the Nuggets due to an illness.",
+          "details": "We'll have a better idea on Nurkic's status based on his activity level at shootaround, but if he's forced to the sidelines, Jaxson Hayes would likely return to the starting lineup. There would also be more minutes available for Mo Bamba and Kyle Filipowski."
         },
         {
           "id": "4277961",
