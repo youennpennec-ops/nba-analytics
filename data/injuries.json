@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-12T01:21:50.013320+01:00",
+  "updated_at": "2026-12-12T03:33:20.035098+01:00",
   "teams": [
     {
       "id": "1",
@@ -570,6 +570,17 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
+          "id": "5279133",
+          "name": "Joan Beringer",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-12T00:11Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-12",
+          "comment": "Beringer (knee) is listed as questionable for Saturday's game against the Suns.",
+          "details": "Beringer sat out Thursday's loss to the Kings due to a knee injury and now seems to be at risk of stringing together consecutive absences. Trey Lyles could get more opportunities if Beringer doesn't play."
+        },
+        {
           "id": "4432247",
           "name": "Jaylen Clark",
           "status": "Out",
@@ -590,17 +601,6 @@
           "return_date": "2026-12-14",
           "comment": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
           "details": "Ball getting cleared for full-contact, 5-on-5 activities means he's getting close to a return, so perhaps he'll be able to get back out there for Monday's matchup with the Jazz. Terrence Shannon and Bones Hyland will continue to split the point guard responsibilities in Ball's absence."
-        },
-        {
-          "id": "5279133",
-          "name": "Joan Beringer",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T05:53Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-12",
-          "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
-          "details": "With Beringer unavailable after previously being listed as questionable for Thursday, Minnesota will be without its backup center. His absence could open up extra frontcourt minutes for Trey Lyles behind Rudy Gobert."
         },
         {
           "id": "3934673",
@@ -873,12 +873,12 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-12T00:12Z",
+          "updated_at": "2026-12-12T02:01Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-12",
-          "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
-          "details": "Kennard was a late addition to the injury report, and, at the end of the day, this back problem will keep him off the hardwood against the Thunder. Kennard, who's averaging 7.3 points per game while shooting 38.8 percent from three this season, will aim to return to action when the Suns take on the Timberwolves on Saturday."
+          "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
+          "details": "Kennard is in danger of missing a second consecutive game due to cervical thoracic soreness. If he's unable to suit up, Jordan Goodwin and Collin Gillespie would likely divvy up the vacated minutes off the bench."
         },
         {
           "id": "4701232",
@@ -900,24 +900,24 @@
         {
           "id": "3995",
           "name": "Jrue Holiday",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T04:17Z",
+          "status": "Out",
+          "updated_at": "2026-12-12T01:18Z",
           "injury": "Shoulder",
           "side": "Left",
-          "return_date": "2026-12-12",
-          "comment": "Holiday (shoulder) is out for Thursday's game in Dallas.",
-          "details": "This will be Holiday's second straight game on the sidelines, and it's not a great sign that he's getting ruled out a full day in advance of tipoff. His minutes will likely be divvied up between Scoot Henderson and Sidy Cissoko. For now, Holiday should be considered questionable for Saturday's meeting with the Hawks."
+          "return_date": "2026-12-15",
+          "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
+          "details": "Holiday will now miss a third consecutive game after appearing in the first 22 outings of the season. Scoot Henderson and Sidy Cissoko should continue getting extra burn, especially with Damian Lillard (calf) doubtful to play Saturday."
         },
         {
           "id": "6606",
           "name": "Damian Lillard",
           "status": "Out",
-          "updated_at": "2026-12-09T22:58Z",
+          "updated_at": "2026-12-12T01:16Z",
           "injury": "Calf",
           "side": "Right",
           "return_date": "2026-12-12",
-          "comment": "Lillard (calf) is out for Thursday's game against Dallas.",
-          "details": "The Trail Blazers appear to be playing the long game with the 36-year-old point guard, who's missing a sixth consecutive game after sitting out all of last season due to Achilles recovery. Portland's offense should run through Ja Morant on Thursday, while Scoot Henderson and Sidy Cissoko are worthy of streaming consideration in most fantasy settings."
+          "comment": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
+          "details": "Lillard is on track to miss his seventh straight game Saturday, but it's worth noting that this is the first time he's received the doubtful tag since going down, which indicates progress. Ja Morant should continue to start at point guard while Lillard is out, and there will be more minutes available for Scoot Henderson and Sidy Cissoko."
         },
         {
           "id": "4578893",
@@ -975,28 +975,6 @@
       "id": "24",
       "name": "San Antonio Spurs",
       "players": [
-        {
-          "id": "5037871",
-          "name": "Dylan Harper",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T19:09Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2026-12-11",
-          "comment": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
-          "details": "Harper turned his right ankle during Tuesday's matchup with Memphis, but it sounds like he'll avoid missing time with the issue. Before going down Tuesday, the second-year guard had dropped 31 points in back-to-back appearances and will be looking to get back on track Friday."
-        },
-        {
-          "id": "5104157",
-          "name": "Victor Wembanyama",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T19:05Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-11",
-          "comment": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
-          "details": "After going through morning shootaround, the superstar big man is on track to suit up Friday. Wembanyama is aiming for his 11th consecutive 25-point game Friday and 10th double-double during that stretch."
-        },
         {
           "id": "3064560",
           "name": "Luke Kornet",

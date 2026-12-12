@@ -2,7 +2,7 @@
   "version": "0.1.0",
   "source": "ESPN",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-12-12T01:21:46.470266+01:00",
+  "updated_at": "2026-12-12T03:33:17.127461+01:00",
   "night": "2026-12-11",
   "total_games": 1,
   "games": [
@@ -17,7 +17,7 @@
         "abbreviation": "BOS",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "color": "008348",
-        "score": "0"
+        "score": "53"
       },
       "away": {
         "id": "24",
@@ -25,9 +25,9 @@
         "abbreviation": "SA",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
         "color": "000000",
-        "score": "0"
+        "score": "42"
       },
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "completed": false,
       "venue": "Hinkle Fieldhouse"
     }

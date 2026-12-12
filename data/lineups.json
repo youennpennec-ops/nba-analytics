@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-12T01:21:50.902573+01:00",
+  "updated_at": "2026-12-12T03:33:20.841028+01:00",
   "teams": [
     {
       "id": "2",
@@ -350,8 +350,8 @@
             "name": "Dylan Harper",
             "position": "PG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-11T19:09Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3134916",
@@ -408,8 +408,8 @@
             "name": "Dylan Harper",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-11T19:09Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3134916",
@@ -434,8 +434,8 @@
             "name": "Dylan Harper",
             "position": "SF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-11T19:09Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4592479",
@@ -566,8 +566,8 @@
             "name": "Victor Wembanyama",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-11T19:05Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3064560",
@@ -617,8 +617,8 @@
           "name": "Dylan Harper",
           "position": "SF",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-11T19:09Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4395630",
@@ -633,8 +633,8 @@
           "name": "Victor Wembanyama",
           "position": "C",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-11T19:05Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
