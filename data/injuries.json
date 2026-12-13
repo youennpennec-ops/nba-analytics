@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-13T08:33:50.398303+01:00",
+  "updated_at": "2026-12-13T17:12:38.117626+01:00",
   "teams": [
     {
       "id": "1",
@@ -9,8 +9,8 @@
         {
           "id": "4701230",
           "name": "Jalen Johnson",
-          "status": "Out",
-          "updated_at": "2026-12-13T04:08Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-13T15:52Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-14",
@@ -78,6 +78,17 @@
       "id": "2",
       "name": "Boston Celtics",
       "players": [
+        {
+          "id": "4066354",
+          "name": "Payton Pritchard",
+          "status": "Out",
+          "updated_at": "2026-12-13T15:25Z",
+          "injury": "Personal",
+          "side": null,
+          "return_date": "2026-12-14",
+          "comment": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+          "details": "Pritchard has been on a roll recently, scoring at least 20 points in his last two appearances. He will miss his first game of the 2026-27 campaign Sunday against the Nets, so his next opportunity to return will be Monday versus the Wizards in the first of back-to-back meetings for the clubs. In the meantime, Baylor Scheierman, Hugo Gonzalez and Jordan Walsh are candidates to see more minutes, and all three could be more involved Sunday if Paul George (rest) and Neemias Queta (rest), who are both questionable, don't suit up."
+        },
         {
           "id": "4251",
           "name": "Paul George",
@@ -325,7 +336,7 @@
           "updated_at": "2026-12-12T21:40Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-13",
+          "return_date": "2026-12-14",
           "comment": "Duren (ankle) won't play Sunday against the Pacers.",
           "details": "Duren was recently cleared for on-court work and will be listed as day-to-day moving forward, so while he won't play Sunday, his return appears to be imminent. Paul Reed (ankle) will also miss Sunday's game, so John Collins should get all the run he can handle, and there will be more minutes available for Ronald Holland and Tolu Smith."
         },
@@ -789,8 +800,8 @@
         {
           "id": "4566434",
           "name": "Franz Wagner",
-          "status": "Out",
-          "updated_at": "2026-12-13T02:33Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-13T15:52Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-14",
@@ -901,7 +912,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-13T07:01Z",
+          "updated_at": "2026-12-13T16:01Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-14",

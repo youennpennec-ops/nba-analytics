@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-13T08:33:56.185221+01:00",
+  "updated_at": "2026-12-13T17:12:42.661883+01:00",
   "teams": [
     {
       "id": "10",
@@ -1364,8 +1364,8 @@
             "name": "Payton Pritchard",
             "position": "PG",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T15:25Z"
           },
           {
             "id": "3195",
@@ -1406,8 +1406,8 @@
             "name": "Payton Pritchard",
             "position": "SG",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T15:25Z"
           },
           {
             "id": "4593841",
