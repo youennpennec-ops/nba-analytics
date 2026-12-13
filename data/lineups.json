@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-13T17:12:42.661883+01:00",
+  "updated_at": "2026-12-13T21:29:35.888029+01:00",
   "teams": [
     {
       "id": "10",
@@ -334,8 +334,8 @@
             "name": "Tyrese Haliburton",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T22:11Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T20:25Z"
           },
           {
             "id": "2530530",
@@ -416,8 +416,8 @@
             "name": "Johnny Furphy",
             "position": "SG",
             "rank": 5,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T16:16Z"
           },
           {
             "id": "4433076",
@@ -482,8 +482,8 @@
             "name": "Johnny Furphy",
             "position": "SF",
             "rank": 6,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T16:16Z"
           },
           {
             "id": "4433076",
@@ -613,12 +613,12 @@
       },
       "lineup": [
         {
-          "id": "4396993",
-          "name": "Tyrese Haliburton",
+          "id": "2530530",
+          "name": "T.J. McConnell",
           "position": "PG",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-12T22:11Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4395712",
@@ -1472,8 +1472,8 @@
             "name": "Paul George",
             "position": "SF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T21:20Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T18:54Z"
           },
           {
             "id": "5175647",
@@ -1514,8 +1514,8 @@
             "name": "Paul George",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T21:20Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T18:54Z"
           },
           {
             "id": "4065804",
@@ -1596,8 +1596,8 @@
             "name": "Neemias Queta",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T21:16Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T18:58Z"
           },
           {
             "id": "4351852",
@@ -1659,20 +1659,20 @@
           "injury_updated_at": null
         },
         {
-          "id": "4251",
-          "name": "Paul George",
+          "id": "4065804",
+          "name": "Sam Hauser",
           "position": "PF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-12T21:20Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
-          "id": "4397424",
-          "name": "Neemias Queta",
+          "id": "4351852",
+          "name": "Mitchell Robinson",
           "position": "C",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-12T21:16Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -2586,8 +2586,8 @@
             "name": "Isaiah Hartenstein",
             "position": "C",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T19:23Z"
           },
           {
             "id": "5174983",
@@ -2657,10 +2657,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "4222252",
-          "name": "Isaiah Hartenstein",
+          "id": "5174983",
+          "name": "Aday Mara",
           "position": "C",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         }
@@ -2858,8 +2858,8 @@
             "name": "Collin Murray-Boyles",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T22:18Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T19:13Z"
           },
           {
             "id": "5149115",
@@ -2900,8 +2900,8 @@
             "name": "Collin Murray-Boyles",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T22:18Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T19:13Z"
           },
           {
             "id": "4431684",
@@ -3436,8 +3436,8 @@
             "name": "Leonard Miller",
             "position": "SF",
             "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T20:40Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T18:07Z"
           },
           {
             "id": "5095151",
@@ -3502,8 +3502,8 @@
             "name": "Leonard Miller",
             "position": "PF",
             "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T20:40Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T18:07Z"
           },
           {
             "id": "5105555",
@@ -3552,8 +3552,8 @@
             "name": "Leonard Miller",
             "position": "C",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T20:40Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T18:07Z"
           },
           {
             "id": "5105555",

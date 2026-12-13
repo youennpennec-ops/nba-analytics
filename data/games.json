@@ -2,7 +2,7 @@
   "version": "0.1.0",
   "source": "ESPN",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-12-13T08:33:36.846496+01:00",
+  "updated_at": "2026-12-13T21:29:24.590177+01:00",
   "night": "2026-12-13",
   "total_games": 6,
   "games": [
@@ -17,7 +17,7 @@
         "abbreviation": "BKN",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
         "color": "000000",
-        "score": "0"
+        "score": "22"
       },
       "away": {
         "id": "2",
@@ -25,9 +25,9 @@
         "abbreviation": "BOS",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "color": "008348",
-        "score": "0"
+        "score": "14"
       },
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "completed": false,
       "venue": "Barclays Center"
     },

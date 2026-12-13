@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-13T17:12:38.117626+01:00",
+  "updated_at": "2026-12-13T21:29:28.965496+01:00",
   "teams": [
     {
       "id": "1",
@@ -79,6 +79,28 @@
       "name": "Boston Celtics",
       "players": [
         {
+          "id": "4397424",
+          "name": "Neemias Queta",
+          "status": "Out",
+          "updated_at": "2026-12-13T18:58Z",
+          "injury": "Rest",
+          "side": null,
+          "return_date": "2026-12-14",
+          "comment": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
+          "details": "Queta will rest Sunday against the Nets, the first game of a back-to-back for the Celtics. He is expected to return to the lineup Monday versus the Wizards. In the meantime, Luka Garza and Mitchell Robinson should split most of the minutes in the middle."
+        },
+        {
+          "id": "4251",
+          "name": "Paul George",
+          "status": "Out",
+          "updated_at": "2026-12-13T18:54Z",
+          "injury": "Rest",
+          "side": null,
+          "return_date": "2026-12-14",
+          "comment": "George (rest) is listed as out for Sunday's game versus the Nets.",
+          "details": "George logged 36 minutes in Friday's NBA Cup win over San Antonio. He was listed as questionable for Sunday's meeting with Brooklyn, though he is now officially ruled out for the first game of a back-to-back. Without George in the equation, Sam Hauser, Baylor Scheierman and Hugo Gonzalez are candidates for more playing time."
+        },
+        {
           "id": "4066354",
           "name": "Payton Pritchard",
           "status": "Out",
@@ -88,28 +110,6 @@
           "return_date": "2026-12-14",
           "comment": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
           "details": "Pritchard has been on a roll recently, scoring at least 20 points in his last two appearances. He will miss his first game of the 2026-27 campaign Sunday against the Nets, so his next opportunity to return will be Monday versus the Wizards in the first of back-to-back meetings for the clubs. In the meantime, Baylor Scheierman, Hugo Gonzalez and Jordan Walsh are candidates to see more minutes, and all three could be more involved Sunday if Paul George (rest) and Neemias Queta (rest), who are both questionable, don't suit up."
-        },
-        {
-          "id": "4251",
-          "name": "Paul George",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-12T21:20Z",
-          "injury": "Rest",
-          "side": null,
-          "return_date": "2026-12-13",
-          "comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
-          "details": "After dropping 22 points to help the Celtics beat out the Spurs for the NBA Cup on Friday, George could sit out Sunday's contest to help manage his workload -- something he's already done multiple times this year. Baylor Scheierman and Sam Hauser would be in line for more playing time if George is ruled out."
-        },
-        {
-          "id": "4397424",
-          "name": "Neemias Queta",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-12T21:16Z",
-          "injury": "Rest",
-          "side": null,
-          "return_date": "2026-12-13",
-          "comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
-          "details": "The Celtics are considering resting Queta on the front end of this upcoming back-to-back set, and we'll get official confirmation on his status closer to Sunday's tipoff. If he is forced to the sidelines, Mitchell Robinson would likely draw the start and there would be more minutes available for Luka Garza."
         }
       ]
     },
@@ -176,13 +176,13 @@
         {
           "id": "5044385",
           "name": "Leonard Miller",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-12T20:40Z",
+          "status": "Out",
+          "updated_at": "2026-12-13T18:07Z",
           "injury": "Illness",
           "side": null,
-          "return_date": "2026-12-13",
-          "comment": "Miller is questionable for Sunday's game against the Rockets due to illness.",
-          "details": "Miller has appeared in just two of Chicago's last nine games, so the team likely wouldn't feel his absence much if he were to sit out Sunday's contest."
+          "return_date": "2026-12-14",
+          "comment": "Miller (illness) is listed as out for Sunday's game versus Houston.",
+          "details": "Miller has been sporadically involved during the 2026-27 campaign, most recently logging 12 minutes in the 118-91 loss to Brooklyn on Dec. 7. The 23-year-old has been battling an illness and will miss a second consecutive contest. Miller's next opportunity to play will come Monday versus Miami. In the meantime, Patrick Williams and Noa Essengue are candidates for more playing time."
         },
         {
           "id": "2595516",
@@ -240,6 +240,17 @@
       "id": "6",
       "name": "Dallas Mavericks",
       "players": [
+        {
+          "id": "5105806",
+          "name": "Jett Howard",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-13T16:32Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2026-12-14",
+          "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
+          "details": "Howard had been listed as probable in the latest update, so it's not surprising to see him available for this contest. He was ruled out for the first two games of the season, and it remains to be seen whether he'll get any meaningful minutes here."
+        },
         {
           "id": "6442",
           "name": "Kyrie Irving",
@@ -421,13 +432,24 @@
         {
           "id": "4396993",
           "name": "Tyrese Haliburton",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-12T22:11Z",
+          "status": "Out",
+          "updated_at": "2026-12-13T20:25Z",
           "injury": "Calf",
           "side": "Right",
-          "return_date": "2026-12-13",
+          "return_date": "2026-12-16",
           "comment": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
           "details": "We'll have a better idea of Haliburton's status based on his activity level at Sunday's shootaround, but if he's not able to give it a go, Kelly Oubre could return to the starting lineup. There would also be more minutes available for T.J. McConnell."
+        },
+        {
+          "id": "5157066",
+          "name": "Johnny Furphy",
+          "status": "Out",
+          "updated_at": "2026-12-13T16:16Z",
+          "injury": "Knee",
+          "side": null,
+          "return_date": "2026-12-16",
+          "comment": "Furphy (knee) is out for Sunday's game against the Pistons.",
+          "details": "Furphy has yet to suit up for the Pacers this season. His next chance to do so will come Wednesday versus the Warriors."
         },
         {
           "id": "4592829",
@@ -748,6 +770,17 @@
       "name": "Oklahoma City Thunder",
       "players": [
         {
+          "id": "4222252",
+          "name": "Isaiah Hartenstein",
+          "status": "Out",
+          "updated_at": "2026-12-13T19:23Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-16",
+          "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
+          "details": "Hartenstein will miss his first outing of the season due to lower-back spasms. He didn't have a designation prior to being ruled out, and he'll now have a couple days off before the Thunder take the court against the Kings on Wednesday. Aday Mara and Jaylin Williams, who's returning from an eight-game absence versus Toronto, should both see a major bump in minutes."
+        },
+        {
           "id": "4593803",
           "name": "Jalen Williams",
           "status": "Out",
@@ -912,7 +945,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-13T16:01Z",
+          "updated_at": "2026-12-13T20:25Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-14",
@@ -1089,13 +1122,13 @@
         {
           "id": "5093267",
           "name": "Collin Murray-Boyles",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-12T22:18Z",
+          "status": "Out",
+          "updated_at": "2026-12-13T19:13Z",
           "injury": "Lower Leg",
-          "side": "Not Specified",
-          "return_date": "2026-12-13",
-          "comment": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports.",
-          "details": "Murray-Boyles battled shin problems earlier in the month before returning to action Monday against the Hornets, though he now seems to be at risk of missing more time. Jamison Battle and Allen Graves would stand to benefit from heightened playing time if Murray-Boyles sits."
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
+          "details": "Murray-Boyles was listed as questionable. However, he has since been ruled out. It remains unclear if the 21-year-old will be back on the floor Monday in Charlotte, but while he is on the shelf, Nate Bittle and Kyle Anderson could each see some action."
         },
         {
           "id": "6450",
