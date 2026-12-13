@@ -1,11 +1,22 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-13T03:14:34.645474+01:00",
+  "updated_at": "2026-12-13T08:33:50.398303+01:00",
   "teams": [
     {
       "id": "1",
       "name": "Atlanta Hawks",
       "players": [
+        {
+          "id": "4701230",
+          "name": "Jalen Johnson",
+          "status": "Out",
+          "updated_at": "2026-12-13T04:08Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Johnson (ankle) will not return to Saturday's game against the Trail Blazers.",
+          "details": "Johnson exited Saturday's road tilt in Portland due to a left ankle injury. He had three points (1-4 FG, 0-1 3Pt, 1-2 FT), one rebound and two assists across nine minutes prior to being ruled out. Aaron Wiggins and Corey Kispert should see a bump in minutes for the remainder of the contest."
+        },
         {
           "id": "4712863",
           "name": "Mouhamed Gueye",
@@ -95,28 +106,6 @@
       "id": "17",
       "name": "Brooklyn Nets",
       "players": [
-        {
-          "id": "4277956",
-          "name": "Jordan Poole",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-12T21:59Z",
-          "injury": "Not Injury Related",
-          "side": null,
-          "return_date": "2026-12-13",
-          "comment": "Poole (trade pending) is considered questionable for Sunday's game against the Celtics, C.J. Holmes of the New York Daily News reports.",
-          "details": "Although he carries a questionable tag, Poole is still expected to make his Nets debut Sunday as indicated by earlier reports. The 27-year-old guard has averaged just 12.6 points this season -- his lowest mark since his sophomore campaign with the Warriors -- but he could benefit from a change of scenery."
-        },
-        {
-          "id": "4397688",
-          "name": "Trey Murphy III",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-12T21:53Z",
-          "injury": "Undisclosed",
-          "side": null,
-          "return_date": "2026-12-13",
-          "comment": "Murphy (trade pending) is being listed as questionable for Sunday's tilt with the Celtics, C.J. Holmes of the New York Daily News reports.",
-          "details": "An earlier report indicated that Murphy was expected to play Sunday, so he feels a bit closer to probable than questionable. Murphy should get all the shots he can handle with the Nets, but he'll also likely face tighter defensive coverages with fewer players around him to help spread the floor in Brooklyn."
-        },
         {
           "id": "4702670",
           "name": "Grant Nelson",
@@ -798,6 +787,17 @@
       "name": "Orlando Magic",
       "players": [
         {
+          "id": "4566434",
+          "name": "Franz Wagner",
+          "status": "Out",
+          "updated_at": "2026-12-13T02:33Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
+          "details": "Wagner rolled his left ankle pretty badly during the third quarter of Saturday's game and was ruled out shortly after limping back to the locker room. If he needs to miss more time, Tristan da Silva and Anthony Black would help pick up the slack. For now, Wagner should be considered highly questionable for Monday's rematch with the 76ers."
+        },
+        {
           "id": "4593034",
           "name": "Alex Morales",
           "status": "Out",
@@ -901,7 +901,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-13T02:01Z",
+          "updated_at": "2026-12-13T07:01Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-14",
