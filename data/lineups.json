@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-13T21:29:35.888029+01:00",
+  "updated_at": "2026-12-13T23:44:49.216999+01:00",
   "teams": [
     {
       "id": "10",
@@ -335,7 +335,7 @@
             "position": "PG",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-13T20:25Z"
+            "injury_updated_at": "2026-12-13T20:27Z"
           },
           {
             "id": "2530530",
@@ -1802,8 +1802,8 @@
             "name": "Keegan Murray",
             "position": "SF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T01:11Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T21:29Z"
           },
           {
             "id": "4395650",
@@ -1868,8 +1868,8 @@
             "name": "Keegan Murray",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T01:11Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T21:29Z"
           },
           {
             "id": "4065732",
@@ -1989,12 +1989,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4594327",
-          "name": "Keegan Murray",
+          "id": "4395650",
+          "name": "Leaky Black",
           "position": "SF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-13T01:11Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4431679",
@@ -3173,7 +3173,7 @@
             "position": "PF",
             "rank": 7,
             "status": "Out",
-            "injury_updated_at": "2026-12-13T00:37Z"
+            "injury_updated_at": "2026-12-13T20:22Z"
           },
           {
             "id": "4683742",
@@ -3239,7 +3239,7 @@
             "position": "C",
             "rank": 6,
             "status": "Out",
-            "injury_updated_at": "2026-12-13T00:37Z"
+            "injury_updated_at": "2026-12-13T20:22Z"
           },
           {
             "id": "4683742",

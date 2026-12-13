@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-13T21:29:28.965496+01:00",
+  "updated_at": "2026-12-13T23:44:44.252638+01:00",
   "teams": [
     {
       "id": "1",
@@ -380,15 +380,26 @@
       "name": "Golden State Warriors",
       "players": [
         {
+          "id": "3134903",
+          "name": "Gary Payton II",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-13T22:35Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Payton is questionable for Monday's game against the Grizzlies due to left knee swelling.",
+          "details": "Payton has missed just three games all season, but he hasn't been very effective when he's been available either. Through 21 games, the veteran guard is averaging just 4.6 points, 2.1 rebounds and 0.7 assists in 13.9 minutes per contest."
+        },
+        {
           "id": "6589",
           "name": "Draymond Green",
-          "status": "Out",
-          "updated_at": "2026-12-12T17:43Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-13T22:26Z",
           "injury": "Shoulder",
           "side": "Right",
           "return_date": "2026-12-14",
-          "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
-          "details": "Green was initially listed as questionable for this contest because of a neck issue but has since been downgraded to out due to right shoulder impingement. Charles Bassey (quadriceps), who is questionable, could find himself in the starting lineup for the ninth time this season. However, if Bassey can't suit up, Al Horford and Georges Niang would be the favorites to split time in the middle."
+          "comment": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies.",
+          "details": "Green has missed two consecutive games due to a right shoulder impingement, and there's a chance his streak of missed outings extends to three on Monday. If Green is indeed sidelined again, Charles Bassey and Al Horford would handle the minutes at center."
         },
         {
           "id": "4432171",
@@ -433,12 +444,12 @@
           "id": "4396993",
           "name": "Tyrese Haliburton",
           "status": "Out",
-          "updated_at": "2026-12-13T20:25Z",
+          "updated_at": "2026-12-13T20:27Z",
           "injury": "Calf",
           "side": "Right",
           "return_date": "2026-12-16",
-          "comment": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
-          "details": "We'll have a better idea of Haliburton's status based on his activity level at Sunday's shootaround, but if he's not able to give it a go, Kelly Oubre could return to the starting lineup. There would also be more minutes available for T.J. McConnell."
+          "comment": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
+          "details": "Haliburton will miss Sunday's home tilt against Detroit due to right calf soreness. The absence is his 18th on the season, and it should allow Kelly Oubre to earn another start, while T.J. McConnell will see additional opportunities off the bench."
         },
         {
           "id": "5157066",
@@ -588,13 +599,13 @@
         {
           "id": "4601025",
           "name": "Pelle Larsson",
-          "status": "Out",
-          "updated_at": "2026-12-12T17:58Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-13T22:14Z",
           "injury": "Ankle",
           "side": null,
           "return_date": "2026-12-14",
-          "comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
-          "details": "Larsson was listed as doubtful, though he has since been downgraded to out. His next opportunity to play will come Monday in Chicago. In the meantime, Myron Gardner should be considered the favorite to replace Larsson in the starting lineup versus the defending champs."
+          "comment": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
+          "details": "Larsson didn't play in Saturday's win over the Knicks, and the questionable tag leaves the door open regarding the guard's availability for Monday. If he's unable to suit up, Myron Gardner could remain in the starting lineup as his replacement."
         }
       ]
     },
@@ -717,12 +728,12 @@
           "id": "4997538",
           "name": "Karlo Matkovic",
           "status": "Out",
-          "updated_at": "2026-12-13T00:37Z",
+          "updated_at": "2026-12-13T20:22Z",
           "injury": "Achilles",
           "side": "Left",
           "return_date": "2026-12-13",
-          "comment": "Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings.",
-          "details": "Matkovic has missed the last three games due to left Achilles tendinitis, and he's now in jeopardy of sitting out a fourth straight because of the injury. If he's unable to go, his next chance to take the court will come Monday against the Lakers."
+          "comment": "Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento.",
+          "details": "Matkovic has missed the last three games, but it appears he's trending toward returning Sunday versus the Kings. The 25-year-old isn't having a productive 2026-27 campaign, averaging 5.6 points and 3.5 rebounds, both career lows, over 16.0 minutes per outing in 20 regular-season appearances."
         },
         {
           "id": "4683634",
@@ -833,24 +844,13 @@
         {
           "id": "4566434",
           "name": "Franz Wagner",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-13T15:52Z",
+          "status": "Out",
+          "updated_at": "2026-12-13T21:38Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
-          "details": "Wagner rolled his left ankle pretty badly during the third quarter of Saturday's game and was ruled out shortly after limping back to the locker room. If he needs to miss more time, Tristan da Silva and Anthony Black would help pick up the slack. For now, Wagner should be considered highly questionable for Monday's rematch with the 76ers."
-        },
-        {
-          "id": "4593034",
-          "name": "Alex Morales",
-          "status": "Out",
-          "updated_at": "2026-12-12T23:04Z",
-          "injury": "Thumb",
-          "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Morales (thumb) is out for Saturday's game against the 76ers.",
-          "details": "Morales typically isn't in Orlando's rotation, so his playing status won't impact fantasy leagues. His next chance to suit up will come Monday in a rematch with the 76ers."
+          "return_date": "2026-12-28",
+          "comment": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
+          "details": "Wagner was forced out of Saturday's 118-100 win over the 76ers due to a sprained left ankle, and he'll now miss an extended period of time because of the injury. The result of his MRI is a positive sign for Wagner, though he should still be considered week-to-week until the Magic provide an update following the star forward's re-evaluation. Anthony Black and Tristan da Silva should see a noticeable uptick in minutes while Wagner is on the shelf."
         },
         {
           "id": "5107251",
@@ -903,26 +903,37 @@
       "name": "Philadelphia 76ers",
       "players": [
         {
-          "id": "3912848",
-          "name": "Dean Wade",
-          "status": "Out",
-          "updated_at": "2026-12-11T22:13Z",
-          "injury": "Hamstring",
-          "side": "Not Specified",
+          "id": "4870562",
+          "name": "Dominick Barlow",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-13T22:16Z",
+          "injury": "Knee",
+          "side": "Right",
           "return_date": "2026-12-14",
-          "comment": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",
-          "details": "Wade is set to miss a seventh consecutive game due to an illness and a hamstring injury. He did complete an on-court workout Thursday, per Noah Levick of NBC Sports Philadelphia, but Wade needs more time to recover before returning to game action. His next chance to suit up will arrive Monday in Orlando."
+          "comment": "Barlow (knee) is listed as probable for Monday's game against the Magic.",
+          "details": "Barlow is dealing with a sprained right knee, but a probable designation signals he'll likely be good to go unless he suffers a setback during shootaround."
         },
         {
           "id": "3917376",
           "name": "Jaylen Brown",
           "status": "Out",
-          "updated_at": "2026-12-11T22:06Z",
+          "updated_at": "2026-12-13T22:14Z",
           "injury": "Hamstring",
           "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.",
-          "details": "This will be Brown's seventh straight game on the sidelines, although he has been ramping up his workload at recent practices, so he does appear to be getting close to a return. His next chance to suit up will come Monday in Orlando."
+          "return_date": "2026-12-17",
+          "comment": "Brown (hamstring) is listed as out for Monday's game versus Orlando.",
+          "details": "Brown will miss his eighth consecutive contest because of a hamstring injury. His next opportunity to get back on the floor will come Thursday against Dallas. While Brown remains out of commission, Dominick Barlow (knee), who is probable for Monday, is expected to stay in the starting lineup."
+        },
+        {
+          "id": "3912848",
+          "name": "Dean Wade",
+          "status": "Out",
+          "updated_at": "2026-12-13T22:13Z",
+          "injury": "Hamstring",
+          "side": "Left",
+          "return_date": "2026-12-17",
+          "comment": "Wade (hamstring) won't play in Monday's game against Orlando.",
+          "details": "Wade will miss an eighth consecutive game due to left hamstring injury management. His next chance to play will come against the Mavericks on Thursday."
         },
         {
           "id": "4871141",
@@ -945,7 +956,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-13T20:25Z",
+          "updated_at": "2026-12-13T22:26Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-14",
@@ -1022,13 +1033,13 @@
         {
           "id": "4594327",
           "name": "Keegan Murray",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-13T01:11Z",
+          "status": "Out",
+          "updated_at": "2026-12-13T21:29Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-13",
-          "comment": "Murray (ankle) is listed as questionable for Sunday's game against the Pelicans.",
-          "details": "Murray has been busy recently, as he's played more than 30 minutes in four straight games and in nine of his last 10 outings. He's now questionable to play due to left ankle injury management, and if he's forced to sit out, Leaky Black and Precious Achiuwa would stand to benefit from an increased workload."
+          "return_date": "2026-12-16",
+          "comment": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
+          "details": "Murray will get the night off Sunday and will presumably be back on the floor Wednesday versus the Thunder. Without Murray in the lineup, Leaky Black and Precious Achiuwa are candidates for more minutes."
         },
         {
           "id": "3907387",
@@ -1186,6 +1197,17 @@
       "id": "27",
       "name": "Washington Wizards",
       "players": [
+        {
+          "id": "5174563",
+          "name": "Kyshawn George",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-13T21:58Z",
+          "injury": "Wrist",
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "George (wrist) is listed as questionable for Monday's game against the Celtics.",
+          "details": "George has yet to miss a game this season, though he's in jeopardy of sitting out Monday's road tilt due to a left wrist contusion. Across 25 outings (all starts) in 2026-27, he's averaging 17.8 points, 4.8 rebounds, 4.4 assists, 0.9 steals, 1.3 blocks and 2.6 three-pointers in 33.8 minutes. If George is unable to suit up, Bilal Coulibaly, Khris Middleton and Will Riley could all earn additional opportunities."
+        },
         {
           "id": "4997537",
           "name": "Tristan Vukcevic",

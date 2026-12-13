@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-13T21:29:25.755161+01:00",
+  "updated_at": "2026-12-13T23:44:40.311809+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -80,7 +80,7 @@
     "2026-12-13"
   ],
   "failed_dates": [],
-  "total_games": 364,
+  "total_games": 365,
   "games": [
     {
       "id": "401909088",
@@ -10305,6 +10305,34 @@
       },
       "total_points": 235,
       "margin": -7
+    },
+    {
+      "id": "401910098",
+      "date_utc": "2026-12-13T20:00Z",
+      "home": {
+        "id": "17",
+        "name": "Brooklyn Nets",
+        "score": 105,
+        "periods": [
+          29.0,
+          26.0,
+          22.0,
+          28.0
+        ]
+      },
+      "away": {
+        "id": "2",
+        "name": "Boston Celtics",
+        "score": 115,
+        "periods": [
+          23.0,
+          24.0,
+          44.0,
+          24.0
+        ]
+      },
+      "total_points": 220,
+      "margin": -10
     }
   ]
 }
