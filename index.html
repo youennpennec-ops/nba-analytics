@@ -272,6 +272,34 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 .radar-compact-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:11px}.radar-compact-table th,.radar-compact-table td{white-space:normal!important;overflow-wrap:anywhere;padding:5px 3px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}.radar-compact-table th:nth-child(1){width:29%}.radar-compact-table th:nth-child(2){width:17%}.radar-compact-table th:nth-child(3){width:29%}.radar-compact-table th:nth-child(4){width:25%}.radar-compact-table small,.radar-compact-table strong{display:block;font-size:inherit;line-height:1.4}.radar-compact-table small{color:var(--muted)}.radar-compact-table td:nth-child(3)>strong{color:var(--accent)}.radar-compact-table td:first-child small strong{display:inline}.radar-odds-detail{width:100%;min-width:0;box-sizing:border-box}
 
 #spotsCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px;align-items:start}#spotsCards>.subtitle{grid-column:1/-1}.spot-card{min-width:0;background:#111a26;border:1px solid var(--border);border-radius:10px;padding:10px;display:grid;gap:6px}.spot-match,.spot-absent,.spot-name small,.spot-mean small{font-size:11px;color:var(--muted)}.spot-name{font-size:16px;font-weight:700;line-height:1.2}.spot-market,.spot-mean{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap}.spot-market{background:#192535;padding:6px 8px;border-radius:5px;font-size:13px}.spot-market span{font-size:11px}.spot-market b{font-size:15px}.spot-frequencies{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.spot-freq{background:#192535;border-radius:5px;padding:5px 3px;text-align:center;min-width:0}.spot-freq small,.spot-freq strong{display:block;font-size:10px;line-height:1.4;overflow-wrap:anywhere}.spot-freq small{color:var(--muted)}.spot-highlight strong{color:#22d3ee}.spot-mean{border-top:1px solid var(--border);padding-top:5px;font-size:12px}.spot-mean b{font-size:12px}@media(max-width:600px){#spotsCards{grid-template-columns:1fr}}
+
+@media (min-width: 1024px) {
+  #home .radar-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    align-items: start;
+    gap: 12px;
+  }
+  #home .radar-toolbar .game-selector {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+    overflow: visible;
+  }
+  #home .radar-toolbar .game-selector button {
+    min-width: 0;
+  }
+  #home #spotsCards {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    align-items: stretch;
+  }
+  #home .spot-freq small,
+  #home .spot-freq strong {
+    font-size: 12px;
+  }
+  #home .spot-mean {
+    align-self: end;
+  }
+}
 </style>
 <style>
 #radarCards .mini-stats>div{align-items:center;min-width:0}#radarCards .mini-stats strong{text-align:right;min-width:0}#radarCards .radar-pct{display:block;font-size:.9em;white-space:nowrap;font-weight:600}
