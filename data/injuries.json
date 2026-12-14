@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-14T01:53:33.212636+01:00",
+  "updated_at": "2026-12-14T20:09:19.959050+01:00",
   "teams": [
     {
       "id": "1",
@@ -79,37 +79,37 @@
       "name": "Boston Celtics",
       "players": [
         {
-          "id": "4397424",
-          "name": "Neemias Queta",
+          "id": "4351852",
+          "name": "Mitchell Robinson",
           "status": "Out",
-          "updated_at": "2026-12-13T18:58Z",
+          "updated_at": "2026-12-14T17:43Z",
           "injury": "Rest",
-          "side": null,
-          "return_date": "2026-12-14",
-          "comment": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
-          "details": "Queta will rest Sunday against the Nets, the first game of a back-to-back for the Celtics. He is expected to return to the lineup Monday versus the Wizards. In the meantime, Luka Garza and Mitchell Robinson should split most of the minutes in the middle."
-        },
-        {
-          "id": "4251",
-          "name": "Paul George",
-          "status": "Out",
-          "updated_at": "2026-12-13T18:54Z",
-          "injury": "Rest",
-          "side": null,
-          "return_date": "2026-12-14",
-          "comment": "George (rest) is listed as out for Sunday's game versus the Nets.",
-          "details": "George logged 36 minutes in Friday's NBA Cup win over San Antonio. He was listed as questionable for Sunday's meeting with Brooklyn, though he is now officially ruled out for the first game of a back-to-back. Without George in the equation, Sam Hauser, Baylor Scheierman and Hugo Gonzalez are candidates for more playing time."
+          "side": "Not Specified",
+          "return_date": "2026-12-16",
+          "comment": "Robinson (rest) has been ruled out for Monday's game against the Wizards, per Jack Simone of CelticsBlog reports.",
+          "details": "Robinson will sit out the second leg of Boston's back-to-back after logging 28 minutes Sunday against Brooklyn. Neemias Queta and Luka Garza could absorb additional frontcourt minutes. Robinson's next opportunity to play comes Wednesday against Washington."
         },
         {
           "id": "4066354",
           "name": "Payton Pritchard",
           "status": "Out",
-          "updated_at": "2026-12-13T15:25Z",
+          "updated_at": "2026-12-14T17:38Z",
           "injury": "Personal",
           "side": null,
-          "return_date": "2026-12-14",
-          "comment": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
-          "details": "Pritchard has been on a roll recently, scoring at least 20 points in his last two appearances. He will miss his first game of the 2026-27 campaign Sunday against the Nets, so his next opportunity to return will be Monday versus the Wizards in the first of back-to-back meetings for the clubs. In the meantime, Baylor Scheierman, Hugo Gonzalez and Jordan Walsh are candidates to see more minutes, and all three could be more involved Sunday if Paul George (rest) and Neemias Queta (rest), who are both questionable, don't suit up."
+          "return_date": "2026-12-16",
+          "comment": "Pritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of CelticsBlog reports.",
+          "details": "With Pritchard and Jayson Tatum (rest) unavailable, Derrick White should shoulder additional playmaking responsibilities, while Boston's reserve guards could see expanded workloads. Pritchard's next opportunity to play will come Wednesday in a rematch against Washington."
+        },
+        {
+          "id": "4065648",
+          "name": "Jayson Tatum",
+          "status": "Out",
+          "updated_at": "2026-12-14T17:34Z",
+          "injury": "Rest",
+          "side": null,
+          "return_date": "2026-12-16",
+          "comment": "Tatum (rest) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.",
+          "details": "Tatum will be held out of the second leg of this back-to-back set, though he should be good to go by Wednesday's rematch against Washington. With the star forward sidelined, Baylor Scheierman and Sam Hauser are candidates for increased playing time."
         }
       ]
     },
@@ -118,15 +118,15 @@
       "name": "Brooklyn Nets",
       "players": [
         {
-          "id": "4702670",
-          "name": "Grant Nelson",
+          "id": "4397688",
+          "name": "Trey Murphy III",
           "status": "Out",
-          "updated_at": "2026-12-12T21:49Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2026-12-14",
-          "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
-          "details": "Nelson suffered a right ankle sprain during Brooklyn's most recent game against the Pelicans, and he won't be fully healthy in time to contribute in Sunday's contest. Josh Minott will be the next man up for more minutes while Nelson is out."
+          "updated_at": "2026-12-14T18:06Z",
+          "injury": "Knee",
+          "side": null,
+          "return_date": "2026-12-16",
+          "comment": "Murphy (knees) has been ruled out for Monday's game against the Pistons.",
+          "details": "Murphy will sit out the second leg of this back-to-back set after producing 12 points, four rebounds and three assists across 34 minutes in Sunday's loss to Boston. The 26-year-old swingman's absence will likely open up additional minutes for guys like Egor Demin, Jordan Poole and Keon Ellis. Murphy's next chance to play will come Wednesday against Dallas."
         },
         {
           "id": "3150844",
@@ -176,24 +176,13 @@
         {
           "id": "5044385",
           "name": "Leonard Miller",
-          "status": "Out",
-          "updated_at": "2026-12-13T18:07Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-14T16:57Z",
           "injury": "Illness",
           "side": null,
-          "return_date": "2026-12-14",
-          "comment": "Miller (illness) is listed as out for Sunday's game versus Houston.",
-          "details": "Miller has been sporadically involved during the 2026-27 campaign, most recently logging 12 minutes in the 118-91 loss to Brooklyn on Dec. 7. The 23-year-old has been battling an illness and will miss a second consecutive contest. Miller's next opportunity to play will come Monday versus Miami. In the meantime, Patrick Williams and Noa Essengue are candidates for more playing time."
-        },
-        {
-          "id": "2595516",
-          "name": "Norman Powell",
-          "status": "Out",
-          "updated_at": "2026-12-12T20:37Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2026-12-14",
-          "comment": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
-          "details": "Powell will sit out the first leg of this upcoming back-to-back set, but he should return for Monday's meeting with Miami. With Powell on the inactive list, Buddy Hield could get a start, and there will be more minutes available for Tre Jones and Jordan Hawkins."
+          "return_date": "2026-12-16",
+          "comment": "Miller (illness) is doubtful for Monday's game against the Heat.",
+          "details": "Miller is in danger of missing his second consecutive contest after sitting out Sunday's win over Houston. His potential absence could open additional frontcourt minutes for Matas Buzelis and Jalen Smith. Miller has averaged just 13.5 minutes this season."
         },
         {
           "id": "5095151",
@@ -269,7 +258,7 @@
           "updated_at": "2026-12-13T23:22Z",
           "injury": "Knee",
           "side": "Right",
-          "return_date": "2026-12-16",
+          "return_date": "2026-12-22",
           "comment": "De Larrea (knee) has been ruled out for Monday's game against the Bucks.",
           "details": "De Larrea hasn't played since Oct. 26 due to a right knee sprain, and he should be considered week-to-week until Dallas provides an official update on his recovery progress."
         },
@@ -302,7 +291,7 @@
           "updated_at": "2026-12-01T23:22Z",
           "injury": "Heel",
           "side": "Right",
-          "return_date": "2026-12-19",
+          "return_date": "2026-12-22",
           "comment": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
           "details": "Biberovic continues to get ruled out 24 hours in advance of tipoff, suggesting he's made little progress in his recovery from right heel bursitis. He should continue to be viewed as week-to-week."
         }
@@ -330,37 +319,37 @@
       "name": "Detroit Pistons",
       "players": [
         {
-          "id": "4278562",
-          "name": "Paul Reed",
-          "status": "Out",
-          "updated_at": "2026-12-12T21:43Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2026-12-14",
-          "comment": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
-          "details": "Reed was forced out of last Saturday's game against the Celtics with a right ankle sprain, and the injury will now officially keep him out for a second consecutive contest. With Jalen Duren (hamstring/ankle) also sidelined, John Collins and Tolu Smith will continue splitting time at the five."
-        },
-        {
           "id": "2596112",
           "name": "Javonte Green",
           "status": "Out",
-          "updated_at": "2026-12-12T21:42Z",
+          "updated_at": "2026-12-14T18:25Z",
           "injury": "Groin",
           "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Green (groin) is out for Sunday's game in Indiana.",
-          "details": "This will be Green's second straight game on the sidelines, which should lead to more minutes for Kevin Huerter and Ronald Holland. Green's next chance to play will come Monday against the Nets."
+          "return_date": "2026-12-16",
+          "comment": "Green (adductor) has been ruled out for Monday's game against the Nets.",
+          "details": "Green will miss a third straight outing due to a left adductor strain. With the veteran forward sidelined, Ronald Holland and Kevin Huerter are candidates for increased playing time."
+        },
+        {
+          "id": "4278562",
+          "name": "Paul Reed",
+          "status": "Out",
+          "updated_at": "2026-12-14T18:23Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2026-12-16",
+          "comment": "Reed (ankle) has been ruled out for Monday's game against the Nets.",
+          "details": "Reed will miss a third consecutive contest due to a sprained right ankle he sustained in the Dec. 5 loss to Boston. With Jalen Duren (hamstring/ankle) expected to join Reed on the inactive list, John Collins and Tolu Smith will likely pick up the slack at center."
         },
         {
           "id": "4433621",
           "name": "Jalen Duren",
           "status": "Out",
-          "updated_at": "2026-12-12T21:40Z",
+          "updated_at": "2026-12-14T18:20Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Duren (ankle) won't play Sunday against the Pacers.",
-          "details": "Duren was recently cleared for on-court work and will be listed as day-to-day moving forward, so while he won't play Sunday, his return appears to be imminent. Paul Reed (ankle) will also miss Sunday's game, so John Collins should get all the run he can handle, and there will be more minutes available for Ronald Holland and Tolu Smith."
+          "return_date": "2026-12-16",
+          "comment": "Duren (hamstring, ankle) is doubtful for Monday's game against the Nets.",
+          "details": "Despite being cleared to resume on-court basketball activities Friday, Duren is unlikely to return Monday. John Collins should continue to shoulder a significant frontcourt workload if Duren remains sidelined. Detroit next hosts Phoenix on Wednesday."
         },
         {
           "id": "4432166",
@@ -454,24 +443,13 @@
         {
           "id": "4396993",
           "name": "Tyrese Haliburton",
-          "status": "Out",
-          "updated_at": "2026-12-13T20:27Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-14T15:13Z",
           "injury": "Calf",
           "side": "Right",
           "return_date": "2026-12-16",
           "comment": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
           "details": "Haliburton will miss Sunday's home tilt against Detroit due to right calf soreness. The absence is his 18th on the season, and it should allow Kelly Oubre to earn another start, while T.J. McConnell will see additional opportunities off the bench."
-        },
-        {
-          "id": "5157066",
-          "name": "Johnny Furphy",
-          "status": "Out",
-          "updated_at": "2026-12-13T16:16Z",
-          "injury": "Knee",
-          "side": null,
-          "return_date": "2026-12-16",
-          "comment": "Furphy (knee) is out for Sunday's game against the Pistons.",
-          "details": "Furphy has yet to suit up for the Pacers this season. His next chance to do so will come Wednesday versus the Warriors."
         },
         {
           "id": "4592829",
@@ -501,17 +479,6 @@
       "id": "12",
       "name": "LA Clippers",
       "players": [
-        {
-          "id": "5108024",
-          "name": "Yanic Konan Niederhauser",
-          "status": "Out",
-          "updated_at": "2026-12-11T01:50Z",
-          "injury": "Toe",
-          "side": "Right",
-          "return_date": "2026-12-13",
-          "comment": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
-          "details": "Niederhauser will now miss his fifth consecutive game due to right toe soreness. Brook Lopez will continue handling the majority of minutes at center, while Isaiah Jackson should keep earning additional opportunities off the bench."
-        },
         {
           "id": "6580",
           "name": "Bradley Beal",
@@ -543,13 +510,13 @@
         {
           "id": "3945274",
           "name": "Luka Doncic",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-11T05:55Z",
+          "status": "Out",
+          "updated_at": "2026-12-14T01:05Z",
           "injury": "Calf",
           "side": "Right",
-          "return_date": "2026-12-14",
-          "comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
-          "details": "Doncic will miss his third outing of the season due to a right calf contusion. Austin Reaves (heel) is off the injury report for Thursday, however, so he'll be tasked with leading the offense in Doncic's absence. Quentin Grimes and Collin Sexton should also see a bump in opportunities, with the former the likely candidate to join the first unit."
+          "return_date": "2026-12-16",
+          "comment": "Doncic (calf) is out for Monday's game against the Pelicans.",
+          "details": "Doncic will miss a second consecutive game due to a right calf contusion after he didn't suit up Thursday against the Jazz. Not having Doncic is a huge blow for the Lakers, as the star guard is averaging 35.9 points, 6.8 rebounds and 7.9 assists per game. Quentin Grimes and Collin Sexton will see more playing time, while Austin Reaves will have a bigger role as the primary playmaker."
         }
       ]
     },
@@ -557,6 +524,17 @@
       "id": "29",
       "name": "Memphis Grizzlies",
       "players": [
+        {
+          "id": "5231919",
+          "name": "Karim Lopez",
+          "status": "Out",
+          "updated_at": "2026-12-14T16:08Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2026-12-16",
+          "comment": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
+          "details": "Lopez will miss a second consecutive contest due to a right hamstring strain. His next chance to play will come Wednesday against the Heat."
+        },
         {
           "id": "4065733",
           "name": "Ty Jerome",
@@ -604,23 +582,6 @@
       ]
     },
     {
-      "id": "14",
-      "name": "Miami Heat",
-      "players": [
-        {
-          "id": "4601025",
-          "name": "Pelle Larsson",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-13T22:14Z",
-          "injury": "Ankle",
-          "side": null,
-          "return_date": "2026-12-14",
-          "comment": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
-          "details": "Larsson didn't play in Saturday's win over the Knicks, and the questionable tag leaves the door open regarding the guard's availability for Monday. If he's unable to suit up, Myron Gardner could remain in the starting lineup as his replacement."
-        }
-      ]
-    },
-    {
       "id": "15",
       "name": "Milwaukee Bucks",
       "players": [
@@ -664,15 +625,37 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
+          "id": "4432247",
+          "name": "Jaylen Clark",
+          "status": "Out",
+          "updated_at": "2026-12-14T18:48Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2026-12-16",
+          "comment": "Clark (hamstring) has been ruled out for Monday's game against Utah.",
+          "details": "Clark appears to be progressing toward a return to action, though he'll still miss a 14th consecutive contest due to a right hamstring strain. He can be considered questionable for Wednesday's game against the Lakers until the Timberwolves offer an update on his status."
+        },
+        {
           "id": "4432847",
           "name": "Terrence Shannon Jr.",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-13T23:58Z",
+          "status": "Out",
+          "updated_at": "2026-12-14T18:46Z",
           "injury": "Wrist",
           "side": "Left",
+          "return_date": "2026-12-16",
+          "comment": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
+          "details": "Shannon will miss a second consecutive contest due to a left wrist contusion, and his next chance to play will come Wednesday against the Lakers. With Jaylen Clark (hamstring) also out, Zyon Pullin, Bones Hyland and Cody Williams are all candidates for increased playing time, especially if LaMelo Ball (ankle) is downgraded from questionable to out."
+        },
+        {
+          "id": "4432816",
+          "name": "LaMelo Ball",
+          "status": "Out",
+          "updated_at": "2026-12-14T15:43Z",
+          "injury": "Ankle",
+          "side": "Left",
           "return_date": "2026-12-14",
-          "comment": "Shannon (wrist) is listed as questionable for Monday's game against the Jazz.",
-          "details": "Shannon missed Saturday's win over the Suns due to a left wrist contusion. If he's forced to miss a second straight outing, Bones Hyland and Zyon Pullin would continue to earn more minutes."
+          "comment": "Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",
+          "details": "Ball remains questionable and still has to go through shootaround and pregame warmups. However, head coach Chris Finch appears hopeful that the star point guard will return Monday. He's missed the last seven games with a sprained left ankle, so it wouldn't be surprising to see Ball face some restrictions."
         },
         {
           "id": "5279133",
@@ -684,28 +667,6 @@
           "return_date": "2026-12-14",
           "comment": "Beringer (knee) is questionable for Monday's game against the Jazz.",
           "details": "Beringer has missed the Timberwolves' last two games, and the questionable tag casts doubt on whether the Frenchman will be available to play Monday. Trey Lyles and Johni Broome would continue to see more minutes if Beringer doesn't suit up."
-        },
-        {
-          "id": "4432816",
-          "name": "LaMelo Ball",
-          "status": "Out",
-          "updated_at": "2026-12-13T23:55Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Ball (ankle) is questionable for Monday's game against the Jazz.",
-          "details": "Ball was cleared for full-contact, 5-on-5 practice Friday, and it remains to be seen whether he'll play Monday, as he was ruled out Saturday against the Suns. The star floor general hasn't played since Nov. 25, and if he doesn't suit up, expect Bones Hyland to get another start at point guard, especially since Terrance Shannon (wrist) is questionable as well."
-        },
-        {
-          "id": "4432247",
-          "name": "Jaylen Clark",
-          "status": "Out",
-          "updated_at": "2026-12-13T23:54Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2026-12-14",
-          "comment": "Clark (hamstring) is listed as questionable for Monday's game against the Jazz.",
-          "details": "Clark is in danger of missing his 14th consecutive game due to a right hamstring strain. If he's forced to sit out again, his next chance to play will come against the Lakers on Wednesday."
         },
         {
           "id": "3934673",
@@ -736,26 +697,26 @@
       "name": "New Orleans Pelicans",
       "players": [
         {
-          "id": "4997538",
-          "name": "Karlo Matkovic",
-          "status": "Out",
-          "updated_at": "2026-12-13T20:22Z",
-          "injury": "Achilles",
-          "side": "Left",
-          "return_date": "2026-12-13",
-          "comment": "Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento.",
-          "details": "Matkovic has missed the last three games, but it appears he's trending toward returning Sunday versus the Kings. The 25-year-old isn't having a productive 2026-27 campaign, averaging 5.6 points and 3.5 rebounds, both career lows, over 16.0 minutes per outing in 20 regular-season appearances."
-        },
-        {
           "id": "4683634",
           "name": "Bennedict Mathurin",
           "status": "Out",
-          "updated_at": "2026-12-13T00:35Z",
+          "updated_at": "2026-12-14T01:08Z",
           "injury": "Foot",
           "side": "Left",
-          "return_date": "2026-12-13",
-          "comment": "Mathurin (foot) is questionable for Sunday's game in Sacramento.",
-          "details": "Mathurin is in danger of missing his fourth consecutive game Sunday. He's been a negligible part of the Pelicans' rotation this season."
+          "return_date": "2026-12-14",
+          "comment": "Mathurin (foot) is out for Sunday's game against the Kings.",
+          "details": "Mathurin was initially listed as questionable for Sunday's game, but the forward will miss a fourth consecutive game while dealing with a nagging foot injury. His next chance to play will come on the second leg of a back-to-back set against the Lakers on Monday."
+        },
+        {
+          "id": "4997538",
+          "name": "Karlo Matkovic",
+          "status": "Out",
+          "updated_at": "2026-12-14T01:07Z",
+          "injury": "Achilles",
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
+          "details": "Matkovic was listed as probable heading into the matchup versus Sacramento, but he'll now miss his fourth consecutive game due to left Achilles tendinitis. Derik Queen will handle the majority of the backup minutes at center. It's worth noting this is the first leg of a back-to-back set for the Pelicans, so Matkovic may have a better shot at suiting up Monday in Los Angeles."
         }
       ]
     },
@@ -767,12 +728,34 @@
           "id": "4431823",
           "name": "Miles McBride",
           "status": "Out",
-          "updated_at": "2026-12-11T21:58Z",
+          "updated_at": "2026-12-14T18:39Z",
           "injury": "Groin",
           "side": null,
+          "return_date": "2026-12-16",
+          "comment": "McBride (groin) has been ruled out for Monday's game against the Rockets.",
+          "details": "McBride will remain sidelined for a second consecutive contest, and his next chance to play will come Wednesday at New Orleans. Tyler Kolek and Jose Alvarado are candidates for increased burn in McBride's stead."
+        },
+        {
+          "id": "6585",
+          "name": "Andre Drummond",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-14T16:32Z",
+          "injury": "Illness",
+          "side": null,
           "return_date": "2026-12-14",
-          "comment": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
-          "details": "McBride is sidelined again after previously dealing with a groin issue, leaving New York without one of its reserve guards for Saturday's matchup. His absence could leave extra backcourt minutes available off the bench for Tyler Kolek."
+          "comment": "Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.",
+          "details": "Drummond presumably woke up under the weather and is now in danger of missing Monday's contest. If the veteran big man is unable to give it a go, James Wiseman would likely see increased burn behind Karl-Anthony Towns."
+        },
+        {
+          "id": "3934672",
+          "name": "Jalen Brunson",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-14T02:54Z",
+          "injury": "Wrist",
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.",
+          "details": "Brunson was a late addition to the injury report, and a final call on his status should be made closer to Monday's 8:30 p.m. ET tipoff. If the star floor general doesn't suit up, the Knicks would be down one of their most dominant offensive players. Names such as Tyler Kolek, Jose Alvarado and Landry Shamet would be in line for bigger roles in the backcourt if Brunson is ruled out."
         },
         {
           "id": "2528426",
@@ -781,7 +764,7 @@
           "updated_at": "2026-12-11T21:56Z",
           "injury": "Foot",
           "side": "Right",
-          "return_date": "2026-12-14",
+          "return_date": "2026-12-16",
           "comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
           "details": "With Clarkson set to remain sidelined, he'll miss another game while dealing with the same foot issue that has cost him multiple recent contests. His absence keeps him off the Knicks' bench mix and preserves extra backcourt minutes for Jose Alvarado."
         }
@@ -794,8 +777,8 @@
         {
           "id": "4222252",
           "name": "Isaiah Hartenstein",
-          "status": "Out",
-          "updated_at": "2026-12-13T19:23Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-14T15:11Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-16",
@@ -859,7 +842,7 @@
           "updated_at": "2026-12-13T21:38Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-28",
+          "return_date": "2026-12-23",
           "comment": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
           "details": "Wagner was forced out of Saturday's 118-100 win over the 76ers due to a sprained left ankle, and he'll now miss an extended period of time because of the injury. The result of his MRI is a positive sign for Wagner, though he should still be considered week-to-week until the Magic provide an update following the star forward's re-evaluation. Anthony Black and Tristan da Silva should see a noticeable uptick in minutes while Wagner is on the shelf."
         },
@@ -881,7 +864,7 @@
           "updated_at": "2026-12-05T17:15Z",
           "injury": "Hamstring",
           "side": "Right",
-          "return_date": "2026-12-14",
+          "return_date": "2026-12-16",
           "comment": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
           "details": "Penda suffered a right hamstring strain in the preseason and has yet to make his regular-season debut. The 21-year-old forward can be considered week-to-week until the Magic offer an update on his progress."
         },
@@ -892,7 +875,7 @@
           "updated_at": "2026-12-05T17:14Z",
           "injury": "Knee",
           "side": "Left",
-          "return_date": "2026-12-14",
+          "return_date": "2026-12-16",
           "comment": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
           "details": "Isaac has yet to make his season debut as he works his way back from a left knee injury. He should continue to be considered week-to-week until the team provides an update on his status."
         },
@@ -903,7 +886,7 @@
           "updated_at": "2026-12-04T17:10Z",
           "injury": "Ankle",
           "side": "Right",
-          "return_date": "2026-12-14",
+          "return_date": "2026-12-16",
           "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
           "details": "It was reported in late November that Banchero was \"right on schedule\" in his recovery from a high-ankle sprain, though it now appears he'll miss more time while ramping up. The star forward can be considered week-to-week until the Magic offer another update on his progress."
         }
@@ -913,6 +896,17 @@
       "id": "20",
       "name": "Philadelphia 76ers",
       "players": [
+        {
+          "id": "3059318",
+          "name": "Joel Embiid",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-14T17:18Z",
+          "injury": "Hip",
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports.",
+          "details": "Embiid was a late addition to the injury report due to left hip soreness, though he still appears likely to suit up Monday. The star center has appeared in four of Philadelphia's last five games, averaging 16.5 points, 9.3 rebounds, 6.3 assists, 1.8 blocks and 1.3 steals in 33.0 minutes per contest during that time."
+        },
         {
           "id": "4870562",
           "name": "Dominick Barlow",
@@ -964,26 +958,26 @@
       "name": "Phoenix Suns",
       "players": [
         {
-          "id": "5203685",
-          "name": "Khaman Maluach",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-14T00:39Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Maluach produced 10 points (4-4 FG, 2-3 FT), seven rebounds and three assists across 25 minutes during Sunday's 121-110 loss to the Rockets.",
-          "details": "Maluach scored in double figures for the second consecutive game while making his second straight start. The second-year center has averaged 8.7 points and 9.0 rebounds while shooting 62.5 percent from the field through three December appearances."
-        },
-        {
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-14T00:39Z",
+          "updated_at": "2026-12-14T18:48Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-16",
-          "comment": "Kennard (back) won't play in Saturday's game against Minnesota.",
-          "details": "Kennard will now miss his second straight outing due to cervical thoracic soreness. Jordan Goodwin and Collin Gillespie should see a boost in minutes off the bench. Kennard's next chance to suit up will come Monday against the Hawks."
+          "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
+          "details": "Kennard is set to miss his third consecutive game due to a cervical thoracic sprain, and it's not a great sign for the Suns to rule him out a full day in advance. Jordan Goodwin and Collin Gillespie should continue earning additional opportunities with Kennard sidelined."
+        },
+        {
+          "id": "5203685",
+          "name": "Khaman Maluach",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-14T00:43Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports.",
+          "details": "Maluach has yet to miss a game this season, but that could change Monday, as the 2025 first-round pick is questionable to play due to a sprained left ankle. He's started the previous four outings, and if Maluach is indeed sidelined, Oso Ighodaro would be the obvious candidate to fill the void in the first unit."
         },
         {
           "id": "4701232",
@@ -1055,8 +1049,8 @@
         {
           "id": "4594327",
           "name": "Keegan Murray",
-          "status": "Out",
-          "updated_at": "2026-12-13T21:29Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-14T15:18Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-16",
@@ -1081,26 +1075,26 @@
       "name": "San Antonio Spurs",
       "players": [
         {
+          "id": "4066259",
+          "name": "De'Aaron Fox",
+          "status": "Out",
+          "updated_at": "2026-12-14T17:28Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2027-01-06",
+          "comment": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+          "details": "Fox suffered the hamstring injury in Friday's NBA Cup Championship loss to the Celtics and is now set for an extended stint on the inactive list. With the veteran point guard sidelined, Dylan Harper (ankle) and Stephon Castle will likely see increased on-ball duties, while Jordan McLaughlin and Ja'Kobi Gillespie could both see increased playing time."
+        },
+        {
           "id": "5037871",
           "name": "Dylan Harper",
-          "status": "Out",
-          "updated_at": "2026-12-13T23:17Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-14T15:17Z",
           "injury": "Ankle",
           "side": "Right",
           "return_date": "2026-12-15",
           "comment": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
           "details": "Harper will sit out Sunday's home tilt due to right ankle soreness. De'Aaron Fox (hamstring) is also sidelined, leaving Stephon Castle and Jordan McLaughlin as the primary playmakers against the Clippers."
-        },
-        {
-          "id": "4066259",
-          "name": "De'Aaron Fox",
-          "status": "Out",
-          "updated_at": "2026-12-12T23:31Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2026-12-15",
-          "comment": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
-          "details": "Fox injured his hamstring during Friday's 109-91 NBA Cup loss to the Celtics and will now miss Sunday's game. His absence should result in more minutes for Jordan McLaughlin and Julian Champagnie. Stephon Castle should also see an uptick in usage sans Fox."
         },
         {
           "id": "4395723",
@@ -1133,13 +1127,24 @@
         {
           "id": "5093267",
           "name": "Collin Murray-Boyles",
-          "status": "Out",
-          "updated_at": "2026-12-13T19:13Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-14T17:56Z",
           "injury": "Lower Leg",
           "side": "Left",
           "return_date": "2026-12-14",
-          "comment": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
-          "details": "Murray-Boyles was listed as questionable. However, he has since been ruled out. It remains unclear if the 21-year-old will be back on the floor Monday in Charlotte, but while he is on the shelf, Nate Bittle and Kyle Anderson could each see some action."
+          "comment": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
+          "details": "With RJ Barrett (hamstring) already ruled out, Murray-Boyles could be in line for additional frontcourt minutes if cleared to play. Scottie Barnes' availability should help stabilize Toronto's frontcourt if Murray-Boyles is unable to suit up."
+        },
+        {
+          "id": "4395625",
+          "name": "RJ Barrett",
+          "status": "Out",
+          "updated_at": "2026-12-14T17:51Z",
+          "injury": "Hamstring",
+          "side": null,
+          "return_date": "2026-12-16",
+          "comment": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
+          "details": "Barrett will be held out of the second leg of this back-to-back set after contributing 16 points, five assists, two rebounds and a steal across 29 minutes in Sunday's loss to the Thunder. With the veteran wing sidelined, Allen Graves, Jamison Battle and Alijah Martin are all candidates to see increased playing time."
         },
         {
           "id": "4431684",
@@ -1165,7 +1170,7 @@
           "updated_at": "2026-12-14T00:08Z",
           "injury": "Knee",
           "side": "Right",
-          "return_date": "2026-12-23",
+          "return_date": "2026-12-14",
           "comment": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.",
           "details": "Jackson started being included in practice in limited fashion Dec. 8, and the upgrade to questionable is another step in the right direction for his availability. The big man hasn't played for the Jazz since Oct. 26, and once he's back in the mix, he should recover his starting role in the frontcourt. Until then, look for Kyle Filipowski, Jaxson Hayes and Josh Okogie to see more playing time as reserves."
         },
@@ -1204,7 +1209,7 @@
           "updated_at": "2026-12-02T20:48Z",
           "injury": "Hip",
           "side": "Left",
-          "return_date": "2026-12-14",
+          "return_date": "2026-12-16",
           "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
           "details": "Vukcevic has yet to make his season debut due to a left hip injury and remains without a clear timetable to return to game action. He can be considered week-to-week moving forward."
         },

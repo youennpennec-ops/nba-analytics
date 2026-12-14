@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-14T01:53:28.261275+01:00",
+  "updated_at": "2026-12-14T20:09:12.827797+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -81,7 +81,7 @@
     "2026-12-14"
   ],
   "failed_dates": [],
-  "total_games": 367,
+  "total_games": 370,
   "games": [
     {
       "id": "401909088",
@@ -10390,6 +10390,92 @@
       },
       "total_points": 230,
       "margin": 14
+    },
+    {
+      "id": "401910101",
+      "date_utc": "2026-12-13T23:00Z",
+      "home": {
+        "id": "4",
+        "name": "Chicago Bulls",
+        "score": 115,
+        "periods": [
+          25.0,
+          30.0,
+          35.0,
+          25.0
+        ]
+      },
+      "away": {
+        "id": "10",
+        "name": "Houston Rockets",
+        "score": 107,
+        "periods": [
+          29.0,
+          24.0,
+          36.0,
+          18.0
+        ]
+      },
+      "total_points": 222,
+      "margin": 8
+    },
+    {
+      "id": "401910102",
+      "date_utc": "2026-12-14T00:00Z",
+      "home": {
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "score": 111,
+        "periods": [
+          15.0,
+          29.0,
+          26.0,
+          27.0,
+          14.0
+        ]
+      },
+      "away": {
+        "id": "12",
+        "name": "LA Clippers",
+        "score": 106,
+        "periods": [
+          36.0,
+          26.0,
+          15.0,
+          20.0,
+          9.0
+        ]
+      },
+      "total_points": 217,
+      "margin": 5
+    },
+    {
+      "id": "401910103",
+      "date_utc": "2026-12-14T02:00Z",
+      "home": {
+        "id": "23",
+        "name": "Sacramento Kings",
+        "score": 110,
+        "periods": [
+          27.0,
+          27.0,
+          24.0,
+          32.0
+        ]
+      },
+      "away": {
+        "id": "3",
+        "name": "New Orleans Pelicans",
+        "score": 122,
+        "periods": [
+          27.0,
+          41.0,
+          24.0,
+          30.0
+        ]
+      },
+      "total_points": 232,
+      "margin": -12
     }
   ]
 }
