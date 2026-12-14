@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-14T20:09:30.127422+01:00",
+  "updated_at": "2026-12-15T00:40:49.366866+01:00",
   "teams": [
     {
       "id": "1",
@@ -179,7 +179,7 @@
             "position": "PF",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T00:06Z"
+            "injury_updated_at": "2026-12-14T23:24Z"
           },
           {
             "id": "5106262",
@@ -367,7 +367,7 @@
             "position": "PG",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T19:04Z"
+            "injury_updated_at": "2026-12-14T19:12Z"
           },
           {
             "id": "2990992",
@@ -564,8 +564,8 @@
             "name": "Alperen Sengun",
             "position": "PF",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-14T19:09Z"
           },
           {
             "id": "3136777",
@@ -598,8 +598,8 @@
             "name": "Alperen Sengun",
             "position": "C",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-14T19:09Z"
           },
           {
             "id": "2991235",
@@ -673,8 +673,8 @@
           "name": "Alperen Sengun",
           "position": "C",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-14T19:09Z"
         }
       ],
       "status": "estimated"
@@ -712,8 +712,8 @@
             "name": "Bronny James",
             "position": "PG",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-14T21:04Z"
           }
         ],
         "sg": [
@@ -778,8 +778,8 @@
             "name": "Bronny James",
             "position": "SG",
             "rank": 8,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-14T21:04Z"
           },
           {
             "id": "4868423",
@@ -1430,8 +1430,8 @@
             "name": "Jaime Jaquez Jr.",
             "position": "SG",
             "rank": 6,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-14T19:12Z"
           },
           {
             "id": "2991043",
@@ -1446,8 +1446,8 @@
             "name": "Gary Trent Jr.",
             "position": "SG",
             "rank": 8,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T23:33Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4397114",
@@ -1472,8 +1472,8 @@
             "name": "Jaime Jaquez Jr.",
             "position": "SF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-14T19:12Z"
           },
           {
             "id": "5164559",
@@ -1520,8 +1520,8 @@
             "name": "Gary Trent Jr.",
             "position": "SF",
             "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T23:33Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4397233",
@@ -1538,8 +1538,8 @@
             "name": "Kyle Kuzma",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T23:30Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-14T19:15Z"
           },
           {
             "id": "4997526",
@@ -1570,8 +1570,8 @@
             "name": "Jaime Jaquez Jr.",
             "position": "PF",
             "rank": 5,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-14T19:12Z"
           },
           {
             "id": "4277922",
@@ -1667,20 +1667,20 @@
           "injury_updated_at": null
         },
         {
-          "id": "4432848",
-          "name": "Jaime Jaquez Jr.",
+          "id": "5164559",
+          "name": "Nate Ament",
           "position": "SF",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "3134907",
-          "name": "Kyle Kuzma",
+          "id": "4997526",
+          "name": "Ousmane Dieng",
           "position": "PF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-13T23:30Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "5105623",
@@ -3395,7 +3395,7 @@
             "position": "SG",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-13T22:14Z"
+            "injury_updated_at": "2026-12-14T20:35Z"
           },
           {
             "id": "4873090",
@@ -3429,7 +3429,7 @@
             "position": "SF",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-13T22:14Z"
+            "injury_updated_at": "2026-12-14T20:35Z"
           },
           {
             "id": "4432446",
@@ -3502,8 +3502,8 @@
             "name": "Dominick Barlow",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T22:16Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432446",
@@ -3544,8 +3544,8 @@
             "name": "Joel Embiid",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T17:18Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5105637",
@@ -3560,8 +3560,8 @@
             "name": "Dominick Barlow",
             "position": "C",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T22:16Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432446",
@@ -3627,8 +3627,8 @@
           "name": "Joel Embiid",
           "position": "C",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-14T17:18Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -3659,7 +3659,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T19:04Z"
+            "injury_updated_at": "2026-12-14T23:34Z"
           },
           {
             "id": "4278402",
@@ -3709,7 +3709,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T19:04Z"
+            "injury_updated_at": "2026-12-14T23:34Z"
           },
           {
             "id": "4278402",
@@ -3775,7 +3775,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T19:04Z"
+            "injury_updated_at": "2026-12-14T23:34Z"
           },
           {
             "id": "4888725",
@@ -4328,8 +4328,8 @@
             "name": "Kyshawn George",
             "position": "SG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T21:58Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5104155",
@@ -4418,8 +4418,8 @@
             "name": "Kyshawn George",
             "position": "SF",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T21:58Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5238230",
@@ -4601,8 +4601,8 @@
           "name": "Kyshawn George",
           "position": "SG",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-13T21:58Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "5142718",
@@ -4822,8 +4822,8 @@
             "name": "Collin Murray-Boyles",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T17:56Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-14T22:38Z"
           },
           {
             "id": "5149115",
@@ -4864,8 +4864,8 @@
             "name": "Collin Murray-Boyles",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T17:56Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-14T22:38Z"
           },
           {
             "id": "4431684",
@@ -5359,7 +5359,7 @@
             "position": "SG",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T01:08Z"
+            "injury_updated_at": "2026-12-14T20:51Z"
           },
           {
             "id": "3907823",
@@ -5433,7 +5433,7 @@
             "position": "SF",
             "rank": 6,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T01:08Z"
+            "injury_updated_at": "2026-12-14T20:51Z"
           }
         ],
         "pf": [
@@ -5491,7 +5491,7 @@
             "position": "PF",
             "rank": 7,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T01:07Z"
+            "injury_updated_at": "2026-12-14T20:48Z"
           },
           {
             "id": "4683742",
@@ -5557,7 +5557,7 @@
             "position": "C",
             "rank": 6,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T01:07Z"
+            "injury_updated_at": "2026-12-14T20:48Z"
           },
           {
             "id": "4683742",
@@ -6084,8 +6084,8 @@
             "name": "Leonard Miller",
             "position": "SF",
             "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T16:57Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-14T21:58Z"
           },
           {
             "id": "5095151",
@@ -6150,8 +6150,8 @@
             "name": "Leonard Miller",
             "position": "PF",
             "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T16:57Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-14T21:58Z"
           },
           {
             "id": "5105555",
@@ -6200,8 +6200,8 @@
             "name": "Leonard Miller",
             "position": "C",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T16:57Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-14T21:58Z"
           },
           {
             "id": "5105555",
@@ -6266,8 +6266,8 @@
             "name": "Kyrie Irving",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T23:28Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-14T23:04Z"
           },
           {
             "id": "4896372",
@@ -6546,8 +6546,8 @@
             "name": "Moussa Cisse",
             "position": "C",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T23:25Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4683688",
@@ -6561,12 +6561,12 @@
       },
       "lineup": [
         {
-          "id": "6442",
-          "name": "Kyrie Irving",
+          "id": "4896372",
+          "name": "Walter Clayton Jr.",
           "position": "PG",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-13T23:28Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "3138160",
@@ -6829,7 +6829,7 @@
             "position": "C",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T18:20Z"
+            "injury_updated_at": "2026-12-14T22:39Z"
           },
           {
             "id": "4278562",
