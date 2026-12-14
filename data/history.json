@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-13T23:44:40.311809+01:00",
+  "updated_at": "2026-12-14T01:53:28.261275+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -77,10 +77,11 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
   "failed_dates": [],
-  "total_games": 365,
+  "total_games": 367,
   "games": [
     {
       "id": "401909088",
@@ -10333,6 +10334,62 @@
       },
       "total_points": 220,
       "margin": -10
+    },
+    {
+      "id": "401910099",
+      "date_utc": "2026-12-13T20:30Z",
+      "home": {
+        "id": "25",
+        "name": "Oklahoma City Thunder",
+        "score": 116,
+        "periods": [
+          27.0,
+          32.0,
+          26.0,
+          31.0
+        ]
+      },
+      "away": {
+        "id": "28",
+        "name": "Toronto Raptors",
+        "score": 110,
+        "periods": [
+          26.0,
+          28.0,
+          34.0,
+          22.0
+        ]
+      },
+      "total_points": 226,
+      "margin": 6
+    },
+    {
+      "id": "401910100",
+      "date_utc": "2026-12-13T22:00Z",
+      "home": {
+        "id": "11",
+        "name": "Indiana Pacers",
+        "score": 122,
+        "periods": [
+          23.0,
+          41.0,
+          29.0,
+          29.0
+        ]
+      },
+      "away": {
+        "id": "8",
+        "name": "Detroit Pistons",
+        "score": 108,
+        "periods": [
+          24.0,
+          29.0,
+          28.0,
+          27.0
+        ]
+      },
+      "total_points": 230,
+      "margin": 14
     }
   ]
 }

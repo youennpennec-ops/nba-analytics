@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-13T23:44:49.216999+01:00",
+  "updated_at": "2026-12-14T01:53:38.085271+01:00",
   "teams": [
     {
       "id": "10",
@@ -2032,8 +2032,8 @@
             "name": "Dylan Harper",
             "position": "PG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T23:30Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T23:17Z"
           },
           {
             "id": "3134916",
@@ -2090,8 +2090,8 @@
             "name": "Dylan Harper",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T23:30Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T23:17Z"
           },
           {
             "id": "3134916",
@@ -2116,8 +2116,8 @@
             "name": "Dylan Harper",
             "position": "SF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T23:30Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-13T23:17Z"
           },
           {
             "id": "4592479",
@@ -2182,8 +2182,8 @@
             "name": "Tobias Harris",
             "position": "PF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-12T23:24Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4592479",
@@ -2248,8 +2248,8 @@
             "name": "Victor Wembanyama",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-12T23:27Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3064560",
@@ -2279,12 +2279,12 @@
       },
       "lineup": [
         {
-          "id": "5037871",
-          "name": "Dylan Harper",
+          "id": "3134916",
+          "name": "Jordan McLaughlin",
           "position": "PG",
-          "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-12T23:30Z"
+          "rank": 3,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4845367",
@@ -2315,8 +2315,8 @@
           "name": "Victor Wembanyama",
           "position": "C",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-12T23:27Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -2832,8 +2832,8 @@
             "name": "Kawhi Leonard",
             "position": "SF",
             "rank": 8,
-            "status": "Out",
-            "injury_updated_at": "2026-12-12T17:10Z"
+            "status": null,
+            "injury_updated_at": null
           }
         ],
         "pf": [
