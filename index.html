@@ -327,6 +327,8 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
   #formCards .reg-matrix thead th:first-child,
   #formCards th[scope="row"] { position: sticky; left: 0; z-index: 1; background: var(--panel); }
 }
+
+.spot-summary { margin: 4px 0 8px; padding: 8px 10px; background: var(--panel); border-left: 3px solid var(--spot-color); line-height: 1.4; }
 </style>
 <style>
 #radarCards .mini-stats>div{align-items:center;min-width:0}#radarCards .mini-stats strong{text-align:right;min-width:0}#radarCards .radar-pct{display:block;font-size:.9em;white-space:nowrap;font-weight:600}
@@ -1169,11 +1171,40 @@ function spotAnalysis({q,l,plus}){
   }
   return count?num(36*total/minutes)+' ('+count+' MJ)':'—';
  };
+ const summarizeSample=sample=>{
+  let total=0, minutes=0, count=0;
+  for(const {player} of sample){
+   const min=playerValue(player,"MIN"),value=playerValue(player,q.key);
+   if(min===null||min<=0||value===null)continue;
+   total+=value;
+   minutes+=min;
+   count++;
+  }
+  return count?{mean:total/count,min:minutes/count,rate:36*total/minutes,count}:null;
+ };
+ const before=summarizeSample(withMate), after=summarizeSample(without);
+ let summary="Comparaison indisponible : la statistique et les minutes doivent être renseignées dans les deux groupes.";
+ if(before&&after){
+  const delta=after.mean-before.mean;
+  const timeEffect=(after.min-before.min)*(before.rate+after.rate)/72;
+  const rateEffect=(after.rate-before.rate)*(before.min+after.min)/72;
+  const signed=x=>(x>0?"+":"")+num(x);
+  let reading="Production par match stable";
+  if(Math.abs(delta)>=0.1){
+   const direction=delta>0?"Hausse":"Baisse";
+   const sign=Math.sign(delta);
+   if(timeEffect*sign>0&&rateEffect*sign>0&&Math.abs(timeEffect)<2*Math.abs(rateEffect)&&Math.abs(rateEffect)<2*Math.abs(timeEffect))reading=direction+" liée aux deux facteurs";
+   else reading=direction+" surtout liée "+(Math.abs(timeEffect)>=Math.abs(rateEffect)?"au temps de jeu":"à la production par 36 min");
+  }
+  summary=reading+" · "+spotStats[q.key]+" par match : "+signed(delta)+
+   " (temps de jeu : "+signed(timeEffect)+" ; production par 36 min : "+signed(rateEffect)+"). "+
+   "Avec : "+before.count+" MJ · Sans : "+after.count+" MJ.";
+ }
  const table=(headers,data)=>'<div class="reg-matrix-scroll"><table class="reg-matrix"><thead><tr>'+
   headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join("")+'</tr></thead><tbody>'+
   data.map(([label,...cells])=>'<tr><th scope="row">'+esc(label)+'</th>'+cells.map(c=>'<td>'+esc(c)+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
  const venue=String(game.home.id)===q.teamId?"Domicile":"Extérieur";
- return '<h4>Fréquence du palier</h4>'+table(["5 derniers","10 derniers","Saison","Domicile","Extérieur"],
+ return '<p class="spot-summary"><strong>Lecture du spot</strong><br>'+esc(summary)+'</p><h4>Fréquence du palier</h4>'+table(["5 derniers","10 derniers","Saison","Domicile","Extérieur"],
   [[freq(l5),freq(l10),freq(rows),freq(home),freq(away)]])+ '<small>Lieu du match à venir · '+venue+'</small>'+
   '<h4>Temps de jeu et production</h4>'+table(["Indicateur","5 derniers","10 derniers","Saison"],[
    ["Minutes / match",... [l5,l10,rows].map(sample=>avg(sample,"MIN"))],
