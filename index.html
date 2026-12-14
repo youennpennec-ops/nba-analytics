@@ -1108,7 +1108,7 @@ function showRadarView(id){
  for(const [button,view] of [["palView","radarReg"],["radarForm","radarForm"]])el(button).classList.toggle("nav-active",id===view);
  if(id==="radarReg")renderRegularity();if(id==="radarForm")renderForm();if(id==="radarChanges")renderChanges();if(id==="radarSpots")renderSpots();
 }
-for(const [button,view] of [["radarAbs","radarSpots"],["radarReg","radarReg"],["absView","radarAbs"],["palView","radarReg"],["radarForm","radarForm"]])el(button).onclick=()=>showRadarView(view);
+for(const [button,view] of [["radarAbs","radarSpots"],["radarReg","radarReg"],["palView","radarReg"],["radarForm","radarForm"]])el(button).onclick=()=>showRadarView(view);
 showRadarView("radarSpots");
 el("radarSample").onchange=renderRadar;el("radarRefresh").onclick=refreshRadar;
 el("radarCards").onclick=e=>{const b=e.target.closest("[data-radar-game]");if(b){openMatch(b.dataset.radarGame);el("impactTab").click()}};
