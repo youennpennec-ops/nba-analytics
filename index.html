@@ -910,7 +910,7 @@ async function refreshRadar(){
  const values=ms=>ms.flatMap(m=>m.players.filter(q=>String(q.team_id)===id&&String(q.id)===pid&&!q.did_not_play).map(q=>playerValue(q,key))).filter(v=>v!==null);
  const a=values(yes),b=values(no);if(!a.length||!b.length)continue;
  const x=a.reduce((s,v)=>s+v,0)/a.length,y=b.reduce((s,v)=>s+v,0)/b.length;
- rows.push({game:String(g.id),pid,aid,team:team.abbreviation,name,absent:absent.name,key,nWith:a.length,nWithout:b.length,withMean:x,withoutMean:y,withValues:a,withoutValues:b,recent:values(games),delta:x?(y-x)/x:null,starter:starters.has(pid),match:g.away.abbreviation+" – "+g.home.abbreviation,time:g.time_fr});
+ rows.push({game:String(g.id),pid,aid,teamId:id,team:team.abbreviation,name,absent:absent.name,key,nWith:a.length,nWithout:b.length,withMean:x,withoutMean:y,withValues:a,withoutValues:b,recent:values(games),delta:x?(y-x)/x:null,starter:starters.has(pid),match:g.away.abbreviation+" – "+g.home.abbreviation,time:g.time_fr});
  }
  }
  }
@@ -1138,10 +1138,59 @@ function renderSpots(){
  }
  renderFrequencyColumns(el("spotsCards"),items);
 }
+function spotAnalysis({q,l,plus}){
+ const game=upcomingRadarGames().find(g=>String(g.id)===q.game);
+ if(!game||!history||!radarPlayerHistory)return '<p class="subtitle">Historique détaillé indisponible.</p>';
+ const esc=value=>escapeHTML(String(value));
+ const rows=[];
+ for(const match of history){
+  const home=String(match.home.id)===q.teamId;
+  if((!home&&String(match.away.id)!==q.teamId)||Date.parse(match.date_utc)>=Date.parse(game.date_utc)||Date.parse(match.date_utc)>Date.now())continue;
+  const players=radarPlayerHistory.get(String(match.id))?.players;
+  const player=players?.find(p=>String(p.team_id)===q.teamId&&String(p.id)===q.pid&&!p.did_not_play);
+  if(!player)continue;
+  const mate=players.find(p=>String(p.team_id)===q.teamId&&String(p.id)===q.aid);
+  rows.push({player,home,withMate:Boolean(mate&&!mate.did_not_play),date:Date.parse(match.date_utc)});
+ }
+ rows.sort((a,b)=>b.date-a.date);
+ const l5=rows.slice(0,5),l10=rows.slice(0,10),home=rows.filter(r=>r.home),away=rows.filter(r=>!r.home);
+ const withMate=rows.filter(r=>r.withMate),without=rows.filter(r=>!r.withMate);
+ const values=(sample,key)=>sample.map(r=>playerValue(r.player,key)).filter(value=>value!==null);
+ const freq=sample=>radarFrequency(values(sample,q.key),l.line,plus);
+ const avg=(sample,key)=>regAvg(values(sample,key));
+ const per36=(sample,key)=>{
+  let total=0,minutes=0,count=0;
+  for(const {player} of sample){
+   const min=playerValue(player,"MIN"),value=playerValue(player,key);
+   if(min===null||min<=0||value===null)continue;
+   total+=value;
+   minutes+=min;
+   count++;
+  }
+  return count?num(36*total/minutes)+' ('+count+' MJ)':'—';
+ };
+ const table=(headers,data)=>'<div class="reg-matrix-scroll"><table class="reg-matrix"><thead><tr>'+
+  headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join("")+'</tr></thead><tbody>'+
+  data.map(([label,...cells])=>'<tr><th scope="row">'+esc(label)+'</th>'+cells.map(c=>'<td>'+esc(c)+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
+ const venue=String(game.home.id)===q.teamId?"Domicile":"Extérieur";
+ return '<h4>Fréquence du palier</h4>'+table(["5 derniers","10 derniers","Saison","Domicile","Extérieur"],
+  [[freq(l5),freq(l10),freq(rows),freq(home),freq(away)]])+ '<small>Lieu du match à venir · '+venue+'</small>'+
+  '<h4>Temps de jeu et production</h4>'+table(["Indicateur","5 derniers","10 derniers","Saison"],[
+   ["Minutes / match",... [l5,l10,rows].map(sample=>avg(sample,"MIN"))],
+   ...["PTS","REB","AST"].map(key=>[key+" / 36",...[l5,l10,rows].map(sample=>per36(sample,key))])
+  ])+'<h4>Impact de l’absence · '+esc(q.absent)+'</h4>'+
+  table(["Indicateur","Avec","Sans"],[
+   ["Fréquence du palier",freq(withMate),freq(without)],
+   ["Moyenne · "+spotStats[q.key],avg(withMate,q.key),avg(without,q.key)],
+   ["Minutes / match",avg(withMate,"MIN"),avg(without,"MIN")],
+   ...["PTS","REB","AST"].map(key=>[key+" / 36",per36(withMate,key),per36(without,key)])
+  ])+'<small>Sans = aucune participation enregistrée. Les écarts décrivent les matchs disponibles.</small>';
+}
 function renderFrequencyColumns(target,items,historical=false){
  const esc = value => escapeHTML(String(value));
  items.sort((a,b) => b.frequency-a.frequency || b.q.nWithout-a.q.nWithout || b.gap-a.gap || b.recent-a.recent || a.q.name.localeCompare(b.q.name,"fr"));
- const card = ({q,l,plus,odds,hits}, best) => {
+ const card = (item, best) => {
+  const {q,l,plus,odds,hits}=item;
   const freq = (label,values) => '<div class="spot-freq"><small>'+label+'</small><strong>'+esc(radarFrequency(values,l.line,plus))+'</strong></div>';
   const market = (plus?"Plus de ":"Moins de ")+l.line.toLocaleString("fr-FR")+" · "+spotStats[q.key];
   return '<details class="spot-card'+(best ? ' spot-first' : '')+'"><summary>'+
@@ -1150,7 +1199,7 @@ function renderFrequencyColumns(target,items,historical=false){
    '<span><small>Betclic</small><strong>'+esc([...odds].map(v=>v.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})).join(" / "))+'</strong></span></summary>'+
    '<div class="spot-detail"><div class="spot-match">'+esc(q.match+' · '+q.time+(historical?'':' · Sans '+q.absent))+'</div>'+
    '<div class="spot-frequencies">'+(historical?freq("Période",q.withoutValues):freq("Sans",q.withoutValues)+freq("Avec",q.withValues))+freq("5 MJ",q.recent.slice(0,5))+freq("10 MJ",q.recent.slice(0,10))+'</div>'+
-   (historical?'':'<div class="spot-mean"><small>Moy. avec → sans</small><strong>'+esc(num(q.withMean)+' → '+num(q.withoutMean))+'</strong></div>')+'</div></details>';
+   (historical?'':'<div class="spot-mean"><small>Moy. avec → sans</small><strong>'+esc(num(q.withMean)+' → '+num(q.withoutMean))+'</strong></div>')+(historical?'':'<div class="spot-analysis" data-analysis-index="'+item.analysisIndex+'"></div>')+'</div></details>';
  };
  const column = (plus,label) => {
   const candidates = items.filter(item => item.plus === plus);
@@ -1165,7 +1214,14 @@ function renderFrequencyColumns(target,items,historical=false){
   return '<section class="spot-column'+(plus?'':' spot-under')+'"><h3>'+label+'</h3>'+
    (candidates.length ? card(candidates[0],true)+'<h4>Paliers par joueur</h4>'+groups : '<p class="subtitle">Aucun spot correspondant aux filtres.</p>')+'</section>';
  };
+ items.forEach((item,index)=>item.analysisIndex=index);
  target.innerHTML = column(true,"Over · Plus de")+column(false,"Under · Moins de");
+ if(!historical){
+  for(const detail of target.querySelectorAll(".spot-card"))detail.ontoggle=()=>{
+   const panel=detail.querySelector(".spot-analysis");
+   if(detail.open&&!panel.hasChildNodes())panel.innerHTML=spotAnalysis(items[Number(panel.dataset.analysisIndex)]);
+  };
+ }
 }
 let regFrequencyMin = 100;
 function renderRegFrequencies(){
