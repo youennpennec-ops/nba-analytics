@@ -1144,6 +1144,7 @@ function spotAnalysis({q,l,plus}){
  const game=upcomingRadarGames().find(g=>String(g.id)===q.game);
  if(!game||!history||!radarPlayerHistory)return '<p class="subtitle">Historique détaillé indisponible.</p>';
  const esc=value=>escapeHTML(String(value));
+ const opponent=String(game.home.id)===q.teamId?game.away:game.home;
  const rows=[];
  for(const match of history){
   const home=String(match.home.id)===q.teamId;
@@ -1152,7 +1153,7 @@ function spotAnalysis({q,l,plus}){
   const player=players?.find(p=>String(p.team_id)===q.teamId&&String(p.id)===q.pid&&!p.did_not_play);
   if(!player)continue;
   const mate=players.find(p=>String(p.team_id)===q.teamId&&String(p.id)===q.aid);
-  rows.push({player,home,withMate:Boolean(mate&&!mate.did_not_play),date:Date.parse(match.date_utc)});
+  rows.push({player,home,opponentId:String((home?match.away:match.home).id),withMate:Boolean(mate&&!mate.did_not_play),date:Date.parse(match.date_utc)});
  }
  rows.sort((a,b)=>b.date-a.date);
  const l5=rows.slice(0,5),l10=rows.slice(0,10),home=rows.filter(r=>r.home),away=rows.filter(r=>!r.home);
@@ -1204,8 +1205,28 @@ function spotAnalysis({q,l,plus}){
   headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join("")+'</tr></thead><tbody>'+
   data.map(([label,...cells])=>'<tr><th scope="row">'+esc(label)+'</th>'+cells.map(c=>'<td>'+esc(c)+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
  const venue=String(game.home.id)===q.teamId?"Domicile":"Extérieur";
+ const headToHead=rows.filter(row=>row.opponentId===String(opponent.id));
+ const dateLabel=new Intl.DateTimeFormat("fr-FR",{timeZone:"Europe/Paris",day:"2-digit",month:"2-digit"});
+ const headToHeadHTML=headToHead.length
+  ? '<p>Palier · '+esc(freq(headToHead))+' · Moyenne '+esc(avg(headToHead,q.key))+'</p>'+
+    table(["Date","Lieu",spotStats[q.key],"Minutes"],headToHead.slice(0,5).map(row=>[
+     dateLabel.format(row.date),row.home?"Domicile":"Extérieur",avg([row],q.key),avg([row],"MIN")
+    ]))
+  : '<p class="subtitle">Aucune confrontation disponible avec son équipe actuelle cette saison.</p>';
+ const lineup=liveCache?.lineups.teams.find(team=>String(team.id)===q.teamId)?.lineup;
+ const position=lineup?.find(player=>String(player.id)===q.pid)?.position;
+ const positionNames={PG:["Meneurs","point guards"],SG:["Arrières","shooting guards"],SF:["Ailiers","small forwards"],PF:["Ailiers forts","power forwards"],C:["Pivots","centers"]};
+ const markets={PTS:"points",REB:"rebounds",AST:"assists","3PM":"three pointers made",PR:"points plus rebounds",PA:"points plus assists",RA:"rebounds plus assists",PRA:"points plus rebounds plus assists"};
+ const role=positionNames[position];
+ const query=role&&markets[q.key] ? "starting "+role[1]+" "+markets[q.key]+" per game against "+opponent.name+" this season" : "";
+ const positionHTML=query
+  ? '<p>'+esc(role[0])+' titulaires contre '+esc(opponent.name)+' · poste estimé d’après le cinq ESPN.</p>'+
+    '<a href="https://www.statmuse.com/nba/ask/'+encodeURIComponent(query)+'" target="_blank" rel="noopener noreferrer">Voir les statistiques adverses à ce poste sur StatMuse</a>'
+  : '<p class="subtitle">Poste estimé indisponible pour cette comparaison.</p>';
  return '<p class="spot-summary"><strong>Lecture du spot</strong><br>'+esc(summary)+'</p><h4>Fréquence du palier</h4>'+table(["5 derniers","10 derniers","Saison","Domicile","Extérieur"],
   [[freq(l5),freq(l10),freq(rows),freq(home),freq(away)]])+ '<small>Lieu du match à venir · '+venue+'</small>'+
+  '<h4>Face à '+esc(opponent.name)+'</h4>'+headToHeadHTML+
+  '<h4>Adversaire par poste</h4>'+positionHTML+
   '<h4>Temps de jeu et production</h4>'+table(["Indicateur","5 derniers","10 derniers","Saison"],[
    ["Minutes / match",... [l5,l10,rows].map(sample=>avg(sample,"MIN"))],
    ...["PTS","REB","AST"].map(key=>[key+" / 36",...[l5,l10,rows].map(sample=>per36(sample,key))])
