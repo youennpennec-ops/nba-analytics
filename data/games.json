@@ -2,284 +2,59 @@
   "version": "0.1.0",
   "source": "ESPN",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-12-15T04:26:10.159747+01:00",
-  "night": "2026-12-14",
-  "total_games": 11,
+  "updated_at": "2026-12-15T16:25:28.424584+01:00",
+  "night": "2026-12-15",
+  "total_games": 2,
   "games": [
     {
-      "id": "401910104",
-      "date_utc": "2026-12-15T00:00:00+00:00",
-      "date_fr": "2026-12-15T01:00:00+01:00",
-      "time_fr": "01:00",
+      "id": "401910115",
+      "date_utc": "2026-12-16T01:00:00+00:00",
+      "date_fr": "2026-12-16T02:00:00+01:00",
+      "time_fr": "02:00",
       "home": {
-        "id": "30",
-        "name": "Charlotte Hornets",
-        "abbreviation": "CHA",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-        "color": "008ca8",
-        "score": "110"
+        "id": "5",
+        "name": "Cleveland Cavaliers",
+        "abbreviation": "CLE",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+        "color": "860038",
+        "score": "0"
       },
       "away": {
-        "id": "28",
-        "name": "Toronto Raptors",
-        "abbreviation": "TOR",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "color": "d91244",
-        "score": "99"
-      },
-      "status": "STATUS_FINAL",
-      "completed": true,
-      "venue": "Spectrum Center"
-    },
-    {
-      "id": "401910105",
-      "date_utc": "2026-12-15T00:00:00+00:00",
-      "date_fr": "2026-12-15T01:00:00+01:00",
-      "time_fr": "01:00",
-      "home": {
-        "id": "8",
-        "name": "Detroit Pistons",
-        "abbreviation": "DET",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "color": "1d428a",
-        "score": "106"
-      },
-      "away": {
-        "id": "17",
-        "name": "Brooklyn Nets",
-        "abbreviation": "BKN",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "abbreviation": "SA",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
         "color": "000000",
-        "score": "108"
+        "score": "0"
       },
-      "status": "STATUS_FINAL",
-      "completed": true,
-      "venue": "Little Caesars Arena"
-    },
-    {
-      "id": "401910106",
-      "date_utc": "2026-12-15T00:00:00+00:00",
-      "date_fr": "2026-12-15T01:00:00+01:00",
-      "time_fr": "01:00",
-      "home": {
-        "id": "19",
-        "name": "Orlando Magic",
-        "abbreviation": "ORL",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-        "color": "0150b5",
-        "score": "133"
-      },
-      "away": {
-        "id": "20",
-        "name": "Philadelphia 76ers",
-        "abbreviation": "PHI",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "color": "1d428a",
-        "score": "101"
-      },
-      "status": "STATUS_FINAL",
-      "completed": true,
-      "venue": "Kia Center"
-    },
-    {
-      "id": "401910107",
-      "date_utc": "2026-12-15T00:30:00+00:00",
-      "date_fr": "2026-12-15T01:30:00+01:00",
-      "time_fr": "01:30",
-      "home": {
-        "id": "2",
-        "name": "Boston Celtics",
-        "abbreviation": "BOS",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "color": "008348",
-        "score": "134"
-      },
-      "away": {
-        "id": "27",
-        "name": "Washington Wizards",
-        "abbreviation": "WSH",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "color": "e31837",
-        "score": "103"
-      },
-      "status": "STATUS_FINAL",
-      "completed": true,
-      "venue": "TD Garden"
-    },
-    {
-      "id": "401910108",
-      "date_utc": "2026-12-15T01:00:00+00:00",
-      "date_fr": "2026-12-15T02:00:00+01:00",
-      "time_fr": "02:00",
-      "home": {
-        "id": "4",
-        "name": "Chicago Bulls",
-        "abbreviation": "CHI",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-        "color": "ce1141",
-        "score": "120"
-      },
-      "away": {
-        "id": "14",
-        "name": "Miami Heat",
-        "abbreviation": "MIA",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "color": "98002e",
-        "score": "125"
-      },
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_SCHEDULED",
       "completed": false,
-      "venue": "United Center"
+      "venue": "Rocket Arena"
     },
     {
-      "id": "401910109",
-      "date_utc": "2026-12-15T01:00:00+00:00",
-      "date_fr": "2026-12-15T02:00:00+01:00",
-      "time_fr": "02:00",
+      "id": "401910116",
+      "date_utc": "2026-12-16T04:00:00+00:00",
+      "date_fr": "2026-12-16T05:00:00+01:00",
+      "time_fr": "05:00",
       "home": {
-        "id": "6",
-        "name": "Dallas Mavericks",
-        "abbreviation": "DAL",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "color": "0064b1",
-        "score": "119"
+        "id": "22",
+        "name": "Portland Trail Blazers",
+        "abbreviation": "POR",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "color": "e03a3e",
+        "score": "0"
       },
       "away": {
-        "id": "15",
-        "name": "Milwaukee Bucks",
-        "abbreviation": "MIL",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-        "color": "00471b",
-        "score": "104"
+        "id": "7",
+        "name": "Denver Nuggets",
+        "abbreviation": "DEN",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "color": "0e2240",
+        "score": "0"
       },
-      "status": "STATUS_FINAL",
-      "completed": true,
-      "venue": "American Airlines Center"
-    },
-    {
-      "id": "401910110",
-      "date_utc": "2026-12-15T01:00:00+00:00",
-      "date_fr": "2026-12-15T02:00:00+01:00",
-      "time_fr": "02:00",
-      "home": {
-        "id": "29",
-        "name": "Memphis Grizzlies",
-        "abbreviation": "MEM",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "color": "5d76a9",
-        "score": "123"
-      },
-      "away": {
-        "id": "9",
-        "name": "Golden State Warriors",
-        "abbreviation": "GS",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "color": "fdb927",
-        "score": "115"
-      },
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_SCHEDULED",
       "completed": false,
-      "venue": "FedExForum"
-    },
-    {
-      "id": "401910111",
-      "date_utc": "2026-12-15T01:30:00+00:00",
-      "date_fr": "2026-12-15T02:30:00+01:00",
-      "time_fr": "02:30",
-      "home": {
-        "id": "10",
-        "name": "Houston Rockets",
-        "abbreviation": "HOU",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "color": "ce0e2d",
-        "score": "74"
-      },
-      "away": {
-        "id": "18",
-        "name": "New York Knicks",
-        "abbreviation": "NY",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-        "color": "1d428a",
-        "score": "86"
-      },
-      "status": "STATUS_IN_PROGRESS",
-      "completed": false,
-      "venue": "Toyota Center (Houston)"
-    },
-    {
-      "id": "401910112",
-      "date_utc": "2026-12-15T02:00:00+00:00",
-      "date_fr": "2026-12-15T03:00:00+01:00",
-      "time_fr": "03:00",
-      "home": {
-        "id": "21",
-        "name": "Phoenix Suns",
-        "abbreviation": "PHX",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-        "color": "29127a",
-        "score": "64"
-      },
-      "away": {
-        "id": "1",
-        "name": "Atlanta Hawks",
-        "abbreviation": "ATL",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "color": "c8102e",
-        "score": "58"
-      },
-      "status": "STATUS_IN_PROGRESS",
-      "completed": false,
-      "venue": "Mortgage Matchup Center"
-    },
-    {
-      "id": "401910113",
-      "date_utc": "2026-12-15T02:00:00+00:00",
-      "date_fr": "2026-12-15T03:00:00+01:00",
-      "time_fr": "03:00",
-      "home": {
-        "id": "26",
-        "name": "Utah Jazz",
-        "abbreviation": "UTAH",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "color": "4e008e",
-        "score": "48"
-      },
-      "away": {
-        "id": "16",
-        "name": "Minnesota Timberwolves",
-        "abbreviation": "MIN",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-        "color": "266092",
-        "score": "61"
-      },
-      "status": "STATUS_IN_PROGRESS",
-      "completed": false,
-      "venue": "Delta Center"
-    },
-    {
-      "id": "401910114",
-      "date_utc": "2026-12-15T03:00:00+00:00",
-      "date_fr": "2026-12-15T04:00:00+01:00",
-      "time_fr": "04:00",
-      "home": {
-        "id": "13",
-        "name": "Los Angeles Lakers",
-        "abbreviation": "LAL",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "color": "552583",
-        "score": "22"
-      },
-      "away": {
-        "id": "3",
-        "name": "New Orleans Pelicans",
-        "abbreviation": "NO",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "color": "0a2240",
-        "score": "15"
-      },
-      "status": "STATUS_IN_PROGRESS",
-      "completed": false,
-      "venue": "crypto.com Arena"
+      "venue": "Moda Center"
     }
   ]
 }
