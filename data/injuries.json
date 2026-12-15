@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-15T00:40:40.351739+01:00",
+  "updated_at": "2026-12-15T03:34:04.580751+01:00",
   "teams": [
     {
       "id": "1",
@@ -16,17 +16,6 @@
           "return_date": "2026-12-26",
           "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
           "details": "Johnson suffered the ankle injury in Saturday's win over Portland and is set to join CJ McCollum (calf), Mouhamed Gueye (foot) and Asa Newell (toe) on the inactive list for the time being. Luguentz Dort (shoulder), Aaron Wiggins and Zuby Ejiofor are all candidates for increased playing time in Johnson's stead."
-        },
-        {
-          "id": "4397020",
-          "name": "Luguentz Dort",
-          "status": "Out",
-          "updated_at": "2026-12-14T00:11Z",
-          "injury": "Shoulder",
-          "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Dort (shoulder) is listed as questionable for Monday's game against the Suns.",
-          "details": "Dort has missed the previous two games due to an AC joint sprain in his left shoulder. On Dec. 7, Atlanta stated he would be re-evaluated in seven to 10 days, so there's a good chance the team will provide a firm update on Dort's status and recovery in the very near future."
         },
         {
           "id": "4712863",
@@ -358,28 +347,6 @@
       "name": "Golden State Warriors",
       "players": [
         {
-          "id": "3134903",
-          "name": "Gary Payton II",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-13T22:35Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Payton is questionable for Monday's game against the Grizzlies due to left knee swelling.",
-          "details": "Payton has missed just three games all season, but he hasn't been very effective when he's been available either. Through 21 games, the veteran guard is averaging just 4.6 points, 2.1 rebounds and 0.7 assists in 13.9 minutes per contest."
-        },
-        {
-          "id": "6589",
-          "name": "Draymond Green",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-13T22:26Z",
-          "injury": "Shoulder",
-          "side": "Right",
-          "return_date": "2026-12-14",
-          "comment": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies.",
-          "details": "Green has missed two consecutive games due to a right shoulder impingement, and there's a chance his streak of missed outings extends to three on Monday. If Green is indeed sidelined again, Charles Bassey and Al Horford would handle the minutes at center."
-        },
-        {
           "id": "4432171",
           "name": "Moses Moody",
           "status": "Out",
@@ -419,6 +386,17 @@
       "name": "Houston Rockets",
       "players": [
         {
+          "id": "4871144",
+          "name": "Alperen Sengun",
+          "status": "Out",
+          "updated_at": "2026-12-15T00:36Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-16",
+          "comment": "Sengun (illness) is listed as out for Monday's game against New York.",
+          "details": "Sengun hasn't missed a game in over a month, but he won't play Monday versus the Knicks due to an illness. His next opportunity to get on the court will come Wednesday against Milwaukee. In the meantime, Jabari Smith, Clint Capela and Steven Adams are expected to see work at the five."
+        },
+        {
           "id": "2991230",
           "name": "Fred VanVleet",
           "status": "Out",
@@ -428,17 +406,6 @@
           "return_date": "2026-12-16",
           "comment": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
           "details": "VanVleet will sit out the second leg of Houston's back-to-back for right knee injury management. Reed Sheppard should see increased playing time and ball-handling responsibilities in his absence. VanVleet's next opportunity to return will come Wednesday against Milwaukee."
-        },
-        {
-          "id": "4871144",
-          "name": "Alperen Sengun",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-14T19:09Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-14",
-          "comment": "Sengun (illness) is listed as questionable for Monday's game against New York.",
-          "details": "Sengun may take a seat for the second leg of this back-to-back set after posting 18 points, 11 assists, eight rebounds and a steal in 33 minutes during Sunday's loss to Chicago. If the star big man is ultimately ruled out, Jabari Smith will likely spend more time at the five, while Steven Adams and Clint Capela could also see increased minutes."
         }
       ]
     },
@@ -514,6 +481,17 @@
       "name": "Los Angeles Lakers",
       "players": [
         {
+          "id": "3945274",
+          "name": "Luka Doncic",
+          "status": "Out",
+          "updated_at": "2026-12-15T01:24Z",
+          "injury": "Calf",
+          "side": "Right",
+          "return_date": "2026-12-16",
+          "comment": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports.",
+          "details": "Doncic has already been ruled out Monday, though his return from a bruised right calf appears to be on the horizon. If he gets through Tuesday's workout without issue, he could return as soon as Wednesday in Minnesota."
+        },
+        {
           "id": "4683774",
           "name": "Bronny James",
           "status": "Out",
@@ -523,17 +501,6 @@
           "return_date": "2026-12-16",
           "comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
           "details": "James was a late addition to the injury report, though his absence shouldn't impact the rotation. His next chance to suit up will come Wednesday at Minnesota."
-        },
-        {
-          "id": "3945274",
-          "name": "Luka Doncic",
-          "status": "Out",
-          "updated_at": "2026-12-14T01:05Z",
-          "injury": "Calf",
-          "side": "Right",
-          "return_date": "2026-12-16",
-          "comment": "Doncic (calf) is out for Monday's game against the Pelicans.",
-          "details": "Doncic will miss a second consecutive game due to a right calf contusion after he didn't suit up Thursday against the Jazz. Not having Doncic is a huge blow for the Lakers, as the star guard is averaging 35.9 points, 6.8 rebounds and 7.9 assists per game. Quentin Grimes and Collin Sexton will see more playing time, while Austin Reaves will have a bigger role as the primary playmaker."
         }
       ]
     },
@@ -664,28 +631,6 @@
           "details": "Shannon will miss a second consecutive contest due to a left wrist contusion, and his next chance to play will come Wednesday against the Lakers. With Jaylen Clark (hamstring) also out, Zyon Pullin, Bones Hyland and Cody Williams are all candidates for increased playing time, especially if LaMelo Ball (ankle) is downgraded from questionable to out."
         },
         {
-          "id": "4432816",
-          "name": "LaMelo Ball",
-          "status": "Out",
-          "updated_at": "2026-12-14T15:43Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",
-          "details": "Ball remains questionable and still has to go through shootaround and pregame warmups. However, head coach Chris Finch appears hopeful that the star point guard will return Monday. He's missed the last seven games with a sprained left ankle, so it wouldn't be surprising to see Ball face some restrictions."
-        },
-        {
-          "id": "5279133",
-          "name": "Joan Beringer",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-13T23:57Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Beringer (knee) is questionable for Monday's game against the Jazz.",
-          "details": "Beringer has missed the Timberwolves' last two games, and the questionable tag casts doubt on whether the Frenchman will be available to play Monday. Trey Lyles and Johni Broome would continue to see more minutes if Beringer doesn't suit up."
-        },
-        {
           "id": "3934673",
           "name": "Donte DiVincenzo",
           "status": "Out",
@@ -742,6 +687,17 @@
       "name": "New York Knicks",
       "players": [
         {
+          "id": "3934672",
+          "name": "Jalen Brunson",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-15T02:13Z",
+          "injury": "Wrist",
+          "side": "Left",
+          "return_date": "2026-12-14",
+          "comment": "Brunson went to the locker room during Monday's game against the Rockets after appearing to hurt his wrist, Stefan Bondy of The New York Post reports.",
+          "details": "Brunson was cleared to play through left wrist soreness before tipoff, though this in-game exit creates fresh concern about the injury. Jose Alvarado and Tyler Kolek would presumably be asked to pick up slack in the backcourt if Brunson is unable to return."
+        },
+        {
           "id": "4431823",
           "name": "Miles McBride",
           "status": "Out",
@@ -751,28 +707,6 @@
           "return_date": "2026-12-16",
           "comment": "McBride (groin) has been ruled out for Monday's game against the Rockets.",
           "details": "McBride will remain sidelined for a second consecutive contest, and his next chance to play will come Wednesday at New Orleans. Tyler Kolek and Jose Alvarado are candidates for increased burn in McBride's stead."
-        },
-        {
-          "id": "6585",
-          "name": "Andre Drummond",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-14T16:32Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-14",
-          "comment": "Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.",
-          "details": "Drummond presumably woke up under the weather and is now in danger of missing Monday's contest. If the veteran big man is unable to give it a go, James Wiseman would likely see increased burn behind Karl-Anthony Towns."
-        },
-        {
-          "id": "3934672",
-          "name": "Jalen Brunson",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-14T02:54Z",
-          "injury": "Wrist",
-          "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.",
-          "details": "Brunson was a late addition to the injury report, and a final call on his status should be made closer to Monday's 8:30 p.m. ET tipoff. If the star floor general doesn't suit up, the Knicks would be down one of their most dominant offensive players. Names such as Tyler Kolek, Jose Alvarado and Landry Shamet would be in line for bigger roles in the backcourt if Brunson is ruled out."
         },
         {
           "id": "2528426",
@@ -956,7 +890,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-14T23:34Z",
+          "updated_at": "2026-12-15T02:12Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-16",
@@ -964,15 +898,15 @@
           "details": "Kennard is set to miss his third consecutive game due to a cervical thoracic sprain, and it's not a great sign for the Suns to rule him out a full day in advance. Jordan Goodwin and Collin Gillespie should continue earning additional opportunities with Kennard sidelined."
         },
         {
-          "id": "5203685",
-          "name": "Khaman Maluach",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-14T00:43Z",
+          "id": "5041953",
+          "name": "Koa Peat",
+          "status": "Out",
+          "updated_at": "2026-12-15T00:24Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports.",
-          "details": "Maluach has yet to miss a game this season, but that could change Monday, as the 2025 first-round pick is questionable to play due to a sprained left ankle. He's started the previous four outings, and if Maluach is indeed sidelined, Oso Ighodaro would be the obvious candidate to fill the void in the first unit."
+          "return_date": "2026-12-16",
+          "comment": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
+          "details": "Peat was added to the injury report a few hours before game time, and the team has since downgraded him to out. His absence should have little impact on the rotation Monday night."
         },
         {
           "id": "4701232",
@@ -992,26 +926,37 @@
       "name": "Portland Trail Blazers",
       "players": [
         {
-          "id": "6606",
-          "name": "Damian Lillard",
-          "status": "Out",
-          "updated_at": "2026-12-13T01:56Z",
-          "injury": "Calf",
-          "side": "Right",
-          "return_date": "2026-12-15",
-          "comment": "Lillard (calf) has been ruled out for Saturday's game against the Hawks.",
-          "details": "Lillard is set to miss a seventh consecutive game due to right calf soreness. With Jrue Holiday (shoulder) also sidelined Saturday, Ja Morant and Sidy Cissoko should remain in the starting unit while Scoot Henderson sees additional minutes off the bench."
-        },
-        {
           "id": "3995",
           "name": "Jrue Holiday",
           "status": "Out",
-          "updated_at": "2026-12-12T01:18Z",
+          "updated_at": "2026-12-15T01:11Z",
           "injury": "Shoulder",
           "side": "Left",
+          "return_date": "2026-12-17",
+          "comment": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
+          "details": "Holiday will miss a fourth straight game due to a left shoulder strain. Sidy Cissoko and Scoot Henderson will continue to earn additional minutes with the veteran Holiday sidelined."
+        },
+        {
+          "id": "6606",
+          "name": "Damian Lillard",
+          "status": "Out",
+          "updated_at": "2026-12-15T01:06Z",
+          "injury": "Calf",
+          "side": "Right",
           "return_date": "2026-12-15",
-          "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
-          "details": "Holiday will now miss a third consecutive game after appearing in the first 22 outings of the season. Scoot Henderson and Sidy Cissoko should continue getting extra burn, especially with Damian Lillard (calf) doubtful to play Saturday."
+          "comment": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
+          "details": "Lillard has missed the last seven games. While it seems he's nearing a return, it likely won't come Tuesday against the Nuggets. With Jrue Holiday (shoulder) also sidelined, Ja Morant and Scoot Henderson should handle most of the minutes at the one."
+        },
+        {
+          "id": "4431736",
+          "name": "Toumani Camara",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-15T01:06Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-15",
+          "comment": "Camara (illness) is listed as questionable for Tuesday's game against the Nuggets.",
+          "details": "Camara is battling an illness that could threaten his perfect stretch of attendance to begin the season. Across 25 games in 2026-27, he's averaging 12.8 points, 4.3 rebounds, 1.6 assists, 1.0 steals and 2.6 three pointers in 31.2 minutes."
         },
         {
           "id": "4578893",
@@ -1169,17 +1114,6 @@
       "id": "26",
       "name": "Utah Jazz",
       "players": [
-        {
-          "id": "4277961",
-          "name": "Jaren Jackson Jr.",
-          "status": "Out",
-          "updated_at": "2026-12-14T00:08Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-14",
-          "comment": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.",
-          "details": "Jackson started being included in practice in limited fashion Dec. 8, and the upgrade to questionable is another step in the right direction for his availability. The big man hasn't played for the Jazz since Oct. 26, and once he's back in the mix, he should recover his starting role in the frontcourt. Until then, look for Kyle Filipowski, Jaxson Hayes and Josh Okogie to see more playing time as reserves."
-        },
         {
           "id": "4432811",
           "name": "Josh Green",

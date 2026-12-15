@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-15T00:40:49.366866+01:00",
+  "updated_at": "2026-12-15T03:34:13.966097+01:00",
   "teams": [
     {
       "id": "1",
@@ -94,8 +94,8 @@
             "name": "Luguentz Dort",
             "position": "SG",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-14T00:11Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4431714",
@@ -128,8 +128,8 @@
             "name": "Luguentz Dort",
             "position": "SF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-14T00:11Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4397183",
@@ -194,8 +194,8 @@
             "name": "Luguentz Dort",
             "position": "PF",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-14T00:11Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4397183",
@@ -564,8 +564,8 @@
             "name": "Alperen Sengun",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T19:09Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-15T00:36Z"
           },
           {
             "id": "3136777",
@@ -598,8 +598,8 @@
             "name": "Alperen Sengun",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T19:09Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-15T00:36Z"
           },
           {
             "id": "2991235",
@@ -669,12 +669,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4871144",
-          "name": "Alperen Sengun",
+          "id": "2991235",
+          "name": "Steven Adams",
           "position": "C",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-14T19:09Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -689,7 +689,7 @@
             "position": "PG",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T01:05Z"
+            "injury_updated_at": "2026-12-15T01:24Z"
           },
           {
             "id": "4277811",
@@ -1702,8 +1702,8 @@
             "name": "LaMelo Ball",
             "position": "PG",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-14T15:43Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432847",
@@ -1942,8 +1942,8 @@
             "name": "Joan Beringer",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T23:57Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3136196",
@@ -1973,10 +1973,10 @@
       },
       "lineup": [
         {
-          "id": "4592492",
-          "name": "Bones Hyland",
+          "id": "4432816",
+          "name": "LaMelo Ball",
           "position": "PG",
-          "rank": 3,
+          "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
@@ -2363,7 +2363,7 @@
             "position": "PG",
             "rank": 1,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T02:54Z"
+            "injury_updated_at": "2026-12-15T02:13Z"
           },
           {
             "id": "4277869",
@@ -2594,8 +2594,8 @@
             "name": "Andre Drummond",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T16:32Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432808",
@@ -2614,7 +2614,7 @@
           "position": "PG",
           "rank": 1,
           "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-14T02:54Z"
+          "injury_updated_at": "2026-12-15T02:13Z"
         },
         {
           "id": "3062679",
@@ -3659,7 +3659,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T23:34Z"
+            "injury_updated_at": "2026-12-15T02:27Z"
           },
           {
             "id": "4278402",
@@ -3709,7 +3709,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T23:34Z"
+            "injury_updated_at": "2026-12-15T02:27Z"
           },
           {
             "id": "4278402",
@@ -3775,7 +3775,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-14T23:34Z"
+            "injury_updated_at": "2026-12-15T02:27Z"
           },
           {
             "id": "4888725",
@@ -3832,8 +3832,8 @@
             "name": "Koa Peat",
             "position": "PF",
             "rank": 5,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-15T00:24Z"
           },
           {
             "id": "5105977",
@@ -3866,8 +3866,8 @@
             "name": "Khaman Maluach",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T00:43Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4601023",
@@ -3898,8 +3898,8 @@
             "name": "Koa Peat",
             "position": "C",
             "rank": 5,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-15T00:24Z"
           },
           {
             "id": "5105977",
@@ -3957,8 +3957,8 @@
           "name": "Khaman Maluach",
           "position": "C",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-14T00:43Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -4138,8 +4138,8 @@
             "name": "Jaren Jackson Jr.",
             "position": "PF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-14T00:08Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4684793",
@@ -4212,8 +4212,8 @@
             "name": "Jaren Jackson Jr.",
             "position": "C",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-14T00:08Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4684793",
@@ -4267,10 +4267,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "4684793",
-          "name": "Kyle Filipowski",
+          "id": "4277961",
+          "name": "Jaren Jackson Jr.",
           "position": "PF",
-          "rank": 2,
+          "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
@@ -6992,8 +6992,8 @@
             "name": "Gary Payton II",
             "position": "SG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T22:35Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4897262",
@@ -7050,8 +7050,8 @@
             "name": "Gary Payton II",
             "position": "SF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T22:35Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "2990969",
@@ -7108,8 +7108,8 @@
             "name": "Draymond Green",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T22:26Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4997536",
@@ -7174,8 +7174,8 @@
             "name": "Draymond Green",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-13T22:26Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4397886",
@@ -7249,8 +7249,8 @@
           "name": "Draymond Green",
           "position": "C",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-13T22:26Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
