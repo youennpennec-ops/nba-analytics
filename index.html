@@ -1335,7 +1335,7 @@ function switchLeague(euro){
 }
 elNBA.onclick=()=>switchLeague(false);elEL.onclick=()=>switchLeague(true);
 function elTable(target,headers,rows){const t=document.createElement("table"),head=t.createTHead().insertRow();headers.forEach(v=>{const c=document.createElement("th");c.textContent=v;head.append(c)});const body=t.createTBody();rows.forEach(row=>{const tr=body.insertRow();row.forEach(v=>{tr.insertCell().textContent=v??"—"})});document.getElementById(target).replaceChildren(t)}
-const elData={games:[],rank:[],history:[]};let elSelected=null,elWindow=10,elSplit=false,elBusy=false,elLoaded=false;
+const elData={games:[],rank:[],history:[]};let elSelected=null,elWindow=10,elSplit=false,elBusy=false,elLoaded=false,elCalendarFailed=false;
 const elAPI="https://basketball-analytics-api.youenn-pennec.workers.dev";const elMatchId=new URLSearchParams(location.search).get("elMatch");
 function elAccept(d,k){if(d.competition!=="euroleague"||d.season!=="2026-27")throw Error("Compétition ou saison incorrecte");const rows=d[k==="rank"?"teams":"games"];if(!Array.isArray(rows))throw Error("Format invalide");elData[k]=rows}
 function elFmt(n){return Number.isFinite(n)?n.toFixed(1):"—"}
@@ -1346,7 +1346,16 @@ function elSetPage(page){elPage=page;document.getElementById("elHeading").textCo
 document.querySelectorAll("[data-elpage]").forEach(b=>b.onclick=()=>{if(elMatchId){const u=new URL(location.href);u.searchParams.delete("elMatch");u.searchParams.set("elPage",b.dataset.elpage);location.href=u.href;return}elSetPage(b.dataset.elpage)});
 function elRenderRadar(){const root=document.getElementById("elRadarHome");root.replaceChildren();const make=(tag,txt,parent=root)=>{const e=document.createElement(tag);if(txt!==null)e.textContent=txt;parent.append(e);return e};const tabs=make("div",null);tabs.className="match-tabs";for(const [key,label] of [["abs","Absences & Effectif"],["paliers","Paliers & Forme"]]){const b=elButton(label,()=>{elRadarMode=key;elRenderRadar()});b.classList.toggle("nav-active",key===elRadarMode||(key==="paliers"&&elRadarMode==="forme")||(key==="abs"&&elRadarMode==="retour"));tabs.append(b)}
 const sub=make("div",null);sub.className="match-tabs";const absenceMode=["abs","retour"].includes(elRadarMode);for(const [key,label] of (absenceMode?[["abs","Impact des absences"],["retour","Impact depuis le retour"]]:[["paliers","Paliers individuels"],["forme","Vue comparative de la forme"]])){const b=elButton(label,()=>{elRadarMode=key;elRenderRadar()});b.classList.toggle("nav-active",key===elRadarMode);sub.append(b)}
-make("h2",({abs:"Impact des absences",retour:"Impact depuis le retour",paliers:"Paliers individuels",forme:"Vue comparative de la forme"})[elRadarMode]).className="section-title";const today=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());const games=elData.games.filter(g=>g.date_fr===today).sort((a,b)=>Date.parse(a.date_utc)-Date.parse(b.date_utc));if(!games.length){make("p",elLoaded?"Aucune rencontre aujourd’hui.":"Chargement du calendrier…");return}
+make("h2",({abs:"Impact des absences",retour:"Impact depuis le retour",paliers:"Paliers individuels",forme:"Vue comparative de la forme"})[elRadarMode]).className="section-title";const today=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());const games=elData.games.filter(g=>g.date_fr===today).sort((a,b)=>Date.parse(a.date_utc)-Date.parse(b.date_utc));if(!games.length){
+ if(elLoaded){make("p","Aucune rencontre aujourd’hui.");return}
+ if(!elCalendarFailed){make("p","Chargement du calendrier…");return}
+ make("p","Calendrier EuroLeague indisponible. Connecte-toi à Cloudflare, puis réessaie.");
+ const actions=make("div",null);actions.className="match-tabs";
+ const login=make("a","Connexion Cloudflare",actions);
+ login.href=elAPI+"/";login.target="_blank";login.rel="noopener";
+ actions.append(elButton("Réessayer",()=>elRefresh(true)));
+ return;
+}
 const g=games.find(g=>String(g.id)===elRadarGame)||games[0];elRadarGame=String(g.id);const matches=make("div",null);matches.className="game-selector";for(const m of games){const b=elButton("",()=>{elRadarGame=String(m.id);elRenderRadar()});b.setAttribute("aria-pressed",String(m===g));for(const side of ["home","away"]){const t=m[side];if(t.logo?.startsWith("https://sportapi.ai/")){const im=make("img",null,b);im.src=t.logo;im.alt="";im.style.cssText="width:20px;height:20px;object-fit:contain;vertical-align:middle";im.onerror=()=>im.remove()}make("span",t.abbreviation+" ",b)}make("small",m.time_fr,b).style.display="block";matches.append(b)}
 const teams=make("div",null);teams.className="match-tabs";for(const side of ["home","away"]){const b=elButton(g[side].name,()=>{elRadarSide=side;elRenderRadar()});b.setAttribute("aria-pressed",String(side===elRadarSide));teams.append(b)}
 if(absenceMode){make("p","Données de disponibilité et de retour non validées pour cette équipe.").className="subtitle";return}const filters=make("div",null);filters.className="match-tabs";for(const k of ["PTS","REB","AST","PRA","PR","PA","RA","MIN","3PM","STL","BLK"]){const b=elButton(k,()=>{elRadarMetric=k;elRenderRadar()});b.setAttribute("aria-pressed",String(k===elRadarMetric));filters.append(b)}for(const w of [5,10,20]){const b=elButton(w+" MJ",()=>{elRadarWindow=w;elRenderRadar()});b.setAttribute("aria-pressed",String(w===elRadarWindow));filters.append(b)}
@@ -1413,12 +1422,12 @@ async function elFetchPlayers(force=false){if(elPlayerBusy||(!force&&Date.now()-
 const elRefreshInterval=300000;let elLastSuccess=0,elLastAttempt=0,elSourceDate="";
 async function elRefresh(force=false){
  if(elBusy||(!force&&elLoaded&&Date.now()-elLastSuccess<elRefreshInterval))return;
- elBusy=true;elLastAttempt=Date.now();const status=document.getElementById("elStatus");const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),15000);
+ elBusy=true;elLastAttempt=Date.now();elCalendarFailed=false;if(!elLoaded&&!elMatchId&&elPage==="radar")elRenderRadar();const status=document.getElementById("elStatus");const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),15000);
  status.textContent=elLoaded?"Données affichées · synchronisation en arrière-plan…":"Chargement sécurisé…";
  try{
  const results=await Promise.all([["games","games"],["rank","standings"],["history","history"]].map(async ([k,p])=>{const r=await fetch(elAPI+"/euroleague/"+p,{credentials:"include",cache:"no-store",signal:controller.signal});if(!r.ok)throw Error("HTTP "+r.status);const d=await r.json();if(d.competition!=="euroleague"||d.season!=="2026-27"||!Array.isArray(d[k==="rank"?"teams":"games"]))throw Error("Format invalide");return [k,d]}));
  for(const [k,d] of results)elAccept(d,k);elLoaded=true;elLastSuccess=Date.now();elSourceDate=new Date(results[0][1].updated_at).toLocaleString("fr-FR");elRender();status.textContent="Données source : "+elSourceDate+" · synchronisation automatique";
- }catch(e){status.textContent=elLoaded?"Dernières données conservées · "+elSourceDate+" · nouvelle tentative automatique.":"Connexion indisponible : vérifie la connexion Cloudflare. Nouvelle tentative automatique."}finally{clearTimeout(timer);controller.abort();elBusy=false}
+ }catch(e){elCalendarFailed=true;status.textContent=elLoaded?"Dernières données conservées · "+elSourceDate+" · nouvelle tentative automatique.":"Connexion indisponible : vérifie la connexion Cloudflare. Nouvelle tentative automatique."}finally{clearTimeout(timer);controller.abort();elBusy=false;if(elCalendarFailed&&!elLoaded&&!elMatchId&&elPage==="radar")elRenderRadar()}
 }
 function elAutoRefresh(){if(!document.hidden&&!elPanel.hidden&&Date.now()-elLastAttempt>=(elLoaded?elRefreshInterval:30000))elRefresh()}
 setInterval(elAutoRefresh,15000);
