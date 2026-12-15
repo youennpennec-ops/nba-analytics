@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-15T03:34:04.580751+01:00",
+  "updated_at": "2026-12-15T04:26:19.073375+01:00",
   "teams": [
     {
       "id": "1",
@@ -109,8 +109,8 @@
         {
           "id": "4397688",
           "name": "Trey Murphy III",
-          "status": "Out",
-          "updated_at": "2026-12-14T18:06Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-15T02:45Z",
           "injury": "Knee",
           "side": null,
           "return_date": "2026-12-16",
@@ -687,17 +687,6 @@
       "name": "New York Knicks",
       "players": [
         {
-          "id": "3934672",
-          "name": "Jalen Brunson",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-15T02:13Z",
-          "injury": "Wrist",
-          "side": "Left",
-          "return_date": "2026-12-14",
-          "comment": "Brunson went to the locker room during Monday's game against the Rockets after appearing to hurt his wrist, Stefan Bondy of The New York Post reports.",
-          "details": "Brunson was cleared to play through left wrist soreness before tipoff, though this in-game exit creates fresh concern about the injury. Jose Alvarado and Tyler Kolek would presumably be asked to pick up slack in the backcourt if Brunson is unable to return."
-        },
-        {
           "id": "4431823",
           "name": "Miles McBride",
           "status": "Out",
@@ -890,7 +879,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-15T02:12Z",
+          "updated_at": "2026-12-15T03:06Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-16",
@@ -1078,8 +1067,8 @@
         {
           "id": "5093267",
           "name": "Collin Murray-Boyles",
-          "status": "Out",
-          "updated_at": "2026-12-14T22:38Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-15T02:40Z",
           "injury": "Lower Leg",
           "side": "Left",
           "return_date": "2026-12-16",
@@ -1089,8 +1078,8 @@
         {
           "id": "4395625",
           "name": "RJ Barrett",
-          "status": "Out",
-          "updated_at": "2026-12-14T17:51Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-15T02:40Z",
           "injury": "Hamstring",
           "side": null,
           "return_date": "2026-12-16",
@@ -1114,6 +1103,17 @@
       "id": "26",
       "name": "Utah Jazz",
       "players": [
+        {
+          "id": "5041955",
+          "name": "Darryn Peterson",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-15T03:04Z",
+          "injury": "Thigh",
+          "side": "Right",
+          "return_date": "2026-12-16",
+          "comment": "Peterson has been ruled out for the remainder of Monday's game against Minnesota due to a right adductor injury. He'll end with one point (0-1 FG, 0-1 3Pt, 1-2 FT), one rebound, two assists, one steal and one block in 10 minutes.",
+          "details": "The severity of Peterson's injury remains a mystery at this time, though it's significant enough to keep him sidelined the rest of the game. Look for Svi Mykhailiuk and Brice Sensabaugh to see more opportunities in Peterson's absence."
+        },
         {
           "id": "4432811",
           "name": "Josh Green",
