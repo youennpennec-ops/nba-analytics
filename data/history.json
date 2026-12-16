@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-16T03:53:42.169872+01:00",
+  "updated_at": "2026-12-16T17:23:34.798371+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -83,7 +83,7 @@
     "2026-12-16"
   ],
   "failed_dates": [],
-  "total_games": 381,
+  "total_games": 383,
   "games": [
     {
       "id": "401909088",
@@ -10786,6 +10786,62 @@
       },
       "total_points": 214,
       "margin": 8
+    },
+    {
+      "id": "401910115",
+      "date_utc": "2026-12-16T01:00Z",
+      "home": {
+        "id": "5",
+        "name": "Cleveland Cavaliers",
+        "score": 113,
+        "periods": [
+          34.0,
+          25.0,
+          28.0,
+          26.0
+        ]
+      },
+      "away": {
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "score": 117,
+        "periods": [
+          34.0,
+          31.0,
+          24.0,
+          28.0
+        ]
+      },
+      "total_points": 230,
+      "margin": -4
+    },
+    {
+      "id": "401910116",
+      "date_utc": "2026-12-16T04:00Z",
+      "home": {
+        "id": "22",
+        "name": "Portland Trail Blazers",
+        "score": 111,
+        "periods": [
+          26.0,
+          19.0,
+          28.0,
+          38.0
+        ]
+      },
+      "away": {
+        "id": "7",
+        "name": "Denver Nuggets",
+        "score": 120,
+        "periods": [
+          24.0,
+          32.0,
+          34.0,
+          30.0
+        ]
+      },
+      "total_points": 231,
+      "margin": -9
     }
   ]
 }
