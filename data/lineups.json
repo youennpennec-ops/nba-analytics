@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-15T23:06:52.569996+01:00",
+  "updated_at": "2026-12-16T02:40:02.257392+01:00",
   "teams": [
     {
       "id": "22",
@@ -358,8 +358,8 @@
             "name": "Dylan Harper",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T22:32Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-15T23:38Z"
           },
           {
             "id": "3134916",
@@ -416,8 +416,8 @@
             "name": "Dylan Harper",
             "position": "SG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-14T22:32Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-15T23:38Z"
           },
           {
             "id": "3134916",
@@ -605,12 +605,12 @@
       },
       "lineup": [
         {
-          "id": "5037871",
-          "name": "Dylan Harper",
+          "id": "3134916",
+          "name": "Jordan McLaughlin",
           "position": "PG",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-14T22:32Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4845367",
@@ -806,8 +806,8 @@
             "name": "Evan Mobley",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-15T17:49Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4683747",
@@ -888,8 +888,8 @@
             "name": "Evan Mobley",
             "position": "C",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-15T17:49Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4997530",
@@ -939,8 +939,8 @@
           "name": "Evan Mobley",
           "position": "PF",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-15T17:49Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4066328",

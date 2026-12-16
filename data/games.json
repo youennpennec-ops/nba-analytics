@@ -2,7 +2,7 @@
   "version": "0.1.0",
   "source": "ESPN",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-12-15T16:25:28.424584+01:00",
+  "updated_at": "2026-12-16T02:39:56.048385+01:00",
   "night": "2026-12-15",
   "total_games": 2,
   "games": [
@@ -17,7 +17,7 @@
         "abbreviation": "CLE",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
         "color": "860038",
-        "score": "0"
+        "score": "29"
       },
       "away": {
         "id": "24",
@@ -25,9 +25,9 @@
         "abbreviation": "SA",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
         "color": "000000",
-        "score": "0"
+        "score": "33"
       },
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "completed": false,
       "venue": "Rocket Arena"
     },
