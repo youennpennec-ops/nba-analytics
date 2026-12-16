@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-16T17:23:40.631963+01:00",
+  "updated_at": "2026-12-16T18:52:39.190892+01:00",
   "teams": [
     {
       "id": "1",
@@ -152,17 +152,6 @@
       "name": "Chicago Bulls",
       "players": [
         {
-          "id": "5044385",
-          "name": "Leonard Miller",
-          "status": "Out",
-          "updated_at": "2026-12-15T20:21Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-16",
-          "comment": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
-          "details": "Miller remains under the weather Tuesday. His status could ultimately come down to game-time decision following Wednesday's pregame warmups."
-        },
-        {
           "id": "5095151",
           "name": "Caleb Wilson",
           "status": "Out",
@@ -197,48 +186,37 @@
       "name": "Dallas Mavericks",
       "players": [
         {
+          "id": "5105806",
+          "name": "Jett Howard",
+          "status": "Out",
+          "updated_at": "2026-12-16T17:46Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2026-12-17",
+          "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
+          "details": "Howard had been listed as probable in the latest update, so it's not surprising to see him available for this contest. He was ruled out for the first two games of the season, and it remains to be seen whether he'll get any meaningful minutes here."
+        },
+        {
           "id": "5279129",
           "name": "Sergio de Larrea",
           "status": "Out",
-          "updated_at": "2026-12-15T22:37Z",
+          "updated_at": "2026-12-16T17:41Z",
           "injury": "Knee",
           "side": "Right",
-          "return_date": "2026-12-16",
-          "comment": "De Larrea (knee) is doubtful to play Wednesday in Brooklyn.",
-          "details": "De Larrea is progressing in his on-court work, per Noah Weber of TheSmokingCuban.com. He's inching toward his return from nearly a two-month layoff with a back strain."
+          "return_date": "2026-12-17",
+          "comment": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
+          "details": "De Larrea hasn't played since Oct. 26 due to a right knee sprain but participated in three-on-three drills Saturday. The rookie guard is progressing in his recovery, though Dallas has yet to establish a firm timetable for his return."
         },
         {
           "id": "4278078",
           "name": "P.J. Washington",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-15T21:38Z",
-          "injury": "Hand",
-          "side": "Not Specified",
-          "return_date": "2026-12-16",
-          "comment": "Washington (finger) is doubtful for Wednesday's game against the Nets.",
-          "details": "After leaving early Monday, Washington is dealing with a finger sprain and expected to miss at least one contest. Santi Aldama and Morez Johnson are candidates for increased burn in Washinton's likely absence."
-        },
-        {
-          "id": "6442",
-          "name": "Kyrie Irving",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-15T21:36Z",
-          "injury": "Thumb",
+          "status": "Out",
+          "updated_at": "2026-12-16T17:36Z",
+          "injury": "Finger",
           "side": "Left",
-          "return_date": "2026-12-16",
-          "comment": "Irving (thumb) is questionable for Wednesday's game against the Nets.",
-          "details": "The star guard is looking to play through a fractured left thumb Wednesday. Walter Clayton and Zaccharie Risacher would likely lose playing time if Irving is cleared to suit up Wednesday."
-        },
-        {
-          "id": "5105806",
-          "name": "Jett Howard",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-13T16:32Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-16",
-          "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
-          "details": "Howard had been listed as probable in the latest update, so it's not surprising to see him available for this contest. He was ruled out for the first two games of the season, and it remains to be seen whether he'll get any meaningful minutes here."
+          "return_date": "2026-12-17",
+          "comment": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.",
+          "details": "Washington sustained a sprained finger on his left hand before being ejected from Monday's win over the Bucks, and he'll miss his third game of the season Wednesday. With the veteran forward unavailable for the front end of this back-to-back set, Naji Marshall, Morez Johnson and Santi Aldama are candidates for expanded roles."
         },
         {
           "id": "4683688",
@@ -428,12 +406,12 @@
           "id": "5157066",
           "name": "Johnny Furphy",
           "status": "Out",
-          "updated_at": "2026-12-15T22:28Z",
+          "updated_at": "2026-12-16T16:24Z",
           "injury": "Knee",
           "side": null,
           "return_date": "2026-12-17",
-          "comment": "Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.",
-          "details": "Furphy has yet to suit up for the Pacers this season. His next chance to debut will come Thursday against the Trail Blazers."
+          "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
+          "details": "Furphy is still sidelined for the NBA squad due to knee issues that started when he suffered an ACL tear in February. However, he has built competitive form during his assignment periods with the G League team, most recently playing 24 minutes in Tuesday's game against the Wisconsin Herd. The 22-year-old could eventually offer all-around value in the Pacers' rotation, but he won't challenge Andrew Nembhard and Aaron Nesmith for minutes until he's in optimal shape for high-intensity play."
         },
         {
           "id": "4396993",
@@ -610,23 +588,6 @@
       ]
     },
     {
-      "id": "14",
-      "name": "Miami Heat",
-      "players": [
-        {
-          "id": "4997528",
-          "name": "Nikola Jovic",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-15T23:08Z",
-          "injury": "Elbow",
-          "side": "Left",
-          "return_date": "2026-12-16",
-          "comment": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
-          "details": "Jovic popped up on the injury report due to left elbow soreness. He's played well over his last four games, averaging 10.3 points, 3.3 rebounds, 3.3 assists and 2.5 three-pointers in 18.0 minutes during that stretch. If Jovic is sidelined, Pelle Larsson and Andrew Wiggins would likely divvy up the vacated minutes."
-        }
-      ]
-    },
-    {
       "id": "15",
       "name": "Milwaukee Bucks",
       "players": [
@@ -692,6 +653,17 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
+          "id": "5279133",
+          "name": "Joan Beringer",
+          "status": "Out",
+          "updated_at": "2026-12-16T17:41Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-25",
+          "comment": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
+          "details": "Beringer left early Monday versus Utah and was diagnosed with a left knee sprain. Trey Lyles would likely step into a bigger role in the frontcourt is Beringer is unavailable."
+        },
+        {
           "id": "4432847",
           "name": "Terrence Shannon Jr.",
           "status": "Day-To-Day",
@@ -712,17 +684,6 @@
           "return_date": "2026-12-16",
           "comment": "Clark (hamstring) is questionable to play Wednesday against the Lakers.",
           "details": "Clark is attempting to return from an extended absence with a hamstring strain. Minnesota is likely to re-evaluate him closer to tipoff Wednesday."
-        },
-        {
-          "id": "5279133",
-          "name": "Joan Beringer",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-15T23:08Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-16",
-          "comment": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
-          "details": "Beringer left early Monday versus Utah and was diagnosed with a left knee sprain. Trey Lyles would likely step into a bigger role in the frontcourt is Beringer is unavailable."
         },
         {
           "id": "3934673",
@@ -752,6 +713,17 @@
       "id": "3",
       "name": "New Orleans Pelicans",
       "players": [
+        {
+          "id": "5170947",
+          "name": "AJ Johnson",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-16T17:28Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2026-12-27",
+          "comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
+          "details": "Johnson is now available for the Pelicans' upcoming contests, coming off a nine-point and four-assist G League performance against the Mexico City Capitanes. The guard has failed to see meaningful action at the NBA level this season, serving as a second-unit option in all of his seven outings, so playing time is still far from guaranteed in the short term."
+        },
         {
           "id": "4997538",
           "name": "Karlo Matkovic",
@@ -984,7 +956,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-16T16:01Z",
+          "updated_at": "2026-12-16T17:38Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-16",
@@ -1247,17 +1219,6 @@
       "id": "27",
       "name": "Washington Wizards",
       "players": [
-        {
-          "id": "5160992",
-          "name": "Alex Sarr",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-15T21:48Z",
-          "injury": "Foot",
-          "side": null,
-          "return_date": "2026-12-16",
-          "comment": "Sarr (foot) is questionable for Wednesday's game against the Celtics.",
-          "details": "Sarr is at risk of sitting out for the first time since Nov. 2 due to left foot soreness. An absence for the third-year big man would likely result in a spot start at center for Deandre Ayton on Wednesday."
-        },
         {
           "id": "4997537",
           "name": "Tristan Vukcevic",
