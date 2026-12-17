@@ -45,6 +45,49 @@ def walk(x):
     elif isinstance(x,list):
         for v in x: walk(v)
 walk(snap)
+keys={"PLAYER_POINTS":("pts",),"PLAYER_REBOUNDS":("reb",),"PLAYER_ASSISTS":("ast",),"PLAYER_POINTS_REBOUNDS":("pts","reb"),"PLAYER_POINTS_ASSISTS":("pts","ast"),"PLAYER_THREES_MADE":("tpm",),"PLAYER_REBOUNDS_ASSISTS":("reb","ast"),"PLAYER_POINTS_REBOUNDS_ASSISTS":("pts","reb","ast"),"PLAYER_STEALS":("stl",),"PLAYER_BLOCKS":("blk",),"PLAYER_STEALS_BLOCKS":("stl","blk"),"PLAYER_TURNOVERS":("tov",),"PLAYER_DOUBLE_DOUBLE":("dd",),"PLAYER_TRIPLE_DOUBLE":("td",)}
+binary={"PLAYER_DOUBLE_DOUBLE","PLAYER_TRIPLE_DOUBLE"}
+def valid_selection(t):
+    return t.get("isActive") is True and t.get("suspended") is False and isinstance(t.get("odds"),(int,float)) and t["odds"]>1
+def active_market(m):
+    return m.get("period")=="FULL_TIME" and m.get("isActive") is True and m.get("suspended") is False
+def parse_selection(m,t):
+    market=m.get("canonicalMarket")
+    raw=str(t.get("rawName","")).strip()
+    outcome=t.get("canonicalOutcome")
+    if market in binary:
+        # Fixed yes/no event, represented internally as 0/1 and threshold 0.5.
+        if outcome=="YES":return .5,True
+        if outcome=="NO":return .5,False
+        if norm(raw)=="oui":return .5,True
+        if norm(raw)=="non":return .5,False
+        return None
+    hit=re.search(r"([+-])\s*de\s*(\d+(?:[,.]\d+)?)\s*$",raw,re.I)
+    if hit:
+        line=float(hit.group(2).replace(",","."));plus=hit.group(1)=="+"
+        return (line,plus) if line%1==.5 else None
+    # Explicit N+ selection or an unambiguous canonical half-line. Never guess integer pushes.
+    hit=re.fullmatch(r"(\d+)\s*\+",raw)
+    if hit and int(hit.group(1))>=1 and outcome in (None,"OTHER","OVER","YES"):
+        return int(hit.group(1))-.5,True
+    line=t.get("line")
+    if line is None:line=m.get("line")
+    if isinstance(line,(int,float)) and line>=0 and line%1==.5 and outcome in ("OVER","UNDER"):
+        return float(line),outcome=="OVER"
+    return None
+available=collections.Counter()
+for e in odds:
+    for m in e["markets"]:
+        if active_market(m):
+            available[str(m.get("canonicalMarket"))]+=sum(valid_selection(t) for t in m.get("selections",[]))
+print("AVAILABLE_MARKETS",json.dumps(dict(available),sort_keys=True),flush=True)
+unknown_labels=collections.Counter()
+for e in odds:
+    for m in e["markets"]:
+        if active_market(m) and m.get("canonicalMarket") not in keys and (m.get("moreInfo",{}).get("player") or str(m.get("canonicalMarket","")).startswith("PLAYER_")):
+            unknown_labels[str(m.get("canonicalMarket"))+" | "+str(m.get("rawName",""))[:100]]+=1
+print("UNKNOWN_PLAYER_MARKETS",json.dumps(unknown_labels.most_common(30),ensure_ascii=False),flush=True)
+need_extended=any(available[k] for k in ("PLAYER_STEALS","PLAYER_BLOCKS","PLAYER_STEALS_BLOCKS","PLAYER_TURNOVERS","PLAYER_DOUBLE_DOUBLE","PLAYER_TRIPLE_DOUBLE"))
 print("ODDS_SNAPSHOT",now.isoformat(),"EVENTS",len(odds),flush=True)
 cal=stats("/leagues/euroleague/games?season="+season+"&limit=200")
 finals=[g for g in cal if g.get("status") in ("FT","AOT") and datetime.datetime.fromisoformat(g["start"].replace("Z","+00:00"))<now]
@@ -92,7 +135,7 @@ for h in needed.values():
     gid=str(h["id"])
     try:
         signature=[h["home"]["score"],h["away"]["score"],h["home"].get("periods"),h["away"].get("periods")]
-        if gid in cache and cache[gid].get("signature")==signature:
+        if gid in cache and cache[gid].get("signature")==signature and (not need_extended or cache[gid].get("extended")==1):
             boxes[gid]=cache[gid]["rows"]
             continue
         box=stats("/games/"+gid+"/players")
@@ -108,10 +151,10 @@ for h in needed.values():
                 explicit=(dnp is True or (isinstance(dnp,str) and bool(dnp.strip()) and dnp.strip().lower() not in ("false","none","null","0")))
                 if r not in played and not explicit:continue
                 if r in played and explicit:raise ValueError("Inconsistent DNP")
-                fields={k:r.get(k) for k in ("minutes","pts","reb","ast","tpm","starter")}
+                fields={k:r.get(k) for k in ("minutes","pts","reb","ast","tpm","stl","blk","tov","starter")}
                 rows.append(dict(fields,player=r["player"],played=r in played,team_id=str(h[side]["id"]),opp_id=str(h[other]["id"]),side=side,date=h["start"],gid=gid))
         boxes[gid]=rows
-        cache[gid]={"signature":signature,"rows":rows}
+        cache[gid]={"signature":signature,"rows":rows,"extended":1}
     except Exception as x:
         failed.append(gid);print("BOX_REJECTED",gid,type(x).__name__,getattr(x,"code",""),flush=True)
         if getattr(x,"code",None) in (401,403,429):break
@@ -120,8 +163,16 @@ CACHE.parent.mkdir(exist_ok=True)
 CACHE.write_text(json.dumps(cache,ensure_ascii=False,separators=(",",":")))
 required={str(h["id"]) for hs in desired.values() for h in hs}
 if not required <= boxes.keys():raise SystemExit("Incomplete recent boxscore validation; previous snapshot preserved")
-keys={"PLAYER_POINTS":("pts",),"PLAYER_REBOUNDS":("reb",),"PLAYER_ASSISTS":("ast",),"PLAYER_POINTS_REBOUNDS":("pts","reb"),"PLAYER_POINTS_ASSISTS":("pts","ast"),"PLAYER_THREES_MADE":("tpm",)}
-def val(r,ks):return sum(r[k] for k in ks) if all(isinstance(r.get(k),(int,float)) for k in ks) else None
+def val(r,ks):
+    if ks in (("dd",),("td",)):
+        stats=[r.get(k) for k in ("pts","reb","ast","stl","blk")]
+        target=2 if ks==("dd",) else 3
+        known=sum(isinstance(v,(int,float)) and v>=10 for v in stats)
+        unknown=sum(not isinstance(v,(int,float)) for v in stats)
+        if known>=target:return 1
+        if known+unknown<target:return 0
+        return None
+    return sum(r[k] for k in ks) if all(isinstance(r.get(k),(int,float)) and r[k]>=0 for k in ks) else None
 def sample(rows,ks):return [(val(r,ks),r) for r in rows if val(r,ks) is not None]
 def count(vals,line,plus):return sum(v>line if plus else v<line for v,r in vals)
 def position(r):
@@ -131,7 +182,7 @@ def position(r):
     if p in ("c","center","centre"):return "C"
     return None
 def defense(tid,pos,ks):
-    if not pos:return None
+    if not pos or ks in (("dd",),("td",)):return None
     samples=[]
     for h in desired[tid][:10]:
         batch=[r for r in boxes.get(str(h["id"]),[]) if r.get("played") and r["team_id"]!=tid and position(r)==pos and val(r,ks) is not None]
@@ -185,7 +236,8 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
         history=sorted(past[tid,pid],key=lambda r:r["date"],reverse=True)
         long_data=sample(history,ks)[:20]
         data=long_data[:10]
-        if not data:continue
+        if not data:
+            reasons["missing_stat:"+m["canonicalMarket"]]+=1;continue
         opp=ids[1] if tid==ids[0] else ids[0]
         side="home" if tid==ids[0] else "away"
         h2h=sample([r for h in h2h_games[str(g["id"])] for r in boxes.get(str(h["id"]),[]) if r.get("played") and r["team_id"]==tid and str(r["player"]["id"])==pid],ks)
@@ -195,13 +247,11 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
         impacts=impact(history,tid,ks,reported)
         same=[(v,r) for v,r in data if r["side"]==side]
         for t in m.get("selections",[]):
-            if t.get("isActive") is not True or t.get("suspended") is not False or not isinstance(t.get("odds"),(int,float)) or t["odds"]<=1:continue
-            hit=re.search(r"([+-])\s*de\s*(\d+(?:[,.]\d+)?)\s*$",str(t.get("rawName","")),re.I)
-            if not hit:
-                reasons["unparsed_line"]+=1;continue
-            line=float(hit.group(2).replace(",","."));plus=hit.group(1)=="+"
-            if line.is_integer():
-                reasons["integer_line_excluded"]+=1;continue
+            if not valid_selection(t):continue
+            parsed=parse_selection(m,t)
+            if parsed is None:
+                reasons["unparsed_line:"+m["canonicalMarket"]]+=1;continue
+            line,plus=parsed
             n=len(data); k=count(data,line,plus); l5=data[:5]; k5=count(l5,line,plus)
             venue_samples={}
             for window in (5,10,20):
@@ -223,6 +273,8 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
             row_context={"l20_values":[v for v,r in long_data],"l20":[count(long_data,line,plus),len(long_data)],"l20_mean_min":round(statistics.mean(r["minutes"] for v,r in long_data),1),"l20_per36":round(sum(v for v,r in long_data)*36/sum(r["minutes"] for v,r in long_data),1),"venue_samples":venue_samples,"side":side,"absence_index_samples":absence_samples}
             row={"player":name,"team":g[side]["name"],"market":m["canonicalMarket"],"line":line,"direction":"over" if plus else "under","odds":t["odds"],"n":n,"hits":k,"l5":[k5,len(l5)],"values":[v for v,r in data],"mean_min":round(statistics.mean(r["minutes"] for v,r in data),1),"last_min":[round(r["minutes"],1) for v,r in l5],"per36":round(sum(v for v,r in data)*36/sum(r["minutes"] for v,r in data),1),"h2h":[v for v,r in h2h],"same_venue":[count(same,line,plus),len(same)],"gap":round(100*(k/n-1/t["odds"]),1),"position":pos,"defense":defn,"absences":impacts,"availability":next((x["status"] for x in reported if norm(x["player"])==norm(name)),None),"home":[count(sample([r for r in history if r["side"]=="home"],ks),line,plus),len([r for r in history if r["side"]=="home" and val(r,ks) is not None])],"away":[count(sample([r for r in history if r["side"]=="away"],ks),line,plus),len([r for r in history if r["side"]=="away" and val(r,ks) is not None])],"h2h_dates":[r["date"][:10] for v,r in h2h]}
             row.update(row_context)
+            if m["canonicalMarket"] in binary:
+                row["per36"]=None;row["l20_per36"]=None
             row["home"]=venue_samples["10"]["home"];row["away"]=venue_samples["10"]["away"]
             rows.append(row)
     # Deduplicate identical record only; avoid conflicting prices for same selection.
@@ -235,4 +287,4 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
     report.append(result)
     print("MATCH_SUMMARY",json.dumps({k:v for k,v in result.items() if k!="rows"},ensure_ascii=False),flush=True)
 if not any(r["matched"] for r in report):raise SystemExit("No usable matched lines")
-save({"schema_version":1,"l20_version":1,"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
+save({"schema_version":1,"l20_version":1,"market_version":1,"market_availability":{k:available[k] for k in keys},"market_unrecognized":{k:v for k,v in available.items() if k.startswith("PLAYER_") and k not in keys},"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
