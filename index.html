@@ -340,7 +340,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">BASKETBALL<span>ANALYTICS</span></div><div class="game-selector" aria-label="Compétition"><button id="leagueNBA" aria-pressed="true">NBA</button><button id="leagueEL" aria-pressed="false">EuroLeague</button></div>
-        <div class="version">V0.12.22</div>
+        <div class="version">V0.12.23</div>
     </div>
 </header>
 
@@ -350,8 +350,8 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
     </div>
 </nav>
 
-<nav id="elNav" hidden style="display:none"><div class="nav-content"><button data-elpage="radar">RADAR</button><button data-elpage="matches">MATCHS</button><button data-elpage="rank">DONNÉES</button><button data-elpage="follow">SUIVI</button></div></nav><main id="euroleague" hidden><div class="eyebrow" id="elEyebrow">EUROLEAGUE / RADAR</div><h1 id="elHeading">Radar EuroLeague</h1><details id="elConnection" style="margin-bottom:12px"><summary class="subtitle">Connexion et synchronisation</summary><p class="subtitle">Base privée · Connexion sécurisée Cloudflare</p><div class="match-tabs"><button id="elRefresh">Actualiser les données</button><a href="https://basketball-analytics-api.youenn-pennec.workers.dev/" target="_blank" rel="noopener">Connexion Cloudflare</a></div><p id="elStatus" role="status">Aucune donnée chargée.</p><div id="elCounts" class="match-tabs"></div><details><summary>Import local de secours</summary><label>Calendrier <input id="elGamesFile" type="file" accept=".json"></label><label>Classement <input id="elRankFile" type="file" accept=".json"></label><label>Historique <input id="elHistoryFile" type="file" accept=".json"></label></details></details><section id="elRadarHome" hidden></section><section id="elFollow" hidden><h2>Suivi EuroLeague</h2><p class="subtitle">Journal commun à toutes les compétitions.</p><button id="elOpenFollow" type="button">Ouvrir mon suivi EuroLeague</button></section><h2 class="section-title" id="elCalendarTitle">Rencontres du jour</h2><div id="elCalendar" class="el-scroll"></div><section id="elDetail" hidden><h2 id="elMatchTitle"></h2><div class="match-tabs" id="elFilters"></div><div id="elAnalysis" class="el-scroll"></div></section><section id="elDataSource" class="u-panel" hidden></section><h2 class="section-title" id="elRankingTitle">Classement calculé</h2><div id="elRanking" class="el-scroll"></div><p class="subtitle">Classement indicatif, hors règles officielles de départage. Fréquences descriptives, non prédictives.</p></main><main id="home"><div class="eyebrow">NBA / RADAR</div><h1>Radar NBA</h1><div class="match-tabs"><button id="radarUnified" class="nav-active" aria-pressed="true">Tous les spots</button><button id="radarAdvancedMenu" aria-expanded="false">Analyses avancées</button></div><div id="legacyRadarMenu" hidden class="match-tabs"><button id="radarAbs">Spots sans absent</button><button id="radarReg">Paliers &amp; Forme</button><button id="radarLegacyImpact">Impact des absences</button><button id="radarLegacyChanges">Évolution des absences</button></div>
-<section id="unifiedRadar"><div class="u-panel"><div class="u-filters">
+<nav id="elNav" hidden style="display:none"><div class="nav-content"><button data-elpage="radar">RADAR</button><button data-elpage="matches">MATCHS</button><button data-elpage="rank">DONNÉES</button><button data-elpage="follow">SUIVI</button></div></nav><main id="euroleague" hidden><div class="eyebrow" id="elEyebrow">EUROLEAGUE / RADAR</div><h1 id="elHeading">Radar EuroLeague</h1><details id="elConnection" style="margin-bottom:12px"><summary class="subtitle">Connexion et synchronisation</summary><p class="subtitle">Base privée · Connexion sécurisée Cloudflare</p><div class="match-tabs"><button id="elRefresh">Actualiser les données</button><a href="https://basketball-analytics-api.youenn-pennec.workers.dev/" target="_blank" rel="noopener">Connexion Cloudflare</a></div><p id="elStatus" role="status">Aucune donnée chargée.</p><div id="elCounts" class="match-tabs"></div><details><summary>Import local de secours</summary><label>Calendrier <input id="elGamesFile" type="file" accept=".json"></label><label>Classement <input id="elRankFile" type="file" accept=".json"></label><label>Historique <input id="elHistoryFile" type="file" accept=".json"></label></details></details><section id="elRadarHome" hidden></section><section id="elFollow" hidden><h2>Suivi EuroLeague</h2><p class="subtitle">Journal commun à toutes les compétitions.</p><button id="elOpenFollow" type="button">Ouvrir mon suivi EuroLeague</button></section><h2 class="section-title" id="elCalendarTitle">Rencontres du jour</h2><div id="elCalendar" class="el-scroll"></div><section id="elDetail" hidden><h2 id="elMatchTitle"></h2><div class="match-tabs" id="elFilters"></div><div id="elAnalysis" class="el-scroll"></div></section><section id="elDataSource" class="u-panel" hidden></section><h2 class="section-title" id="elRankingTitle">Classement calculé</h2><div id="elRanking" class="el-scroll"></div><p class="subtitle">Classement indicatif, hors règles officielles de départage. Fréquences descriptives, non prédictives.</p></main><main id="home"><div class="eyebrow">NBA / RADAR</div><h1>Radar NBA</h1><div class="match-tabs"><button id="radarUnified" class="nav-active" aria-pressed="true">Tous les spots</button><button id="radarAlt" type="button" aria-pressed="false">Paliers alternatifs</button><button id="radarAdvancedMenu" aria-expanded="false">Analyses avancées</button></div><div id="legacyRadarMenu" hidden class="match-tabs"><button id="radarAbs">Spots sans absent</button><button id="radarReg">Paliers &amp; Forme</button><button id="radarLegacyImpact">Impact des absences</button><button id="radarLegacyChanges">Évolution des absences</button></div>
+<section id="nbaAltRadar" hidden></section><section id="unifiedRadar"><div class="u-panel"><div class="u-filters">
 <label>Match<select id="uMatch"><option value="">Tous les matchs</option></select></label>
 <label>Statistique<select id="uStat"><option value="">Toutes</option><option value="PTS">Points</option><option value="REB">Rebonds</option><option value="AST">Passes</option><option value="3PM">Paniers à 3 points</option><option value="PR">Points + rebonds</option><option value="PA">Points + passes</option><option value="RA">Rebonds + passes</option><option value="PRA">Points + rebonds + passes</option></select></label>
 <label>Historique<select id="uPeriod"><option value="5">L5</option><option value="10" selected>L10</option><option value="20">L20</option></select></label>
@@ -1440,7 +1440,7 @@ function uBuild(){
    }
   }
  }
- uItems=out;uReady=true;uSettleAudit();uSyncTicketStats();uStatus();if(!el("unifiedRadar").hidden)uRender(true);
+ uItems=out;uReady=true;uSettleAudit();uSyncTicketStats();uStatus();if(!el("unifiedRadar").hidden)uRender(true);if(!el("nbaAltRadar").hidden)altRenderNBA();
 }
 function uStatus(error=false){
  const when=radarOdds?.updated_at?new Date(radarOdds.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris"}):"indisponibles";
@@ -1714,13 +1714,14 @@ function uSyncTicketStats(){
 }
 el("uTicketExport").onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({version:3,tickets:uTickets,history:uArchivedTickets,legacyResults:uLegacyTickets()},null,2)],{type:"application/json"})),a=document.createElement("a");a.href=url;a.download="basket-journal.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
 uFormReset();uRenderTickets();uRenderFollow();uRenderHistory();
-function uShow(){el("unifiedRadar").hidden=false;for(const id of ["radar","regularity","formRadar","changesRadar","spotsRadar","palViews","legacyRadarMenu"])el(id).hidden=true;el("radarAdvancedMenu").setAttribute("aria-expanded","false");el("radarUnified").classList.add("nav-active");el("radarUnified").setAttribute("aria-pressed","true");uRender(false)}
+function uShow(){el("nbaAltRadar").hidden=true;el("radarAlt").classList.remove("nav-active");el("radarAlt").setAttribute("aria-pressed","false");el("unifiedRadar").hidden=false;for(const id of ["radar","regularity","formRadar","changesRadar","spotsRadar","palViews","legacyRadarMenu"])el(id).hidden=true;el("radarAdvancedMenu").setAttribute("aria-expanded","false");el("radarUnified").classList.add("nav-active");el("radarUnified").setAttribute("aria-pressed","true");uRender(false)}
 el("radarUnified").onclick=uShow;
+el("radarAlt").onclick=()=>{el("nbaAltRadar").hidden=false;for(const id of ["unifiedRadar","radar","regularity","formRadar","changesRadar","spotsRadar","palViews","legacyRadarMenu"])el(id).hidden=true;el("radarUnified").classList.remove("nav-active");el("radarUnified").setAttribute("aria-pressed","false");el("radarAlt").classList.add("nav-active");el("radarAlt").setAttribute("aria-pressed","true");el("radarAdvancedMenu").setAttribute("aria-expanded","false");altRenderNBA()};
 el("radarAdvancedMenu").onclick=()=>{const menu=el("legacyRadarMenu");menu.hidden=!menu.hidden;el("radarAdvancedMenu").setAttribute("aria-expanded",String(!menu.hidden))};
 el("radarLegacyImpact").onclick=()=>showRadarView("radarAbs");el("radarLegacyChanges").onclick=()=>showRadarView("radarChanges");
 
 function showRadarView(id){
- el('unifiedRadar').hidden=true;el('radarUnified').classList.remove('nav-active');el('radarUnified').setAttribute('aria-pressed','false');
+ el('nbaAltRadar').hidden=true;el('radarAlt').classList.remove('nav-active');el('radarAlt').setAttribute('aria-pressed','false');el('unifiedRadar').hidden=true;el('radarUnified').classList.remove('nav-active');el('radarUnified').setAttribute('aria-pressed','false');
  const abs=id==="radarAbs"||id==="radarChanges"||id==="radarSpots";
  el("palViews").hidden=abs;
  for(const [section,view] of [["radar","radarAbs"],["regularity","radarReg"],["formRadar","radarForm"],["changesRadar","radarChanges"],["spotsRadar","radarSpots"]])el(section).hidden=id!==view;
@@ -1764,13 +1765,13 @@ async function elFetchCross(force=false){
  if(elCrossBusy||(!force&&(elCrossData||elCrossError)))return;
  elCrossBusy=true;elCrossError="";
  try{
-  const res=await fetch("data/euroleague_radar.json",{cache:"no-store"});
+  const res=await fetch("data/euroleague_radar.json?v=0.12.23",{cache:"no-store"});
   if(!res.ok)throw Error("HTTP "+res.status);
   const d=await res.json();
   if(d.schema_version!==1||!Array.isArray(d.matches)||!d.date_fr||!d.as_of)throw Error("Format inattendu");
   elCrossData=d;const ids=new Set(d.matches.flatMap(m=>m.rows.map(r=>[m.time,m.match.join(" – "),r.player,r.market,r.line,r.direction].join("|"))));for(const id of elCrossCompare.keys())if(!ids.has(id))elCrossCompare.delete(id);
  }catch(e){elCrossError="Instantané indisponible. Réessayer après la prochaine publication."}
- finally{elCrossBusy=false;if(elLeagueActive&&elPage==="radar"&&elRadarMode==="spots")elRenderRadar();else if(elLeagueActive&&elPage==="matches")elCrossMatches();else if(elLeagueActive&&elPage==="rank")elCrossDataView()}
+ finally{elCrossBusy=false;if(elLeagueActive&&elPage==="radar"&&["spots","alternatifs"].includes(elRadarMode))elRenderRadar();else if(elLeagueActive&&elPage==="matches")elCrossMatches();else if(elLeagueActive&&elPage==="rank")elCrossDataView()}
 }
 
 let elCrossAdvanced=false,elCrossOpened=new Set();
@@ -1940,8 +1941,91 @@ function elSetPage(page){const changed=elPage!==page,wasFollow=!el("performance"
  document.querySelectorAll("[data-elpage]").forEach(b=>b.classList.toggle("nav-active",b.dataset.elpage===page));if(page==="radar")elRenderRadar();if(page==="matches")elCrossMatches();if(page==="rank")elCrossDataView();if(follow){if(changed||!wasFollow){el("uFollowLeague").value="EuroLeague";uFollowShow("dashboard")}renderPerformance();if(elLoaded)elFetchPlayers()}if(changed)window.scrollTo(0,0)
 }
 document.querySelectorAll("[data-elpage]").forEach(b=>b.onclick=()=>{if(elMatchId){const u=new URL(location.href);u.searchParams.delete("elMatch");u.searchParams.set("elPage",b.dataset.elpage);location.href=u.href;return}elSetPage(b.dataset.elpage)});
-function elRenderRadar(){const root=document.getElementById("elRadarHome");root.replaceChildren();const make=(tag,txt,parent=root)=>{const e=document.createElement(tag);if(txt!==null)e.textContent=txt;parent.append(e);return e};const tabs=make("div",null);tabs.className="match-tabs";for(const [key,label] of [["spots","Tous les spots"],["advanced","Analyses avancées"]]){const b=elButton(label,()=>{elRadarMode=key==="advanced"?"paliers":"spots";elRenderRadar()});b.classList.toggle("nav-active",key==="spots"?elRadarMode==="spots":elRadarMode!=="spots");tabs.append(b)}
+
+const altGrid={PTS:[4.5,9.5,14.5,19.5,24.5,29.5,34.5,39.5,44.5,49.5,54.5,59.5],AST:[2.5,4.5,6.5],REB:[2.5,4.5,6.5]};
+const altLabels={PTS:"Points",AST:"Passes",REB:"Rebonds"};
+const altFilter={NBA:{match:"",stat:"",search:"",period:"10",min:"10",rate:"90",priced:false,limit:30},EuroLeague:{match:"",stat:"",search:"",period:"10",min:"10",rate:"90",priced:false,limit:30}};
+function altMeasure(values,line,period){
+ const v=values.slice(0,period).filter(Number.isFinite),n=v.length,hits=v.filter(x=>x>line).length;
+ return {n,hits,rate:n?100*hits/n:null};
+}
+function altRankRows(sources){
+ const groups=new Map();
+ for(const x of sources){
+  if(!altGrid[x.key]||!Number.isFinite(x.line)||!Array.isArray(x.values)||!x.values.length)continue;
+  const id=[x.matchId,x.playerId,x.key].join("|");
+  let g=groups.get(id);
+  if(!g){g={...x,id,base:x.line,prices:new Map()};groups.set(id,g)}
+  if(x.line>g.base)g.base=x.line;
+  if(x.plus){const set=g.prices.get(x.line)||new Set();for(const o of x.odds||[])if(Number.isFinite(o)&&o>1)set.add(o);g.prices.set(x.line,set)}
+ }
+ return [...groups.values()].map(g=>({...g,levels:altGrid[g.key].filter(l=>l<=g.base).map(line=>({line,odds:[...(g.prices.get(line)||[])].sort((a,b)=>a-b),l5:altMeasure(g.values,line,5),l10:altMeasure(g.values,line,10),l20:altMeasure(g.values,line,20),h2h:altMeasure(g.h2h||[],line,1000)}))})).filter(g=>g.levels.length);
+}
+function altNBAData(){
+ return uItems.map(x=>({matchId:String(x.g.id),match:x.g.away.abbreviation+" – "+x.g.home.abbreviation,time:x.g.date_utc,playerId:String(x.team.id)+"|"+x.pid,name:x.name,key:x.key,line:x.line,plus:x.plus,odds:x.odds,values:x.rows.map(r=>playerValue(r.player,x.key)).filter(Number.isFinite).slice(0,20),h2h:x.rows.filter(r=>r.opp===String(x.opp.id)).map(r=>playerValue(r.player,x.key)).filter(Number.isFinite),availability:null}));
+}
+function altELData(d){
+ return d.matches.flatMap(m=>m.rows.map(r=>({matchId:m.time+"|"+m.match.join(" – "),match:m.match.join(" – "),time:m.time,playerId:r.team+"|"+(r.matched_player||r.player),name:r.player,key:elCrossKey[r.market],line:r.line,plus:r.direction==="over",odds:[r.odds],values:r.l20_values||r.values,h2h:r.h2h,availability:r.availability})));
+}
+function altRenderNBA(){
+ const root=el("nbaAltRadar");root.replaceChildren();
+ if(!uReady){const p=document.createElement("p");p.className="subtitle";p.textContent="Historique ou cotes NBA en cours de chargement.";root.append(p);const b=elButton("Actualiser",()=>{refreshRadar();loadStandings()});root.append(b);return}
+ altRender(root,"NBA",altNBAData(),radarOdds?.updated_at,()=>{refreshRadar();loadStandings()});
+}
+function altRenderEL(root){
+ if(!elCrossData){const p=document.createElement("p");p.className="subtitle";p.textContent=elCrossError||"Chargement des données EuroLeague…";root.append(p,elButton("Actualiser",()=>elFetchCross(true)));if(!elCrossBusy&&!elCrossError)elFetchCross();return}
+ altRender(root,"EuroLeague",altELData(elCrossData),elCrossData.as_of,()=>elFetchCross(true));
+}
+function altRender(root,league,sources,asOf,refresh){
+ const f=altFilter[league],groups=altRankRows(sources),matches=[...new Map(groups.map(g=>[g.matchId,g.match+" · "+new Date(g.time).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"})])).entries()];
+ const make=(tag,txt,parent=root)=>{const e=document.createElement(tag);if(txt!==null)e.textContent=txt;parent.append(e);return e};
+ const panel=make("div",null);panel.className="u-panel";
+ const filters=make("div",null,panel);filters.className="u-filters";
+ const redraw=()=>{if(league==="NBA")altRenderNBA();else elRenderRadar()};
+ const change=()=>{f.limit=30;redraw()};
+ function select(key,label,opts){
+  const w=make("label",label,filters),e=make("select",null,w);for(const [v,t] of opts){const o=make("option",t,e);o.value=v}
+  if(!opts.some(([v])=>v===f[key]))f[key]=opts[0][0];e.value=f[key];e.onchange=()=>{f[key]=e.value;if(key==="period"&&Number(f.min)>Number(f.period))f.min=f.period;change()};
+ }
+ select("match","Match",[["","Tous les matchs"],...matches]);
+ select("stat","Statistique",[["","Toutes"],...Object.entries(altLabels)]);
+ select("period","Historique",[["5","L5"],["10","L10"],["20","L20"]]);
+ select("min","Minimum de matchs",[["3","3"],["5","5"],["10","10"],["15","15"],["20","20"]].filter(([v])=>Number(v)<=Number(f.period)));
+ const search=make("label","Joueur",filters),input=make("input",null,search);input.type="search";input.placeholder="Nom du joueur";input.value=f.search;input.onchange=()=>{f.search=input.value;change()};
+ const chk=make("label","",filters),ci=make("input",null,chk);ci.type="checkbox";ci.style.cssText="min-height:auto;width:auto;justify-self:start";ci.checked=f.priced;ci.onchange=()=>{f.priced=ci.checked;change()};make("span","Cotes Betclic relevées uniquement",chk);
+ const bands=make("div",null,panel);bands.className="u-segments";
+ for(const [v,t] of [["100","100 %"],["90","90 % et +"],["80","80 % et +"],["75","75 % et +"],["0","Toutes"]]){const b=elButton(t,()=>{f.rate=v;change()});b.setAttribute("aria-pressed",String(v===f.rate));bands.append(b)}
+ const info=make("div",null,panel);info.className="u-source";make("span","Betclic / historique · "+(asOf?new Date(asOf).toLocaleString("fr-FR",{timeZone:"Europe/Paris"}):"Instantané non disponible"),info);info.append(elButton("Actualiser",refresh));
+ make("p","Plus de uniquement. Grille : points 4,5 / 9,5 / 14,5 / 19,5… ; passes et rebonds 2,5 / 4,5 / 6,5. Paliers au plus égaux à la ligne Betclic de référence. Les fréquences sont historiques ; les cotes manquantes ne sont pas estimées.",panel).className="subtitle";
+ const measure=k=>k["l"+f.period],qual=k=>measure(k).n>=Number(f.min)&&measure(k).rate!==null&&measure(k).rate>=Number(f.rate)&&(!f.priced||k.odds.length);
+ const filtered=groups.filter(g=>(!f.match||g.matchId===f.match)&&(!f.stat||g.key===f.stat)&&(!f.search||radarNorm(g.name).includes(radarNorm(f.search)))).map(g=>({...g,shown:g.levels.filter(qual)})).filter(g=>g.shown.length).sort((a,b)=>Math.max(...b.shown.map(k=>measure(k).rate))-Math.max(...a.shown.map(k=>measure(k).rate))||Math.max(...b.shown.map(k=>measure(k).n))-Math.max(...a.shown.map(k=>measure(k).n))||a.name.localeCompare(b.name,"fr"));
+ make("p",filtered.length+" joueur(s) / statistique(s) · "+filtered.reduce((n,g)=>n+g.shown.length,0)+" paliers · Plus de · L"+f.period,root).className="subtitle";
+ const cards=make("div",null);cards.className="u-cards";
+ const fmt=m=>m.n?Math.round(m.rate)+" % ("+m.hits+"/"+m.n+")":"—";
+ for(const g of filtered.slice(0,f.limit)){
+  const c=make("div",null,cards);c.className="u-card";
+  make("div",g.name,c).className="u-card-name";make("small",g.match+" · "+altLabels[g.key],c);
+  if(g.availability)make("p","Disponibilité signalée : "+g.availability,c).className="subtitle";
+  if(Date.parse(g.time)<=Date.now())make("p","Match commencé / archive · cotes non actuelles.",c).className="subtitle";
+  make("p","Ligne de référence : "+g.base.toLocaleString("fr-FR"),c).className="subtitle";
+  const highest=Math.max(...g.shown.map(k=>k.line));
+  for(const k of g.shown.slice().sort((a,b)=>b.line-a.line)){
+   const row=make("div",null,c);row.style.cssText="border-top:1px solid var(--border);padding:10px 0";
+   const head=make("div",null,row);head.className="u-card-top";make("strong",Math.ceil(k.line)+"+ "+altLabels[g.key].toLowerCase()+" · plus de "+k.line.toLocaleString("fr-FR"),head);
+   const p=make("span",k.odds.length?k.odds.map(uOddsFmt).join(" / "):"Cote non relevée",head);p.className="subtitle";
+   if(k.line===highest)make("small","Palier le plus haut du filtre",row);
+   const stats=make("div",null,row);stats.style.cssText="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:6px 0";
+   for(const [label,m] of [["L5",k.l5],["L10",k.l10],["L20",k.l20]]){const box=make("div",null,stats);box.className="u-metric";make("small",label,box);make("strong",m.n?Math.round(m.rate)+" %":"—",box);make("small",m.n?m.hits+"/"+m.n:"—",box)}
+   if(k.h2h.n)make("small","H2H : "+fmt(k.h2h),row);
+  }
+ }
+ if(!filtered.length)make("p","Aucun palier pour ces filtres. Réduis le minimum ou change la période.",cards).className="subtitle";
+ if(filtered.length>f.limit)root.append(elButton("Afficher plus",()=>{f.limit+=30;redraw()}));
+}
+
+function elRenderRadar(){const root=document.getElementById("elRadarHome");root.replaceChildren();const make=(tag,txt,parent=root)=>{const e=document.createElement(tag);if(txt!==null)e.textContent=txt;parent.append(e);return e};const tabs=make("div",null);tabs.className="match-tabs";for(const [key,label] of [["spots","Tous les spots"],["alternatifs","Paliers alternatifs"],["advanced","Analyses avancées"]]){const b=elButton(label,()=>{elRadarMode=key==="advanced"?"paliers":key;elRenderRadar()});b.classList.toggle("nav-active",key==="advanced"?!["spots","alternatifs"].includes(elRadarMode):elRadarMode===key);tabs.append(b)}
 if(elRadarMode==="spots"){elRenderBetclic(root);return}
+if(elRadarMode==="alternatifs"){altRenderEL(root);return}
 const choices=make("div",null);choices.className="match-tabs";for(const [k,l] of [["paliers","Paliers & Forme"],["abs","Impact des absences"],["retour","Évolution des absences"]]){const b=elButton(l,()=>{elRadarMode=k;elRenderRadar()});b.classList.toggle("nav-active",k===elRadarMode||(k==="paliers"&&elRadarMode==="forme"));choices.append(b)}
 const sub=make("div",null);sub.className="match-tabs";const absenceMode=["abs","retour"].includes(elRadarMode);for(const [key,label] of (absenceMode?[["abs","Impact des absences"],["retour","Impact depuis le retour"]]:[["paliers","Paliers individuels"],["forme","Vue comparative de la forme"]])){const b=elButton(label,()=>{elRadarMode=key;elRenderRadar()});b.classList.toggle("nav-active",key===elRadarMode);sub.append(b)}
 make("h2",({abs:"Impact des absences",retour:"Impact depuis le retour",paliers:"Paliers individuels",forme:"Vue comparative de la forme"})[elRadarMode]).className="section-title";const today=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());const games=elData.games.filter(g=>g.date_fr===today).sort((a,b)=>Date.parse(a.date_utc)-Date.parse(b.date_utc));if(!games.length){
