@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-17T23:03:05.884752+01:00",
+  "updated_at": "2026-12-17T23:53:38.055022+01:00",
   "teams": [
     {
       "id": "1",
@@ -728,8 +728,8 @@
             "name": "Labaron Philon Jr.",
             "position": "PG",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T17:56Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4433144",
@@ -778,8 +778,8 @@
             "name": "Labaron Philon Jr.",
             "position": "SG",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T17:56Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5099752",
@@ -828,8 +828,8 @@
             "name": "Jabari Walker",
             "position": "SF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T17:50Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-17T22:20Z"
           },
           {
             "id": "1966",
@@ -886,8 +886,8 @@
             "name": "Jabari Walker",
             "position": "PF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T17:50Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-17T22:20Z"
           },
           {
             "id": "4711297",
@@ -944,8 +944,8 @@
             "name": "Jabari Walker",
             "position": "C",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T17:50Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-17T22:20Z"
           },
           {
             "id": "3904625",
@@ -1035,7 +1035,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-16T21:54Z"
+            "injury_updated_at": "2026-12-17T22:30Z"
           },
           {
             "id": "4683678",
@@ -1101,7 +1101,7 @@
             "position": "SG",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-16T21:54Z"
+            "injury_updated_at": "2026-12-17T22:30Z"
           },
           {
             "id": "4279888",
@@ -1175,7 +1175,7 @@
             "position": "SF",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-16T21:54Z"
+            "injury_updated_at": "2026-12-17T22:30Z"
           },
           {
             "id": "5081727",
@@ -1405,7 +1405,7 @@
             "position": "PG",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T19:03Z"
+            "injury_updated_at": "2026-12-17T22:33Z"
           }
         ],
         "sg": [
@@ -1447,7 +1447,7 @@
             "position": "SG",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T19:03Z"
+            "injury_updated_at": "2026-12-17T22:33Z"
           },
           {
             "id": "5148538",
@@ -1520,8 +1520,8 @@
             "name": "Tobi Lawal",
             "position": "SF",
             "rank": 8,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T18:23Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-17T22:37Z"
           },
           {
             "id": "5105806",
@@ -1594,8 +1594,8 @@
             "name": "Tobi Lawal",
             "position": "PF",
             "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T18:23Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-17T22:37Z"
           },
           {
             "id": "5105806",
