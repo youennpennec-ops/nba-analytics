@@ -340,7 +340,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">BASKETBALL<span>ANALYTICS</span></div><div class="game-selector" aria-label="Compétition"><button id="leagueNBA" aria-pressed="true">NBA</button><button id="leagueEL" aria-pressed="false">EuroLeague</button></div>
-        <div class="version">V0.12.23</div>
+        <div class="version">V0.12.24</div>
     </div>
 </header>
 
@@ -1765,7 +1765,7 @@ async function elFetchCross(force=false){
  if(elCrossBusy||(!force&&(elCrossData||elCrossError)))return;
  elCrossBusy=true;elCrossError="";
  try{
-  const res=await fetch("data/euroleague_radar.json?v=0.12.23",{cache:"no-store"});
+  const res=await fetch("data/euroleague_radar.json?v=0.12.24",{cache:"no-store"});
   if(!res.ok)throw Error("HTTP "+res.status);
   const d=await res.json();
   if(d.schema_version!==1||!Array.isArray(d.matches)||!d.date_fr||!d.as_of)throw Error("Format inattendu");
@@ -1944,7 +1944,10 @@ document.querySelectorAll("[data-elpage]").forEach(b=>b.onclick=()=>{if(elMatchI
 
 const altGrid={PTS:[4.5,9.5,14.5,19.5,24.5,29.5,34.5,39.5,44.5,49.5,54.5,59.5],AST:[2.5,4.5,6.5],REB:[2.5,4.5,6.5]};
 const altLabels={PTS:"Points",AST:"Passes",REB:"Rebonds"};
-const altFilter={NBA:{match:"",stat:"",search:"",period:"10",min:"10",rate:"90",priced:false,limit:30},EuroLeague:{match:"",stat:"",search:"",period:"10",min:"10",rate:"90",priced:false,limit:30}};
+const altFilterGrid={PTS:[4.5,9.5,14.5,19.5],REB:[2.5,4.5,6.5],AST:[2.5,4.5,6.5]};
+function altLevelOptions(stat){return [["","Tous les paliers"],...Object.entries(altFilterGrid).filter(([key])=>!stat||key===stat).flatMap(([key,lines])=>lines.map(line=>[key+":"+line,(stat?"":altLabels[key]+" · ")+"Plus de "+line.toLocaleString("fr-FR")]))]}
+function altLevelMatches(selection,key,line){return !selection||selection===key+":"+line}
+const altFilter={NBA:{match:"",stat:"",level:"",search:"",period:"10",min:"10",rate:"90",priced:false,limit:30},EuroLeague:{match:"",stat:"",level:"",search:"",period:"10",min:"10",rate:"90",priced:false,limit:30}};
 function altMeasure(values,line,period){
  const v=values.slice(0,period).filter(Number.isFinite),n=v.length,hits=v.filter(x=>x>line).length;
  return {n,hits,rate:n?100*hits/n:null};
@@ -1989,6 +1992,7 @@ function altRender(root,league,sources,asOf,refresh){
  }
  select("match","Match",[["","Tous les matchs"],...matches]);
  select("stat","Statistique",[["","Toutes"],...Object.entries(altLabels)]);
+ select("level","Palier (Plus de)",altLevelOptions(f.stat));
  select("period","Historique",[["5","L5"],["10","L10"],["20","L20"]]);
  select("min","Minimum de matchs",[["3","3"],["5","5"],["10","10"],["15","15"],["20","20"]].filter(([v])=>Number(v)<=Number(f.period)));
  const search=make("label","Joueur",filters),input=make("input",null,search);input.type="search";input.placeholder="Nom du joueur";input.value=f.search;input.onchange=()=>{f.search=input.value;change()};
@@ -1998,7 +2002,7 @@ function altRender(root,league,sources,asOf,refresh){
  const info=make("div",null,panel);info.className="u-source";make("span","Betclic / historique · "+(asOf?new Date(asOf).toLocaleString("fr-FR",{timeZone:"Europe/Paris"}):"Instantané non disponible"),info);info.append(elButton("Actualiser",refresh));
  make("p","Plus de uniquement. Grille : points 4,5 / 9,5 / 14,5 / 19,5… ; passes et rebonds 2,5 / 4,5 / 6,5. Paliers au plus égaux à la ligne Betclic de référence. Les fréquences sont historiques ; les cotes manquantes ne sont pas estimées.",panel).className="subtitle";
  const measure=k=>k["l"+f.period],qual=k=>measure(k).n>=Number(f.min)&&measure(k).rate!==null&&measure(k).rate>=Number(f.rate)&&(!f.priced||k.odds.length);
- const filtered=groups.filter(g=>(!f.match||g.matchId===f.match)&&(!f.stat||g.key===f.stat)&&(!f.search||radarNorm(g.name).includes(radarNorm(f.search)))).map(g=>({...g,shown:g.levels.filter(qual)})).filter(g=>g.shown.length).sort((a,b)=>Math.max(...b.shown.map(k=>measure(k).rate))-Math.max(...a.shown.map(k=>measure(k).rate))||Math.max(...b.shown.map(k=>measure(k).n))-Math.max(...a.shown.map(k=>measure(k).n))||a.name.localeCompare(b.name,"fr"));
+ const filtered=groups.filter(g=>(!f.match||g.matchId===f.match)&&(!f.stat||g.key===f.stat)&&(!f.search||radarNorm(g.name).includes(radarNorm(f.search)))).map(g=>({...g,shown:g.levels.filter(k=>altLevelMatches(f.level,g.key,k.line)&&qual(k))})).filter(g=>g.shown.length).sort((a,b)=>Math.max(...b.shown.map(k=>measure(k).rate))-Math.max(...a.shown.map(k=>measure(k).rate))||Math.max(...b.shown.map(k=>measure(k).n))-Math.max(...a.shown.map(k=>measure(k).n))||a.name.localeCompare(b.name,"fr"));
  make("p",filtered.length+" joueur(s) / statistique(s) · "+filtered.reduce((n,g)=>n+g.shown.length,0)+" paliers · Plus de · L"+f.period,root).className="subtitle";
  const cards=make("div",null);cards.className="u-cards";
  const fmt=m=>m.n?Math.round(m.rate)+" % ("+m.hits+"/"+m.n+")":"—";
@@ -2013,13 +2017,13 @@ function altRender(root,league,sources,asOf,refresh){
    const row=make("div",null,c);row.style.cssText="border-top:1px solid var(--border);padding:10px 0";
    const head=make("div",null,row);head.className="u-card-top";make("strong",Math.ceil(k.line)+"+ "+altLabels[g.key].toLowerCase()+" · plus de "+k.line.toLocaleString("fr-FR"),head);
    const p=make("span",k.odds.length?k.odds.map(uOddsFmt).join(" / "):"Cote non relevée",head);p.className="subtitle";
-   if(k.line===highest)make("small","Palier le plus haut du filtre",row);
+   if(!f.level&&k.line===highest)make("small","Palier le plus haut du filtre",row);
    const stats=make("div",null,row);stats.style.cssText="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:6px 0";
    for(const [label,m] of [["L5",k.l5],["L10",k.l10],["L20",k.l20]]){const box=make("div",null,stats);box.className="u-metric";make("small",label,box);make("strong",m.n?Math.round(m.rate)+" %":"—",box);make("small",m.n?m.hits+"/"+m.n:"—",box)}
    if(k.h2h.n)make("small","H2H : "+fmt(k.h2h),row);
   }
  }
- if(!filtered.length)make("p","Aucun palier pour ces filtres. Réduis le minimum ou change la période.",cards).className="subtitle";
+ if(!filtered.length)make("p","Aucun palier pour ces filtres. Change le palier, le taux, la période ou le minimum de matchs.",cards).className="subtitle";
  if(filtered.length>f.limit)root.append(elButton("Afficher plus",()=>{f.limit+=30;redraw()}));
 }
 
