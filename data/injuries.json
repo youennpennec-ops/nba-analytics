@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-17T02:47:12.596296+01:00",
+  "updated_at": "2026-12-17T15:06:54.940731+01:00",
   "teams": [
     {
       "id": "1",
@@ -185,6 +185,17 @@
       "id": "6",
       "name": "Dallas Mavericks",
       "players": [
+        {
+          "id": "6442",
+          "name": "Kyrie Irving",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T11:54Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-17",
+          "comment": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",
+          "details": "Irving returned from a one-game absence due to a fractured left thumb but was forced to exit Wednesday's contest with left knee soreness. The veteran guard has struggled offensively of late, shooting 3-for-25 from beyond the arc over his last four appearances. He's averaging 19.4 points and 5.0 assists through 20 games this season, though his immediate fantasy outlook hinges on the severity of this latest injury and whether he'll be forced to miss additional time, especially considering he's also dealing with a left thumb fracture despite trying to play through it with a splint."
+        },
         {
           "id": "4278078",
           "name": "P.J. Washington",
@@ -396,6 +407,17 @@
       "id": "11",
       "name": "Indiana Pacers",
       "players": [
+        {
+          "id": "4396993",
+          "name": "Tyrese Haliburton",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T01:43Z",
+          "injury": "Leg",
+          "side": "Left",
+          "return_date": "2026-12-17",
+          "comment": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports.",
+          "details": "Haliburton was listed as questionable prior to Wednesday's game against the Warriors due to soreness in his right calf, and he will not return to the contest due to left leg soreness, per Tony East of Forbes.com. Haliburton has battled several injuries already this season, and we'll need to wait for an official update from the Pacers on the star point guard's status moving forward."
+        },
         {
           "id": "5157066",
           "name": "Johnny Furphy",
@@ -647,6 +669,17 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
+          "id": "4592492",
+          "name": "Bones Hyland",
+          "status": "Out",
+          "updated_at": "2026-12-17T01:49Z",
+          "injury": "Lower Leg",
+          "side": null,
+          "return_date": "2026-12-18",
+          "comment": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+          "details": "Hyland will miss his first game of the season due to a shin injury. LaMelo Ball and Ayo Dosunmu will handle the playmaking duties, while Zyon Pullin and Cody Williams could earn additional opportunities off the bench."
+        },
+        {
           "id": "4432847",
           "name": "Terrence Shannon Jr.",
           "status": "Out",
@@ -656,17 +689,6 @@
           "return_date": "2026-12-18",
           "comment": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
           "details": "Shannon will miss his third consecutive game due to a left wrist contusion. With Anthony Edwards (knee) also sidelined and Bones Hyland (shin) questionable, Ayo Dosunmu and Cody Williams could see increased playing time. Shannon's next opportunity to play comes Friday against the Lakers."
-        },
-        {
-          "id": "4592492",
-          "name": "Bones Hyland",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-16T19:20Z",
-          "injury": "Lower Leg",
-          "side": null,
-          "return_date": "2026-12-16",
-          "comment": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
-          "details": "The red-hot combo guard is a late addition to the injury report, which is an ominous sign regarding his chances of playing. Hyland has put up at least 15 points in eight consecutive appearances, so his absence would open up plenty of playmaking chances for LaMelo Ball and Ayo Dosunmu in the backcourt."
         },
         {
           "id": "5279133",
@@ -786,6 +808,17 @@
       "name": "Oklahoma City Thunder",
       "players": [
         {
+          "id": "2991350",
+          "name": "Alex Caruso",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T05:33Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-16",
+          "comment": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
+          "details": "Caruso rolled his ankle after stepping on an opposing player's foot, and he's now been diagnosed with a sprained left ankle. He totaled four points, three rebounds, one assist and one steal across eight minutes prior to his exit. Oklahoma City will provide an update on the severity of Caruso's injury once it is available, though he should be considered questionable for Friday's road tilt against the Hornets."
+        },
+        {
           "id": "4222252",
           "name": "Isaiah Hartenstein",
           "status": "Out",
@@ -846,17 +879,6 @@
       "id": "19",
       "name": "Orlando Magic",
       "players": [
-        {
-          "id": "4277847",
-          "name": "Wendell Carter Jr.",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T01:14Z",
-          "injury": "Lower Leg",
-          "side": "Left",
-          "return_date": "2026-12-16",
-          "comment": "Carter exited to the locker room in the second quarter of Wednesday's game against the Cavaliers due to an apparent left foot/ankle injury, Jason Beede of the Orlando Sentinel reports.",
-          "details": "Carter was seen grabbing at his left foot/ankle area before heading to the locker room. Nikola Vucevic would likely see increased minutes for the remainder of the game if Carter is unable to return."
-        },
         {
           "id": "5214637",
           "name": "Noah Penda",
@@ -972,7 +994,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-17T01:13Z",
+          "updated_at": "2026-12-17T13:01Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-18",
