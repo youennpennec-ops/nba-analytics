@@ -184,11 +184,13 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
 print("NEEDED_BOXES",len(needed),flush=True)
 boxes={}
 failed=[]
+# Refresh older cache versions only if the optional enrichment fits the request budget.
+refresh_context=(calls+len(needed)<=160)
 for h in needed.values():
     gid=str(h["id"])
     try:
         signature=[h["home"]["score"],h["away"]["score"],h["home"].get("periods"),h["away"].get("periods")]
-        if gid in cache and cache[gid].get("signature")==signature and (not need_extended or cache[gid].get("extended")==1):
+        if gid in cache and cache[gid].get("signature")==signature and (not need_extended or cache[gid].get("extended")==1) and (not refresh_context or cache[gid].get("offense_version")==1):
             boxes[gid]=cache[gid]["rows"]
             continue
         box=stats("/games/"+gid+"/players")
@@ -204,10 +206,10 @@ for h in needed.values():
                 explicit=(dnp is True or (isinstance(dnp,str) and bool(dnp.strip()) and dnp.strip().lower() not in ("false","none","null","0")))
                 if r not in played and not explicit:continue
                 if r in played and explicit:raise ValueError("Inconsistent DNP")
-                fields={k:r.get(k) for k in ("minutes","pts","reb","ast","tpm","stl","blk","tov","starter")}
+                fields={k:r.get(k) for k in ("minutes","pts","reb","ast","tpm","stl","blk","tov","starter","fga","fta")}
                 rows.append(dict(fields,player=r["player"],played=r in played,team_id=str(h[side]["id"]),opp_id=str(h[other]["id"]),side=side,date=h["start"],gid=gid))
         boxes[gid]=rows
-        cache[gid]={"signature":signature,"rows":rows,"extended":1}
+        cache[gid]={"signature":signature,"rows":rows,"extended":1,"offense_version":1}
     except Exception as x:
         failed.append(gid);print("BOX_REJECTED",gid,type(x).__name__,getattr(x,"code",""),flush=True)
         if getattr(x,"code",None) in (401,403,429):break
@@ -246,6 +248,49 @@ def defense(tid,pos,ks):
 reports_path=Path("data/euroleague_absences.json")
 absence_doc=json.loads(reports_path.read_text()) if reports_path.exists() else {}
 if absence_doc.get("date_fr")!=day:absence_doc={}
+def offense_sample(rows):
+    vals={"fga":[],"fta":[],"usg":[]}
+    def finite(v):return isinstance(v,(int,float)) and not isinstance(v,bool) and v>=0
+    def attempts(r):
+        a,b,c=(r.get(k) for k in ("fga","fta","tov"))
+        return a+.44*b+c if all(map(finite,(a,b,c))) else None
+    for r in rows:
+        for k in ("fga","fta"):
+            if finite(r.get(k)):vals[k].append(r[k])
+        mates=[q for q in boxes.get(r["gid"],[]) if q["team_id"]==r["team_id"] and q.get("played")]
+        aa=[attempts(q) for q in mates];mm=[q.get("minutes") for q in mates];a=attempts(r)
+        if aa and all(map(finite,aa+mm)) and sum(aa)>0 and finite(a) and r.get("minutes",0)>0:
+            vals["usg"].append(100*a*sum(mm)/(5*r["minutes"]*sum(aa)))
+    return {k:{"n":len(v),"value":round(statistics.mean(v),1) if v else None} for k,v in vals.items()}
+def total_line(event):
+    candidates=[]
+    for m in event["markets"]:
+        if m.get("canonicalMarket")!="OVER_UNDER" or norm(m.get("rawName"))!="nombre total de points" or not active_market(m) or not isinstance(m.get("line"),(int,float)):continue
+        sides={t.get("canonicalOutcome"):t["odds"] for t in m.get("selections",[]) if valid_selection(t)}
+        if "OVER" in sides and "UNDER" in sides:candidates.append((abs(1/sides["OVER"]-1/sides["UNDER"]),m["line"]))
+    return min(candidates)[1] if candidates else None
+def grouped_absences(history,tid,reported,pos):
+    known={}
+    for r in history:
+        for q in boxes.get(r["gid"],[]):
+            if q["team_id"]==tid and position(q):known.setdefault(norm(q["player"]["name"]),set()).add(position(q))
+    out=[]
+    for item in reported:
+        if norm(item["player"])==norm(history[0]["player"]["name"]):continue
+        roles=known.get(norm(item["player"]),set())
+        role=next(iter(roles)) if len(roles)==1 else item.get("position_group")
+        out.append({**item,"group":role if role in ("G","F","C") else None})
+    return out
+def joint_buckets(history,tid,availability,pos):
+    targets=[norm(a["player"]) for a in availability if pos and a.get("group")==pos and norm(a.get("status")) in ("absent","out","forfait")]
+    if len(targets)<2:return None
+    buckets={"with":[],"without":[]}
+    for r in history:
+        mates=[[q for q in boxes.get(r["gid"],[]) if q["team_id"]==tid and norm(q["player"]["name"])==a] for a in targets]
+        if all(len(m)==1 for m in mates):
+            if all(m[0]["played"] for m in mates):buckets["with"].append(r)
+            elif all(not m[0]["played"] for m in mates):buckets["without"].append(r)
+    return {"players":[a["player"] for a in availability if norm(a["player"]) in targets],"buckets":buckets}
 def impact(history,tid,ks,reported):
     result=[]
     myid=str(history[0]["player"]["id"])
@@ -259,7 +304,7 @@ def impact(history,tid,ks,reported):
             if val(r,ks) is not None:buckets["with" if mates[0]["played"] else "without"].append(r)
         entry=dict(item)
         for k,b in buckets.items():
-            entry[k]={"n":len(b),"minutes":round(statistics.mean(r["minutes"] for r in b),1) if b else None,"stat":round(statistics.mean(val(r,ks) for r in b),1) if b else None}
+            entry[k]={"n":len(b),"minutes":round(statistics.mean(r["minutes"] for r in b),1) if b else None,"stat":round(statistics.mean(val(r,ks) for r in b),1) if b else None,"offense":offense_sample(b)}
         a,b=entry["with"],entry["without"]
         entry["delta_minutes"]=round(b["minutes"]-a["minutes"],1) if min(a["n"],b["n"])>=2 else None
         result.append(entry)
@@ -304,7 +349,13 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
         pos=position(history[0])
         defn=defense(opp,pos,ks)
         reported=[x for x in absence_doc.get("players",[]) if norm(x["team"])==norm(g[side]["name"])]
-        impacts=impact(history,tid,ks,reported)
+        availability=grouped_absences(history,tid,reported,pos)
+        impacts=impact(history,tid,ks,availability)
+        joint=joint_buckets(history,tid,availability,pos)
+        offense={"l5":offense_sample(history[:5]),"l10":offense_sample(history[:10]),"l20":offense_sample(history[:20])}
+        joint_impact=None
+        if joint:
+            joint_impact={"players":joint["players"],**{k:{"n":len(b),"offense":offense_sample(b),"minutes":round(statistics.mean(r["minutes"] for r in b),1) if b else None} for k,b in joint["buckets"].items()}}
         same=[(v,r) for v,r in data if r["side"]==side]
         for t in m.get("selections",[]):
             if not valid_selection(t):continue
@@ -330,7 +381,10 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
                     if len(mates)==1:buckets["with" if mates[0]["played"] else "without"].append((v,r))
                 if min(map(len,buckets.values()))>=5:
                     absence_samples.append([count(buckets["without"],line,plus),len(buckets["without"])])
-            row_context={"l20_values":[v for v,r in long_data],"l20":[count(long_data,line,plus),len(long_data)],"l20_mean_min":round(statistics.mean(r["minutes"] for v,r in long_data),1),"l20_per36":round(sum(v for v,r in long_data)*36/sum(r["minutes"] for v,r in long_data),1),"venue_samples":venue_samples,"side":side,"absence_index_samples":absence_samples}
+            if joint and min(len(sample(b,ks)) for b in joint["buckets"].values())>=5:
+                group_without=sample(joint["buckets"]["without"],ks)
+                absence_samples=[[count(group_without,line,plus),len(group_without)]]
+            row_context={"offense":offense,"joint_impact":joint_impact,"l20_values":[v for v,r in long_data],"l20":[count(long_data,line,plus),len(long_data)],"l20_mean_min":round(statistics.mean(r["minutes"] for v,r in long_data),1),"l20_per36":round(sum(v for v,r in long_data)*36/sum(r["minutes"] for v,r in long_data),1),"venue_samples":venue_samples,"side":side,"absence_index_samples":absence_samples}
             row={"player":name,"team":g[side]["name"],"market":m["canonicalMarket"],"line":line,"direction":"over" if plus else "under","odds":t["odds"],"n":n,"hits":k,"l5":[k5,len(l5)],"values":[v for v,r in data],"mean_min":round(statistics.mean(r["minutes"] for v,r in data),1),"last_min":[round(r["minutes"],1) for v,r in l5],"per36":round(sum(v for v,r in data)*36/sum(r["minutes"] for v,r in data),1),"h2h":[v for v,r in h2h],"same_venue":[count(same,line,plus),len(same)],"gap":round(100*(k/n-1/t["odds"]),1),"position":pos,"defense":defn,"absences":impacts,"availability":next((x["status"] for x in reported if norm(x["player"])==norm(name)),None),"home":[count(sample([r for r in history if r["side"]=="home"],ks),line,plus),len([r for r in history if r["side"]=="home" and val(r,ks) is not None])],"away":[count(sample([r for r in history if r["side"]=="away"],ks),line,plus),len([r for r in history if r["side"]=="away" and val(r,ks) is not None])],"h2h_dates":[r["date"][:10] for v,r in h2h]}
             row.update(row_context)
             row["matched_player"]=history[0]["player"]["name"]
@@ -348,8 +402,8 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
     rows=[v[0] for v in dedup.values() if len({r["odds"] for r in v})==1]
     print("UNMATCHED_NAMES",e["home"],e["away"],json.dumps([[name,reason,n] for (name,reason),n in unmatched.items()],ensure_ascii=False),flush=True)
     print("MATCH_METHODS",dict(matched_methods),flush=True)
-    result={"match":[e["home"],e["away"]],"time":e["startTime"],"box_count":{g[s]["name"]:sum(str(h["id"]) in boxes for h in desired[str(g[s]["id"])]) for s in ("home","away")},"matched":len(rows),"match_methods":dict(matched_methods),"skipped":dict(reasons),"h2h_games":sum(str(h["id"]) in boxes for h in h2h_games[str(g["id"])]),"h2h_requested":len(h2h_games[str(g["id"])]),"rows":rows}
+    result={"match":[e["home"],e["away"]],"time":e["startTime"],"box_count":{g[s]["name"]:sum(str(h["id"]) in boxes for h in desired[str(g[s]["id"])]) for s in ("home","away")},"total_line":total_line(e),"matched":len(rows),"match_methods":dict(matched_methods),"skipped":dict(reasons),"h2h_games":sum(str(h["id"]) in boxes for h in h2h_games[str(g["id"])]),"h2h_requested":len(h2h_games[str(g["id"])]),"rows":rows}
     report.append(result)
     print("MATCH_SUMMARY",json.dumps({k:v for k,v in result.items() if k!="rows"},ensure_ascii=False),flush=True)
 if not any(r["matched"] for r in report):raise SystemExit("No usable matched lines")
-save({"schema_version":1,"l20_version":1,"market_version":3,"market_availability":{k:available[k] for k in keys},"market_unrecognized":{k:v for k,v in available.items() if k.startswith("PLAYER_") and k not in keys},"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
+save({"schema_version":1,"l20_version":1,"market_version":3,"offense_version":1,"market_availability":{k:available[k] for k in keys},"market_unrecognized":{k:v for k,v in available.items() if k.startswith("PLAYER_") and k not in keys},"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
