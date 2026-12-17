@@ -100,5 +100,14 @@
   "supplemental_source": {
     "name": "Sportando · bulletin EuroLeague du 17/12/2026",
     "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/"
-  }
+  },
+  "post_match_reports": [
+    {
+      "time": "2026-12-17T19:00:00.000Z",
+      "team": "Fenerbahce Beko Istanbul",
+      "player": "Wade Baldwin IV",
+      "status": "DNP signalé",
+      "source": "signalement après match, non recoupé"
+    }
+  ]
 }
