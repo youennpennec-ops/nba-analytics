@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-17T02:07:50.084228+01:00",
+  "updated_at": "2026-12-17T02:48:19.105690+01:00",
   "teams": [
     {
       "id": "10",
@@ -334,8 +334,8 @@
             "name": "Tyrese Haliburton",
             "position": "PG",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-17T01:44Z"
           },
           {
             "id": "2530530",
@@ -613,10 +613,10 @@
       },
       "lineup": [
         {
-          "id": "4396993",
-          "name": "Tyrese Haliburton",
+          "id": "2530530",
+          "name": "T.J. McConnell",
           "position": "PG",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         },
@@ -3148,8 +3148,8 @@
             "name": "Wendell Carter Jr.",
             "position": "PF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T01:14Z"
           },
           {
             "id": "4566434",
@@ -3246,8 +3246,8 @@
             "name": "Wendell Carter Jr.",
             "position": "C",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T01:14Z"
           },
           {
             "id": "4397204",
@@ -3297,8 +3297,8 @@
           "name": "Wendell Carter Jr.",
           "position": "PF",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-17T01:14Z"
         },
         {
           "id": "4348700",
@@ -3667,7 +3667,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T01:01Z"
+            "injury_updated_at": "2026-12-17T01:45Z"
           },
           {
             "id": "4278402",
@@ -3717,7 +3717,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T01:01Z"
+            "injury_updated_at": "2026-12-17T01:45Z"
           },
           {
             "id": "4278402",
@@ -3783,7 +3783,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T01:01Z"
+            "injury_updated_at": "2026-12-17T01:45Z"
           },
           {
             "id": "4888725",
