@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-17T15:06:54.940731+01:00",
+  "updated_at": "2026-12-17T18:55:05.696625+01:00",
   "teams": [
     {
       "id": "1",
@@ -68,6 +68,28 @@
       "name": "Boston Celtics",
       "players": [
         {
+          "id": "3078576",
+          "name": "Derrick White",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:47Z",
+          "injury": "Rest",
+          "side": null,
+          "return_date": "2026-12-18",
+          "comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
+          "details": "White will miss just his second game of the season Wednesday due to rest purposes. With the veteran guard sidelined, Payton Pritchard and Mike Conley are candidates for increased playing time. White's next chance to play will come Friday against Utah."
+        },
+        {
+          "id": "4251",
+          "name": "Paul George",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:47Z",
+          "injury": "Knee",
+          "side": null,
+          "return_date": "2026-12-18",
+          "comment": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
+          "details": "George is dealing with left knee stiffness and will miss his second game this month. With the veteran forward sidelined, Sam Hauser, Baylor Scheierman and Hugo Gonzalez are all candidates for increased playing time Wednesday. George's next chance to play will come Friday against Utah."
+        },
+        {
           "id": "4066354",
           "name": "Payton Pritchard",
           "status": "Out",
@@ -77,28 +99,6 @@
           "return_date": "2026-12-18",
           "comment": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
           "details": "Pritchard was initially announced as Paul George's (knee) replacement in the starting lineup, but four minutes after lineups locked, the Celtics announced that Pritchard would miss Wednesday's game for personal reasons. His next chance to play will come Friday versus Utah, and it'll be Devin Carter drawing the start in his place Wednesday evening."
-        },
-        {
-          "id": "4251",
-          "name": "Paul George",
-          "status": "Out",
-          "updated_at": "2026-12-16T23:41Z",
-          "injury": "Knee",
-          "side": null,
-          "return_date": "2026-12-18",
-          "comment": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
-          "details": "George is dealing with left knee stiffness and will miss his second game this month. With the veteran forward sidelined, Sam Hauser, Baylor Scheierman and Hugo Gonzalez are all candidates for increased playing time Wednesday. George's next chance to play will come Friday against Utah."
-        },
-        {
-          "id": "3078576",
-          "name": "Derrick White",
-          "status": "Out",
-          "updated_at": "2026-12-16T17:52Z",
-          "injury": "Rest",
-          "side": null,
-          "return_date": "2026-12-18",
-          "comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
-          "details": "White will miss just his second game of the season Wednesday due to rest purposes. With the veteran guard sidelined, Payton Pritchard and Mike Conley are candidates for increased playing time. White's next chance to play will come Friday against Utah."
         }
       ]
     },
@@ -141,7 +141,7 @@
           "updated_at": "2026-12-10T22:44Z",
           "injury": "Hamstring",
           "side": "Left",
-          "return_date": "2026-12-18",
+          "return_date": "2026-12-21",
           "comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
           "details": "Knueppel was cleared to resume individual basketball activities earlier in the week, but it appears he's not yet close to appearing in a game. He'll presumably need to progress to 5-on-5 work before the team considers clearing him."
         }
@@ -151,6 +151,17 @@
       "id": "4",
       "name": "Chicago Bulls",
       "players": [
+        {
+          "id": "5242496",
+          "name": "Noa Essengue",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T15:25Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-18",
+          "comment": "Essengue did not return to Wednesday's 131-96 win over Utah due to lower-back pain, K.C. Johnson of Chicago Sports Network reports. He finished with three points (1-3 FG, 0-1 3Pt, 1-3 FT) and one rebound in eight minutes.",
+          "details": "Essengue didn't see the floor in the second half due to the back issue, and he can be considered questionable for Friday's game at San Antonio until the Bulls provide an update on his status. If the second-year forward needs to miss additional time, Patrick Williams would likely see an uptick in minutes."
+        },
         {
           "id": "5095151",
           "name": "Caleb Wilson",
@@ -186,6 +197,28 @@
       "name": "Dallas Mavericks",
       "players": [
         {
+          "id": "5105806",
+          "name": "Jett Howard",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:52Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2026-12-17",
+          "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
+          "details": "Howard had been listed as probable in the latest update, so it's not surprising to see him available for this contest. He was ruled out for the first two games of the season, and it remains to be seen whether he'll get any meaningful minutes here."
+        },
+        {
+          "id": "5106040",
+          "name": "Tobi Lawal",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:51Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-17",
+          "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
+          "details": "Lawal is dealing with a sprained left ankle, though his absence shouldn't affect the rotation. The two-way player's next opportunity to play will come Thursday at Philadelphia."
+        },
+        {
           "id": "6442",
           "name": "Kyrie Irving",
           "status": "Day-To-Day",
@@ -206,28 +239,6 @@
           "return_date": "2026-12-26",
           "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
           "details": "After being diagnosed with a left finger sprain, Washington could be sidelined for as many as 10 days. With the 28-year-old in line to sit out at least Dallas' next five games, the likes of Caleb Martin, Zaccharie Risacher and Naji Marshall should all compete for streaming attention in fantasy leagues."
-        },
-        {
-          "id": "5106040",
-          "name": "Tobi Lawal",
-          "status": "Out",
-          "updated_at": "2026-12-16T21:52Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-17",
-          "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
-          "details": "Lawal is dealing with a sprained left ankle, though his absence shouldn't affect the rotation. The two-way player's next opportunity to play will come Thursday at Philadelphia."
-        },
-        {
-          "id": "5105806",
-          "name": "Jett Howard",
-          "status": "Out",
-          "updated_at": "2026-12-16T17:46Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-17",
-          "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
-          "details": "Howard had been listed as probable in the latest update, so it's not surprising to see him available for this contest. He was ruled out for the first two games of the season, and it remains to be seen whether he'll get any meaningful minutes here."
         },
         {
           "id": "5279129",
@@ -269,6 +280,39 @@
       "name": "Denver Nuggets",
       "players": [
         {
+          "id": "4066648",
+          "name": "Rui Hachimura",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T15:17Z",
+          "injury": "Not Injury Related",
+          "side": null,
+          "return_date": "2026-12-17",
+          "comment": "The Clippers are trading Hachimura to the Nuggets for Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick, Shams Charania of ESPN reports.",
+          "details": "Derrick Jones and Kris Dunn are included in the deal along with Hachimura, as all three veterans will provide help on the defensive side of the ball for the Nuggets. Hachimura signed with the Clippers during the offseason, but he'll now have the chance to compete for a championship alongside Nikola Jokic and Jamal Murray in Denver. Hachimura could replace the departed Gordon in the starting lineup, though that will be made clear after the trade dust has settled."
+        },
+        {
+          "id": "3936099",
+          "name": "Derrick Jones Jr.",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T15:16Z",
+          "injury": "Not Injury Related",
+          "side": null,
+          "return_date": "2026-12-17",
+          "comment": "Jones was traded to the Nuggets on Wednesday as part of a multi-player deal, Shams Charania of ESPN reports.",
+          "details": "Jones could slide right into Aaron Gordon's former starting spot on his new team, although he will have increased competition for minutes in Denver. While earning 27.8 minutes per game as a starter in Los Angeles this season, Jones was a late-round producer with averages of 10.8 points, 4.4 rebounds, 1.5 triples, 1.1 steals and 0.8 blocks per game. He may be able to average similar numbers with the Nuggets, but he doesn't offer much upside."
+        },
+        {
+          "id": "2991139",
+          "name": "Kris Dunn",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T15:16Z",
+          "injury": "Not Injury Related",
+          "side": null,
+          "return_date": "2026-12-17",
+          "comment": "Dunn was traded to the Nuggets on Wednesday in a multi-player swap, Shams Charania of ESPN reports.",
+          "details": "Dunn made some noise at the beginning of the year while operating as a starter in Los Angeles, but his numbers regressed as the season went on and he returned to a reserve role. He'll help back up Jamal Murray in Denver, but as long as Murray is healthy, Dunn's upside will be muted. His arrival could result in Ryan Nembhard getting bumped from the rotation."
+        },
+        {
           "id": "4592427",
           "name": "Spencer Jones",
           "status": "Out",
@@ -288,8 +332,8 @@
         {
           "id": "4395702",
           "name": "Isaiah Joe",
-          "status": "Out",
-          "updated_at": "2026-12-16T23:08Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:49Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-18",
@@ -349,8 +393,8 @@
         {
           "id": "4066436",
           "name": "De'Anthony Melton",
-          "status": "Out",
-          "updated_at": "2026-12-16T23:38Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:50Z",
           "injury": "Knee",
           "side": "Left",
           "return_date": "2026-12-18",
@@ -360,8 +404,8 @@
         {
           "id": "3975",
           "name": "Stephen Curry",
-          "status": "Out",
-          "updated_at": "2026-12-16T21:34Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:50Z",
           "injury": "Elbow",
           "side": "Right",
           "return_date": "2026-12-18",
@@ -400,6 +444,23 @@
           "return_date": "2027-01-02",
           "comment": "Porzingis announced on his social media that he's stepping away from basketball.",
           "details": "Porzingis said he was looking forward to joining the Warriors, but his body didn't respond the way he wanted it too during his ramp-up process before the season. Additionally, he said he will work with the Warriors on a solution that \"makes sense.\" Porzingis is making this decision to prioritize his health and will hopefully turn a corner soon on that front."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Houston Rockets",
+      "players": [
+        {
+          "id": "2991235",
+          "name": "Steven Adams",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T15:21Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-18",
+          "comment": "Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes.",
+          "details": "Head coach Ime Udoka said postgame that the severity of the injury is unknown after Adams' back tightened up in the first half, per Shankar. If the veteran center is forced to miss additional time, Clint Capela and Tari Eason would be candidates for increased minutes."
         }
       ]
     },
@@ -458,6 +519,28 @@
       "name": "LA Clippers",
       "players": [
         {
+          "id": "4431690",
+          "name": "Zeke Nnaji",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T15:18Z",
+          "injury": "Not Injury Related",
+          "side": null,
+          "return_date": "2026-12-18",
+          "comment": "The Nuggets are trading Nnaji to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
+          "details": "Aaron Gordon and a 2031 first-round pick join Nnaji in the deal heading to the Clippers. He's spent his entire seven-year career in Denver, and he'll be looking for a fresh start in Los Angeles. Nnaji has appeared in just seven regular-season games in 2026-27 and is averaging a career-low 2.1 points and 3.6 minutes."
+        },
+        {
+          "id": "3064290",
+          "name": "Aaron Gordon",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T15:18Z",
+          "injury": "Not Injury Related",
+          "side": null,
+          "return_date": "2026-12-18",
+          "comment": "The Nuggets are trading Gordon to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
+          "details": "Gordon played the previous six seasons with the Nuggets, but the 31-year-old forward will now join his third NBA franchise. His production has dipped across the board, as Gordon is averaging 10.0 points, 4.9 rebounds, 2.4 assists and 0.9 threes in 28.2 minutes through 23 regular-season outings."
+        },
+        {
           "id": "5108024",
           "name": "Yanic Konan Niederhauser",
           "status": "Out",
@@ -497,26 +580,26 @@
       "name": "Los Angeles Lakers",
       "players": [
         {
-          "id": "5113969",
-          "name": "Cameron Carr",
-          "status": "Out",
-          "updated_at": "2026-12-17T00:48Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-18",
-          "comment": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
-          "details": "Carr was downgraded to questionable due to an illness, but he's now been officially ruled out. His absence shouldn't have any effect on the Lakers' rotation, especially since Luka Doncic (calf) is returning from his two-game stint on the sidelines."
-        },
-        {
           "id": "4683774",
           "name": "Bronny James",
-          "status": "Out",
-          "updated_at": "2026-12-15T23:09Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T15:00Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-18",
           "comment": "James (illness) is out for Wednesday's game in Minnesota.",
           "details": "This will be James' second straight game on the sidelines due to an illness. His next chance to suit up will come in a rematch with the Timberwolves on Friday."
+        },
+        {
+          "id": "5113969",
+          "name": "Cameron Carr",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T15:00Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-18",
+          "comment": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
+          "details": "Carr was downgraded to questionable due to an illness, but he's now been officially ruled out. His absence shouldn't have any effect on the Lakers' rotation, especially since Luka Doncic (calf) is returning from his two-game stint on the sidelines."
         }
       ]
     },
@@ -527,8 +610,8 @@
         {
           "id": "4593016",
           "name": "Quinten Post",
-          "status": "Out",
-          "updated_at": "2026-12-17T00:04Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:54Z",
           "injury": "Ankle",
           "side": null,
           "return_date": "2026-12-18",
@@ -608,6 +691,28 @@
       "name": "Milwaukee Bucks",
       "players": [
         {
+          "id": "5164559",
+          "name": "Nate Ament",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T15:00Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-18",
+          "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
+          "details": "Ament is nursing a lumbar spine spasm. The rookie forward's next chance to play comes Friday against the Suns, while Pete Nance and Ousmane Dieng are candidates for increased run Wednesday."
+        },
+        {
+          "id": "4432848",
+          "name": "Jaime Jaquez Jr.",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:59Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-18",
+          "comment": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
+          "details": "Jaquez is missing back-to-back contests and can be deemed day-to-day ahead of Friday's tilt versus the Suns. With Nate Ament (back) a question mark and Kyle Kuzma (adductor) likely for Wednesday, another start on the wing for Caris LeVert could be in the cards."
+        },
+        {
           "id": "3134907",
           "name": "Kyle Kuzma",
           "status": "Out",
@@ -617,39 +722,6 @@
           "return_date": "2026-12-18",
           "comment": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
           "details": "Kuzma will miss his third consecutive outing due to right groin injury management, and his next chance to take the court will come against the Suns on Friday. With rookie Nate Ament (back) also sidelined, Pete Nance, AJ Green and Ousmane Dieng could all see an uptick in minutes for the short-handed Bucks."
-        },
-        {
-          "id": "5164559",
-          "name": "Nate Ament",
-          "status": "Out",
-          "updated_at": "2026-12-16T18:26Z",
-          "injury": "Back",
-          "side": null,
-          "return_date": "2026-12-18",
-          "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
-          "details": "Ament is nursing a lumbar spine spasm. The rookie forward's next chance to play comes Friday against the Suns, while Pete Nance and Ousmane Dieng are candidates for increased run Wednesday."
-        },
-        {
-          "id": "5214640",
-          "name": "Kasparas Jakucionis",
-          "status": "Out",
-          "updated_at": "2026-12-16T15:17Z",
-          "injury": "Not Injury Related",
-          "side": null,
-          "return_date": "2026-12-18",
-          "comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
-          "details": "Jakucionis has appeared in 19 contests for Milwaukee during the 2026-27 campaign. In those games, the 20-year-old has averaged 8.3 points, 2.4 rebounds and 3.1 assists over 16.8 minutes per outing."
-        },
-        {
-          "id": "4432848",
-          "name": "Jaime Jaquez Jr.",
-          "status": "Out",
-          "updated_at": "2026-12-15T22:10Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-18",
-          "comment": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
-          "details": "Jaquez is missing back-to-back contests and can be deemed day-to-day ahead of Friday's tilt versus the Suns. With Nate Ament (back) a question mark and Kyle Kuzma (adductor) likely for Wednesday, another start on the wing for Caris LeVert could be in the cards."
         },
         {
           "id": "3133628",
@@ -671,8 +743,8 @@
         {
           "id": "4592492",
           "name": "Bones Hyland",
-          "status": "Out",
-          "updated_at": "2026-12-17T01:49Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T15:00Z",
           "injury": "Lower Leg",
           "side": null,
           "return_date": "2026-12-18",
@@ -769,6 +841,17 @@
       "name": "New York Knicks",
       "players": [
         {
+          "id": "5289900",
+          "name": "Mohamed Diawara",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:55Z",
+          "injury": "Calf",
+          "side": "Left",
+          "return_date": "2026-12-18",
+          "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
+          "details": "Diawara left Monday's win over the Rockets due to a left calf strain after eight minutes of play. He's now been ruled out a full day in advance, which typically is not a great sign. Landry Shamet should absorb some of Diawara's vacated minutes, while Pacome Dadiet could earn more opportunities off the bench."
+        },
+        {
           "id": "2528426",
           "name": "Jordan Clarkson",
           "status": "Out",
@@ -778,17 +861,6 @@
           "return_date": "2026-12-23",
           "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
           "details": "The veteran guard, who's been battling nagging plantar fasciitis in his right foot for several weeks, hasn't progressed to basketball activities. Clarkson's ongoing rehabilitation should continue to leave Jose Alvarado and Tyler Kolek in a timeshare for the backup point guard minutes behind Jalen Brunson."
-        },
-        {
-          "id": "5289900",
-          "name": "Mohamed Diawara",
-          "status": "Out",
-          "updated_at": "2026-12-15T22:52Z",
-          "injury": "Calf",
-          "side": "Left",
-          "return_date": "2026-12-18",
-          "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
-          "details": "Diawara left Monday's win over the Rockets due to a left calf strain after eight minutes of play. He's now been ruled out a full day in advance, which typically is not a great sign. Landry Shamet should absorb some of Diawara's vacated minutes, while Pacome Dadiet could earn more opportunities off the bench."
         },
         {
           "id": "4431823",
@@ -808,26 +880,26 @@
       "name": "Oklahoma City Thunder",
       "players": [
         {
+          "id": "4222252",
+          "name": "Isaiah Hartenstein",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:56Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-18",
+          "comment": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
+          "details": "Hartenstein will miss a second consecutive contest due to lower-back spasms, and his next opportunity to play will come Friday at Charlotte. Aday Mara will likely remain in the starting five in Hartenstein's stead, while Jaylin Williams could also see increased burn."
+        },
+        {
           "id": "2991350",
           "name": "Alex Caruso",
           "status": "Day-To-Day",
           "updated_at": "2026-12-17T05:33Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-16",
+          "return_date": "2026-12-18",
           "comment": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
           "details": "Caruso rolled his ankle after stepping on an opposing player's foot, and he's now been diagnosed with a sprained left ankle. He totaled four points, three rebounds, one assist and one steal across eight minutes prior to his exit. Oklahoma City will provide an update on the severity of Caruso's injury once it is available, though he should be considered questionable for Friday's road tilt against the Hornets."
-        },
-        {
-          "id": "4222252",
-          "name": "Isaiah Hartenstein",
-          "status": "Out",
-          "updated_at": "2026-12-17T00:22Z",
-          "injury": "Back",
-          "side": null,
-          "return_date": "2026-12-18",
-          "comment": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
-          "details": "Hartenstein will miss a second consecutive contest due to lower-back spasms, and his next opportunity to play will come Friday at Charlotte. Aday Mara will likely remain in the starting five in Hartenstein's stead, while Jaylin Williams could also see increased burn."
         },
         {
           "id": "4593803",
@@ -994,7 +1066,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-17T13:01Z",
+          "updated_at": "2026-12-17T17:53Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-18",
@@ -1004,8 +1076,8 @@
         {
           "id": "5041953",
           "name": "Koa Peat",
-          "status": "Out",
-          "updated_at": "2026-12-15T22:26Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:49Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-18",
@@ -1015,8 +1087,8 @@
         {
           "id": "4278585",
           "name": "Collin Gillespie",
-          "status": "Out",
-          "updated_at": "2026-12-15T22:23Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:49Z",
           "injury": "Ankle",
           "side": "Right",
           "return_date": "2026-12-18",
@@ -1121,8 +1193,8 @@
         {
           "id": "3064560",
           "name": "Luke Kornet",
-          "status": "Out",
-          "updated_at": "2026-12-16T18:50Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:53Z",
           "injury": "Personal",
           "side": null,
           "return_date": "2026-12-18",
@@ -1132,8 +1204,8 @@
         {
           "id": "6440",
           "name": "Tobias Harris",
-          "status": "Out",
-          "updated_at": "2026-12-16T18:48Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:53Z",
           "injury": "Calf",
           "side": null,
           "return_date": "2026-12-18",
@@ -1180,15 +1252,37 @@
       "name": "Toronto Raptors",
       "players": [
         {
+          "id": "4411057",
+          "name": "Kevin McCullar Jr.",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T16:15Z",
+          "injury": "Hamstring",
+          "side": null,
+          "return_date": "2026-12-20",
+          "comment": "McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards.",
+          "details": "McCullar missed Raptors 905's last three games due to an illness, though the two-way player is back with the parent club and has been cleared to play in the second leg of its back-to-back set. He has yet to make his Raptors debut and isn't guaranteed to do so Wednesday."
+        },
+        {
           "id": "4431893",
           "name": "Jamison Battle",
-          "status": "Out",
-          "updated_at": "2026-12-16T23:13Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:53Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-18",
           "comment": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
           "details": "Battle will miss his first outing of the season due to tightness in his lower back. Allen Graves and Kyle Anderson could get extra burn versus San Antonio, with the former the top candidate to join the starting lineup."
+        },
+        {
+          "id": "4433134",
+          "name": "Scottie Barnes",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T14:47Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2026-12-18",
+          "comment": "Barnes (knee) was cleared to return but did not re-enter Wednesday's 106-93 loss to San Antonio after suffering a right knee contusion.",
+          "details": "Barnes finished with 15 points, four rebounds, three assists and one block in 27 minutes. Head coach Darko Rajakovic opted to keep Barnes sidelined, and his availability for Friday's matchup against Golden State bears monitoring."
         },
         {
           "id": "5093267",

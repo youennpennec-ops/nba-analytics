@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-17T15:06:57.957721+01:00",
+  "updated_at": "2026-12-17T18:55:07.845291+01:00",
   "teams": [
     {
       "id": "1",
@@ -812,8 +812,8 @@
             "name": "Jabari Walker",
             "position": "SF",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T17:48Z"
           },
           {
             "id": "3912848",
@@ -886,8 +886,8 @@
             "name": "Jabari Walker",
             "position": "PF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T17:48Z"
           },
           {
             "id": "5105637",
@@ -944,8 +944,8 @@
             "name": "Jabari Walker",
             "position": "C",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T17:48Z"
           },
           {
             "id": "3904625",
@@ -987,8 +987,8 @@
           "name": "Jabari Walker",
           "position": "SF",
           "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-17T17:48Z"
         },
         {
           "id": "1966",
@@ -1072,10 +1072,18 @@
         ],
         "sg": [
           {
+            "id": "4703889",
+            "name": "Jayson Kent",
+            "position": "SG",
+            "rank": 1,
+            "status": null,
+            "injury_updated_at": null
+          },
+          {
             "id": "5081727",
             "name": "Sidy Cissoko",
             "position": "SG",
-            "rank": 1,
+            "rank": 2,
             "status": null,
             "injury_updated_at": null
           },
@@ -1083,7 +1091,7 @@
             "id": "4683678",
             "name": "Scoot Henderson",
             "position": "SG",
-            "rank": 2,
+            "rank": 3,
             "status": null,
             "injury_updated_at": null
           },
@@ -1091,7 +1099,7 @@
             "id": "3995",
             "name": "Jrue Holiday",
             "position": "SG",
-            "rank": 3,
+            "rank": 4,
             "status": "Out",
             "injury_updated_at": "2026-12-16T21:54Z"
           },
@@ -1099,7 +1107,7 @@
             "id": "4279888",
             "name": "Ja Morant",
             "position": "SG",
-            "rank": 4,
+            "rank": 5,
             "status": null,
             "injury_updated_at": null
           },
@@ -1107,7 +1115,7 @@
             "id": "6606",
             "name": "Damian Lillard",
             "position": "SG",
-            "rank": 5,
+            "rank": 6,
             "status": "Out",
             "injury_updated_at": "2026-12-15T20:08Z"
           },
@@ -1115,7 +1123,7 @@
             "id": "4431736",
             "name": "Toumani Camara",
             "position": "SG",
-            "rank": 6,
+            "rank": 7,
             "status": null,
             "injury_updated_at": null
           },
@@ -1123,7 +1131,7 @@
             "id": "4706557",
             "name": "Chris Youngblood",
             "position": "SG",
-            "rank": 7,
+            "rank": 8,
             "status": null,
             "injury_updated_at": null
           },
@@ -1131,7 +1139,7 @@
             "id": "4593043",
             "name": "John Tonje",
             "position": "SG",
-            "rank": 8,
+            "rank": 9,
             "status": null,
             "injury_updated_at": null
           },
@@ -1139,7 +1147,7 @@
             "id": "4914336",
             "name": "Shaedon Sharpe",
             "position": "SG",
-            "rank": 9,
+            "rank": 10,
             "status": "Out",
             "injury_updated_at": "2026-08-24T20:23Z"
           },
@@ -1147,7 +1155,7 @@
             "id": "4578893",
             "name": "Vit Krejci",
             "position": "SG",
-            "rank": 10,
+            "rank": 11,
             "status": "Out",
             "injury_updated_at": "2026-11-11T19:56Z"
           }
@@ -1321,8 +1329,8 @@
           "injury_updated_at": null
         },
         {
-          "id": "5081727",
-          "name": "Sidy Cissoko",
+          "id": "4703889",
+          "name": "Jayson Kent",
           "position": "SG",
           "rank": 1,
           "status": null,
@@ -1430,8 +1438,8 @@
             "name": "Jett Howard",
             "position": "SG",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-16T17:46Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T14:52Z"
           },
           {
             "id": "5279129",
@@ -1512,16 +1520,16 @@
             "name": "Tobi Lawal",
             "position": "SF",
             "rank": 8,
-            "status": "Out",
-            "injury_updated_at": "2026-12-16T21:52Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T14:51Z"
           },
           {
             "id": "5105806",
             "name": "Jett Howard",
             "position": "SF",
             "rank": 9,
-            "status": "Out",
-            "injury_updated_at": "2026-12-16T17:46Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T14:52Z"
           },
           {
             "id": "5148538",
@@ -1586,16 +1594,16 @@
             "name": "Tobi Lawal",
             "position": "PF",
             "rank": 7,
-            "status": "Out",
-            "injury_updated_at": "2026-12-16T21:52Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T14:51Z"
           },
           {
             "id": "5105806",
             "name": "Jett Howard",
             "position": "PF",
             "rank": 8,
-            "status": "Out",
-            "injury_updated_at": "2026-12-16T17:46Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T14:52Z"
           },
           {
             "id": "5148538",
@@ -1718,8 +1726,8 @@
             "name": "Kris Dunn",
             "position": "PG",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T15:16Z"
           },
           {
             "id": "4277916",
@@ -1852,16 +1860,16 @@
             "name": "Derrick Jones Jr.",
             "position": "PF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T15:16Z"
           },
           {
             "id": "4066648",
             "name": "Rui Hachimura",
             "position": "PF",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-17T15:17Z"
           },
           {
             "id": "4698719",
@@ -1993,8 +2001,8 @@
           "name": "Derrick Jones Jr.",
           "position": "PF",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-17T15:16Z"
         },
         {
           "id": "3112335",
