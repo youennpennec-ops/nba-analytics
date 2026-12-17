@@ -8,12 +8,15 @@
     {
       "team": "Hapoel Tel Aviv",
       "player": "Tyler Ennis",
-      "status": "Absent"
+      "status": "Absent",
+      "position_group": "G"
     },
     {
       "team": "Hapoel Tel Aviv",
       "player": "Vasilije Micic",
-      "status": "Incertain · décision technique"
+      "status": "Absent",
+      "position_group": "G",
+      "source": "https://sportando.basketball/en/hapoel-hosts-zalgiris-at-1900-as-itoudis-approaches-reported-farewell/"
     },
     {
       "team": "Zalgiris Kaunas",
@@ -23,7 +26,8 @@
     {
       "team": "Zalgiris Kaunas",
       "player": "Saben Lee",
-      "status": "Incertain"
+      "status": "Incertain",
+      "position_group": "G"
     },
     {
       "team": "LDLC ASVEL Villeurbanne",
@@ -74,6 +78,27 @@
       "team": "Valencia Basket",
       "player": "Nate Reuvers",
       "status": "Absent"
+    },
+    {
+      "team": "Hapoel Tel Aviv",
+      "player": "Tamir Blatt",
+      "status": "Absent",
+      "position_group": "G"
+    },
+    {
+      "team": "Hapoel Tel Aviv",
+      "player": "Bruno Caboclo",
+      "status": "Incertain"
+    },
+    {
+      "team": "Zalgiris Kaunas",
+      "player": "Dovydas Giedraitis",
+      "status": "Absent",
+      "position_group": "G"
     }
-  ]
+  ],
+  "supplemental_source": {
+    "name": "Sportando · bulletin EuroLeague du 17/12/2026",
+    "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/"
+  }
 }
