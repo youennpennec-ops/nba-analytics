@@ -1,0 +1,76 @@
+name: Update EuroLeague radar
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 15 * * *'
+  push:
+    branches: [main]
+    paths: ['scripts/import_euroleague_radar.py', '.github/workflows/update_euroleague_radar.yml', 'data/euroleague_absences.json']
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: nba-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .euro-cache
+          key: euro-box-v1-${{ github.run_id }}
+          restore-keys: |
+            euro-box-v1-
+      - name: Validate and import derived EuroLeague radar
+        env:
+          PULSESCORE_API_KEY: ${{ secrets.PULSESCORE_API_KEY }}
+          SPORTAPI_API_KEY: ${{ secrets.SPORTAPI_API_KEY }}
+        run: |
+          python3 -m py_compile scripts/import_euroleague_radar.py
+          python3 scripts/import_euroleague_radar.py
+          python3 - <<'PY'
+          import json
+          d=json.load(open("data/euroleague_radar.json"))
+          assert d["schema_version"]==1
+          for m in d["matches"]:
+              assert m["matched"]==len(m["rows"])
+              for r in m["rows"]:
+                  assert 0<=r["hits"]<=r["n"]<=10 and r["n"]==len(r["values"])
+                  assert r["odds"]>1 and r["mean_min"]>0
+                  assert r["hits"]==sum(v>r["line"] if r["direction"]=="over" else v<r["line"] for v in r["values"])
+          print("VALIDATED",len(d["matches"]),"matches",sum(m["matched"] for m in d["matches"]),"lines")
+          print("Position coverage",sum(r["position"] is not None for m in d["matches"] for r in m["rows"]),"defense",sum(r["defense"] is not None for m in d["matches"] for r in m["rows"]))
+          print("H2H player coverage",sum(bool(r["h2h"]) for m in d["matches"] for r in m["rows"]),"measurable absence delta",sum(any(a["delta_minutes"] is not None for a in r["absences"]) for m in d["matches"] for r in m["rows"]))
+          PY
+      - name: Save derived snapshot only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/euroleague_radar.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update EuroLeague radar snapshot"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - name: Prepare site
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          cp -r data _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: import
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

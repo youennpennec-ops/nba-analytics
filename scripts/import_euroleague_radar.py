@@ -1,0 +1,217 @@
+import os,json,urllib.request,urllib.error,urllib.parse,gzip,collections,datetime,re,unicodedata,time,statistics
+from pathlib import Path
+from zoneinfo import ZoneInfo
+def norm(s):
+    return " ".join(re.findall(r"[a-z0-9]+",unicodedata.normalize("NFKD",str(s)).encode("ascii","ignore").decode().lower()))
+def request(url,headers):
+    with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=15) as r:
+        raw=r.read(15_000_000)
+        if r.headers.get("Content-Encoding")=="gzip": raw=gzip.decompress(raw)
+        return json.loads(raw)
+calls=0
+def stats(path):
+    global calls
+    if calls>=160: raise RuntimeError("Request limit")
+    calls+=1
+    d=request("https://sportapi.ai/api/basketball"+path,{"X-Api-Key":os.environ["SPORTAPI_API_KEY"],"Accept":"application/json"})
+    if not d.get("success"): raise ValueError("SportAPI response unsuccessful")
+    time.sleep(.15)
+    return d["data"]
+now=datetime.datetime.now(datetime.timezone.utc)
+day=now.astimezone(ZoneInfo("Europe/Paris")).date().isoformat()
+season=f"{now.year if now.month>=7 else now.year-1}-{(now.year+1 if now.month>=7 else now.year)%100:02d}"
+OUT=Path("data/euroleague_radar.json")
+CACHE=Path(".euro-cache/boxes.json")
+cache=json.loads(CACHE.read_text()) if CACHE.exists() else {}
+def save(obj):
+    OUT.parent.mkdir(exist_ok=True)
+    tmp=OUT.with_suffix(".tmp")
+    tmp.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":"))+"\n")
+    tmp.replace(OUT)
+sched=stats("/leagues/euroleague/games?season="+season+"&limit=200&status=scheduled")
+today_games=[g for g in sched if datetime.datetime.fromisoformat(g["start"].replace("Z","+00:00")).astimezone(ZoneInfo("Europe/Paris")).date().isoformat()==day]
+if not today_games:
+    save({"schema_version":1,"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"no_scheduled_games","matches":[]})
+    raise SystemExit(0)
+snap=request("https://api.pulsescore.net/api/betclic/basketball/leagues/Euroligue/events?limit=30",{"X-Secret":os.environ["PULSESCORE_API_KEY"],"Accept-Encoding":"gzip"})
+odds=[]
+def walk(x):
+    if isinstance(x,dict):
+        if isinstance(x.get("markets"),list) and ("home" in x or "eventId" in x):
+            dt=datetime.datetime.fromisoformat(x["startTime"].replace("Z","+00:00"))
+            if dt.astimezone(ZoneInfo("Europe/Paris")).date().isoformat()==day and dt>now: odds.append(x)
+            return
+        for v in x.values(): walk(v)
+    elif isinstance(x,list):
+        for v in x: walk(v)
+walk(snap)
+print("ODDS_SNAPSHOT",now.isoformat(),"EVENTS",len(odds),flush=True)
+cal=stats("/leagues/euroleague/games?season="+season+"&limit=200")
+finals=[g for g in cal if g.get("status") in ("FT","AOT") and datetime.datetime.fromisoformat(g["start"].replace("Z","+00:00"))<now]
+finals=sorted(finals,key=lambda g:g["start"],reverse=True)
+print("CALENDAR",len(cal),"COMPLETED",len(finals),"SCHEDULED",len(sched),flush=True)
+aliases=[("hapoel",),("zalgiris",),("lyon","asvel","villeurbanne"),("dubai",),("fenerbah",),("maccabi",),("real madrid",),("valence","valencia"),("efes",),("milan","milano"),("bayern",),("panathinaikos",),("barcelon",),("virtus","bologne","bologna"),("baskonia","vitoria"),("paris basketball",),("etoile rouge","crvena zvezda","red star"),("besiktas",),("olympiacos","olympiakos"),("partizan",),("monaco",),("london lions",)]
+def team_key(s):
+    s=norm(s)
+    ks=[i for i,words in enumerate(aliases) if any(w in s for w in words)]
+    return ks[0] if len(ks)==1 else None
+pairs=[]
+for e in odds:
+    dt=datetime.datetime.fromisoformat(e["startTime"].replace("Z","+00:00"))
+    matches=[g for g in sched if abs((datetime.datetime.fromisoformat(g["start"].replace("Z","+00:00"))-dt).total_seconds())<=3600 and all((norm(e[side])==norm(g[side]["name"]) or (team_key(e[side]) is not None and team_key(e[side])==team_key(g[side]["name"]))) for side in ("home","away"))]
+    print("MATCH_MAP",e["home"],e["away"],len(matches),flush=True)
+    if len(matches)==1:pairs.append((e,matches[0]))
+if not pairs: raise SystemExit("No verified matches or no pre-match odds; previous snapshot preserved")
+def has_team(g,tid): return any(str(g[s]["id"])==tid for s in ("home","away"))
+desired={}
+needed={}
+h2h_games={}
+for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
+    ids=[str(g[s]["id"]) for s in ("home","away")]
+    for tid in ids:
+        last=[h for h in finals if has_team(h,tid)][:10]
+        if len(last)<10:
+            team_games=stats("/teams/"+tid+"/games?season="+season+"&league=euroleague&limit=30")
+            last=sorted([h for h in team_games if h["status"] in ("FT","AOT") and h.get("league",{}).get("slug")=="euroleague" and datetime.datetime.fromisoformat(h["start"].replace("Z","+00:00"))<now],key=lambda h:h["start"],reverse=True)[:10]
+        desired[tid]=last
+        for h in last:needed[str(h["id"])]=h
+    try:
+        direct=stats("/games/h2h/"+ids[0]+"/"+ids[1]+"?limit=12")
+        direct=[h for h in direct if h.get("league",{}).get("slug")=="euroleague" and h.get("status") in ("FT","AOT") and datetime.datetime.fromisoformat(h["start"].replace("Z","+00:00"))<now and all(has_team(h,t) for t in ids)][:5]
+    except Exception as x:
+        print("H2H_UNAVAILABLE",ids,type(x).__name__)
+        direct=[]
+        if getattr(x,"code",None) in (401,403,429):raise
+    direct=sorted({str(h["id"]):h for h in direct+[h for h in finals if all(has_team(h,t) for t in ids)]}.values(),key=lambda h:h["start"],reverse=True)[:5]
+    h2h_games[str(g["id"])]=direct
+    for h in direct:needed[str(h["id"])]=h
+print("NEEDED_BOXES",len(needed),flush=True)
+boxes={}
+failed=[]
+for h in needed.values():
+    gid=str(h["id"])
+    try:
+        signature=[h["home"]["score"],h["away"]["score"],h["home"].get("periods"),h["away"].get("periods")]
+        if gid in cache and cache[gid].get("signature")==signature:
+            boxes[gid]=cache[gid]["rows"]
+            continue
+        box=stats("/games/"+gid+"/players")
+        rows=[]
+        for side,other in (("home","away"),("away","home")):
+            played=[r for r in box[side] if r.get("dnp") in (False,None) and isinstance(r.get("minutes"),(int,float)) and r["minutes"]>0]
+            if any(not all(isinstance(r.get(k),(int,float)) for k in ("pts","reb","ast")) for r in played):raise ValueError("Missing essential stats")
+            if sum(r["pts"] for r in played)!=h[side]["score"]:raise ValueError("Points mismatch")
+            if abs(sum(r["minutes"] for r in played)-(200+25*(len(h[side]["periods"])-4)))>.5:raise ValueError("Minutes mismatch")
+            if len({r["player"]["id"] for r in played})!=len(played):raise ValueError("Duplicate player")
+            for r in box[side]:
+                dnp=r.get("dnp")
+                explicit=(dnp is True or (isinstance(dnp,str) and bool(dnp.strip()) and dnp.strip().lower() not in ("false","none","null","0")))
+                if r not in played and not explicit:continue
+                if r in played and explicit:raise ValueError("Inconsistent DNP")
+                fields={k:r.get(k) for k in ("minutes","pts","reb","ast","tpm","starter")}
+                rows.append(dict(fields,player=r["player"],played=r in played,team_id=str(h[side]["id"]),opp_id=str(h[other]["id"]),side=side,date=h["start"],gid=gid))
+        boxes[gid]=rows
+        cache[gid]={"signature":signature,"rows":rows}
+    except Exception as x:
+        failed.append(gid);print("BOX_REJECTED",gid,type(x).__name__,getattr(x,"code",""),flush=True)
+        if getattr(x,"code",None) in (401,403,429):break
+print("BOX_COVERAGE",len(boxes),len(needed),"REQUESTS",calls,flush=True)
+CACHE.parent.mkdir(exist_ok=True)
+CACHE.write_text(json.dumps(cache,ensure_ascii=False,separators=(",",":")))
+required={str(h["id"]) for hs in desired.values() for h in hs}
+if not required <= boxes.keys():raise SystemExit("Incomplete recent boxscore validation; previous snapshot preserved")
+keys={"PLAYER_POINTS":("pts",),"PLAYER_REBOUNDS":("reb",),"PLAYER_ASSISTS":("ast",),"PLAYER_POINTS_REBOUNDS":("pts","reb"),"PLAYER_POINTS_ASSISTS":("pts","ast"),"PLAYER_THREES_MADE":("tpm",)}
+def val(r,ks):return sum(r[k] for k in ks) if all(isinstance(r.get(k),(int,float)) for k in ks) else None
+def sample(rows,ks):return [(val(r,ks),r) for r in rows if val(r,ks) is not None]
+def count(vals,line,plus):return sum(v>line if plus else v<line for v,r in vals)
+def position(r):
+    p=norm(r["player"].get("position",""))
+    if p in ("g","pg","sg","guard","point guard","shooting guard"):return "G"
+    if p in ("f","sf","pf","forward","small forward","power forward"):return "F"
+    if p in ("c","center","centre"):return "C"
+    return None
+def defense(tid,pos,ks):
+    if not pos:return None
+    samples=[]
+    for h in desired[tid]:
+        batch=[r for r in boxes.get(str(h["id"]),[]) if r.get("played") and r["team_id"]!=tid and position(r)==pos and val(r,ks) is not None]
+        if batch:samples.append(batch)
+    rows=[r for batch in samples for r in batch]
+    if not rows:return None
+    return {"games":len(samples),"player_games":len(rows),"per36":round(sum(val(r,ks) for r in rows)*36/sum(r["minutes"] for r in rows),1)}
+reports_path=Path("data/euroleague_absences.json")
+absence_doc=json.loads(reports_path.read_text()) if reports_path.exists() else {}
+if absence_doc.get("date_fr")!=day:absence_doc={}
+def impact(history,tid,ks,reported):
+    result=[]
+    myid=str(history[0]["player"]["id"])
+    for item in reported:
+        target=norm(item["player"])
+        if target==norm(history[0]["player"]["name"]):continue
+        buckets={"with":[],"without":[]}
+        for r in history:
+            mates=[q for q in boxes.get(r["gid"],[]) if q["team_id"]==tid and norm(q["player"]["name"])==target and str(q["player"]["id"])!=myid]
+            if len(mates)!=1:continue
+            if val(r,ks) is not None:buckets["with" if mates[0]["played"] else "without"].append(r)
+        entry=dict(item)
+        for k,b in buckets.items():
+            entry[k]={"n":len(b),"minutes":round(statistics.mean(r["minutes"] for r in b),1) if b else None,"stat":round(statistics.mean(val(r,ks) for r in b),1) if b else None}
+        a,b=entry["with"],entry["without"]
+        entry["delta_minutes"]=round(b["minutes"]-a["minutes"],1) if min(a["n"],b["n"])>=2 else None
+        result.append(entry)
+    return result
+report=[]
+for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
+    ids=[str(g[s]["id"]) for s in ("home","away")]
+    past=collections.defaultdict(list)
+    candidates=collections.defaultdict(set)
+    for tid in ids:
+        for h in desired[tid]:
+            for r in boxes.get(str(h["id"]),[]):
+                if r["team_id"]==tid and r.get("played"):
+                    pid=str(r["player"]["id"])
+                    candidates[norm(r["player"]["name"])].add((tid,pid))
+                    past[tid,pid].append(r)
+    rows=[]
+    reasons=collections.Counter()
+    for m in e["markets"]:
+        ks=keys.get(m.get("canonicalMarket"))
+        if not ks:continue
+        if m.get("period")!="FULL_TIME" or m.get("isActive") is not True or m.get("suspended") is not False:continue
+        name=m.get("moreInfo",{}).get("player")
+        if not isinstance(name,str) or len(candidates[norm(name)])!=1:
+            reasons["unmatched_player"]+=1;continue
+        tid,pid=next(iter(candidates[norm(name)]))
+        history=sorted(past[tid,pid],key=lambda r:r["date"],reverse=True)
+        data=sample(history,ks)
+        if not data:continue
+        opp=ids[1] if tid==ids[0] else ids[0]
+        side="home" if tid==ids[0] else "away"
+        h2h=sample([r for h in h2h_games[str(g["id"])] for r in boxes.get(str(h["id"]),[]) if r.get("played") and r["team_id"]==tid and str(r["player"]["id"])==pid],ks)
+        pos=position(history[0])
+        defn=defense(opp,pos,ks)
+        reported=[x for x in absence_doc.get("players",[]) if norm(x["team"])==norm(g[side]["name"])]
+        impacts=impact(history,tid,ks,reported)
+        same=sample([r for r in history if r["side"]==side],ks)
+        for t in m.get("selections",[]):
+            if t.get("isActive") is not True or t.get("suspended") is not False or not isinstance(t.get("odds"),(int,float)) or t["odds"]<=1:continue
+            hit=re.search(r"([+-])\s*de\s*(\d+(?:[,.]\d+)?)\s*$",str(t.get("rawName","")),re.I)
+            if not hit:
+                reasons["unparsed_line"]+=1;continue
+            line=float(hit.group(2).replace(",","."));plus=hit.group(1)=="+"
+            if line.is_integer():
+                reasons["integer_line_excluded"]+=1;continue
+            n=len(data); k=count(data,line,plus); l5=data[:5]; k5=count(l5,line,plus)
+            row={"player":name,"team":g[side]["name"],"market":m["canonicalMarket"],"line":line,"direction":"over" if plus else "under","odds":t["odds"],"n":n,"hits":k,"l5":[k5,len(l5)],"values":[v for v,r in data],"mean_min":round(statistics.mean(r["minutes"] for v,r in data),1),"last_min":[round(r["minutes"],1) for v,r in l5],"per36":round(sum(v for v,r in data)*36/sum(r["minutes"] for v,r in data),1),"h2h":[v for v,r in h2h],"same_venue":[count(same,line,plus),len(same)],"gap":round(100*(k/n-1/t["odds"]),1),"position":pos,"defense":defn,"absences":impacts,"availability":next((x["status"] for x in reported if norm(x["player"])==norm(name)),None),"home":[count(sample([r for r in history if r["side"]=="home"],ks),line,plus),len([r for r in history if r["side"]=="home" and val(r,ks) is not None])],"away":[count(sample([r for r in history if r["side"]=="away"],ks),line,plus),len([r for r in history if r["side"]=="away" and val(r,ks) is not None])],"h2h_dates":[r["date"][:10] for v,r in h2h]}
+            rows.append(row)
+    # Deduplicate identical record only; avoid conflicting prices for same selection.
+    dedup={}
+    for r in rows:
+        k=(r["player"],r["market"],r["line"],r["direction"])
+        dedup.setdefault(k,[]).append(r)
+    rows=[v[0] for v in dedup.values() if len({r["odds"] for r in v})==1]
+    result={"match":[e["home"],e["away"]],"time":e["startTime"],"box_count":{g[s]["name"]:sum(str(h["id"]) in boxes for h in desired[str(g[s]["id"])]) for s in ("home","away")},"matched":len(rows),"skipped":dict(reasons),"h2h_games":sum(str(h["id"]) in boxes for h in h2h_games[str(g["id"])]),"h2h_requested":len(h2h_games[str(g["id"])]),"rows":rows}
+    report.append(result)
+    print("MATCH_SUMMARY",json.dumps({k:v for k,v in result.items() if k!="rows"},ensure_ascii=False),flush=True)
+if not any(r["matched"] for r in report):raise SystemExit("No usable matched lines")
+save({"schema_version":1,"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
