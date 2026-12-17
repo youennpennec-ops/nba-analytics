@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-17T20:15:07.523050+01:00",
+  "updated_at": "2026-12-17T23:03:05.884752+01:00",
   "teams": [
     {
       "id": "1",
@@ -1860,16 +1860,16 @@
             "name": "Derrick Jones Jr.",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T15:16Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-17T19:16Z"
           },
           {
             "id": "4066648",
             "name": "Rui Hachimura",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T15:17Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-17T19:18Z"
           },
           {
             "id": "4698719",
@@ -1997,12 +1997,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "3936099",
-          "name": "Derrick Jones Jr.",
+          "id": "4698719",
+          "name": "Trevon Brazile",
           "position": "PF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-17T15:16Z"
+          "rank": 3,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "3112335",
