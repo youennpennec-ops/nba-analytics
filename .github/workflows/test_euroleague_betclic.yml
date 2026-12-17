@@ -1,0 +1,78 @@
+name: Test EuroLeague Betclic coverage
+on:
+  workflow_dispatch:
+  push:
+    branches: ['test/euroleague-betclic-coverage']
+    paths: ['.github/workflows/test_euroleague_betclic.yml']
+permissions:
+  contents: read
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check EuroLeague prematch player markets
+        env:
+          PULSESCORE_API_KEY: ${{ secrets.PULSESCORE_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, json, gzip, urllib.request, urllib.error, urllib.parse
+          from collections import Counter
+          from pathlib import Path
+          key=os.environ.get("PULSESCORE_API_KEY")
+          if not key: raise SystemExit("Missing repository secret")
+          base="https://api.pulsescore.net/api/betclic/basketball"
+          def get(path):
+              req=urllib.request.Request(base+path,headers={"X-Secret":key,"Accept-Encoding":"gzip"})
+              with urllib.request.urlopen(req,timeout=35) as r:
+                  raw=r.read(15_000_000)
+                  if r.headers.get("Content-Encoding")=="gzip": raw=gzip.decompress(raw)
+                  return json.loads(raw)
+          def collect(x):
+              events=[]
+              def walk(v):
+                  if isinstance(v,dict):
+                      if isinstance(v.get("markets"),list) and ("home" in v or "eventId" in v):
+                          events.append(v); return
+                      for z in v.values(): walk(z)
+                  elif isinstance(v,list):
+                      for z in v: walk(z)
+              walk(x)
+              return events
+          events=[]
+          for league in ("Euroleague","EuroLeague"):
+              try:
+                  data=get("/leagues/"+urllib.parse.quote(league,safe="")+"/events?limit=30")
+                  events=collect(data)
+                  print("League query:",league,"events:",len(events))
+                  if events: break
+              except urllib.error.HTTPError as e:
+                  print("League query:",league,"HTTP:",e.code)
+                  if e.code in (401,403,429): raise SystemExit("Authentication or quota restriction")
+          if not events: raise SystemExit("No events returned; coverage not confirmed")
+          categories=Counter()
+          out=[]
+          for event in events:
+              item={k:event[k] for k in ("eventId","home","away","startTime") if k in event}
+              item["markets"]=[]
+              props=0
+              for m in event["markets"]:
+                  ss=[s for s in m.get("selections",[]) if s.get("isActive") is True and s.get("suspended") is False]
+                  if not ss: continue
+                  category=str(m.get("canonicalMarket",""))
+                  categories[category]+=1
+                  if category.startswith("PLAYER_"): props+=len(ss)
+                  item["markets"].append({**m,"selections":ss})
+              print("Match:",str(item.get("home",""))[:180],"/",str(item.get("away",""))[:180],"start:",item.get("startTime"),"active player selections:",props)
+              out.append(item)
+          print("Active canonical market counts:",dict(categories))
+          print("Active selections:",sum(len(m["selections"]) for e in out for m in e["markets"]))
+          print("Active player selections:",sum(len(m["selections"]) for e in out for m in e["markets"] if str(m.get("canonicalMarket","")).startswith("PLAYER_")))
+          from datetime import datetime,timezone
+          Path("euroleague-odds.json").write_text(json.dumps({"source":"PulseScore","bookmaker":"Betclic","league":league,"updated_at":datetime.now(timezone.utc).isoformat(),"events":out},ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: euroleague-odds-test
+          path: euroleague-odds.json
+          retention-days: 1
