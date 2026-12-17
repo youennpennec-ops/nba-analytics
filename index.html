@@ -340,7 +340,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">BASKETBALL<span>ANALYTICS</span></div><div class="game-selector" aria-label="Compétition"><button id="leagueNBA" aria-pressed="true">NBA</button><button id="leagueEL" aria-pressed="false">EuroLeague</button></div>
-        <div class="version">V0.12.17</div>
+        <div class="version">V0.12.18</div>
     </div>
 </header>
 
@@ -350,7 +350,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
     </div>
 </nav>
 
-<nav id="elNav" hidden style="display:none"><div class="nav-content"><button data-elpage="radar">RADAR</button><button data-elpage="matches">MATCHS</button><button data-elpage="rank">CLASSEMENTS</button><button data-elpage="follow">SUIVI</button></div></nav><main id="euroleague" hidden><div class="eyebrow" id="elEyebrow">EUROLEAGUE / RADAR</div><h1 id="elHeading">Radar EuroLeague</h1><details id="elConnection" style="margin-bottom:12px"><summary class="subtitle">Connexion et synchronisation</summary><p class="subtitle">Base privée · Connexion sécurisée Cloudflare</p><div class="match-tabs"><button id="elRefresh">Actualiser les données</button><a href="https://basketball-analytics-api.youenn-pennec.workers.dev/" target="_blank" rel="noopener">Connexion Cloudflare</a></div><p id="elStatus" role="status">Aucune donnée chargée.</p><div id="elCounts" class="match-tabs"></div><details><summary>Import local de secours</summary><label>Calendrier <input id="elGamesFile" type="file" accept=".json"></label><label>Classement <input id="elRankFile" type="file" accept=".json"></label><label>Historique <input id="elHistoryFile" type="file" accept=".json"></label></details></details><section id="elRadarHome" hidden></section><section id="elFollow" hidden><h2>Suivi EuroLeague</h2><p class="subtitle">Journal commun à toutes les compétitions.</p><button id="elOpenFollow" type="button">Ouvrir mon suivi EuroLeague</button></section><h2 class="section-title" id="elCalendarTitle">Rencontres du jour</h2><div id="elCalendar" class="el-scroll"></div><section id="elDetail" hidden><h2 id="elMatchTitle"></h2><div class="match-tabs" id="elFilters"></div><div id="elAnalysis" class="el-scroll"></div></section><h2 class="section-title" id="elRankingTitle">Classement calculé</h2><div id="elRanking" class="el-scroll"></div><p class="subtitle">Classement indicatif, hors règles officielles de départage. Fréquences descriptives, non prédictives.</p></main><main id="home"><div class="eyebrow">NBA / RADAR</div><h1>Radar NBA</h1><div class="match-tabs"><button id="radarUnified" class="nav-active" aria-pressed="true">Tous les spots</button><button id="radarAdvancedMenu" aria-expanded="false">Analyses avancées</button></div><div id="legacyRadarMenu" hidden class="match-tabs"><button id="radarAbs">Spots sans absent</button><button id="radarReg">Paliers &amp; Forme</button><button id="radarLegacyImpact">Impact des absences</button><button id="radarLegacyChanges">Évolution des absences</button></div>
+<nav id="elNav" hidden style="display:none"><div class="nav-content"><button data-elpage="radar">RADAR</button><button data-elpage="matches">MATCHS</button><button data-elpage="rank">DONNÉES</button><button data-elpage="follow">SUIVI</button></div></nav><main id="euroleague" hidden><div class="eyebrow" id="elEyebrow">EUROLEAGUE / RADAR</div><h1 id="elHeading">Radar EuroLeague</h1><details id="elConnection" style="margin-bottom:12px"><summary class="subtitle">Connexion et synchronisation</summary><p class="subtitle">Base privée · Connexion sécurisée Cloudflare</p><div class="match-tabs"><button id="elRefresh">Actualiser les données</button><a href="https://basketball-analytics-api.youenn-pennec.workers.dev/" target="_blank" rel="noopener">Connexion Cloudflare</a></div><p id="elStatus" role="status">Aucune donnée chargée.</p><div id="elCounts" class="match-tabs"></div><details><summary>Import local de secours</summary><label>Calendrier <input id="elGamesFile" type="file" accept=".json"></label><label>Classement <input id="elRankFile" type="file" accept=".json"></label><label>Historique <input id="elHistoryFile" type="file" accept=".json"></label></details></details><section id="elRadarHome" hidden></section><section id="elFollow" hidden><h2>Suivi EuroLeague</h2><p class="subtitle">Journal commun à toutes les compétitions.</p><button id="elOpenFollow" type="button">Ouvrir mon suivi EuroLeague</button></section><h2 class="section-title" id="elCalendarTitle">Rencontres du jour</h2><div id="elCalendar" class="el-scroll"></div><section id="elDetail" hidden><h2 id="elMatchTitle"></h2><div class="match-tabs" id="elFilters"></div><div id="elAnalysis" class="el-scroll"></div></section><section id="elDataSource" class="u-panel" hidden></section><h2 class="section-title" id="elRankingTitle">Classement calculé</h2><div id="elRanking" class="el-scroll"></div><p class="subtitle">Classement indicatif, hors règles officielles de départage. Fréquences descriptives, non prédictives.</p></main><main id="home"><div class="eyebrow">NBA / RADAR</div><h1>Radar NBA</h1><div class="match-tabs"><button id="radarUnified" class="nav-active" aria-pressed="true">Tous les spots</button><button id="radarAdvancedMenu" aria-expanded="false">Analyses avancées</button></div><div id="legacyRadarMenu" hidden class="match-tabs"><button id="radarAbs">Spots sans absent</button><button id="radarReg">Paliers &amp; Forme</button><button id="radarLegacyImpact">Impact des absences</button><button id="radarLegacyChanges">Évolution des absences</button></div>
 <section id="unifiedRadar"><div class="u-panel"><div class="u-filters">
 <label>Match<select id="uMatch"><option value="">Tous les matchs</option></select></label>
 <label>Statistique<select id="uStat"><option value="">Toutes</option><option value="PTS">Points</option><option value="REB">Rebonds</option><option value="AST">Passes</option><option value="3PM">Paniers à 3 points</option><option value="PR">Points + rebonds</option><option value="PA">Points + passes</option><option value="RA">Rebonds + passes</option><option value="PRA">Points + rebonds + passes</option></select></label>
@@ -1511,7 +1511,7 @@ function uRenderAudit(){
  const resolved=uAudit.filter(a=>a.status==="Atteint"||a.status==="Non atteint"),wins=resolved.filter(a=>a.status==="Atteint").length;
  const bandStats=[[80,101],[60,80],[0,60]].map(([low,high])=>{const group=resolved.filter(a=>a.index!==null&&Number.isFinite(a.index)&&a.index>=low&&a.index<high),n=group.filter(a=>a.status==="Atteint").length;return group.length?uLine("Indice "+low+"–"+(high-1),n+"/"+group.length+" · "+Math.round(100*n/group.length)+" %"):""}).join("");
  el("uAuditSummary").innerHTML=uLine("Observations",uAudit.length)+uLine("Résultats évaluables",resolved.length)+uLine("Palier atteint",resolved.length?wins+"/"+resolved.length+" · "+Math.round(100*wins/resolved.length)+" %":"—")+uLine("En attente",uAudit.filter(a=>a.status==="En attente").length)+uLine("DNP / égalités",uAudit.filter(a=>a.status==="DNP"||a.status==="Égalité").length)+bandStats+'<p class="subtitle">Échantillon sélectionné manuellement, sans mise ; non représentatif du radar entier. Égalités et DNP exclus du taux ; aucune règle de règlement bookmaker supposée.</p>';
- el("uAuditRows").innerHTML=uAudit.slice(0,50).map(a=>'<div class="u-ticket"><strong>'+uEsc(a.name+" · "+(a.plus?"Over ":"Under ")+a.line+" "+(spotStats[a.key]||a.key))+'</strong><p class="subtitle">'+uEsc(new Date(a.start).toLocaleDateString("fr-FR",{timeZone:"Europe/Paris"})+" · indice "+(a.index??"—")+"/100 · L10 "+Math.round(a.frequency)+" % ("+a.n+" MJ) · cote "+(Array.isArray(a.odds)?a.odds.map(uOddsFmt).join(" / "):"—"))+'</p><p>'+uEsc(a.status+(a.actual!==null?" · résultat "+a.actual:""))+'</p></div>').join("")||'<p class="subtitle">Aucune observation enregistrée. Ouvre une fiche du radar pour commencer.</p>';
+ el("uAuditRows").innerHTML=uAudit.slice(0,50).map(a=>'<div class="u-ticket"><strong>'+uEsc(a.name+" · "+(a.plus?"Over ":"Under ")+a.line+" "+(spotStats[a.key]||a.key))+'</strong><p class="subtitle">'+uEsc((a.league||"NBA")+" · "+new Date(a.start).toLocaleDateString("fr-FR",{timeZone:"Europe/Paris"})+" · indice "+(a.index??"—")+"/100 · L10 "+Math.round(a.frequency)+" % ("+a.n+" MJ) · cote "+(Array.isArray(a.odds)?a.odds.map(uOddsFmt).join(" / "):"—"))+'</p><p>'+uEsc(a.status+(a.actual!==null?" · résultat "+a.actual:""))+'</p></div>').join("")||'<p class="subtitle">Aucune observation enregistrée. Ouvre une fiche du radar pour commencer.</p>';
  if(typeof uRenderModel==="function")uRenderModel();if(uAudit.length>50)el("uAuditRows").insertAdjacentHTML("beforeend",'<p class="subtitle">50 dernières observations affichées ; export complet disponible.</p>');
 }
 el("uAuditExport").onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({version:1,observations:uAudit},null,2)],{type:"application/json"})),a=document.createElement("a");a.href=url;a.download="basket-observations.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
@@ -1736,12 +1736,12 @@ loadGames().then(()=>{syncGameTabs();return refreshRadar()});loadStandings();set
 for(const b of document.querySelectorAll(".advanced-toggle"))b.addEventListener("click",()=>{const p=el(b.getAttribute("aria-controls"));p.hidden=!p.hidden;b.setAttribute("aria-expanded",String(!p.hidden))});
 
 const elNBA=document.getElementById("leagueNBA"),elEL=document.getElementById("leagueEL"),elPanel=document.getElementById("euroleague");
-let nbaVisibility=[];
+let nbaVisibility=[],elLeagueActive=false;
 function switchLeague(euro){
- if(euro===!elPanel.hidden)return;
+ if(euro===elLeagueActive)return;elLeagueActive=euro;
  const panels=[...document.querySelectorAll("main:not(#euroleague), body > nav:not(#elNav)")];
  if(euro){nbaVisibility=panels.map(p=>[p,p.hidden,p.style.display]);panels.forEach(p=>{p.hidden=true;p.style.display="none"})}
- else{nbaVisibility.forEach(([p,h,d])=>{p.hidden=h;p.style.display=d})}
+ else{nbaVisibility.forEach(([p,h,d])=>{p.hidden=h;p.style.display=d});el("uFollowLeague").value="";uRenderFollow()}
  document.getElementById("elNav").hidden=!euro;document.getElementById("elNav").style.display=euro?"":"none";elPanel.hidden=!euro;elNBA.setAttribute("aria-pressed",String(!euro));elEL.setAttribute("aria-pressed",String(euro));
 }
 elNBA.onclick=()=>switchLeague(false);elEL.onclick=()=>switchLeague(true);
@@ -1753,7 +1753,7 @@ function elFmt(n){return Number.isFinite(n)?n.toFixed(1):"—"}
 function elMean(a){return a.length?a.reduce((x,y)=>x+y,0)/a.length:null}
 function elButton(label,fn){const b=document.createElement("button");b.type="button";b.textContent=label;b.onclick=fn;return b}
 
-let elCrossData=null,elCrossBusy=false,elCrossError="",elCrossFilter={match:"",stat:"",direction:"",band:"",search:"",min:"8"},elCrossCompare=new Map(),elCrossLimit=36;
+let elCrossData=null,elCrossBusy=false,elCrossError="",elCrossFilter={match:"",stat:"",direction:"",band:"100",search:"",min:"5",period:"10",venue:"",context:"",odds:""},elCrossCompare=new Map(),elCrossLimit=30;
 const elCrossLabels={PLAYER_POINTS:"Points",PLAYER_REBOUNDS:"Rebonds",PLAYER_ASSISTS:"Passes",PLAYER_POINTS_REBOUNDS:"Points + rebonds",PLAYER_POINTS_ASSISTS:"Points + passes",PLAYER_THREES_MADE:"3 points"};
 const elCrossFreq=r=>r.n?100*r.hits/r.n:0;
 const elCrossFR=n=>Number.isFinite(n)?n.toLocaleString("fr-FR",{maximumFractionDigits:2}):"—";
@@ -1770,85 +1770,157 @@ async function elFetchCross(force=false){
   if(d.schema_version!==1||!Array.isArray(d.matches)||!d.date_fr||!d.as_of)throw Error("Format inattendu");
   elCrossData=d;const ids=new Set(d.matches.flatMap(m=>m.rows.map(r=>[m.time,m.match.join(" – "),r.player,r.market,r.line,r.direction].join("|"))));for(const id of elCrossCompare.keys())if(!ids.has(id))elCrossCompare.delete(id);
  }catch(e){elCrossError="Instantané indisponible. Réessayer après la prochaine publication."}
- finally{elCrossBusy=false;if(!elPanel.hidden&&elPage==="radar"&&elRadarMode==="spots")elRenderRadar()}
+ finally{elCrossBusy=false;if(elLeagueActive&&elPage==="radar"&&elRadarMode==="spots")elRenderRadar();else if(elLeagueActive&&elPage==="matches")elCrossMatches();else if(elLeagueActive&&elPage==="rank")elCrossDataView()}
+}
+
+let elCrossAdvanced=false,elCrossOpened=new Set();
+const elCrossKey={PLAYER_POINTS:"PTS",PLAYER_REBOUNDS:"REB",PLAYER_ASSISTS:"AST",PLAYER_POINTS_REBOUNDS:"PR",PLAYER_POINTS_ASSISTS:"PA",PLAYER_THREES_MADE:"3PM"};
+function elCrossMeasure(r,period,venue){
+ let a;
+ if(venue){a=venue==="match"?r.same_venue:venue==="home"?r.home:r.away;return {n:a?.[1]||0,hits:a?.[0]||0,rate:a?.[1]?100*a[0]/a[1]:0}}
+ const vals=r.values.slice(0,period),hits=vals.filter(v=>r.direction==="over"?v>r.line:v<r.line).length;
+ return {n:vals.length,hits,rate:vals.length?100*hits/vals.length:0}
+}
+function elCrossOpenTicket(r){
+ elSetPage("follow");uFollowShow("tickets");uFormReset();
+ const f=el("uTicketForm").elements;
+ f.pick.value=r.player+" · "+(r.direction==="over"?"Over ":"Under ")+r.line+" "+(elCrossLabels[r.market]||r.market)+" · "+r.match;
+ f.league.value="EuroLeague";f.book.value="Betclic";f.type.value="Simple";f.category.value=elCrossKey[r.market]||"other";f.direction.value=r.direction==="over"?"Over":"Under";f.odds.value=r.odds;
+ uTicketLeg=null;
+ el("uTicketEditor").open=true;el("uTicketEditor").scrollIntoView({block:"start"});el("uTicketFormStatus").textContent="Vérifie la sélection, la cote réellement jouée et, si souhaité, sa mise %. Résultat EuroLeague à renseigner dans le journal ; aucun pari n’est placé.";
+}
+function elCrossObserve(r){
+ const id="EL|"+r.id,now=Date.now(),start=Date.parse(r.time),at=Date.parse(elCrossData?.as_of);
+ if(uAudit.some(a=>a.id===id)||!Number.isFinite(at)||at>=start||at>now||start<=now)return false;
+ const a=elCrossMeasure(r,10,""),l=elCrossMeasure(r,5,"");
+ uAudit.unshift({id,game:"EL|"+r.time+"|"+r.match,pid:r.player,team:r.team,name:r.player,key:elCrossKey[r.market],line:r.line,plus:r.direction==="over",odds:[r.odds],index:null,coverage:null,frequency:a.rate,n:a.n,l5:l.rate,l5n:l.n,venue:null,absenceCount:(r.absences||[]).filter(x=>Number.isFinite(x.delta_minutes)).length,league:"EuroLeague",created:new Date(now).toISOString(),start:r.time,oddsAt:elCrossData.as_of,status:"En attente",actual:null});
+ uSaveAudit();return true;
+}
+function elSettleCrossAudit(){
+ if(!elPlayerData||!elData.history.length)return;
+ let changed=false;
+ const n=radarNorm;
+ for(const a of uAudit){
+  if(a.league!=="EuroLeague"||!a.game.startsWith("EL|")||a.status!=="En attente"||Date.parse(a.start)>=Date.now())continue;
+  const hs=elData.history.filter(h=>h.completed&&Math.abs(Date.parse(h.date_utc)-Date.parse(a.start))<=3600000&&[h.home,h.away].some(t=>n(t.name)===n(a.team)));
+  if(hs.length!==1)continue;
+  const h=hs[0],team=[h.home,h.away].find(t=>n(t.name)===n(a.team)),pg=elPlayerData.games.filter(g=>String(g.game_id)===String(h.id));
+  if(pg.length!==1)continue;
+  const players=pg[0].players.filter(p=>String(p.team_id)===String(team.id)&&n(p.name)===n(a.name));
+  if(players.length!==1)continue;
+  const p=players[0];if(p.did_not_play===true||p.participation==="dnp"){a.status="DNP";changed=true;continue}
+  const v=p.stats?.[a.key];if(p.participation!=="played"||!Number.isFinite(v))continue;
+  a.actual=v;a.status=v===a.line?"Égalité":(a.plus?v>a.line:v<a.line)?"Atteint":"Non atteint";changed=true;
+ }
+ if(changed)uSaveAudit();
 }
 function elRenderBetclic(root){
  const make=(tag,txt,parent=root)=>{const e=document.createElement(tag);if(txt!==null)e.textContent=txt;parent.append(e);return e};
  const panel=make("div",null);panel.className="u-panel";
- const head=make("div",null,panel);head.className="u-source";make("h2","Spots EuroLeague",head);head.append(elButton("Actualiser",()=>{elFetchCross(true);elRenderRadar()}));
- if(!elCrossData){make("p",elCrossBusy?"Chargement des cotes et statistiques…":elCrossError||"Chargement des cotes et statistiques…",panel).className="subtitle";if(!elCrossBusy&&!elCrossError)elFetchCross();return}
- const d=elCrossData;
- const stale=d.date_fr!==elCrossDate();
- make("p","Betclic / PulseScore + SportAPI · relevé du "+new Date(d.as_of).toLocaleString("fr-FR",{timeZone:"Europe/Paris"})+(stale?" · ARCHIVE, pas de cotes actuelles":""),panel).className="subtitle";
- if(elCrossError)make("p",elCrossError+" Dernier instantané conservé.",panel).className="subtitle";
- if(!d.matches.length){make("p",stale?"Aucune cote dans le dernier instantané.":"Aucun match à venir dans l’instantané.",panel);return}
- make("p",d.matches.length+" rencontres mappées"+(d.scheduled_count?" / "+d.scheduled_count+" au calendrier":"")+" · "+d.matches.reduce((n,m)=>n+m.rows.length,0)+" lignes · "+(d.validated_boxes??"—")+" feuilles validées.",panel).className="subtitle";
+ if(!elCrossData){const h=make("div",null,panel);h.className="u-source";make("p",elCrossBusy?"Chargement des cotes et statistiques…":elCrossError||"Chargement des cotes et statistiques…",h).className="subtitle";h.append(elButton("Actualiser",()=>{elFetchCross(true);elRenderRadar()}));if(!elCrossBusy&&!elCrossError)elFetchCross();return}
+ const d=elCrossData,stale=d.date_fr!==elCrossDate();
+ if(!d.matches.length){make("p",stale?"Aucune cote dans le dernier instantané.":"Aucun match à venir dans l’instantané.",panel);panel.append(elButton("Actualiser",()=>{elFetchCross(true);elRenderRadar()}));return}
  const filters=make("div",null,panel);filters.className="u-filters";
- function filter(key,label,opts){
-  const w=make("label",label,filters),e=make("select",null,w);
+ function filter(parent,key,label,opts){
+  const w=make("label",label,parent),e=make("select",null,w);
   opts.forEach(([v,t])=>{const o=make("option",t,e);o.value=v});
-  if(!opts.some(([v])=>v===elCrossFilter[key]))elCrossFilter[key]="";
-  e.value=elCrossFilter[key];e.onchange=()=>{elCrossFilter[key]=e.value;elCrossLimit=36;elRenderRadar()};
+  if(!opts.some(([v])=>v===elCrossFilter[key]))elCrossFilter[key]=opts[0][0];
+  e.value=elCrossFilter[key];e.onchange=()=>{elCrossFilter[key]=e.value;if(key==="venue"&&e.value)elCrossFilter.period="10";if(key==="period"&&e.value==="5"){elCrossFilter.venue="";elCrossFilter.min="5"}if(key==="venue"&&e.value)elCrossFilter.min="3";elCrossLimit=30;elRenderRadar()};
  }
  const matchOpts=[["","Tous les matchs"],...d.matches.map(m=>[m.time+"|"+m.match.join(" – "),elCrossTime(m.time)+" · "+m.match.join(" – ")])];
- filter("match","Match",matchOpts);filter("stat","Statistique",[["","Toutes"],...Object.entries(elCrossLabels)]);filter("direction","Sens",[["","Tous"],["over","Plus"],["under","Moins"]]);filter("min","Minimum de matchs",[["5","5"],["8","8"],["10","10"]]);
- const search=make("label","Joueur",filters),input=make("input",null,search);input.type="search";input.placeholder="Nom du joueur";input.value=elCrossFilter.search;input.onchange=()=>{elCrossFilter.search=input.value;elCrossLimit=36;elRenderRadar()};
+ filter(filters,"match","Match",matchOpts);filter(filters,"stat","Statistique",[["","Toutes"],...Object.entries(elCrossLabels)]);filter(filters,"period","Historique",[["5","L5"],["10","L10"]]);filter(filters,"direction","Sens",[["","Over et Under"],["over","Over · Plus de"],["under","Under · Moins de"]]);
  const bands=make("div",null,panel);bands.className="u-segments";
  for(const [v,t] of [["100","100 %"],["90","90–99 %"],["80","80–89 %"],["75","75–79 %"],["","Toutes"]]){
-  const b=elButton(t,()=>{elCrossFilter.band=v;elCrossLimit=36;elRenderRadar()});b.setAttribute("aria-pressed",String(v===elCrossFilter.band));bands.append(b);
+  const b=elButton(t,()=>{elCrossFilter.band=v;elCrossLimit=30;elRenderRadar()});b.setAttribute("aria-pressed",String(v===elCrossFilter.band));bands.append(b);
  }
- make("p","L10 = 10 dernières rencontres de l’équipe, uniquement les participations vérifiées. Fréquences descriptives, pas une probabilité prédite. Les cotes sont des instantanés avant match.",panel).className="subtitle";
+ const advanced=make("details",null,panel);advanced.className="u-extra";advanced.open=elCrossAdvanced;advanced.ontoggle=()=>{elCrossAdvanced=advanced.open};make("summary","Plus de filtres",advanced);
+ const adv=make("div",null,advanced);adv.className="u-filters";
+ const search=make("label","Joueur",adv),input=make("input",null,search);input.type="search";input.placeholder="Nom du joueur";input.value=elCrossFilter.search;input.onchange=()=>{elCrossFilter.search=input.value;elCrossLimit=30;elRenderRadar()};
+ filter(adv,"venue","Lieu (L10)",[["","Tous terrains"],["match","Lieu du match"],["home","Domicile"],["away","Extérieur"]]);filter(adv,"context","Contexte",[["","Tous les contextes"],["availability","Absence signalée"],["impact","Comparaison avec / sans mesurable"]]);filter(adv,"min","Minimum de matchs",[["3","3"],["5","5"],["8","8"],["10","10"]]);
+ const oddLabel=make("label","Cote minimum",adv),odd=make("input",null,oddLabel);odd.type="number";odd.min="1";odd.step=".05";odd.placeholder="Toutes";odd.value=elCrossFilter.odds;odd.onchange=()=>{elCrossFilter.odds=odd.value;elCrossLimit=30;elRenderRadar()};
+ const source=make("div",null,panel);source.className="u-source";make("span","Betclic/PulseScore · "+new Date(d.as_of).toLocaleString("fr-FR",{timeZone:"Europe/Paris"})+" · "+d.matches.length+" matchs · "+d.matches.reduce((n,m)=>n+m.rows.length,0)+" lignes"+(stale?" · ARCHIVE":"")+(elCrossError?" · "+elCrossError:""),source).className="subtitle";source.append(elButton("Actualiser",()=>{elFetchCross(true);elRenderRadar()}));
+ make("p","Fréquences historiques, non prédictives. L5/L10 issus des matchs de l’équipe effectivement joués par le joueur. Le filtre terrain utilise L10 ; L20 et l’indice composite ne sont pas encore validés en EuroLeague.",panel).className="subtitle";
  const rows=d.matches.flatMap(m=>m.rows.map(r=>({...r,match:m.match.join(" – "),time:m.time,id:[m.time,m.match.join(" – "),r.player,r.market,r.line,r.direction].join("|"),h2hCoverage:[m.h2h_games,m.h2h_requested]})));
- function selection(r){return (r.direction==="over"?"+":"−")+" de "+elCrossFR(r.line)+" · "+(elCrossLabels[r.market]||r.market)}
- const pct=r=>Math.round(elCrossFreq(r))+" %";
+ function selection(r){return (r.direction==="over"?"Plus de ":"Moins de ")+elCrossFR(r.line)+" · "+(elCrossLabels[r.market]||r.market)}
  const selected=rows.filter(r=>elCrossCompare.has(r.id));
  if(selected.length){
-  const comp=make("section",null);comp.className="u-panel";const top=make("div",null,comp);top.className="u-source";make("h2","Comparatif ("+selected.length+"/3)",top);top.append(elButton("Vider",()=>{elCrossCompare.clear();elRenderRadar()}));
-  for(const r of selected){const item=make("p",null,comp);make("strong",r.player+" · "+selection(r),item);make("span"," · "+elCrossFR(r.odds)+" · L10 "+r.hits+"/"+r.n+" · L5 "+elCrossPair(r.l5)+" · "+elCrossFR(r.mean_min)+" min",item);item.append(elButton("Retirer",()=>{elCrossCompare.delete(r.id);elRenderRadar()}))}
+  const comp=make("section",null);comp.className="u-panel";const top=make("div",null,comp);top.className="u-source";make("h2","Comparatif",top);top.append(elButton("Vider",()=>{elCrossCompare.clear();elRenderRadar()}));
+  for(const r of selected){const item=make("div",null,comp);item.className="u-source";const text=make("div",null,item);make("strong",r.player+" · "+selection(r),text);make("div",elCrossFR(r.odds)+" · L5 "+elCrossPair(r.l5)+" · L10 "+r.hits+"/"+r.n,text).className="subtitle";item.append(elButton("Retirer",()=>{elCrossCompare.delete(r.id);elRenderRadar()}))}
  }
- const filt=elCrossFilter;const results=rows.filter(r=>{
-  const p=elCrossFreq(r),b=Number(filt.band);
-  return (!filt.match||r.time+"|"+r.match===filt.match)&&(!filt.stat||r.market===filt.stat)&&(!filt.direction||r.direction===filt.direction)&&r.n>=Number(filt.min||5)&&(!filt.search||radarNorm(r.player).includes(radarNorm(filt.search)))&&(!filt.band||(b===100?p===100:b===90?p>=90&&p<100:b===80?p>=80&&p<90:p>=75&&p<80))
- }).sort((a,b)=>elCrossFreq(b)-elCrossFreq(a)||b.n-a.n||a.player.localeCompare(b.player));
- make("p",results.length+" lignes correspondant aux filtres",root).className="subtitle";
+ const filt=elCrossFilter,period=Number(filt.period),pLabel=filt.venue?"L10 · "+({home:"Domicile",away:"Extérieur",match:"Lieu du match"})[filt.venue]:"L"+period;
+ const results=rows.map(r=>({...r,frequency:elCrossMeasure(r,period,filt.venue)})).filter(r=>{
+  const p=r.frequency.rate,b=Number(filt.band);
+  return (!filt.match||r.time+"|"+r.match===filt.match)&&(!filt.stat||r.market===filt.stat)&&(!filt.direction||r.direction===filt.direction)&&r.frequency.n>=Number(filt.min||5)&&(!filt.search||radarNorm(r.player).includes(radarNorm(filt.search)))&&(!filt.odds||r.odds>=Number(filt.odds))&&(!filt.context||(filt.context==="availability"?r.availability||(r.absences||[]).length:(r.absences||[]).some(a=>Number.isFinite(a.delta_minutes))))&&(!filt.band||(b===100?p===100:b===90?p>=90&&p<100:b===80?p>=80&&p<90:p>=75&&p<80))
+ }).sort((a,b)=>b.frequency.rate-a.frequency.rate||b.frequency.n-a.frequency.n||a.player.localeCompare(b.player));
+ make("p",results.length+" palier(s) · "+pLabel+" · "+(filt.band?filt.band+" % et tranche":"Toutes fréquences"),root).className="subtitle";
  const cards=make("div",null);cards.className="u-cards";
+ function metric(parent,label,value,extra){const m=make("div",null,parent);m.className="u-metric";make("small",label,m);make("strong",value,m);if(extra)make("small",extra,m)}
+ function line(parent,label,value){const x=make("div",null,parent);x.className="u-line";make("span",label,x);make("strong",value,x)}
  for(const r of results.slice(0,elCrossLimit)){
-  const c=make("article",null,cards);c.className="el-card";
-  const top=make("div",null,c);top.className="u-source";make("strong",r.player,top);const score=make("strong",pct(r),top);score.style.color="#22d3ee";score.style.fontSize="24px";
-  make("small",r.team+" · "+elCrossTime(r.time)+" · "+r.match,c);
-  make("h3",selection(r)+"  ·  "+elCrossFR(r.odds),c);
-  if(r.availability)make("p","Disponibilité signalée : "+r.availability,c).style.color="#ffb454";
-  if(stale||Date.parse(r.time)<=Date.now())make("p","Match commencé / archive · cote non actuelle.",c).className="subtitle";
-  const stats=make("div",null,c);stats.className="el-cards";
-  for(const [label,value] of [["L5",elCrossPair(r.l5)],["L10",r.hits+"/"+r.n],["Minutes moy.",elCrossFR(r.mean_min)],["Par 36 min",elCrossFR(r.per36)]]){
-   const cell=make("div",null,stats);make("small",label,cell);make("strong",value,cell).className="el-big";
+  const c=make("details",null,cards);c.className="u-card";c.dataset.elId=r.id;c.open=elCrossOpened.has(r.id);
+  const sum=make("summary",null,c);
+  const top=make("div",null,sum);top.className="u-card-top";const name=make("div",null,top);make("div",r.player,name).className="u-card-name";make("small",r.match+" · "+elCrossTime(r.time),name);make("span",r.direction==="over"?"OVER":"UNDER",top).className="u-pill "+(r.direction==="under"?"under":"");
+  make("div",selection(r),sum).className="u-market";
+  const stats=make("div",null,sum);stats.className="u-card-metrics";metric(stats,"Betclic",elCrossFR(r.odds));metric(stats,pLabel+" · historique",Math.round(r.frequency.rate)+" %",r.frequency.hits+"/"+r.frequency.n);
+  make("small","L5 : "+elCrossPair(r.l5)+" · L10 : "+r.hits+"/"+r.n,sum);
+  make("small",r.availability?"Disponibilité signalée : "+r.availability:(r.absences||[]).length+" absence(s) / incertitude(s) signalée(s) · "+((r.absences||[]).some(a=>Number.isFinite(a.delta_minutes))?"comparaison documentée":"impact non mesurable"),sum);
+  if(stale||Date.parse(r.time)<=Date.now())make("small","Match commencé / archive · cote non actuelle.",sum);
+  make("div","Analyse détaillée +",sum).className="u-open-hint";
+  const detail=make("div",null,c);detail.className="u-detail";
+  function open(){
+   if(c.open)elCrossOpened.add(r.id);else {elCrossOpened.delete(r.id);return}
+   if(detail.hasChildNodes())return;
+   make("h3","Historique du palier",detail);line(detail,"L5",elCrossPair(r.l5));line(detail,"L10",r.hits+"/"+r.n);line(detail,"Domicile",elCrossPair(r.home));line(detail,"Extérieur",elCrossPair(r.away));
+   const trend=make("div",null,detail);trend.className="el-form";for(const v of [...r.values].reverse()){const ok=r.direction==="over"?v>r.line:v<r.line;const tag=make("span",(ok?"✓ ":"× ")+elCrossFR(v),trend);tag.className=ok?"el-win":"el-loss";tag.title=ok?"Ligne franchie":"Ligne non franchie"}
+   make("small","Ancien → récent",detail);
+   make("h3","Face à l’adversaire",detail);line(detail,"Confrontations",r.h2h.length?r.h2h.filter(v=>r.direction==="over"?v>r.line:v<r.line).length+"/"+r.h2h.length:"Aucune participation vérifiée");for(let i=0;i<r.h2h.length;i++)line(detail,r.h2h_dates?.[i]||"Match",elCrossFR(r.h2h[i]));make("p","Même équipe · "+(r.h2hCoverage?.[0]??0)+"/"+(r.h2hCoverage?.[1]??0)+" feuilles H2H validées.",detail).className="subtitle";
+   make("h3","Défense adverse par poste",detail);const pos={G:"Arrières",F:"Ailiers",C:"Pivots"};
+   line(detail,"Groupe de poste",pos[r.position]||"Non renseigné");line(detail,"Production adverse /36",r.defense?elCrossFR(r.defense.per36):"—");line(detail,"Échantillon",r.defense?r.defense.games+" matchs · "+r.defense.player_games+" joueurs-matchs":"Insuffisant");
+   make("p","Production du groupe de poste adverse, non mesure d’un duel individuel.",detail).className="subtitle";
+   make("h3","Temps de jeu et production",detail);line(detail,"Minutes L5 / L10",elCrossFR(r.last_min.length?r.last_min.reduce((a,b)=>a+b,0)/r.last_min.length:null)+" / "+elCrossFR(r.mean_min));line(detail,"Production L10 /36",elCrossFR(r.per36));line(detail,"Minutes récentes",r.last_min.map(elCrossFR).join(" · "));
+   make("h3","Impact des absences",detail);
+   if(d.absence_date===d.date_fr&&d.absence_source){const a=make("a",d.absence_source.name,detail);a.href=d.absence_source.url;a.target="_blank";a.rel="noopener noreferrer";a.style.display="block"}
+   if(!r.absences?.length)make("p","Aucun signalement exploitable ou bulletin non actualisé ; ne signifie pas effectif complet.",detail).className="subtitle";
+   for(const a of r.absences||[]){make("strong",a.player+" · "+a.status,detail);line(detail,"Minutes avec / sans",elCrossFR(a.with.minutes)+" / "+elCrossFR(a.without.minutes));line(detail,"Échantillon avec / sans (DNP)",a.with.n+" / "+a.without.n);line(detail,"Variation",Number.isFinite(a.delta_minutes)?(a.delta_minutes>0?"+":"")+elCrossFR(a.delta_minutes)+" min":"Échantillon insuffisant")}
+   make("p","Le calcul est descriptif : aucune causalité ni probabilité ajustée n’est supposée.",detail).className="subtitle";
+   const compare=elButton(elCrossCompare.has(r.id)?"Retirer du comparatif":"Ajouter au comparatif",()=>{if(elCrossCompare.has(r.id))elCrossCompare.delete(r.id);else elCrossCompare.set(r.id,true);elRenderRadar()});detail.append(compare,elButton("Pari joué",()=>elCrossOpenTicket(r)));
+   const observed=uAudit.some(a=>a.id==="EL|"+r.id);const obs=elButton(observed?"Observation enregistrée":"Observer pour backtest",()=>{if(elCrossObserve(r)){obs.textContent="Observation enregistrée";obs.disabled=true}else obs.textContent="Observation indisponible"});obs.disabled=observed||stale||Date.parse(r.time)<=Date.now();detail.append(obs);
+   make("p","Observation sans mise ; résultat automatique uniquement si la base EuroLeague privée permet un rapprochement univoque.",detail).className="subtitle";
   }
-  const trend=make("div",null,c);trend.className="el-form";for(const v of [...r.values].reverse()){const ok=r.direction==="over"?v>r.line:v<r.line;const tag=make("span",(ok?"✓ ":"× ")+elCrossFR(v),trend);tag.className=ok?"el-win":"el-loss";tag.title=ok?"Ligne franchie":"Ligne non franchie"}
-  make("small","Ancien → récent",c);
-  const detail=make("details",null,c);make("summary","Contexte & historique",detail);
-  make("p","Domicile "+elCrossPair(r.home)+" · extérieur "+elCrossPair(r.away)+" (désignation officielle des équipes).",detail);
-  make("p","Dernières minutes : "+r.last_min.map(elCrossFR).join(" · ")+" (récent → ancien).",detail);
-  make("p","H2H EuroLeague, même équipe : "+(r.h2h.length?r.h2h.map((v,i)=>elCrossFR(v)+(r.h2h_dates?.[i]?" ("+r.h2h_dates[i]+")":"")).join(" · "):"aucune participation vérifiée")+(r.h2hCoverage?.[1]?" · "+r.h2hCoverage[0]+"/"+r.h2hCoverage[1]+" feuilles H2H validées":""),detail);
-  const pos={G:"Arrières",F:"Ailiers",C:"Pivots"};
-  make("p","Défense adverse · "+(r.position?pos[r.position]||r.position:"poste non renseigné")+" : "+(r.defense?elCrossFR(r.defense.per36)+" "+(elCrossLabels[r.market]||r.market)+" concédés /36 · "+r.defense.games+" matchs · "+r.defense.player_games+" joueurs-matchs":"données insuffisantes"),detail);
-  make("small","Production du groupe de poste adverse, non mesure d’un duel individuel.",detail);
-  if(d.absence_date===d.date_fr&&d.absence_source){const a=make("a",d.absence_source.name,detail);a.href=d.absence_source.url;a.target="_blank";a.rel="noopener noreferrer";a.style.display="block"}
-  if(!r.absences?.length)make("p","Absences : aucun signalement exploitable ou bulletin non actualisé ; ne signifie pas effectif complet.",detail);
-  for(const a of r.absences||[]){
-   make("p",a.player+" · "+a.status,detail).style.fontWeight="600";
-   make("small","Avec : "+elCrossFR(a.with.minutes)+" min / "+a.with.n+" MJ · sans (DNP explicite) : "+elCrossFR(a.without.minutes)+" min / "+a.without.n+" MJ. Variation : "+(Number.isFinite(a.delta_minutes)?(a.delta_minutes>0?"+":"")+elCrossFR(a.delta_minutes)+" min":"échantillon insuffisant"),detail);
-  }
-  const b=elButton(elCrossCompare.has(r.id)?"✓ Dans le comparatif":"+ Comparer",()=>{if(elCrossCompare.has(r.id))elCrossCompare.delete(r.id);else if(elCrossCompare.size<3)elCrossCompare.set(r.id,true);elRenderRadar()});
-  b.disabled=!elCrossCompare.has(r.id)&&elCrossCompare.size>=3;c.append(b);
+  c.ontoggle=open;open();
  }
- if(results.length>elCrossLimit)root.append(elButton("Afficher plus",()=>{elCrossLimit+=36;elRenderRadar()}));
+ if(!results.length)make("p","Aucun palier pour ces filtres. Changez de période ou de fréquence.",cards).className="subtitle";
+ if(results.length>elCrossLimit)root.append(elButton("Afficher plus",()=>{elCrossLimit+=30;elRenderRadar()}));
+}
+function elCrossMatches(){
+ if(elLoaded)return;
+ const root=el("elCalendar");root.replaceChildren();
+ if(!elCrossData){root.textContent="Chargement du programme issu du Radar…";if(!elCrossBusy&&!elCrossError)elFetchCross();else if(elCrossError)root.textContent=elCrossError;return}
+ const d=elCrossData,notice=document.createElement("p");notice.className="subtitle";notice.textContent="Programme du dernier relevé Betclic · "+d.date_fr+(d.date_fr!==elCrossDate()?" · archive":"")+" · détails complets disponibles via la connexion Cloudflare.";root.append(notice);
+ const box=document.createElement("div");box.className="games";root.append(box);
+ for(const m of d.matches){const c=document.createElement("div");c.className="u-panel";const h=document.createElement("strong");h.textContent=m.match.join(" – ");const p=document.createElement("p");p.className="subtitle";p.textContent=elCrossTime(m.time)+" · "+m.matched+" lignes";c.append(h,p,elButton("Analyser",()=>{elRadarMode="spots";elCrossFilter.match=m.time+"|"+m.match.join(" – ");elCrossFilter.band="";elSetPage("radar")}));box.append(c)}
+ if(!d.matches.length)root.append("Aucun match dans ce relevé.");
+}
+function elCrossDataView(){
+ const root=el("elDataSource");if(!root)return;root.replaceChildren();
+ const h=document.createElement("h2");h.textContent="Sources et actualisation";root.append(h);
+ const p=document.createElement("p");p.className="subtitle";p.textContent=elCrossData?"Betclic / PulseScore + SportAPI : "+new Date(elCrossData.as_of).toLocaleString("fr-FR",{timeZone:"Europe/Paris"})+" · "+(elCrossData.validated_boxes??0)+" feuilles validées.":"Instantané non chargé.";root.append(p);
+ const note=document.createElement("p");note.className="subtitle";note.textContent="Import journalier à 15 h 30 UTC. Le bouton relit l’instantané, sans nouvelle requête au bookmaker. Classements et calendrier détaillé : connexion Cloudflare. Winamax : pas de flux automatisé validé.";root.append(note,elButton("Actualiser les données",()=>{elFetchCross(true);elRefresh(true)}));
+ if(!elCrossData&&!elCrossBusy&&!elCrossError)elFetchCross();
+ if(!elLoaded)el("elRanking").textContent="Classement disponible après connexion à la base privée.";
 }
 
 let elPage="radar",elRadarMode="spots",elRadarGame="",elRadarSide="home",elRadarMetric="PTS",elRadarWindow=10;
-function elSetPage(page){elPage=page;document.getElementById("elHeading").textContent=({radar:"Radar EuroLeague",matches:"Matchs EuroLeague",rank:"Classements EuroLeague",follow:"Suivi EuroLeague"})[page];document.getElementById("elEyebrow").textContent="EUROLEAGUE / "+({radar:"RADAR",matches:"MATCHS",rank:"CLASSEMENTS",follow:"SUIVI"})[page];for(const [id,visible] of [["elRadarHome",page==="radar"],["elCalendarTitle",page==="matches"],["elCalendar",page==="matches"],["elRankingTitle",page==="rank"],["elRanking",page==="rank"],["elFollow",page==="follow"]])document.getElementById(id).hidden=!visible;document.querySelectorAll("[data-elpage]").forEach(b=>b.classList.toggle("nav-active",b.dataset.elpage===page));if(page==="radar")elRenderRadar()}
+function elSetPage(page){const changed=elPage!==page,wasFollow=!el("performance").hidden&&el("performance").style.display!=="none";elPage=page;const follow=page==="follow";
+ elPanel.hidden=follow;const shared=el("performance");shared.hidden=!follow;shared.style.display=follow?"":"none";
+ document.getElementById("elHeading").textContent=({radar:"Radar EuroLeague",matches:"Matchs EuroLeague",rank:"Données EuroLeague",follow:"Suivi EuroLeague"})[page];document.getElementById("elEyebrow").textContent="EUROLEAGUE / "+({radar:"RADAR",matches:"MATCHS",rank:"DONNÉES",follow:"SUIVI"})[page];
+ for(const [id,visible] of [["elRadarHome",page==="radar"],["elCalendarTitle",page==="matches"],["elCalendar",page==="matches"],["elDataSource",page==="rank"],["elRankingTitle",page==="rank"],["elRanking",page==="rank"],["elFollow",false]])document.getElementById(id).hidden=!visible;
+ document.querySelectorAll("[data-elpage]").forEach(b=>b.classList.toggle("nav-active",b.dataset.elpage===page));if(page==="radar")elRenderRadar();if(page==="matches")elCrossMatches();if(page==="rank")elCrossDataView();if(follow){if(changed||!wasFollow){el("uFollowLeague").value="EuroLeague";uFollowShow("dashboard")}renderPerformance();if(elLoaded)elFetchPlayers()}if(changed)window.scrollTo(0,0)
+}
 document.querySelectorAll("[data-elpage]").forEach(b=>b.onclick=()=>{if(elMatchId){const u=new URL(location.href);u.searchParams.delete("elMatch");u.searchParams.set("elPage",b.dataset.elpage);location.href=u.href;return}elSetPage(b.dataset.elpage)});
-function elRenderRadar(){const root=document.getElementById("elRadarHome");root.replaceChildren();const make=(tag,txt,parent=root)=>{const e=document.createElement(tag);if(txt!==null)e.textContent=txt;parent.append(e);return e};const tabs=make("div",null);tabs.className="match-tabs";for(const [key,label] of [["spots","Spots Betclic"],["abs","Absences & Effectif"],["paliers","Paliers & Forme"]]){const b=elButton(label,()=>{elRadarMode=key;elRenderRadar()});b.classList.toggle("nav-active",key===elRadarMode||(key==="paliers"&&elRadarMode==="forme")||(key==="abs"&&elRadarMode==="retour"));tabs.append(b)}
+function elRenderRadar(){const root=document.getElementById("elRadarHome");root.replaceChildren();const make=(tag,txt,parent=root)=>{const e=document.createElement(tag);if(txt!==null)e.textContent=txt;parent.append(e);return e};const tabs=make("div",null);tabs.className="match-tabs";for(const [key,label] of [["spots","Tous les spots"],["advanced","Analyses avancées"]]){const b=elButton(label,()=>{elRadarMode=key==="advanced"?"paliers":"spots";elRenderRadar()});b.classList.toggle("nav-active",key==="spots"?elRadarMode==="spots":elRadarMode!=="spots");tabs.append(b)}
 if(elRadarMode==="spots"){elRenderBetclic(root);return}
+const choices=make("div",null);choices.className="match-tabs";for(const [k,l] of [["paliers","Paliers & Forme"],["abs","Impact des absences"],["retour","Évolution des absences"]]){const b=elButton(l,()=>{elRadarMode=k;elRenderRadar()});b.classList.toggle("nav-active",k===elRadarMode||(k==="paliers"&&elRadarMode==="forme"));choices.append(b)}
 const sub=make("div",null);sub.className="match-tabs";const absenceMode=["abs","retour"].includes(elRadarMode);for(const [key,label] of (absenceMode?[["abs","Impact des absences"],["retour","Impact depuis le retour"]]:[["paliers","Paliers individuels"],["forme","Vue comparative de la forme"]])){const b=elButton(label,()=>{elRadarMode=key;elRenderRadar()});b.classList.toggle("nav-active",key===elRadarMode);sub.append(b)}
 make("h2",({abs:"Impact des absences",retour:"Impact depuis le retour",paliers:"Paliers individuels",forme:"Vue comparative de la forme"})[elRadarMode]).className="section-title";const today=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());const games=elData.games.filter(g=>g.date_fr===today).sort((a,b)=>Date.parse(a.date_utc)-Date.parse(b.date_utc));if(!games.length){
  if(elLoaded){make("p","Aucune rencontre aujourd’hui.");return}
@@ -1871,7 +1943,7 @@ function elRender(){document.getElementById("elCounts").textContent="Calendrier 
 const today=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());const games=elData.games.filter(g=>g.date_fr===today).sort((a,b)=>Date.parse(a.date_utc)-Date.parse(b.date_utc));
 elTable("elCalendar",["Date","Heure FR","Domicile","Extérieur","Analyse"],games.map(g=>[g.date_fr,g.time_fr,g.home.name,g.away.name,""]));
 const rows=document.querySelectorAll("#elCalendar tbody tr");games.forEach((g,i)=>rows[i].lastElementChild.append(elButton("Analyser",()=>{const u=new URL(location.href);u.searchParams.set("elMatch",String(g.id));window.open(u.href,"_blank","noopener")})));
-elTable("elRanking",["#","Équipe","V","D","% V","PTS +","PTS −"],elData.rank.map((t,i)=>[i+1,t.name,t.wins,t.losses,elFmt(100*t.win_pct),elFmt(t.points_for),elFmt(t.points_against)]));if(elMatchId){elSelected=elData.games.find(g=>String(g.id)===elMatchId)||elData.history.find(g=>String(g.id)===elMatchId);if(elSelected)elAnalyze();else document.getElementById("elStatus").textContent="Rencontre introuvable dans les données chargées."}else {if(!games.length)document.getElementById("elCalendar").textContent="Aucune rencontre EuroLeague aujourd’hui.";elSetPage(elPage);if(elPage==="radar")elFetchPlayers()}}
+elTable("elRanking",["#","Équipe","V","D","% V","PTS +","PTS −"],elData.rank.map((t,i)=>[i+1,t.name,t.wins,t.losses,elFmt(100*t.win_pct),elFmt(t.points_for),elFmt(t.points_against)]));if(elMatchId){elSelected=elData.games.find(g=>String(g.id)===elMatchId)||elData.history.find(g=>String(g.id)===elMatchId);if(elSelected)elAnalyze();else document.getElementById("elStatus").textContent="Rencontre introuvable dans les données chargées."}else {if(!games.length)document.getElementById("elCalendar").textContent="Aucune rencontre EuroLeague aujourd’hui.";elSetPage(elPage);if(elPage==="radar"||elPage==="follow")elFetchPlayers()}}
 let elPlayerSide=0,elPlayerMetric="PTS",elPlayerId="",elPlayerCut=null,elPlayerData=null,elPlayerBusy=false,elPlayerTime=0;let elView=0,elPalKind=0,elPalPeriod=0,elPalDir=0,elTableSeq=0;
 function elAnalyze(){const g=elSelected;if(!g)return;document.getElementById("elDetail").hidden=false;document.getElementById("elMatchTitle").textContent=g.home.name+" – "+g.away.name;
 const filters=document.getElementById("elFilters");filters.replaceChildren();[5,10,20,0].forEach(n=>{const b=elButton(n?n+" matchs":"Saison",()=>{elWindow=n;elAnalyze()});b.setAttribute("aria-pressed",String(n===elWindow));filters.append(b)});const split=elButton(elSplit?"Domicile / extérieur":"Tous terrains",()=>{elSplit=!elSplit;elAnalyze()});split.setAttribute("aria-pressed",String(elSplit));filters.append(split);
@@ -1922,7 +1994,7 @@ function players(){
 }
 const views=[["Synthèse",summary],["Paliers",paliers],["Quart-temps",quarters],["Historique",recent],["H2H",direct],["Joueurs",players]];function show(i){elView=i;pane.replaceChildren();[...tabs.children].forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));views[i][1]();if(i===5&&!elPlayerBusy&&(!elPlayerData||Date.now()-elPlayerTime>300000))elFetchPlayers()}views.forEach(([label],i)=>tabs.append(elButton(label,()=>show(i))));show(elView);
 }
-async function elFetchPlayers(force=false){if(elPlayerBusy||(!force&&Date.now()-elPlayerTime<300000))return;elPlayerBusy=true;elPlayerTime=Date.now();const c=new AbortController(),timer=setTimeout(()=>c.abort(),20000);try{const r=await fetch(elAPI+"/euroleague/players",{credentials:"include",cache:"no-store",signal:c.signal});if(!r.ok)throw Error("HTTP "+r.status);const d=await r.json();if(d.competition!=="euroleague"||d.season!=="2026-27"||!Array.isArray(d.games))throw Error("Format invalide");elPlayerData=d}catch(e){}finally{clearTimeout(timer);elPlayerBusy=false;if(elView===5&&elSelected)elAnalyze();if(!elMatchId&&elPage==="radar")elRenderRadar()}}
+async function elFetchPlayers(force=false){if(elPlayerBusy||(!force&&Date.now()-elPlayerTime<300000))return;elPlayerBusy=true;elPlayerTime=Date.now();const c=new AbortController(),timer=setTimeout(()=>c.abort(),20000);try{const r=await fetch(elAPI+"/euroleague/players",{credentials:"include",cache:"no-store",signal:c.signal});if(!r.ok)throw Error("HTTP "+r.status);const d=await r.json();if(d.competition!=="euroleague"||d.season!=="2026-27"||!Array.isArray(d.games))throw Error("Format invalide");elPlayerData=d;elSettleCrossAudit()}catch(e){}finally{clearTimeout(timer);elPlayerBusy=false;if(elView===5&&elSelected)elAnalyze();if(!elMatchId&&elPage==="radar")elRenderRadar()}}
 const elRefreshInterval=300000;let elLastSuccess=0,elLastAttempt=0,elSourceDate="";
 async function elRefresh(force=false){
  if(elBusy||(!force&&elLoaded&&Date.now()-elLastSuccess<elRefreshInterval))return;
@@ -1930,10 +2002,10 @@ async function elRefresh(force=false){
  status.textContent=elLoaded?"Données affichées · synchronisation en arrière-plan…":"Chargement sécurisé…";
  try{
  const results=await Promise.all([["games","games"],["rank","standings"],["history","history"]].map(async ([k,p])=>{const r=await fetch(elAPI+"/euroleague/"+p,{credentials:"include",cache:"no-store",signal:controller.signal});if(!r.ok)throw Error("HTTP "+r.status);const d=await r.json();if(d.competition!=="euroleague"||d.season!=="2026-27"||!Array.isArray(d[k==="rank"?"teams":"games"]))throw Error("Format invalide");return [k,d]}));
- for(const [k,d] of results)elAccept(d,k);elLoaded=true;elLastSuccess=Date.now();elSourceDate=new Date(results[0][1].updated_at).toLocaleString("fr-FR");elRender();status.textContent="Données source : "+elSourceDate+" · synchronisation automatique";
+ for(const [k,d] of results)elAccept(d,k);elLoaded=true;elLastSuccess=Date.now();elSourceDate=new Date(results[0][1].updated_at).toLocaleString("fr-FR");elRender();elSettleCrossAudit();status.textContent="Données source : "+elSourceDate+" · synchronisation automatique";
  }catch(e){elCalendarFailed=true;status.textContent=elLoaded?"Dernières données conservées · "+elSourceDate+" · nouvelle tentative automatique.":"Connexion indisponible : vérifie la connexion Cloudflare. Nouvelle tentative automatique."}finally{clearTimeout(timer);controller.abort();elBusy=false;if(elCalendarFailed&&!elLoaded&&!elMatchId&&elPage==="radar")elRenderRadar()}
 }
-function elAutoRefresh(){if(!document.hidden&&!elPanel.hidden&&Date.now()-elLastAttempt>=(elLoaded?elRefreshInterval:30000))elRefresh()}
+function elAutoRefresh(){if(!document.hidden&&elLeagueActive&&Date.now()-elLastAttempt>=(elLoaded?elRefreshInterval:30000))elRefresh()}
 setInterval(elAutoRefresh,15000);
 document.addEventListener("visibilitychange",elAutoRefresh);
 window.addEventListener("focus",elAutoRefresh);
