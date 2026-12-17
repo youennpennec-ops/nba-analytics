@@ -69,10 +69,10 @@ h2h_games={}
 for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
     ids=[str(g[s]["id"]) for s in ("home","away")]
     for tid in ids:
-        last=[h for h in finals if has_team(h,tid)][:10]
-        if len(last)<10:
+        last=[h for h in finals if has_team(h,tid)][:20]
+        if len(last)<20:
             team_games=stats("/teams/"+tid+"/games?season="+season+"&league=euroleague&limit=30")
-            last=sorted([h for h in team_games if h["status"] in ("FT","AOT") and h.get("league",{}).get("slug")=="euroleague" and datetime.datetime.fromisoformat(h["start"].replace("Z","+00:00"))<now],key=lambda h:h["start"],reverse=True)[:10]
+            last=sorted({str(h["id"]):h for h in last+[h for h in team_games if h["status"] in ("FT","AOT") and h.get("league",{}).get("slug")=="euroleague" and has_team(h,tid) and datetime.datetime.fromisoformat(h["start"].replace("Z","+00:00"))<now]}.values(),key=lambda h:h["start"],reverse=True)[:20]
         desired[tid]=last
         for h in last:needed[str(h["id"])]=h
     try:
@@ -133,7 +133,7 @@ def position(r):
 def defense(tid,pos,ks):
     if not pos:return None
     samples=[]
-    for h in desired[tid]:
+    for h in desired[tid][:10]:
         batch=[r for r in boxes.get(str(h["id"]),[]) if r.get("played") and r["team_id"]!=tid and position(r)==pos and val(r,ks) is not None]
         if batch:samples.append(batch)
     rows=[r for batch in samples for r in batch]
@@ -183,7 +183,8 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
             reasons["unmatched_player"]+=1;continue
         tid,pid=next(iter(candidates[norm(name)]))
         history=sorted(past[tid,pid],key=lambda r:r["date"],reverse=True)
-        data=sample(history,ks)
+        long_data=sample(history,ks)[:20]
+        data=long_data[:10]
         if not data:continue
         opp=ids[1] if tid==ids[0] else ids[0]
         side="home" if tid==ids[0] else "away"
@@ -192,7 +193,7 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
         defn=defense(opp,pos,ks)
         reported=[x for x in absence_doc.get("players",[]) if norm(x["team"])==norm(g[side]["name"])]
         impacts=impact(history,tid,ks,reported)
-        same=sample([r for r in history if r["side"]==side],ks)
+        same=[(v,r) for v,r in data if r["side"]==side]
         for t in m.get("selections",[]):
             if t.get("isActive") is not True or t.get("suspended") is not False or not isinstance(t.get("odds"),(int,float)) or t["odds"]<=1:continue
             hit=re.search(r"([+-])\s*de\s*(\d+(?:[,.]\d+)?)\s*$",str(t.get("rawName","")),re.I)
@@ -202,7 +203,27 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
             if line.is_integer():
                 reasons["integer_line_excluded"]+=1;continue
             n=len(data); k=count(data,line,plus); l5=data[:5]; k5=count(l5,line,plus)
+            venue_samples={}
+            for window in (5,10,20):
+                window_data=long_data[:window]
+                venue_samples[str(window)]={}
+                for loc in ("home","away"):
+                    subset=[(v,r) for v,r in window_data if r["side"]==loc]
+                    venue_samples[str(window)][loc]=[count(subset,line,plus),len(subset)]
+            absence_samples=[]
+            for a in impacts:
+                if norm(a.get("status","")) not in ("absent","out","forfait"):continue
+                target=norm(a["player"])
+                buckets={"with":[],"without":[]}
+                for v,r in long_data:
+                    mates=[q for q in boxes.get(r["gid"],[]) if q["team_id"]==tid and norm(q["player"]["name"])==target]
+                    if len(mates)==1:buckets["with" if mates[0]["played"] else "without"].append((v,r))
+                if min(map(len,buckets.values()))>=5:
+                    absence_samples.append([count(buckets["without"],line,plus),len(buckets["without"])])
+            row_context={"l20_values":[v for v,r in long_data],"l20":[count(long_data,line,plus),len(long_data)],"l20_mean_min":round(statistics.mean(r["minutes"] for v,r in long_data),1),"l20_per36":round(sum(v for v,r in long_data)*36/sum(r["minutes"] for v,r in long_data),1),"venue_samples":venue_samples,"side":side,"absence_index_samples":absence_samples}
             row={"player":name,"team":g[side]["name"],"market":m["canonicalMarket"],"line":line,"direction":"over" if plus else "under","odds":t["odds"],"n":n,"hits":k,"l5":[k5,len(l5)],"values":[v for v,r in data],"mean_min":round(statistics.mean(r["minutes"] for v,r in data),1),"last_min":[round(r["minutes"],1) for v,r in l5],"per36":round(sum(v for v,r in data)*36/sum(r["minutes"] for v,r in data),1),"h2h":[v for v,r in h2h],"same_venue":[count(same,line,plus),len(same)],"gap":round(100*(k/n-1/t["odds"]),1),"position":pos,"defense":defn,"absences":impacts,"availability":next((x["status"] for x in reported if norm(x["player"])==norm(name)),None),"home":[count(sample([r for r in history if r["side"]=="home"],ks),line,plus),len([r for r in history if r["side"]=="home" and val(r,ks) is not None])],"away":[count(sample([r for r in history if r["side"]=="away"],ks),line,plus),len([r for r in history if r["side"]=="away" and val(r,ks) is not None])],"h2h_dates":[r["date"][:10] for v,r in h2h]}
+            row.update(row_context)
+            row["home"]=venue_samples["10"]["home"];row["away"]=venue_samples["10"]["away"]
             rows.append(row)
     # Deduplicate identical record only; avoid conflicting prices for same selection.
     dedup={}
@@ -214,4 +235,4 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
     report.append(result)
     print("MATCH_SUMMARY",json.dumps({k:v for k,v in result.items() if k!="rows"},ensure_ascii=False),flush=True)
 if not any(r["matched"] for r in report):raise SystemExit("No usable matched lines")
-save({"schema_version":1,"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
+save({"schema_version":1,"l20_version":1,"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
