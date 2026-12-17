@@ -72,7 +72,7 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
         last=[h for h in finals if has_team(h,tid)][:10]
         if len(last)<10:
             team_games=stats("/teams/"+tid+"/games?season="+season+"&league=euroleague&limit=30")
-            last=sorted([h for h in team_games if h["status"] in ("FT","AOT") and h.get("league",{}).get("slug")=="euroleague" and h["start"]<now.isoformat().replace("+00:00","Z")],key=lambda h:h["start"],reverse=True)[:10]
+            last=sorted([h for h in team_games if h["status"] in ("FT","AOT") and h.get("league",{}).get("slug")=="euroleague" and datetime.datetime.fromisoformat(h["start"].replace("Z","+00:00"))<now],key=lambda h:h["start"],reverse=True)[:10]
         desired[tid]=last
         for h in last:needed[str(h["id"])]=h
     try:
@@ -118,7 +118,8 @@ for h in needed.values():
 print("BOX_COVERAGE",len(boxes),len(needed),"REQUESTS",calls,flush=True)
 CACHE.parent.mkdir(exist_ok=True)
 CACHE.write_text(json.dumps(cache,ensure_ascii=False,separators=(",",":")))
-if len(boxes)!=len(needed):raise SystemExit("Incomplete validation; previous snapshot preserved")
+required={str(h["id"]) for hs in desired.values() for h in hs}
+if not required <= boxes.keys():raise SystemExit("Incomplete recent boxscore validation; previous snapshot preserved")
 keys={"PLAYER_POINTS":("pts",),"PLAYER_REBOUNDS":("reb",),"PLAYER_ASSISTS":("ast",),"PLAYER_POINTS_REBOUNDS":("pts","reb"),"PLAYER_POINTS_ASSISTS":("pts","ast"),"PLAYER_THREES_MADE":("tpm",)}
 def val(r,ks):return sum(r[k] for k in ks) if all(isinstance(r.get(k),(int,float)) for k in ks) else None
 def sample(rows,ks):return [(val(r,ks),r) for r in rows if val(r,ks) is not None]
@@ -201,7 +202,7 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
             if line.is_integer():
                 reasons["integer_line_excluded"]+=1;continue
             n=len(data); k=count(data,line,plus); l5=data[:5]; k5=count(l5,line,plus)
-            row={"player":name,"team":g[side]["name"],"market":m["canonicalMarket"],"line":line,"direction":"over" if plus else "under","odds":t["odds"],"n":n,"hits":k,"l5":[k5,len(l5)],"values":[v for v,r in data],"mean_min":round(statistics.mean(r["minutes"] for v,r in data),1),"last_min":[round(r["minutes"],1) for v,r in l5],"per36":round(sum(v for v,r in data)*36/sum(r["minutes"] for v,r in data),1),"h2h":[v for v,r in h2h],"same_venue":[count(same,line,plus),len(same)],"gap":round(100*(k/n-1/t["odds"]),1),"position":pos,"defense":defn,"absences":impacts,"home":[count(sample([r for r in history if r["side"]=="home"],ks),line,plus),len([r for r in history if r["side"]=="home" and val(r,ks) is not None])],"away":[count(sample([r for r in history if r["side"]=="away"],ks),line,plus),len([r for r in history if r["side"]=="away" and val(r,ks) is not None])],"h2h_dates":[r["date"][:10] for v,r in h2h]}
+            row={"player":name,"team":g[side]["name"],"market":m["canonicalMarket"],"line":line,"direction":"over" if plus else "under","odds":t["odds"],"n":n,"hits":k,"l5":[k5,len(l5)],"values":[v for v,r in data],"mean_min":round(statistics.mean(r["minutes"] for v,r in data),1),"last_min":[round(r["minutes"],1) for v,r in l5],"per36":round(sum(v for v,r in data)*36/sum(r["minutes"] for v,r in data),1),"h2h":[v for v,r in h2h],"same_venue":[count(same,line,plus),len(same)],"gap":round(100*(k/n-1/t["odds"]),1),"position":pos,"defense":defn,"absences":impacts,"availability":next((x["status"] for x in reported if norm(x["player"])==norm(name)),None),"home":[count(sample([r for r in history if r["side"]=="home"],ks),line,plus),len([r for r in history if r["side"]=="home" and val(r,ks) is not None])],"away":[count(sample([r for r in history if r["side"]=="away"],ks),line,plus),len([r for r in history if r["side"]=="away" and val(r,ks) is not None])],"h2h_dates":[r["date"][:10] for v,r in h2h]}
             rows.append(row)
     # Deduplicate identical record only; avoid conflicting prices for same selection.
     dedup={}
@@ -209,8 +210,8 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
         k=(r["player"],r["market"],r["line"],r["direction"])
         dedup.setdefault(k,[]).append(r)
     rows=[v[0] for v in dedup.values() if len({r["odds"] for r in v})==1]
-    result={"match":[e["home"],e["away"]],"time":e["startTime"],"box_count":{g[s]["name"]:sum(str(h["id"]) in boxes for h in desired[str(g[s]["id"])]) for s in ("home","away")},"matched":len(rows),"skipped":dict(reasons),"h2h_games":len(h2h_games[str(g["id"])]),"rows":rows}
+    result={"match":[e["home"],e["away"]],"time":e["startTime"],"box_count":{g[s]["name"]:sum(str(h["id"]) in boxes for h in desired[str(g[s]["id"])]) for s in ("home","away")},"matched":len(rows),"skipped":dict(reasons),"h2h_games":sum(str(h["id"]) in boxes for h in h2h_games[str(g["id"])]),"h2h_requested":len(h2h_games[str(g["id"])]),"rows":rows}
     report.append(result)
     print("MATCH_SUMMARY",json.dumps({k:v for k,v in result.items() if k!="rows"},ensure_ascii=False),flush=True)
 if not any(r["matched"] for r in report):raise SystemExit("No usable matched lines")
-save({"schema_version":1,"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
+save({"schema_version":1,"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
