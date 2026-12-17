@@ -1,0 +1,56 @@
+name: Audit EuroLeague detail market depth
+on:
+  push:
+    branches: ['test/euroleague-event-depth']
+    paths: ['.github/workflows/test_euroleague_event_depth.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Compare listing and single-event boards
+        env:
+          PULSESCORE_API_KEY: ${{ secrets.PULSESCORE_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import urllib.request,os,json,gzip,collections,datetime,urllib.parse
+          from zoneinfo import ZoneInfo
+          base="https://api.pulsescore.net/api/betclic/basketball"
+          now=datetime.datetime.now(datetime.timezone.utc)
+          def fetch(path):
+              with urllib.request.urlopen(urllib.request.Request(base+path,headers={"X-Secret":os.environ["PULSESCORE_API_KEY"],"Accept-Encoding":"gzip"}),timeout=15) as r:
+                  b=r.read(15_000_000)
+                  return json.loads(gzip.decompress(b) if r.headers.get("Content-Encoding")=="gzip" else b)
+          def events(x):
+              if isinstance(x,dict):
+                  if isinstance(x.get("markets"),list) and "startTime" in x:yield x
+                  else:
+                      for v in x.values():yield from events(v)
+              elif isinstance(x,list):
+                  for v in x:yield from events(v)
+          def count(e):
+              c=collections.Counter()
+              for m in e["markets"]:
+                  if m.get("period")!="FULL_TIME" or m.get("isActive") is not True or m.get("suspended") is not False:continue
+                  if str(m.get("canonicalMarket","")).startswith("PLAYER_"):
+                      c[m["canonicalMarket"]]+=sum(t.get("isActive") is True and t.get("suspended") is False and isinstance(t.get("odds"),(int,float)) and t["odds"]>1 for t in m.get("selections",[]))
+              return c
+          listing=list(events(fetch("/leagues/Euroligue/events?limit=30")))
+          today=[e for e in listing if datetime.datetime.fromisoformat(e["startTime"].replace("Z","+00:00")).astimezone(ZoneInfo("Europe/Paris")).date()==now.astimezone(ZoneInfo("Europe/Paris")).date() and datetime.datetime.fromisoformat(e["startTime"].replace("Z","+00:00"))>now]
+          assert today
+          out=[]
+          for e in today:
+              eid=e.get("eventId") or e.get("id")
+              assert eid
+              details=list(events(fetch("/events/"+urllib.parse.quote(str(eid),safe=""))))
+              same=[q for q in details if str(q.get("eventId") or q.get("id"))==str(eid)]
+              assert len(same)==1
+              q=same[0]
+              info=q.get("moreInfo") or {}
+              item={"match":[e["home"],e["away"]],"listing":dict(count(e)),"detail":dict(count(q)),"listing_market_count":len(e["markets"]),"detail_market_count":len(q["markets"]),"source":info.get("source"),"openMarketCount":info.get("openMarketCount"),"categories":info.get("categories")}
+              out.append(item)
+              print("RESULT",json.dumps(item,ensure_ascii=False),flush=True)
+          print("CHECKED",len(out),flush=True)
+          PY
