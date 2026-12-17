@@ -3,6 +3,27 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 def norm(s):
     return " ".join(re.findall(r"[a-z0-9]+",unicodedata.normalize("NFKD",str(s)).encode("ascii","ignore").decode().lower()))
+def name_signature(s):
+    # Full-name token equivalence only: accents, order and punctuation.
+    tokens=norm(s).split()
+    if len(tokens)<2:return None
+    return tuple(sorted(tokens))
+def name_compact(s):
+    return "".join(norm(s).split())
+def resolve_player(name,candidates):
+    if not isinstance(name,str) or not name.strip():return None,"missing_name"
+    exact=candidates.get(norm(name),set())
+    if exact:return (next(iter(exact)),"exact") if len(exact)==1 else (None,"ambiguous")
+    # No guesses based on initials, partial surnames or edit distance.
+    sig=name_signature(name)
+    compact=name_compact(name)
+    found=set()
+    for candidate,ids in candidates.items():
+        if compact==name_compact(candidate) or (sig is not None and sig==name_signature(candidate)):
+            found.update(ids)
+    if len(found)==1:return next(iter(found)),"normalized"
+    if found:return None,"ambiguous"
+    return None,"unmatched"
 def request(url,headers):
     with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=15) as r:
         raw=r.read(15_000_000)
@@ -84,9 +105,15 @@ print("AVAILABLE_MARKETS",json.dumps(dict(available),sort_keys=True),flush=True)
 unknown_labels=collections.Counter()
 for e in odds:
     for m in e["markets"]:
-        if active_market(m) and m.get("canonicalMarket") not in keys and (m.get("moreInfo",{}).get("player") or str(m.get("canonicalMarket","")).startswith("PLAYER_")):
+        if active_market(m) and m.get("canonicalMarket") not in keys and ((m.get("moreInfo") or {}).get("player") or str(m.get("canonicalMarket","")).startswith("PLAYER_")):
             unknown_labels[str(m.get("canonicalMarket"))+" | "+str(m.get("rawName",""))[:100]]+=1
 print("UNKNOWN_PLAYER_MARKETS",json.dumps(unknown_labels.most_common(30),ensure_ascii=False),flush=True)
+other_labels=collections.Counter()
+for e in odds:
+    for m in e["markets"]:
+        if active_market(m) and m.get("canonicalMarket")=="OTHER":
+            other_labels[str(m.get("rawName",""))[:100]]+=sum(valid_selection(t) for t in m.get("selections",[]))
+print("OTHER_MARKET_LABELS",json.dumps(other_labels.most_common(80),ensure_ascii=False),flush=True)
 need_extended=any(available[k] for k in ("PLAYER_STEALS","PLAYER_BLOCKS","PLAYER_STEALS_BLOCKS","PLAYER_TURNOVERS","PLAYER_DOUBLE_DOUBLE","PLAYER_TRIPLE_DOUBLE"))
 print("ODDS_SNAPSHOT",now.isoformat(),"EVENTS",len(odds),flush=True)
 cal=stats("/leagues/euroleague/games?season="+season+"&limit=200")
@@ -225,19 +252,26 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
                     past[tid,pid].append(r)
     rows=[]
     reasons=collections.Counter()
+    unmatched=collections.Counter()
+    matched_methods=collections.Counter()
     for m in e["markets"]:
         ks=keys.get(m.get("canonicalMarket"))
         if not ks:continue
         if m.get("period")!="FULL_TIME" or m.get("isActive") is not True or m.get("suspended") is not False:continue
-        name=m.get("moreInfo",{}).get("player")
-        if not isinstance(name,str) or len(candidates[norm(name)])!=1:
-            reasons["unmatched_player"]+=1;continue
-        tid,pid=next(iter(candidates[norm(name)]))
+        name=(m.get("moreInfo") or {}).get("player")
+        identity,match_method=resolve_player(name,candidates)
+        selections_count=sum(valid_selection(t) for t in m.get("selections",[]))
+        if identity is None:
+            reasons["unmatched_player"]+=selections_count
+            unmatched[(str(name),match_method)]+=selections_count
+            continue
+        tid,pid=identity
+        matched_methods[match_method]+=selections_count
         history=sorted(past[tid,pid],key=lambda r:r["date"],reverse=True)
         long_data=sample(history,ks)[:20]
         data=long_data[:10]
         if not data:
-            reasons["missing_stat:"+m["canonicalMarket"]]+=1;continue
+            reasons["missing_stat:"+m["canonicalMarket"]]+=selections_count;continue
         opp=ids[1] if tid==ids[0] else ids[0]
         side="home" if tid==ids[0] else "away"
         h2h=sample([r for h in h2h_games[str(g["id"])] for r in boxes.get(str(h["id"]),[]) if r.get("played") and r["team_id"]==tid and str(r["player"]["id"])==pid],ks)
@@ -273,6 +307,8 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
             row_context={"l20_values":[v for v,r in long_data],"l20":[count(long_data,line,plus),len(long_data)],"l20_mean_min":round(statistics.mean(r["minutes"] for v,r in long_data),1),"l20_per36":round(sum(v for v,r in long_data)*36/sum(r["minutes"] for v,r in long_data),1),"venue_samples":venue_samples,"side":side,"absence_index_samples":absence_samples}
             row={"player":name,"team":g[side]["name"],"market":m["canonicalMarket"],"line":line,"direction":"over" if plus else "under","odds":t["odds"],"n":n,"hits":k,"l5":[k5,len(l5)],"values":[v for v,r in data],"mean_min":round(statistics.mean(r["minutes"] for v,r in data),1),"last_min":[round(r["minutes"],1) for v,r in l5],"per36":round(sum(v for v,r in data)*36/sum(r["minutes"] for v,r in data),1),"h2h":[v for v,r in h2h],"same_venue":[count(same,line,plus),len(same)],"gap":round(100*(k/n-1/t["odds"]),1),"position":pos,"defense":defn,"absences":impacts,"availability":next((x["status"] for x in reported if norm(x["player"])==norm(name)),None),"home":[count(sample([r for r in history if r["side"]=="home"],ks),line,plus),len([r for r in history if r["side"]=="home" and val(r,ks) is not None])],"away":[count(sample([r for r in history if r["side"]=="away"],ks),line,plus),len([r for r in history if r["side"]=="away" and val(r,ks) is not None])],"h2h_dates":[r["date"][:10] for v,r in h2h]}
             row.update(row_context)
+            row["matched_player"]=history[0]["player"]["name"]
+            row["player_match_method"]=match_method
             if m["canonicalMarket"] in binary:
                 row["per36"]=None;row["l20_per36"]=None
             row["home"]=venue_samples["10"]["home"];row["away"]=venue_samples["10"]["away"]
@@ -282,9 +318,12 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
     for r in rows:
         k=(r["player"],r["market"],r["line"],r["direction"])
         dedup.setdefault(k,[]).append(r)
+    reasons["duplicate_or_conflicting"]=sum(len(v)-1 if len({r["odds"] for r in v})==1 else len(v) for v in dedup.values())
     rows=[v[0] for v in dedup.values() if len({r["odds"] for r in v})==1]
-    result={"match":[e["home"],e["away"]],"time":e["startTime"],"box_count":{g[s]["name"]:sum(str(h["id"]) in boxes for h in desired[str(g[s]["id"])]) for s in ("home","away")},"matched":len(rows),"skipped":dict(reasons),"h2h_games":sum(str(h["id"]) in boxes for h in h2h_games[str(g["id"])]),"h2h_requested":len(h2h_games[str(g["id"])]),"rows":rows}
+    print("UNMATCHED_NAMES",e["home"],e["away"],json.dumps([[name,reason,n] for (name,reason),n in unmatched.items()],ensure_ascii=False),flush=True)
+    print("MATCH_METHODS",dict(matched_methods),flush=True)
+    result={"match":[e["home"],e["away"]],"time":e["startTime"],"box_count":{g[s]["name"]:sum(str(h["id"]) in boxes for h in desired[str(g[s]["id"])]) for s in ("home","away")},"matched":len(rows),"match_methods":dict(matched_methods),"skipped":dict(reasons),"h2h_games":sum(str(h["id"]) in boxes for h in h2h_games[str(g["id"])]),"h2h_requested":len(h2h_games[str(g["id"])]),"rows":rows}
     report.append(result)
     print("MATCH_SUMMARY",json.dumps({k:v for k,v in result.items() if k!="rows"},ensure_ascii=False),flush=True)
 if not any(r["matched"] for r in report):raise SystemExit("No usable matched lines")
-save({"schema_version":1,"l20_version":1,"market_version":1,"market_availability":{k:available[k] for k in keys},"market_unrecognized":{k:v for k,v in available.items() if k.startswith("PLAYER_") and k not in keys},"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
+save({"schema_version":1,"l20_version":1,"market_version":2,"market_availability":{k:available[k] for k in keys},"market_unrecognized":{k:v for k,v in available.items() if k.startswith("PLAYER_") and k not in keys},"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
