@@ -39,9 +39,40 @@ jobs:
                       for z in v: walk(z)
               walk(x)
               return events
-          catalog=get("/leagues?limit=100")
-          print("Catalogue type:",type(catalog).__name__)
-          if isinstance(catalog,dict): print("Catalogue keys:",list(catalog.keys()))
-          print("Catalogue excerpt:",json.dumps(catalog,ensure_ascii=False)[:12000])
-          raise SystemExit(0)
+          events=[]
+          for league in ("Euroligue",):
+              try:
+                  data=get("/leagues/"+urllib.parse.quote(league,safe="")+"/events?limit=30")
+                  events=collect(data)
+                  print("League query:",league,"events:",len(events))
+                  if events: break
+              except urllib.error.HTTPError as e:
+                  print("League query:",league,"HTTP:",e.code)
+                  if e.code in (401,403,429): raise SystemExit("Authentication or quota restriction")
+          if not events: raise SystemExit("No events returned; coverage not confirmed")
+          categories=Counter()
+          out=[]
+          for event in events:
+              item={k:event[k] for k in ("eventId","home","away","startTime") if k in event}
+              item["markets"]=[]
+              props=0
+              for m in event["markets"]:
+                  ss=[s for s in m.get("selections",[]) if s.get("isActive") is True and s.get("suspended") is False]
+                  if not ss: continue
+                  category=str(m.get("canonicalMarket",""))
+                  categories[category]+=1
+                  if category.startswith("PLAYER_"): props+=len(ss)
+                  item["markets"].append({**m,"selections":ss})
+              print("Match:",str(item.get("home",""))[:180],"/",str(item.get("away",""))[:180],"start:",item.get("startTime"),"active player selections:",props)
+              out.append(item)
+          print("Active canonical market counts:",dict(categories))
+          print("Active selections:",sum(len(m["selections"]) for e in out for m in e["markets"]))
+          print("Active player selections:",sum(len(m["selections"]) for e in out for m in e["markets"] if str(m.get("canonicalMarket","")).startswith("PLAYER_")))
+          from datetime import datetime,timezone
+          Path("euroleague-odds.json").write_text(json.dumps({"source":"PulseScore","bookmaker":"Betclic","league":league,"updated_at":datetime.now(timezone.utc).isoformat(),"events":out},ensure_ascii=False))
           PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: euroleague-odds-test
+          path: euroleague-odds.json
+          retention-days: 1
