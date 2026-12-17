@@ -59,8 +59,14 @@ def save(obj):
     tmp.replace(OUT)
 sched=stats("/leagues/euroleague/games?season="+season+"&limit=200&status=scheduled")
 today_games=[g for g in sched if datetime.datetime.fromisoformat(g["start"].replace("Z","+00:00")).astimezone(ZoneInfo("Europe/Paris")).date().isoformat()==day]
+def preserve_today():
+    if not OUT.exists():return False
+    try:old=json.loads(OUT.read_text())
+    except (ValueError,OSError):return False
+    return old.get("date_fr")==day and bool(old.get("matches"))
 if not today_games:
-    save({"schema_version":1,"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"no_scheduled_games","matches":[]})
+    if preserve_today():print("No remaining scheduled games; same-day snapshot preserved",flush=True)
+    else:save({"schema_version":1,"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"no_scheduled_games","matches":[]})
     raise SystemExit(0)
 snap=request("https://api.pulsescore.net/api/betclic/basketball/leagues/Euroligue/events?limit=30",{"X-Secret":os.environ["PULSESCORE_API_KEY"],"Accept-Encoding":"gzip"})
 odds=[]
@@ -157,7 +163,11 @@ for e in odds:
     matches=[g for g in sched if abs((datetime.datetime.fromisoformat(g["start"].replace("Z","+00:00"))-dt).total_seconds())<=3600 and all((norm(e[side])==norm(g[side]["name"]) or (team_key(e[side]) is not None and team_key(e[side])==team_key(g[side]["name"]))) for side in ("home","away"))]
     print("MATCH_MAP",e["home"],e["away"],len(matches),flush=True)
     if len(matches)==1:pairs.append((e,matches[0]))
-if not pairs: raise SystemExit("No verified matches or no pre-match odds; previous snapshot preserved")
+if not pairs:
+    if not odds and preserve_today():
+        print("No remaining pre-match odds; same-day snapshot preserved",flush=True)
+        raise SystemExit(0)
+    raise SystemExit("No verified matches or no pre-match odds; previous snapshot preserved")
 def has_team(g,tid): return any(str(g[s]["id"])==tid for s in ("home","away"))
 desired={}
 needed={}
