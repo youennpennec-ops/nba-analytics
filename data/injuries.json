@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-17T18:55:05.696625+01:00",
+  "updated_at": "2026-12-17T20:15:05.157306+01:00",
   "teams": [
     {
       "id": "1",
@@ -113,7 +113,7 @@
           "updated_at": "2026-12-16T22:59Z",
           "injury": "Knee",
           "side": "Left",
-          "return_date": "2026-12-18",
+          "return_date": "2026-12-23",
           "comment": "Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports.",
           "details": "Wagner participated in his first practice with contact since sustaining a left knee injury Nov. 25. Grant Nelson will likely continue seeing increased burn for as long as Wagner is sidelined."
         },
@@ -155,12 +155,12 @@
           "id": "5242496",
           "name": "Noa Essengue",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-17T15:25Z",
-          "injury": "Back",
+          "updated_at": "2026-12-17T18:33Z",
+          "injury": "Neck",
           "side": null,
           "return_date": "2026-12-18",
-          "comment": "Essengue did not return to Wednesday's 131-96 win over Utah due to lower-back pain, K.C. Johnson of Chicago Sports Network reports. He finished with three points (1-3 FG, 0-1 3Pt, 1-3 FT) and one rebound in eight minutes.",
-          "details": "Essengue didn't see the floor in the second half due to the back issue, and he can be considered questionable for Friday's game at San Antonio until the Bulls provide an update on his status. If the second-year forward needs to miss additional time, Patrick Williams would likely see an uptick in minutes."
+          "comment": "Essengue (neck) is probable to play Friday against the Spurs.",
+          "details": "Essengue left early Wednesday but isn't expected to miss more time. The Bulls should confirm his status closer to Friday's tipoff."
         },
         {
           "id": "5095151",
@@ -197,37 +197,48 @@
       "name": "Dallas Mavericks",
       "players": [
         {
-          "id": "5105806",
-          "name": "Jett Howard",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T14:52Z",
+          "id": "5279129",
+          "name": "Sergio de Larrea",
+          "status": "Out",
+          "updated_at": "2026-12-17T19:03Z",
           "injury": "Knee",
           "side": "Right",
           "return_date": "2026-12-17",
-          "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
-          "details": "Howard had been listed as probable in the latest update, so it's not surprising to see him available for this contest. He was ruled out for the first two games of the season, and it remains to be seen whether he'll get any meaningful minutes here."
+          "comment": "De Larrea (knee) is doubtful for Thursday's game against the 76ers.",
+          "details": "That's now back-to-back doubtful markers for de Larrea, who's inching toward returning from nearly a two-month layoff with a back strain. Once healthy, the rookie guard will compete for backcourt minutes off the bench."
         },
         {
           "id": "5106040",
           "name": "Tobi Lawal",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-17T14:51Z",
+          "updated_at": "2026-12-17T18:23Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-17",
-          "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
-          "details": "Lawal is dealing with a sprained left ankle, though his absence shouldn't affect the rotation. The two-way player's next opportunity to play will come Thursday at Philadelphia."
+          "comment": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+          "details": "Lawal missed Wednesday's game, but this designation suggests he's nearing a return. Even if he's available, the forward isn't a regular part of the rotation, so his status is unlikely to carry much fantasy impact."
+        },
+        {
+          "id": "5105806",
+          "name": "Jett Howard",
+          "status": "Out",
+          "updated_at": "2026-12-17T18:22Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2026-12-19",
+          "comment": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+          "details": "With Howard set to miss a second straight game, Dallas will remain without one of its two-way forward depth options. His absence shouldn't have a meaningful effect on the Mavericks' regular rotation."
         },
         {
           "id": "6442",
           "name": "Kyrie Irving",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T11:54Z",
+          "status": "Out",
+          "updated_at": "2026-12-17T18:14Z",
           "injury": "Knee",
           "side": "Left",
-          "return_date": "2026-12-17",
-          "comment": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",
-          "details": "Irving returned from a one-game absence due to a fractured left thumb but was forced to exit Wednesday's contest with left knee soreness. The veteran guard has struggled offensively of late, shooting 3-for-25 from beyond the arc over his last four appearances. He's averaging 19.4 points and 5.0 assists through 20 games this season, though his immediate fantasy outlook hinges on the severity of this latest injury and whether he'll be forced to miss additional time, especially considering he's also dealing with a left thumb fracture despite trying to play through it with a splint."
+          "return_date": "2026-12-19",
+          "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
+          "details": "Irving will sit out the second leg of Dallas' back-to-back set after returning from a fractured left thumb Wednesday against Brooklyn. The veteran guard is averaging 19.4 points, 5.0 assists and 3.6 rebounds across 20 appearances this season."
         },
         {
           "id": "4278078",
@@ -239,17 +250,6 @@
           "return_date": "2026-12-26",
           "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
           "details": "After being diagnosed with a left finger sprain, Washington could be sidelined for as many as 10 days. With the 28-year-old in line to sit out at least Dallas' next five games, the likes of Caleb Martin, Zaccharie Risacher and Naji Marshall should all compete for streaming attention in fantasy leagues."
-        },
-        {
-          "id": "5279129",
-          "name": "Sergio de Larrea",
-          "status": "Out",
-          "updated_at": "2026-12-16T17:41Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-17",
-          "comment": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
-          "details": "De Larrea hasn't played since Oct. 26 due to a right knee sprain but participated in three-on-three drills Saturday. The rookie guard is progressing in his recovery, though Dallas has yet to establish a firm timetable for his return."
         },
         {
           "id": "4683688",
@@ -469,26 +469,37 @@
       "name": "Indiana Pacers",
       "players": [
         {
-          "id": "4396993",
-          "name": "Tyrese Haliburton",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T01:43Z",
-          "injury": "Leg",
-          "side": "Left",
-          "return_date": "2026-12-17",
-          "comment": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports.",
-          "details": "Haliburton was listed as questionable prior to Wednesday's game against the Warriors due to soreness in his right calf, and he will not return to the contest due to left leg soreness, per Tony East of Forbes.com. Haliburton has battled several injuries already this season, and we'll need to wait for an official update from the Pacers on the star point guard's status moving forward."
-        },
-        {
           "id": "5157066",
           "name": "Johnny Furphy",
           "status": "Out",
-          "updated_at": "2026-12-16T16:24Z",
+          "updated_at": "2026-12-17T18:23Z",
           "injury": "Knee",
           "side": null,
+          "return_date": "2026-12-20",
+          "comment": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
+          "details": "Furphy continues to work his way back from a torn ACL suffered in February. The third-year wing played 24 minutes for the G League's Noblesville Boom on Tuesday, suggesting he's progressing toward his season debut."
+        },
+        {
+          "id": "4396993",
+          "name": "Tyrese Haliburton",
+          "status": "Out",
+          "updated_at": "2026-12-17T18:20Z",
+          "injury": "Leg",
+          "side": "Left",
+          "return_date": "2026-12-20",
+          "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
+          "details": "With Haliburton exiting Wednesday's game and not returning due to left leg soreness, Indiana will be without its starting point guard for at least one more contest. Head coach Carlisle's comments Thursday also suggest the team was already planning to sit Haliburton, but the star guard is likely headed for further testing to determine the severity of his latest issue."
+        },
+        {
+          "id": "2530530",
+          "name": "T.J. McConnell",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T18:13Z",
+          "injury": "Hamstring",
+          "side": null,
           "return_date": "2026-12-17",
-          "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
-          "details": "Furphy is still sidelined for the NBA squad due to knee issues that started when he suffered an ACL tear in February. However, he has built competitive form during his assignment periods with the G League team, most recently playing 24 minutes in Tuesday's game against the Wisconsin Herd. The 22-year-old could eventually offer all-around value in the Pacers' rotation, but he won't challenge Andrew Nembhard and Aaron Nesmith for minutes until he's in optimal shape for high-intensity play."
+          "comment": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers.",
+          "details": "The veteran guard is a rest candidate for the second half of this back-to-back set. Indiana will decide on McConnell's status closer to tipoff Thursday."
         },
         {
           "id": "4592829",
@@ -1013,6 +1024,28 @@
       "name": "Philadelphia 76ers",
       "players": [
         {
+          "id": "4873090",
+          "name": "Labaron Philon Jr.",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T17:56Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-17",
+          "comment": "Philon (illness) has been upgraded to probable for Thursday's game against the Mavericks.",
+          "details": "Philon participated in Thursday's morning shootaround and is trending in the right direction ahead of this meeting with Dallas. He's appeared in three straight games, averaging 6.3 points in 8.7 minutes per contest during that stretch. However, the rookie guard wouldn't be guaranteed to see meaningful minutes if he's cleared to play, especially if Jaylen Brown (hamstring) returns to action."
+        },
+        {
+          "id": "4432446",
+          "name": "Jabari Walker",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T17:50Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-17",
+          "comment": "Walker (illness) has been downgraded to questionable for Thursday's game against Dallas.",
+          "details": "Walker was a late addition to the injury report and could miss his first game due to injury/illness since Oct. 30. He's averaged just 8.3 minutes per game over his last three appearances, so his potential absence wouldn't cause any significant waves in the rotation."
+        },
+        {
           "id": "3917376",
           "name": "Jaylen Brown",
           "status": "Out",
@@ -1022,17 +1055,6 @@
           "return_date": "2026-12-17",
           "comment": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
           "details": "Brown has missed eight consecutive games due to a left hamstring injury, but it sounds like he and the Sixers are planning for him to be ready to return to the court Thursday. Brown went through a full practice on Wednesday, and his upgraded status to questionable is another positive step in the right direction. If he's able to return, Jabari Walker, Dominick Barlow and Kentavious Caldwell-Pope would all likely see their playing time reduced."
-        },
-        {
-          "id": "4873090",
-          "name": "Labaron Philon Jr.",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-16T22:14Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-17",
-          "comment": "Philon (illness) is questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-          "details": "After missing Wednesday's practice, Philon is bringing a questionable marker with an illness into Thursday. The rookie guard's potential absence could free up a few extra minutes for Anfernee Simons off the bench but would have little fantasy impact otherwise."
         },
         {
           "id": "3912848",
@@ -1066,7 +1088,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-17T17:53Z",
+          "updated_at": "2026-12-17T19:13Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-18",
