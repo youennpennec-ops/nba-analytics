@@ -23,7 +23,15 @@ def resolve_player(name,candidates):
             found.update(ids)
     if len(found)==1:return next(iter(found)),"normalized"
     if found:return None,"ambiguous"
-    return None,"unmatched"
+    # Verified alternate spellings from the official EuroLeague player pages:
+    # Dan Oturu 012788 (Daniel per Israeli league); Tyty Washington Jr 015162; O'Shae J Brissett 014127.
+    aliases={"daniel oturu":{"dan oturu"},"tyty washington":{"tyty washington jr","washington jr tyty"},"oshae brissett":{"o shae j brissett","oshae j brissett","o shae brissett"}}
+    allowed=aliases.get(norm(name),set())
+    for candidate,ids in candidates.items():
+        if candidate in allowed or (allowed and name_signature(candidate) in {name_signature(a) for a in allowed}):
+            found.update(ids)
+    if len(found)==1:return next(iter(found)),"official_alias"
+    return None,"ambiguous" if found else "unmatched"
 def request(url,headers):
     with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=15) as r:
         raw=r.read(15_000_000)
@@ -96,6 +104,24 @@ def parse_selection(m,t):
     if isinstance(line,(int,float)) and line>=0 and line%1==.5 and outcome in ("OVER","UNDER"):
         return float(line),outcome=="OVER"
     return None
+# Betclic can group a yes-only double-double market under OTHER. The exact
+# label defines the event and the selection names identify individual players.
+# Do not convert team/player combos or infer a NO selection.
+grouped_count=0
+for e in odds:
+    extra=[]
+    for m in e["markets"]:
+        label=norm(m.get("rawName",""))
+        if m.get("canonicalMarket")!="OTHER" or not active_market(m) or label not in ("joueur realisant un double double","joueur realisant un triple double"):continue
+        for t in m.get("selections",[]):
+            if not valid_selection(t):continue
+            if t.get("canonicalOutcome") not in (None,"OTHER","YES"):continue
+            name=(t.get("context") or {}).get("player") or (t.get("moreInfo") or {}).get("player") or t.get("rawName")
+            if not isinstance(name,str) or len(norm(name).split())<2:continue
+            extra.append({**m,"canonicalMarket":"PLAYER_DOUBLE_DOUBLE" if "double double" in label else "PLAYER_TRIPLE_DOUBLE","moreInfo":{**(m.get("moreInfo") or {}),"player":name},"selections":[{**t,"canonicalOutcome":"YES"}]})
+            grouped_count+=1
+    e["markets"].extend(extra)
+print("GROUPED_BINARY_SELECTIONS",grouped_count,flush=True)
 available=collections.Counter()
 for e in odds:
     for m in e["markets"]:
@@ -326,4 +352,4 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
     report.append(result)
     print("MATCH_SUMMARY",json.dumps({k:v for k,v in result.items() if k!="rows"},ensure_ascii=False),flush=True)
 if not any(r["matched"] for r in report):raise SystemExit("No usable matched lines")
-save({"schema_version":1,"l20_version":1,"market_version":2,"market_availability":{k:available[k] for k in keys},"market_unrecognized":{k:v for k,v in available.items() if k.startswith("PLAYER_") and k not in keys},"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
+save({"schema_version":1,"l20_version":1,"market_version":3,"market_availability":{k:available[k] for k in keys},"market_unrecognized":{k:v for k,v in available.items() if k.startswith("PLAYER_") and k not in keys},"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
