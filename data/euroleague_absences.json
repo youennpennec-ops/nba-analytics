@@ -1,0 +1,79 @@
+{
+  "date_fr": "2026-12-17",
+  "source": {
+    "name": "Eurodevotion · bulletin du 17/12/2026",
+    "url": "https://www.eurodevotion.com/news/356787850758/round-18-di-euroleague-injury-report-del-17-dicembre"
+  },
+  "players": [
+    {
+      "team": "Hapoel Tel Aviv",
+      "player": "Tyler Ennis",
+      "status": "Absent"
+    },
+    {
+      "team": "Hapoel Tel Aviv",
+      "player": "Vasilije Micic",
+      "status": "Incertain · décision technique"
+    },
+    {
+      "team": "Zalgiris Kaunas",
+      "player": "Arnas Butkevicius",
+      "status": "Absent"
+    },
+    {
+      "team": "Zalgiris Kaunas",
+      "player": "Saben Lee",
+      "status": "Incertain"
+    },
+    {
+      "team": "LDLC ASVEL Villeurbanne",
+      "player": "Patty Mills",
+      "status": "Absent"
+    },
+    {
+      "team": "LDLC ASVEL Villeurbanne",
+      "player": "Yves Pons",
+      "status": "Absent"
+    },
+    {
+      "team": "Dubai Basketball",
+      "player": "Davis Bertans",
+      "status": "Incertain"
+    },
+    {
+      "team": "Dubai Basketball",
+      "player": "Mam Jaiteh",
+      "status": "Incertain"
+    },
+    {
+      "team": "Fenerbahce Beko Istanbul",
+      "player": "Nicolo Melli",
+      "status": "Absent"
+    },
+    {
+      "team": "Fenerbahce Beko Istanbul",
+      "player": "Braxton Key",
+      "status": "Absent"
+    },
+    {
+      "team": "Maccabi Rapyd Tel Aviv",
+      "player": "Iffe Lundberg",
+      "status": "Absent"
+    },
+    {
+      "team": "Real Madrid",
+      "player": "Usman Garuba",
+      "status": "Absent"
+    },
+    {
+      "team": "Real Madrid",
+      "player": "Gabriel Deck",
+      "status": "Absent"
+    },
+    {
+      "team": "Valencia Basket",
+      "player": "Nate Reuvers",
+      "status": "Absent"
+    }
+  ]
+}
