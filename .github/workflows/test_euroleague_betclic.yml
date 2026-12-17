@@ -1,4 +1,4 @@
-name: Test EuroLeague Betclic coverage
+name: EuroLeague cross-check
 on:
   workflow_dispatch:
   push:
@@ -7,72 +7,159 @@ on:
 permissions:
   contents: read
 jobs:
-  coverage:
+  cross:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 8
     steps:
-      - name: Check EuroLeague prematch player markets
+      - name: Match Betclic lines to validated EuroLeague box scores
         env:
           PULSESCORE_API_KEY: ${{ secrets.PULSESCORE_API_KEY }}
+          SPORTAPI_API_KEY: ${{ secrets.SPORTAPI_API_KEY }}
         run: |
           python3 - <<'PY'
-          import os, json, gzip, urllib.request, urllib.error, urllib.parse
-          from collections import Counter
+          import os,json,urllib.request,urllib.error,urllib.parse,gzip,collections,datetime,re,unicodedata,time,statistics
           from pathlib import Path
-          key=os.environ.get("PULSESCORE_API_KEY")
-          if not key: raise SystemExit("Missing repository secret")
-          base="https://api.pulsescore.net/api/betclic/basketball"
-          def get(path):
-              req=urllib.request.Request(base+path,headers={"X-Secret":key,"Accept-Encoding":"gzip"})
-              with urllib.request.urlopen(req,timeout=35) as r:
+          from zoneinfo import ZoneInfo
+          def norm(s):
+              return " ".join(re.findall(r"[a-z0-9]+",unicodedata.normalize("NFKD",str(s)).encode("ascii","ignore").decode().lower()))
+          def request(url,headers):
+              with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=15) as r:
                   raw=r.read(15_000_000)
                   if r.headers.get("Content-Encoding")=="gzip": raw=gzip.decompress(raw)
                   return json.loads(raw)
-          def collect(x):
-              events=[]
-              def walk(v):
-                  if isinstance(v,dict):
-                      if isinstance(v.get("markets"),list) and ("home" in v or "eventId" in v):
-                          events.append(v); return
-                      for z in v.values(): walk(z)
-                  elif isinstance(v,list):
-                      for z in v: walk(z)
-              walk(x)
-              return events
-          events=[]
-          for league in ("Euroligue",):
+          calls=0
+          def stats(path):
+              global calls
+              if calls>=85: raise RuntimeError("Request limit")
+              calls+=1
+              d=request("https://sportapi.ai/api/basketball"+path,{"X-Api-Key":os.environ["SPORTAPI_API_KEY"],"Accept":"application/json"})
+              if not d.get("success"): raise ValueError("SportAPI response unsuccessful")
+              time.sleep(.15)
+              return d["data"]
+          now=datetime.datetime.now(datetime.timezone.utc)
+          day=now.astimezone(ZoneInfo("Europe/Paris")).date().isoformat()
+          snap=request("https://api.pulsescore.net/api/betclic/basketball/leagues/Euroligue/events?limit=30",{"X-Secret":os.environ["PULSESCORE_API_KEY"],"Accept-Encoding":"gzip"})
+          odds=[]
+          def walk(x):
+              if isinstance(x,dict):
+                  if isinstance(x.get("markets"),list) and ("home" in x or "eventId" in x):
+                      dt=datetime.datetime.fromisoformat(x["startTime"].replace("Z","+00:00"))
+                      if dt.astimezone(ZoneInfo("Europe/Paris")).date().isoformat()==day and dt>now: odds.append(x)
+                      return
+                  for v in x.values(): walk(v)
+              elif isinstance(x,list):
+                  for v in x: walk(v)
+          walk(snap)
+          print("ODDS_SNAPSHOT",now.isoformat(),"EVENTS",len(odds),flush=True)
+          cal=stats("/leagues/euroleague/games?season=2026-27&limit=500")
+          sched=stats("/leagues/euroleague/games?season=2026-27&limit=500&status=scheduled")
+          finals=[g for g in cal if g.get("status") in ("FT","AOT") and datetime.datetime.fromisoformat(g["start"].replace("Z","+00:00"))<now]
+          finals=sorted(finals,key=lambda g:g["start"],reverse=True)
+          print("CALENDAR",len(cal),"COMPLETED",len(finals),"SCHEDULED",len(sched),flush=True)
+          aliases=[("hapoel",),("zalgiris",),("lyon","asvel","villeurbanne"),("dubai",),("fenerbah",),("maccabi",),("real madrid",),("valence","valencia")]
+          def team_key(s):
+              s=norm(s)
+              ks=[i for i,words in enumerate(aliases) if any(w in s for w in words)]
+              return ks[0] if len(ks)==1 else None
+          pairs=[]
+          for e in odds:
+              dt=datetime.datetime.fromisoformat(e["startTime"].replace("Z","+00:00"))
+              matches=[g for g in sched if abs((datetime.datetime.fromisoformat(g["start"].replace("Z","+00:00"))-dt).total_seconds())<=3600 and all(team_key(e[side]) is not None and team_key(e[side])==team_key(g[side]["name"]) for side in ("home","away"))]
+              print("MATCH_MAP",e["home"],e["away"],len(matches),flush=True)
+              if len(matches)==1:pairs.append((e,matches[0]))
+          def has_team(g,tid): return any(str(g[s]["id"])==tid for s in ("home","away"))
+          desired={}
+          needed={}
+          for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
+              ids=[str(g[s]["id"]) for s in ("home","away")]
+              for tid in ids:
+                  last=[h for h in finals if has_team(h,tid)][:10]
+                  desired[tid]=last
+                  for h in last:needed[str(h["id"])]=h
+              for h in finals:
+                  if all(has_team(h,t) for t in ids):needed[str(h["id"])]=h
+          print("NEEDED_BOXES",len(needed),flush=True)
+          boxes={}
+          failed=[]
+          for h in needed.values():
+              gid=str(h["id"])
               try:
-                  data=get("/leagues/"+urllib.parse.quote(league,safe="")+"/events?limit=30")
-                  events=collect(data)
-                  print("League query:",league,"events:",len(events))
-                  if events: break
-              except urllib.error.HTTPError as e:
-                  print("League query:",league,"HTTP:",e.code)
-                  if e.code in (401,403,429): raise SystemExit("Authentication or quota restriction")
-          if not events: raise SystemExit("No events returned; coverage not confirmed")
-          categories=Counter()
-          out=[]
-          for event in events:
-              item={k:event[k] for k in ("eventId","home","away","startTime") if k in event}
-              item["markets"]=[]
-              props=0
-              for m in event["markets"]:
-                  ss=[s for s in m.get("selections",[]) if s.get("isActive") is True and s.get("suspended") is False]
-                  if not ss: continue
-                  category=str(m.get("canonicalMarket",""))
-                  categories[category]+=1
-                  if category.startswith("PLAYER_"): props+=len(ss)
-                  item["markets"].append({**m,"selections":ss})
-              print("Match:",str(item.get("home",""))[:180],"/",str(item.get("away",""))[:180],"start:",item.get("startTime"),"active player selections:",props)
-              out.append(item)
-          print("Active canonical market counts:",dict(categories))
-          print("Active selections:",sum(len(m["selections"]) for e in out for m in e["markets"]))
-          print("Active player selections:",sum(len(m["selections"]) for e in out for m in e["markets"] if str(m.get("canonicalMarket","")).startswith("PLAYER_")))
-          from datetime import datetime,timezone
-          Path("euroleague-odds.json").write_text(json.dumps({"source":"PulseScore","bookmaker":"Betclic","league":league,"updated_at":datetime.now(timezone.utc).isoformat(),"events":out},ensure_ascii=False))
+                  box=stats("/games/"+gid+"/players")
+                  rows=[]
+                  for side,other in (("home","away"),("away","home")):
+                      played=[r for r in box[side] if r.get("dnp") in (False,None) and isinstance(r.get("minutes"),(int,float)) and r["minutes"]>0]
+                      if any(not all(isinstance(r.get(k),(int,float)) for k in ("pts","reb","ast")) for r in played):raise ValueError("Missing essential stats")
+                      if sum(r["pts"] for r in played)!=h[side]["score"]:raise ValueError("Points mismatch")
+                      if abs(sum(r["minutes"] for r in played)-(200+25*(len(h[side]["periods"])-4)))>.5:raise ValueError("Minutes mismatch")
+                      if len({r["player"]["id"] for r in played})!=len(played):raise ValueError("Duplicate player")
+                      for r in played:
+                          rows.append(dict(r,team_id=str(h[side]["id"]),opp_id=str(h[other]["id"]),side=side,date=h["start"],gid=gid))
+                  boxes[gid]=rows
+              except Exception as x:
+                  failed.append(gid);print("BOX_REJECTED",gid,type(x).__name__,getattr(x,"code",""),flush=True)
+                  if getattr(x,"code",None) in (401,403,429):break
+          print("BOX_COVERAGE",len(boxes),len(needed),"REQUESTS",calls,flush=True)
+          keys={"PLAYER_POINTS":("pts",),"PLAYER_REBOUNDS":("reb",),"PLAYER_ASSISTS":("ast",),"PLAYER_POINTS_REBOUNDS":("pts","reb"),"PLAYER_POINTS_ASSISTS":("pts","ast"),"PLAYER_THREES_MADE":("tpm",)}
+          def val(r,ks):return sum(r[k] for k in ks) if all(isinstance(r.get(k),(int,float)) for k in ks) else None
+          def sample(rows,ks):return [(val(r,ks),r) for r in rows if val(r,ks) is not None]
+          def count(vals,line,plus):return sum(v>line if plus else v<line for v,r in vals)
+          report=[]
+          for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
+              ids=[str(g[s]["id"]) for s in ("home","away")]
+              past=collections.defaultdict(list)
+              candidates=collections.defaultdict(set)
+              for tid in ids:
+                  for h in desired[tid]:
+                      for r in boxes.get(str(h["id"]),[]):
+                          if r["team_id"]==tid:
+                              pid=str(r["player"]["id"])
+                              candidates[norm(r["player"]["name"])].add((tid,pid))
+                              past[tid,pid].append(r)
+              rows=[]
+              reasons=collections.Counter()
+              for m in e["markets"]:
+                  ks=keys.get(m.get("canonicalMarket"))
+                  if not ks:continue
+                  if m.get("period")!="FULL_TIME" or m.get("isActive") is not True or m.get("suspended") is not False:continue
+                  name=m.get("moreInfo",{}).get("player")
+                  if not isinstance(name,str) or len(candidates[norm(name)])!=1:
+                      reasons["unmatched_player"]+=1;continue
+                  tid,pid=next(iter(candidates[norm(name)]))
+                  history=sorted(past[tid,pid],key=lambda r:r["date"],reverse=True)
+                  data=sample(history,ks)
+                  if not data:continue
+                  opp=ids[1] if tid==ids[0] else ids[0]
+                  side="home" if tid==ids[0] else "away"
+                  h2h=sample([r for h in finals if has_team(h,tid) and has_team(h,opp) for r in boxes.get(str(h["id"]),[]) if r["team_id"]==tid and str(r["player"]["id"])==pid],ks)
+                  same=sample([r for r in history if r["side"]==side],ks)
+                  for t in m.get("selections",[]):
+                      if t.get("isActive") is not True or t.get("suspended") is not False or not isinstance(t.get("odds"),(int,float)) or t["odds"]<=1:continue
+                      hit=re.search(r"([+-])\s*de\s*(\d+(?:[,.]\d+)?)\s*$",str(t.get("rawName","")),re.I)
+                      if not hit:
+                          reasons["unparsed_line"]+=1;continue
+                      line=float(hit.group(2).replace(",","."));plus=hit.group(1)=="+"
+                      if line.is_integer():
+                          reasons["integer_line_excluded"]+=1;continue
+                      n=len(data); k=count(data,line,plus); l5=data[:5]; k5=count(l5,line,plus)
+                      row={"player":name,"team":g[side]["name"],"market":m["canonicalMarket"],"line":line,"direction":"over" if plus else "under","odds":t["odds"],"n":n,"hits":k,"l5":[k5,len(l5)],"values":[v for v,r in data],"mean_min":round(statistics.mean(r["minutes"] for v,r in data),1),"last_min":[round(r["minutes"],1) for v,r in l5],"per36":round(sum(v for v,r in data)*36/sum(r["minutes"] for v,r in data),1),"h2h":[v for v,r in h2h],"same_venue":[count(same,line,plus),len(same)],"gap":round(100*(k/n-1/t["odds"]),1)}
+                      rows.append(row)
+              # Deduplicate identical record only; avoid conflicting prices for same selection.
+              dedup={}
+              for r in rows:
+                  k=(r["player"],r["market"],r["line"],r["direction"])
+                  dedup.setdefault(k,[]).append(r)
+              rows=[v[0] for v in dedup.values() if len({r["odds"] for r in v})==1]
+              result={"match":[e["home"],e["away"]],"time":e["startTime"],"box_count":{g[s]["name"]:sum(str(h["id"]) in boxes for h in desired[str(g[s]["id"])]) for s in ("home","away")},"matched":len(rows),"skipped":dict(reasons),"rows":rows}
+              report.append(result)
+              print("MATCH_SUMMARY",json.dumps({k:v for k,v in result.items() if k!="rows"},ensure_ascii=False),flush=True)
+              eligible=sorted([r for r in rows if r["n"]>=8 and r["hits"]/r["n"]>=.7],key=lambda r:(r["gap"],r["n"]),reverse=True)
+              for r in eligible[:12]: print("ROW",json.dumps(r,ensure_ascii=False),flush=True)
+          Path("euroleague-cross.json").write_text(json.dumps({"as_of":now.isoformat(),"stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report},ensure_ascii=False))
+          if not any(r["matched"] for r in report):raise SystemExit("No usable matched lines")
           PY
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: euroleague-odds-test
-          path: euroleague-odds.json
+          name: euroleague-cross
+          path: euroleague-cross.json
           retention-days: 1
