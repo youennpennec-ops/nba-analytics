@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-18T16:45:42.365740+01:00",
+  "updated_at": "2026-12-18T20:28:10.527792+01:00",
   "teams": [
     {
       "id": "10",
@@ -994,8 +994,8 @@
             "name": "Davion Mitchell",
             "position": "PG",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T18:04Z"
           },
           {
             "id": "4066993",
@@ -1094,8 +1094,8 @@
             "name": "Andrew Wiggins",
             "position": "SF",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T18:06Z"
           },
           {
             "id": "6475",
@@ -1168,8 +1168,8 @@
             "name": "Andrew Wiggins",
             "position": "PF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T18:06Z"
           },
           {
             "id": "3899664",
@@ -1245,8 +1245,8 @@
           "name": "Davion Mitchell",
           "position": "PG",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-18T18:04Z"
         },
         {
           "id": "6475",
@@ -1308,8 +1308,8 @@
             "name": "Caris LeVert",
             "position": "PG",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T19:00Z"
           },
           {
             "id": "5214640",
@@ -1374,8 +1374,8 @@
             "name": "Caris LeVert",
             "position": "SG",
             "rank": 5,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T19:00Z"
           },
           {
             "id": "4277843",
@@ -1416,16 +1416,16 @@
             "name": "Nate Ament",
             "position": "SF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T22:53Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T19:03Z"
           },
           {
             "id": "2991043",
             "name": "Caris LeVert",
             "position": "SF",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T19:00Z"
           },
           {
             "id": "4997526",
@@ -1474,8 +1474,8 @@
             "name": "Kyle Kuzma",
             "position": "PF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T22:58Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4997526",
@@ -1490,8 +1490,8 @@
             "name": "Nate Ament",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T22:53Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T19:03Z"
           },
           {
             "id": "5105623",
@@ -1595,18 +1595,18 @@
           "injury_updated_at": "2026-12-18T00:05Z"
         },
         {
-          "id": "5164559",
-          "name": "Nate Ament",
+          "id": "2991043",
+          "name": "Caris LeVert",
           "position": "SF",
-          "rank": 2,
+          "rank": 3,
           "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-17T22:53Z"
+          "injury_updated_at": "2026-12-18T19:00Z"
         },
         {
-          "id": "4997526",
-          "name": "Ousmane Dieng",
+          "id": "3134907",
+          "name": "Kyle Kuzma",
           "position": "PF",
-          "rank": 2,
+          "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
@@ -1639,15 +1639,15 @@
             "position": "PG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T23:14Z"
+            "injury_updated_at": "2026-12-18T17:57Z"
           },
           {
             "id": "4592492",
             "name": "Bones Hyland",
             "position": "PG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T23:10Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4592979",
@@ -1696,8 +1696,8 @@
             "name": "Bones Hyland",
             "position": "SG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T23:10Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432847",
@@ -1705,7 +1705,7 @@
             "position": "SG",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T23:14Z"
+            "injury_updated_at": "2026-12-18T17:57Z"
           },
           {
             "id": "4432247",
@@ -1754,8 +1754,8 @@
             "name": "Jonathan Kuminga",
             "position": "SF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T23:11Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4592979",
@@ -1787,7 +1787,7 @@
             "position": "SF",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T23:14Z"
+            "injury_updated_at": "2026-12-18T17:57Z"
           },
           {
             "id": "4432247",
@@ -1836,8 +1836,8 @@
             "name": "Jonathan Kuminga",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T23:11Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432847",
@@ -1845,7 +1845,7 @@
             "position": "PF",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T23:14Z"
+            "injury_updated_at": "2026-12-18T17:57Z"
           },
           {
             "id": "4433569",
@@ -1929,8 +1929,8 @@
           "name": "Jonathan Kuminga",
           "position": "SF",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-17T23:11Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4431671",
@@ -2754,8 +2754,8 @@
             "name": "Wendell Carter Jr.",
             "position": "PF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T17:33Z"
           },
           {
             "id": "4566434",
@@ -2852,8 +2852,8 @@
             "name": "Wendell Carter Jr.",
             "position": "C",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T17:33Z"
           },
           {
             "id": "4397204",
@@ -2903,8 +2903,8 @@
           "name": "Wendell Carter Jr.",
           "position": "PF",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-18T17:33Z"
         },
         {
           "id": "4348700",
@@ -3273,7 +3273,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T15:35Z"
+            "injury_updated_at": "2026-12-18T19:03Z"
           },
           {
             "id": "4278402",
@@ -3323,7 +3323,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T15:35Z"
+            "injury_updated_at": "2026-12-18T19:03Z"
           },
           {
             "id": "4278402",
@@ -3389,7 +3389,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T15:35Z"
+            "injury_updated_at": "2026-12-18T19:03Z"
           },
           {
             "id": "4888725",
@@ -5138,8 +5138,8 @@
             "name": "Alex Sarr",
             "position": "C",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T17:55Z"
           },
           {
             "id": "6583",
@@ -5229,8 +5229,8 @@
           "name": "Alex Sarr",
           "position": "C",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-18T17:55Z"
         }
       ],
       "status": "estimated"
@@ -5912,8 +5912,8 @@
             "name": "Bryce McGowens",
             "position": "PG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T20:32Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T18:33Z"
           },
           {
             "id": "4437244",
@@ -5962,8 +5962,8 @@
             "name": "Bryce McGowens",
             "position": "SG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T20:32Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T18:33Z"
           },
           {
             "id": "4683634",
@@ -6028,8 +6028,8 @@
             "name": "Bryce McGowens",
             "position": "SF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T20:32Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T18:33Z"
           },
           {
             "id": "4703115",
@@ -7325,7 +7325,7 @@
             "position": "SF",
             "rank": 6,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T22:07Z"
+            "injury_updated_at": "2026-12-18T18:12Z"
           },
           {
             "id": "4700852",
@@ -7375,7 +7375,7 @@
             "position": "PF",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T22:07Z"
+            "injury_updated_at": "2026-12-18T18:12Z"
           },
           {
             "id": "5107818",
@@ -7409,7 +7409,7 @@
             "position": "C",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T22:13Z"
+            "injury_updated_at": "2026-12-18T18:00Z"
           },
           {
             "id": "4397882",
@@ -7688,8 +7688,8 @@
             "name": "Draymond Green",
             "position": "PF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T21:51Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T17:50Z"
           },
           {
             "id": "4997536",
@@ -7746,8 +7746,8 @@
             "name": "Draymond Green",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T21:51Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T17:50Z"
           },
           {
             "id": "4397886",
@@ -7817,12 +7817,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "6589",
-          "name": "Draymond Green",
+          "id": "4397886",
+          "name": "Charles Bassey",
           "position": "C",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-17T21:51Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
