@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-18T20:27:58.595248+01:00",
+  "updated_at": "2026-12-18T22:57:34.655030+01:00",
   "teams": [
     {
       "id": "1",
@@ -493,13 +493,13 @@
         {
           "id": "4396993",
           "name": "Tyrese Haliburton",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-18T04:42Z",
+          "status": "Out",
+          "updated_at": "2026-12-18T20:04Z",
           "injury": "Leg",
           "side": "Left",
-          "return_date": "2026-12-20",
-          "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
-          "details": "With Haliburton exiting Wednesday's game and not returning due to left leg soreness, Indiana will be without its starting point guard for at least one more contest. Head coach Carlisle's comments Thursday also suggest the team was already planning to sit Haliburton, but the star guard is likely headed for further testing to determine the severity of his latest issue."
+          "return_date": "2027-01-02",
+          "comment": "Haliburton will miss extended time after re-aggravating his left hamstring strain, per Shams Charania of ESPN.",
+          "details": "Haliburton just returned from a prior lengthy layoff tied to the same hamstring, and this is another tough blow for Indiana's star point guard. Charania adds that the Pacers and Haliburton are still evaluating the injury and do not yet have a clear timetable, but fantasy managers should be bracing for a multi-week absence. Braden Smith should continue to serve as a nominal starter, while Jalen Slawson is worth watching on waiver wires as well."
         },
         {
           "id": "5157066",
@@ -1094,7 +1094,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-18T19:03Z",
+          "updated_at": "2026-12-18T21:01Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-18",
