@@ -2,8 +2,9 @@ name: Update NBA odds
 on:
   workflow_dispatch:
   schedule:
-    # One daily request to the existing Betclic connector, 17:00 UTC.
-    - cron: '0 17 * * *'
+    # One daily Betclic request, outside the start-of-hour queue peak.
+    - cron: '17 18 * * *'
+      timezone: Europe/Paris
   push:
     branches: [main]
     paths: ['.github/workflows/update_odds.yml', 'scripts/import_odds.py']
