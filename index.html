@@ -1397,7 +1397,7 @@ function availState(a,now=Date.now()){
  if(check?.status==="out"&&valid)return {kind:"out",label:"⛔ Non inscrit · vérification manuelle",check};
  if(!Number.isFinite(start)||start<=now)return {kind:"archive",label:"Archive · présence "+(valid&&check.status==="confirmed"?"vérifiée avant match":"non vérifiée avant match"),check:valid?check:null};
  if(valid&&check.status==="confirmed"&&!(ctxStatus(a.reported)==="uncertain"&&Date.parse(a.reportAt)>t))return {kind:"confirmed",label:"✓ Inscrit sur feuille · contrôle manuel",check};
- return {kind:"pending",label:"⚠ "+(a.reported?"Disponibilité signalée : "+a.reported+" · ":"")+"Présence non confirmée"};
+ return {kind:"pending",label:"⚠ "+(a.reported?"Disponibilité signalée : "+a.reported+" · ":"")+"Présence non confirmée",check:valid&&check.status==="projected"?check:null};
 }
 function spotNBAProjection(teamId,pid){
  const lineup=liveCache?.lineups?.teams?.find(t=>String(t.id)===String(teamId));
@@ -1411,6 +1411,7 @@ function spotFiveLabel(subject,projected=null){
   if(state.check.role==="starter")return "Cinq confirmé · titulaire";
   if(state.check.role==="bench")return "Cinq confirmé · remplaçant";
  }
+ if(state.kind==="pending"&&state.check?.status==="projected")return "Cinq prévisionnel · "+(state.check.role==="starter"?"titulaire pressenti":"remplaçant pressenti");
  if(state.kind!=="archive"&&projected)return "Cinq prévisionnel · "+(projected==="starter"?"titulaire pressenti":"hors du cinq estimé");
  return "Cinq · statut non renseigné";
 }
@@ -1430,11 +1431,11 @@ function availAccept(mode,a){return mode==="all"||availState(a).kind===mode}
 function availControl(parent,a,redraw){
  const x=document.createElement("details");x.className="u-panel";const state=availState(a),add=(tag,txt)=>{const e=document.createElement(tag);e.textContent=txt;x.append(e);return e};
  add("summary","Contrôle de la feuille officielle · "+state.label);
- if(state.check){add("p","Contrôle : "+new Date(state.check.at).toLocaleString("fr-FR")+(state.check.role?" · "+(state.check.role==="starter"?"Titulaire annoncé":"Remplaçant inscrit"):""));const link=add("a","Source déclarée");try{const u=new URL(state.check.source);if(u.protocol==="https:"){link.href=u.href;link.target="_blank";link.rel="noopener noreferrer"}}catch{}}
+ if(state.check){add("p",(state.check.status==="projected"?"Prévision : ":"Contrôle : ")+new Date(state.check.at).toLocaleString("fr-FR")+(state.check.role?" · "+(state.check.status==="projected"?(state.check.role==="starter"?"Titulaire pressenti":"Remplaçant pressenti"):(state.check.role==="starter"?"Titulaire annoncé":"Remplaçant inscrit")):""));const link=add("a","Source déclarée");try{const u=new URL(state.check.source);if(u.protocol==="https:"){link.href=u.href;link.target="_blank";link.rel="noopener noreferrer"}}catch{}}
  if(Date.parse(a.start)>Date.now()&&Date.parse(a.start)-Date.now()<=120*60000){
-  const lab=add("label","Lien HTTPS de la feuille officielle du match");const input=document.createElement("input");input.type="url";input.placeholder="https://…";input.style.width="100%";lab.append(input);
-  const roleLabel=add("label","Rôle annoncé (facultatif, seulement si vérifié)");const roleSelect=document.createElement("select");for(const [v,t] of [["","Non renseigné"],["starter","Titulaire annoncé"],["bench","Remplaçant inscrit"]]){const opt=document.createElement("option");opt.value=v;opt.textContent=t;roleSelect.append(opt)}roleSelect.value=state.check?.role||"";roleLabel.append(roleSelect);const msg=add("p","Inscription sur feuille ≠ garantie de minutes. Une composition des cinq majeurs ne confirme pas à elle seule les remplaçants.");
-  for(const [status,label] of [["confirmed","Inscrit sur la feuille"],["out","Absent de la feuille"]]){const b=add("button",label);b.type="button";b.onclick=()=>{try{const u=new URL(input.value);if(u.protocol!=="https:")throw Error();if(Date.parse(a.start)<=Date.now()||Date.parse(a.start)-Date.now()>120*60000)throw Error();const updated={...availChecks,[a.id]:{status,source:u.href,at:new Date().toISOString(),role:status==="confirmed"&&["starter","bench"].includes(roleSelect.value)?roleSelect.value:null}};localStorage.setItem(availStoreKey,JSON.stringify(updated));availChecks=updated;redraw()}catch{msg.textContent="Lien HTTPS et contrôle dans les 2 h avant le match requis ; stockage local nécessaire."}}}
+  const lab=add("label","Lien HTTPS de la feuille officielle ou de la composition prévisionnelle");const input=document.createElement("input");input.type="url";input.placeholder="https://…";input.style.width="100%";lab.append(input);
+  const roleLabel=add("label","Rôle indiqué par la source");const roleSelect=document.createElement("select");for(const [v,t] of [["","Non renseigné"],["starter","Titulaire"],["bench","Remplaçant"]]){const opt=document.createElement("option");opt.value=v;opt.textContent=t;roleSelect.append(opt)}roleSelect.value=state.check?.role||"";roleLabel.append(roleSelect);const msg=add("p","Inscription sur feuille ≠ garantie de minutes. Une composition des cinq majeurs ne confirme pas à elle seule les remplaçants.");
+  for(const [status,label] of [["confirmed","Inscrit sur la feuille"],["out","Absent de la feuille"],["projected","Enregistrer le rôle prévisionnel"]]){const b=add("button",label);b.type="button";b.onclick=()=>{try{const u=new URL(input.value);if(u.protocol!=="https:")throw Error();if(Date.parse(a.start)<=Date.now()||Date.parse(a.start)-Date.now()>120*60000)throw Error();const role=["starter","bench"].includes(roleSelect.value)?roleSelect.value:null;if(status==="projected"&&!role){msg.textContent="Sélectionne le rôle prévisionnel indiqué par la source.";return}const updated={...availChecks,[a.id]:{status,source:u.href,at:new Date().toISOString(),role:status==="out"?null:role}};localStorage.setItem(availStoreKey,JSON.stringify(updated));availChecks=updated;redraw()}catch{msg.textContent="Lien HTTPS et contrôle dans les 2 h avant le match requis ; stockage local nécessaire."}}}
   if(state.check){const b=add("button","Annuler le contrôle");b.type="button";b.onclick=()=>{delete availChecks[a.id];try{localStorage.setItem(availStoreKey,JSON.stringify(availChecks))}catch{}redraw()}}
  }else add("p",Date.parse(a.start)>Date.now()?"Contrôle manuel disponible dans les 2 h avant le match.":"Match commencé : aucun contrôle d’avant-match ne peut être ajouté rétroactivement.");
  parent.append(x);
