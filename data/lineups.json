@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-18T22:57:45.955382+01:00",
+  "updated_at": "2026-12-19T00:00:45.315901+01:00",
   "teams": [
     {
       "id": "10",
@@ -517,7 +517,7 @@
             "position": "PF",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T22:15Z"
+            "injury_updated_at": "2026-12-18T22:43Z"
           },
           {
             "id": "4702352",
@@ -1976,8 +1976,8 @@
             "name": "Egor Demin",
             "position": "PG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-18T15:33Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T22:43Z"
           },
           {
             "id": "4702177",
@@ -2018,8 +2018,8 @@
             "name": "Egor Demin",
             "position": "SG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-18T15:33Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T22:43Z"
           },
           {
             "id": "4277956",
@@ -2364,8 +2364,8 @@
             "name": "Landry Shamet",
             "position": "SG",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T22:49Z"
           },
           {
             "id": "2528426",
@@ -2422,8 +2422,8 @@
             "name": "Landry Shamet",
             "position": "SF",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T22:49Z"
           },
           {
             "id": "3062679",
@@ -2481,15 +2481,15 @@
             "position": "PF",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T15:23Z"
+            "injury_updated_at": "2026-12-18T22:56Z"
           },
           {
             "id": "3914044",
             "name": "Landry Shamet",
             "position": "PF",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T22:49Z"
           },
           {
             "id": "5211983",
@@ -3273,7 +3273,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T21:01Z"
+            "injury_updated_at": "2026-12-18T22:59Z"
           },
           {
             "id": "4278402",
@@ -3323,7 +3323,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T21:01Z"
+            "injury_updated_at": "2026-12-18T22:59Z"
           },
           {
             "id": "4278402",
@@ -3389,7 +3389,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T21:01Z"
+            "injury_updated_at": "2026-12-18T22:59Z"
           },
           {
             "id": "4888725",
@@ -5056,8 +5056,8 @@
             "name": "Anthony Davis",
             "position": "PF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T22:55Z"
           },
           {
             "id": "5144126",
@@ -5146,8 +5146,8 @@
             "name": "Anthony Davis",
             "position": "C",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T22:55Z"
           },
           {
             "id": "4278129",
@@ -5221,8 +5221,8 @@
           "name": "Anthony Davis",
           "position": "PF",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-18T22:55Z"
         },
         {
           "id": "5160992",
@@ -5360,8 +5360,8 @@
             "name": "Jamison Battle",
             "position": "SF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T21:20Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T22:25Z"
           },
           {
             "id": "4684272",
@@ -5418,16 +5418,16 @@
             "name": "Jamison Battle",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T21:20Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T22:25Z"
           },
           {
             "id": "5093267",
             "name": "Collin Murray-Boyles",
             "position": "PF",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T21:22Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5149115",
@@ -5468,8 +5468,8 @@
             "name": "Collin Murray-Boyles",
             "position": "C",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T21:22Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4431684",
@@ -5484,8 +5484,8 @@
             "name": "Jamison Battle",
             "position": "C",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T21:20Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T22:25Z"
           },
           {
             "id": "4432586",
@@ -5523,12 +5523,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4431893",
-          "name": "Jamison Battle",
+          "id": "5093267",
+          "name": "Collin Murray-Boyles",
           "position": "PF",
-          "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-17T21:20Z"
+          "rank": 3,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "3134908",
@@ -6243,7 +6243,7 @@
             "position": "PG",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T22:18Z"
+            "injury_updated_at": "2026-12-18T22:30Z"
           },
           {
             "id": "5060701",
@@ -6309,7 +6309,7 @@
             "position": "SG",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-17T22:18Z"
+            "injury_updated_at": "2026-12-18T22:30Z"
           },
           {
             "id": "5239590",
@@ -7514,8 +7514,8 @@
             "name": "De'Anthony Melton",
             "position": "PG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T21:48Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T22:19Z"
           },
           {
             "id": "4709138",
@@ -7556,8 +7556,8 @@
             "name": "De'Anthony Melton",
             "position": "SG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T21:48Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T22:19Z"
           },
           {
             "id": "3134903",
