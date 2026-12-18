@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-17T23:53:35.505406+01:00",
+  "updated_at": "2026-12-18T02:56:52.566596+01:00",
   "teams": [
     {
       "id": "1",
@@ -200,12 +200,12 @@
           "id": "5106040",
           "name": "Tobi Lawal",
           "status": "Out",
-          "updated_at": "2026-12-17T22:35Z",
+          "updated_at": "2026-12-17T22:37Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-19",
-          "comment": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
-          "details": "Lawal missed Wednesday's game, but this designation suggests he's nearing a return. Even if he's available, the forward isn't a regular part of the rotation, so his status is unlikely to carry much fantasy impact."
+          "comment": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
+          "details": "Lawal remains sidelined due to a left ankle sprain, though he's not expected to see much playing time even when he becomes available. His next chance to suit up will come Saturday against the Bulls."
         },
         {
           "id": "5279129",
@@ -466,12 +466,12 @@
           "id": "2991235",
           "name": "Steven Adams",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-17T15:21Z",
+          "updated_at": "2026-12-17T23:17Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-18",
-          "comment": "Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes.",
-          "details": "Head coach Ime Udoka said postgame that the severity of the injury is unknown after Adams' back tightened up in the first half, per Shankar. If the veteran center is forced to miss additional time, Clint Capela and Tari Eason would be candidates for increased minutes."
+          "comment": "Adams (back) is questionable for Friday's game against Memphis.",
+          "details": "Adams left early Wednesday against the Bucks and has since been diagnosed with lower-back spasms. Tari Eason would be an option for an uptick in playing time at center if Adams is unable to play Friday."
         }
       ]
     },
@@ -500,17 +500,6 @@
           "return_date": "2026-12-20",
           "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
           "details": "With Haliburton exiting Wednesday's game and not returning due to left leg soreness, Indiana will be without its starting point guard for at least one more contest. Head coach Carlisle's comments Thursday also suggest the team was already planning to sit Haliburton, but the star guard is likely headed for further testing to determine the severity of his latest issue."
-        },
-        {
-          "id": "2530530",
-          "name": "T.J. McConnell",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T18:13Z",
-          "injury": null,
-          "side": null,
-          "return_date": null,
-          "comment": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers.",
-          "details": "The veteran guard is a rest candidate for the second half of this back-to-back set. Indiana will decide on McConnell's status closer to tipoff Thursday."
         },
         {
           "id": "4592829",
@@ -591,26 +580,26 @@
       "name": "Los Angeles Lakers",
       "players": [
         {
-          "id": "4683774",
-          "name": "Bronny James",
+          "id": "3945274",
+          "name": "Luka Doncic",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-17T15:00Z",
-          "injury": "Illness",
+          "updated_at": "2026-12-17T23:10Z",
+          "injury": "Calf",
           "side": null,
           "return_date": "2026-12-18",
-          "comment": "James (illness) is out for Wednesday's game in Minnesota.",
-          "details": "This will be James' second straight game on the sidelines due to an illness. His next chance to suit up will come in a rematch with the Timberwolves on Friday."
+          "comment": "Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per Thuc Nhi Nguyen of the Los Angeles Times.",
+          "details": "Doncic just returned from a two-game absence Wednesday and erupted for 42 points against Minnesota, but his status will be a key one to monitor ahead of the rematch. If the Lakers are without their superstar guard again, they would need to redistribute a significant share of the offense to Austin Reaves and Quentin Grimes."
         },
         {
-          "id": "5113969",
-          "name": "Cameron Carr",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T15:00Z",
+          "id": "4683774",
+          "name": "Bronny James",
+          "status": "Out",
+          "updated_at": "2026-12-17T23:06Z",
           "injury": "Illness",
           "side": null,
-          "return_date": "2026-12-18",
-          "comment": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
-          "details": "Carr was downgraded to questionable due to an illness, but he's now been officially ruled out. His absence shouldn't have any effect on the Lakers' rotation, especially since Luka Doncic (calf) is returning from his two-game stint on the sidelines."
+          "return_date": "2026-12-19",
+          "comment": "James (illness) is listed as out for Friday's game in Minnesota.",
+          "details": "James has been battling an illness, so he will miss another game Friday. However, since the 22-year-old has averaged only 2.7 minutes per contest this season, his absence won't have much of an impact on the rotation."
         }
       ]
     },
@@ -622,12 +611,12 @@
           "id": "4593016",
           "name": "Quinten Post",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-17T14:54Z",
+          "updated_at": "2026-12-17T23:19Z",
           "injury": "Ankle",
           "side": null,
           "return_date": "2026-12-18",
-          "comment": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
-          "details": "Post will miss Wednesday's home matchup versus Miami due to a sprained left ankle. He was questionable coming into the contest, so it's not much of a surprise to see the first-year Grizzly sit out. Post's absence shouldn't have much impact on Memphis' rotation."
+          "comment": "Post (ankle) is doubtful for Friday's game against Houston.",
+          "details": "Post is expected to sit out Friday due to a left ankle sprain. Isaiah Stewart is a candidate for a slight bump in minutes at center for the Grizzlies."
         },
         {
           "id": "5231919",
@@ -702,37 +691,48 @@
       "name": "Milwaukee Bucks",
       "players": [
         {
-          "id": "5164559",
-          "name": "Nate Ament",
+          "id": "4395725",
+          "name": "Tyler Herro",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-17T15:00Z",
-          "injury": "Back",
-          "side": null,
+          "updated_at": "2026-12-18T00:05Z",
+          "injury": "Foot",
+          "side": "Right",
           "return_date": "2026-12-18",
-          "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
-          "details": "Ament is nursing a lumbar spine spasm. The rookie forward's next chance to play comes Friday against the Suns, while Pete Nance and Ousmane Dieng are candidates for increased run Wednesday."
-        },
-        {
-          "id": "4432848",
-          "name": "Jaime Jaquez Jr.",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T14:59Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-18",
-          "comment": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
-          "details": "Jaquez is missing back-to-back contests and can be deemed day-to-day ahead of Friday's tilt versus the Suns. With Nate Ament (back) a question mark and Kyle Kuzma (adductor) likely for Wednesday, another start on the wing for Caris LeVert could be in the cards."
+          "comment": "Herro (foot) is listed as questionable for Friday's game against the Suns.",
+          "details": "Herro was downgraded to questionable due to right foot soreness. If he's forced to sit out, it would be his third missed game of the season, and Herro's next chance to play would come against the Warriors on Sunday."
         },
         {
           "id": "3134907",
           "name": "Kyle Kuzma",
           "status": "Out",
-          "updated_at": "2026-12-17T00:28Z",
+          "updated_at": "2026-12-17T22:58Z",
           "injury": "Groin",
           "side": "Right",
           "return_date": "2026-12-18",
-          "comment": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
-          "details": "Kuzma will miss his third consecutive outing due to right groin injury management, and his next chance to take the court will come against the Suns on Friday. With rookie Nate Ament (back) also sidelined, Pete Nance, AJ Green and Ousmane Dieng could all see an uptick in minutes for the short-handed Bucks."
+          "comment": "Kuzma (groin) is listed as probable for Friday's game against the Suns.",
+          "details": "Kuzma has missed the last three games due to right groin injury management, but he appears to be gearing up for a return after being upgraded to probable. Nate Ament (back) is doubtful to play, and Jaime Jaquez has already been ruled out due to an ankle injury, so Kuzma should step back into a prominent fantasy role versus Phoenix."
+        },
+        {
+          "id": "4432848",
+          "name": "Jaime Jaquez Jr.",
+          "status": "Out",
+          "updated_at": "2026-12-17T22:54Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-20",
+          "comment": "Jaquez (ankle) is listed as out for Friday's game versus Phoenix.",
+          "details": "Jaquez is battling left ankle inflammation and will now miss a third consecutive contest. His next opportunity to suit up will come Sunday against the Warriors. In the meantime, Caris LeVert is the favorite to remain in the starting lineup."
+        },
+        {
+          "id": "5164559",
+          "name": "Nate Ament",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T22:53Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-18",
+          "comment": "Ament (back) is listed as doubtful for Friday's game against the Suns.",
+          "details": "Ament looks to be headed towards a second consecutive absence due to a lumbar spine spasm. Pete Nance and Ousmane Dieng would likely earn additional opportunities, especially since Jaime Jaquez (ankle) has already been ruled out."
         },
         {
           "id": "3133628",
@@ -752,26 +752,37 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
-          "id": "4592492",
-          "name": "Bones Hyland",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T15:00Z",
-          "injury": "Lower Leg",
-          "side": null,
-          "return_date": "2026-12-18",
-          "comment": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
-          "details": "Hyland will miss his first game of the season due to a shin injury. LaMelo Ball and Ayo Dosunmu will handle the playmaking duties, while Zyon Pullin and Cody Williams could earn additional opportunities off the bench."
-        },
-        {
           "id": "4432847",
           "name": "Terrence Shannon Jr.",
           "status": "Out",
-          "updated_at": "2026-12-16T19:21Z",
+          "updated_at": "2026-12-17T23:14Z",
           "injury": "Wrist",
           "side": "Left",
           "return_date": "2026-12-18",
-          "comment": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
-          "details": "Shannon will miss his third consecutive game due to a left wrist contusion. With Anthony Edwards (knee) also sidelined and Bones Hyland (shin) questionable, Ayo Dosunmu and Cody Williams could see increased playing time. Shannon's next opportunity to play comes Friday against the Lakers."
+          "comment": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
+          "details": "Shannon is in jeopardy of missing his fourth straight game due to a left wrist contusion. If that is indeed the case, Zyon Pullin and Jaylen Clark could earn extra minutes, especially if Bones Hyland (ankle), who's listed as questionable, is sidelined again."
+        },
+        {
+          "id": "4433247",
+          "name": "Jonathan Kuminga",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T23:11Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2026-12-18",
+          "comment": "Kuminga (foot) is listed as questionable for Friday's game against the Lakers.",
+          "details": "Kuminga is in danger of missing his second game of the 2026-27 campaign. If the foot inflammation keeps him off the floor for Friday's meeting with the Lakers, Trey Lyles is a favorite to enter the starting lineup."
+        },
+        {
+          "id": "4592492",
+          "name": "Bones Hyland",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-17T23:10Z",
+          "injury": "Lower Leg",
+          "side": null,
+          "return_date": "2026-12-18",
+          "comment": "Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
+          "details": "Hyland was sidelined for Wednesday's loss to the Lakers, and he's now questionable for the rematch on Friday due to a right ankle sprain. If he's forced to miss a second straight contest, Zyon Pullin and Jaylen Clark would get extra burn off Minnesota's bench."
         },
         {
           "id": "5279133",
@@ -1035,28 +1046,6 @@
           "details": "Philadelphia will be without a depth forward for Thursday's game. His absence is unlikely to create major rotation changes given his limited recent playing time."
         },
         {
-          "id": "3917376",
-          "name": "Jaylen Brown",
-          "status": "Out",
-          "updated_at": "2026-12-16T22:16Z",
-          "injury": "Hamstring",
-          "side": "Left",
-          "return_date": "2026-12-17",
-          "comment": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-          "details": "Brown has missed eight consecutive games due to a left hamstring injury, but it sounds like he and the Sixers are planning for him to be ready to return to the court Thursday. Brown went through a full practice on Wednesday, and his upgraded status to questionable is another positive step in the right direction. If he's able to return, Jabari Walker, Dominick Barlow and Kentavious Caldwell-Pope would all likely see their playing time reduced."
-        },
-        {
-          "id": "3912848",
-          "name": "Dean Wade",
-          "status": "Out",
-          "updated_at": "2026-12-16T22:14Z",
-          "injury": "Hamstring",
-          "side": null,
-          "return_date": "2026-12-17",
-          "comment": "Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-          "details": "Wade has been out since Nov. 27 with a hamstring injury, but he was able to get through a full practice Wednesday, so he's trending in the right direction. If Wade is cleared for Thursday's game, Dominick Barlow and Jabari Walker's minutes could dip a bit."
-        },
-        {
           "id": "4871141",
           "name": "Ariel Hukporti",
           "status": "Out",
@@ -1077,34 +1066,34 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-17T22:40Z",
+          "updated_at": "2026-12-18T01:01Z",
           "injury": "Back",
           "side": null,
-          "return_date": "2026-12-18",
-          "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-          "details": "Kennard will miss his fourth consecutive outing due to a cervical thoracic sprain. He was listed as doubtful coming into Wednesday's matchup, so his absence doesn't come as much of a surprise. Jordan Goodwin will continue earning additional opportunities off the bench."
+          "return_date": "2026-12-20",
+          "comment": "Kennard (back) won't play in Friday's game against the Bucks.",
+          "details": "Kennard is set to miss his fifth straight game due to a cervical thoracic sprain, and his next chance to play will come against the Grizzlies on Sunday. Jordan Goodwin and Jamaree Bouyea should continue to see the majority of the vacated minutes."
         },
         {
           "id": "5041953",
           "name": "Koa Peat",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T14:49Z",
+          "status": "Out",
+          "updated_at": "2026-12-17T23:27Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-18",
-          "comment": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
-          "details": "Peat is set to miss another game after also being sidelined Monday, though his absence should continue to have little impact on Phoenix's rotation. The rookie forward has mostly operated as a depth option for the Suns when available."
+          "return_date": "2026-12-20",
+          "comment": "Peat (ankle) has been ruled out for Friday's game against the Bucks.",
+          "details": "Peat will miss his third consecutive outing due to a left ankle boney edema. The rookie's next chance to play will arrive Sunday in Memphis."
         },
         {
           "id": "4278585",
           "name": "Collin Gillespie",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T14:49Z",
+          "status": "Out",
+          "updated_at": "2026-12-17T23:18Z",
           "injury": "Ankle",
           "side": "Right",
-          "return_date": "2026-12-18",
-          "comment": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-          "details": "After suffering the right ankle sprain during Monday's game against Atlanta, Gillespie will be unavailable for at least one game. His absence leaves Phoenix down a backcourt option and could result in Dejounte Murray's first start as a member of the Suns, while Gillespie's next chance to play will come Friday in Milwaukee if he can progress quickly."
+          "return_date": "2026-12-20",
+          "comment": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks.",
+          "details": "Gillespie will miss a second consecutive game due to a sprained right ankle. Dejounte Murray should continue to start, while Jordan Goodwin and Jamaree Bouyea will both earn additional minutes off the bench. Gillespie's next chance to play will come Sunday in Memphis."
         },
         {
           "id": "4701232",
@@ -1188,12 +1177,12 @@
           "id": "4594327",
           "name": "Keegan Murray",
           "status": "Out",
-          "updated_at": "2026-12-17T22:38Z",
+          "updated_at": "2026-12-17T22:52Z",
           "injury": "Ankle",
           "side": null,
           "return_date": "2026-12-20",
-          "comment": "Murray (ankle) is available for Wednesday's game against the Thunder.",
-          "details": "Murray is back from a one-game absence Wednesday. His return means Leaky Black is almost certainly shifting back to the bench."
+          "comment": "Murray (ankle) is listed as out for Friday's game against New Orleans.",
+          "details": "Murray didn't play when these clubs met Sunday. While he was back on the court for Wednesday's 113-102 loss to Oklahoma City, he logged only 12 minutes. With Murray sidelined once again, Leaky Black is in line to return to the starting lineup."
         },
         {
           "id": "3907387",
@@ -1212,28 +1201,6 @@
       "id": "24",
       "name": "San Antonio Spurs",
       "players": [
-        {
-          "id": "3064560",
-          "name": "Luke Kornet",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T14:53Z",
-          "injury": "Personal",
-          "side": null,
-          "return_date": "2026-12-18",
-          "comment": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-          "details": "Kornet remains away from the team while attending to a personal matter. With Victor Wembanyama (glute) iffy for Wednesday, Tarris Reed and Carter Bryant could be in line to split the center minutes for the Spurs."
-        },
-        {
-          "id": "6440",
-          "name": "Tobias Harris",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T14:53Z",
-          "injury": "Calf",
-          "side": null,
-          "return_date": "2026-12-18",
-          "comment": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-          "details": "It's the second half of a back-to-back for the Spurs, and Harris just got back Sunday from a preseason calf strain. His absence means Harrison Barnes should maintain a notable role in the frontcourt Wednesday."
-        },
         {
           "id": "5101845",
           "name": "Jayden Quaintance",

@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-17T23:53:38.055022+01:00",
+  "updated_at": "2026-12-18T02:56:55.711971+01:00",
   "teams": [
     {
       "id": "1",
@@ -374,8 +374,8 @@
             "name": "T.J. McConnell",
             "position": "PG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T18:13Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5105854",
@@ -649,8 +649,8 @@
           "name": "T.J. McConnell",
           "position": "PG",
           "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-17T18:13Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4395712",
@@ -770,8 +770,8 @@
             "name": "Jaylen Brown",
             "position": "SG",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-16T22:16Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4873090",
@@ -804,16 +804,16 @@
             "name": "Jaylen Brown",
             "position": "SF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-16T22:16Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3912848",
             "name": "Dean Wade",
             "position": "SF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-16T22:14Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "2581018",
@@ -878,8 +878,8 @@
             "name": "Dean Wade",
             "position": "PF",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-16T22:14Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432446",
@@ -983,10 +983,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "2581018",
-          "name": "Kentavious Caldwell-Pope",
+          "id": "3917376",
+          "name": "Jaylen Brown",
           "position": "SF",
-          "rank": 3,
+          "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
