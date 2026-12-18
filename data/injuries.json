@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-18T14:44:18.598255+01:00",
+  "updated_at": "2026-12-18T15:52:56.700407+01:00",
   "teams": [
     {
       "id": "1",
@@ -1077,7 +1077,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-18T13:00Z",
+          "updated_at": "2026-12-18T14:00Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-20",
