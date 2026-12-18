@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-17T23:03:01.045788+01:00",
+  "updated_at": "2026-12-18T06:18:55.765729+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -81,10 +81,11 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "failed_dates": [],
-  "total_games": 396,
+  "total_games": 399,
   "games": [
     {
       "id": "401909088",
@@ -11207,6 +11208,90 @@
       },
       "total_points": 239,
       "margin": -3
+    },
+    {
+      "id": "401910130",
+      "date_utc": "2026-12-18T00:00Z",
+      "home": {
+        "id": "11",
+        "name": "Indiana Pacers",
+        "score": 100,
+        "periods": [
+          16.0,
+          31.0,
+          25.0,
+          28.0
+        ]
+      },
+      "away": {
+        "id": "22",
+        "name": "Portland Trail Blazers",
+        "score": 108,
+        "periods": [
+          27.0,
+          35.0,
+          21.0,
+          25.0
+        ]
+      },
+      "total_points": 208,
+      "margin": -8
+    },
+    {
+      "id": "401910131",
+      "date_utc": "2026-12-18T00:00Z",
+      "home": {
+        "id": "20",
+        "name": "Philadelphia 76ers",
+        "score": 111,
+        "periods": [
+          25.0,
+          34.0,
+          29.0,
+          23.0
+        ]
+      },
+      "away": {
+        "id": "6",
+        "name": "Dallas Mavericks",
+        "score": 108,
+        "periods": [
+          27.0,
+          28.0,
+          30.0,
+          23.0
+        ]
+      },
+      "total_points": 219,
+      "margin": 3
+    },
+    {
+      "id": "401910132",
+      "date_utc": "2026-12-18T02:00Z",
+      "home": {
+        "id": "7",
+        "name": "Denver Nuggets",
+        "score": 115,
+        "periods": [
+          36.0,
+          30.0,
+          25.0,
+          24.0
+        ]
+      },
+      "away": {
+        "id": "1",
+        "name": "Atlanta Hawks",
+        "score": 122,
+        "periods": [
+          22.0,
+          34.0,
+          35.0,
+          31.0
+        ]
+      },
+      "total_points": 237,
+      "margin": -7
     }
   ]
 }

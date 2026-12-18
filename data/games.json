@@ -2,7 +2,7 @@
   "version": "0.1.0",
   "source": "ESPN",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-12-17T23:03:00.712544+01:00",
+  "updated_at": "2026-12-18T06:18:55.339497+01:00",
   "night": "2026-12-17",
   "total_games": 3,
   "games": [
@@ -17,7 +17,7 @@
         "abbreviation": "IND",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
         "color": "0c2340",
-        "score": "0"
+        "score": "100"
       },
       "away": {
         "id": "22",
@@ -25,10 +25,10 @@
         "abbreviation": "POR",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
         "color": "e03a3e",
-        "score": "0"
+        "score": "108"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Gainbridge Fieldhouse"
     },
     {
@@ -42,7 +42,7 @@
         "abbreviation": "PHI",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "color": "1d428a",
-        "score": "0"
+        "score": "111"
       },
       "away": {
         "id": "6",
@@ -50,10 +50,10 @@
         "abbreviation": "DAL",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
         "color": "0064b1",
-        "score": "0"
+        "score": "108"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Xfinity Mobile Arena"
     },
     {
@@ -67,7 +67,7 @@
         "abbreviation": "DEN",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
         "color": "0e2240",
-        "score": "0"
+        "score": "115"
       },
       "away": {
         "id": "1",
@@ -75,10 +75,10 @@
         "abbreviation": "ATL",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
         "color": "c8102e",
-        "score": "0"
+        "score": "122"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Ball Arena"
     }
   ]

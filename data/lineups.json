@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-18T02:56:55.711971+01:00",
+  "updated_at": "2026-12-18T06:19:03.910515+01:00",
   "teams": [
     {
       "id": "1",
@@ -20,8 +20,8 @@
             "name": "Aaron Wiggins",
             "position": "PG",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:43Z"
           },
           {
             "id": "4278039",
@@ -86,8 +86,8 @@
             "name": "Aaron Wiggins",
             "position": "SG",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:43Z"
           },
           {
             "id": "4397020",
@@ -136,8 +136,8 @@
             "name": "Aaron Wiggins",
             "position": "SF",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:43Z"
           },
           {
             "id": "4280151",
@@ -202,8 +202,8 @@
             "name": "Aaron Wiggins",
             "position": "PF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:43Z"
           },
           {
             "id": "4280151",
@@ -366,8 +366,8 @@
             "name": "Tyrese Haliburton",
             "position": "PG",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T18:20Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:42Z"
           },
           {
             "id": "2530530",
@@ -645,12 +645,12 @@
       },
       "lineup": [
         {
-          "id": "2530530",
-          "name": "T.J. McConnell",
+          "id": "4396993",
+          "name": "Tyrese Haliburton",
           "position": "PG",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-18T04:42Z"
         },
         {
           "id": "4395712",
@@ -828,8 +828,8 @@
             "name": "Jabari Walker",
             "position": "SF",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T22:20Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:18Z"
           },
           {
             "id": "1966",
@@ -886,8 +886,8 @@
             "name": "Jabari Walker",
             "position": "PF",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T22:20Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:18Z"
           },
           {
             "id": "4711297",
@@ -944,8 +944,8 @@
             "name": "Jabari Walker",
             "position": "C",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T22:20Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:18Z"
           },
           {
             "id": "3904625",
@@ -1372,8 +1372,8 @@
             "name": "Kyrie Irving",
             "position": "PG",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T18:14Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:16Z"
           },
           {
             "id": "4896372",
@@ -1438,8 +1438,8 @@
             "name": "Jett Howard",
             "position": "SG",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T18:22Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:17Z"
           },
           {
             "id": "5279129",
@@ -1520,16 +1520,16 @@
             "name": "Tobi Lawal",
             "position": "SF",
             "rank": 8,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T22:37Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:17Z"
           },
           {
             "id": "5105806",
             "name": "Jett Howard",
             "position": "SF",
             "rank": 9,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T18:22Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:17Z"
           },
           {
             "id": "5148538",
@@ -1594,16 +1594,16 @@
             "name": "Tobi Lawal",
             "position": "PF",
             "rank": 7,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T22:37Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:17Z"
           },
           {
             "id": "5105806",
             "name": "Jett Howard",
             "position": "PF",
             "rank": 8,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T18:22Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:17Z"
           },
           {
             "id": "5148538",
@@ -1667,12 +1667,12 @@
       },
       "lineup": [
         {
-          "id": "4896372",
-          "name": "Walter Clayton Jr.",
+          "id": "6442",
+          "name": "Kyrie Irving",
           "position": "PG",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-18T04:16Z"
         },
         {
           "id": "3138160",
@@ -1726,8 +1726,8 @@
             "name": "Kris Dunn",
             "position": "PG",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T19:13Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:44Z"
           },
           {
             "id": "4277916",
@@ -1860,16 +1860,16 @@
             "name": "Derrick Jones Jr.",
             "position": "PF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T19:16Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:44Z"
           },
           {
             "id": "4066648",
             "name": "Rui Hachimura",
             "position": "PF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T19:18Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T04:44Z"
           },
           {
             "id": "4698719",
@@ -1997,12 +1997,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4698719",
-          "name": "Trevon Brazile",
+          "id": "3936099",
+          "name": "Derrick Jones Jr.",
           "position": "PF",
-          "rank": 3,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-18T04:44Z"
         },
         {
           "id": "3112335",

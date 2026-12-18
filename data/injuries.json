@@ -1,11 +1,22 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-18T02:56:52.566596+01:00",
+  "updated_at": "2026-12-18T06:19:01.691567+01:00",
   "teams": [
     {
       "id": "1",
       "name": "Atlanta Hawks",
       "players": [
+        {
+          "id": "4397183",
+          "name": "Aaron Wiggins",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-18T04:43Z",
+          "injury": "Achilles",
+          "side": "Left",
+          "return_date": "2026-12-19",
+          "comment": "Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes.",
+          "details": "Wiggins had been on a roll entering this one, scoring at least 16 points in four of his last five appearances. However, it was not a good game for the 27-year-old from a production standpoint, and his night got even worse when he was ruled out for the remainder of the contest due to left Achilles tendinitis. Wiggins will likely appear on the injury report ahead of Saturday's meeting with Orlando. While he is off the floor, RayJ Dennis may see more minutes."
+        },
         {
           "id": "4712863",
           "name": "Mouhamed Gueye",
@@ -130,7 +141,7 @@
           "updated_at": "2026-12-17T22:18Z",
           "injury": "Calf",
           "side": null,
-          "return_date": "2026-12-18",
+          "return_date": "2026-12-19",
           "comment": "White (left calf) is out for Friday's game against the Thunder.",
           "details": "With White unavailable, Charlotte will be without one of its hottest scorers. He had topped 20 points in seven of his last eight appearances, so his absence removes a key backcourt option from the Hornets' rotation Friday and should allow Dennis Schroder to return to the starting lineup."
         },
@@ -199,13 +210,35 @@
         {
           "id": "5106040",
           "name": "Tobi Lawal",
-          "status": "Out",
-          "updated_at": "2026-12-17T22:37Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-18T04:17Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-19",
           "comment": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
           "details": "Lawal remains sidelined due to a left ankle sprain, though he's not expected to see much playing time even when he becomes available. His next chance to suit up will come Saturday against the Bulls."
+        },
+        {
+          "id": "5105806",
+          "name": "Jett Howard",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-18T04:17Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2026-12-19",
+          "comment": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+          "details": "With Howard set to miss a second straight game, Dallas will remain without one of its two-way forward depth options. His absence shouldn't have a meaningful effect on the Mavericks' regular rotation."
+        },
+        {
+          "id": "6442",
+          "name": "Kyrie Irving",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-18T04:16Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-19",
+          "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
+          "details": "Irving will sit out the second leg of Dallas' back-to-back set after returning from a fractured left thumb Wednesday against Brooklyn. The veteran guard is averaging 19.4 points, 5.0 assists and 3.6 rebounds across 20 appearances this season."
         },
         {
           "id": "5279129",
@@ -217,28 +250,6 @@
           "return_date": "2026-12-19",
           "comment": "De Larrea (knee) has been ruled out for Thursday's game against the 76ers.",
           "details": "De Larrea was listed as doubtful earlier Thursday, so it's not a surprise that he'll be sidelined again due to a right knee sprain. The rookie first-round pick hasn't played since Oct. 26, and his next chance to suit up will come against the Bulls on Saturday."
-        },
-        {
-          "id": "5105806",
-          "name": "Jett Howard",
-          "status": "Out",
-          "updated_at": "2026-12-17T18:22Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-19",
-          "comment": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
-          "details": "With Howard set to miss a second straight game, Dallas will remain without one of its two-way forward depth options. His absence shouldn't have a meaningful effect on the Mavericks' regular rotation."
-        },
-        {
-          "id": "6442",
-          "name": "Kyrie Irving",
-          "status": "Out",
-          "updated_at": "2026-12-17T18:14Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-19",
-          "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
-          "details": "Irving will sit out the second leg of Dallas' back-to-back set after returning from a fractured left thumb Wednesday against Brooklyn. The veteran guard is averaging 19.4 points, 5.0 assists and 3.6 rebounds across 20 appearances this season."
         },
         {
           "id": "4278078",
@@ -280,21 +291,10 @@
       "name": "Denver Nuggets",
       "players": [
         {
-          "id": "4066648",
-          "name": "Rui Hachimura",
-          "status": "Out",
-          "updated_at": "2026-12-17T19:18Z",
-          "injury": "Not Injury Related",
-          "side": null,
-          "return_date": "2026-12-19",
-          "comment": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-          "details": "With Hachimura acquired by Denver along with Derrick Jones and Kris Dunn on Wednesday, his debut for the Nuggets will have to wait at least one game. His next opportunity to suit up will come Saturday against the Lakers, and Trevon Brazile is a worthy streaming option Thursday."
-        },
-        {
           "id": "3936099",
           "name": "Derrick Jones Jr.",
-          "status": "Out",
-          "updated_at": "2026-12-17T19:16Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-18T04:44Z",
           "injury": "Not Injury Related",
           "side": null,
           "return_date": "2026-12-19",
@@ -302,10 +302,21 @@
           "details": "Jones sitting out is sitting out one day after being traded to Denver, therefore his team debut will be pushed back at least one game. His absence leaves the Nuggets without the newly acquired wing Thursday, putting Julian Strawther firmly on the streaming radar in fantasy leagues."
         },
         {
+          "id": "4066648",
+          "name": "Rui Hachimura",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-18T04:44Z",
+          "injury": "Not Injury Related",
+          "side": null,
+          "return_date": "2026-12-19",
+          "comment": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+          "details": "With Hachimura acquired by Denver along with Derrick Jones and Kris Dunn on Wednesday, his debut for the Nuggets will have to wait at least one game. His next opportunity to suit up will come Saturday against the Lakers, and Trevon Brazile is a worthy streaming option Thursday."
+        },
+        {
           "id": "2991139",
           "name": "Kris Dunn",
-          "status": "Out",
-          "updated_at": "2026-12-17T19:13Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-18T04:44Z",
           "injury": "Not Injury Related",
           "side": null,
           "return_date": "2026-12-19",
@@ -480,6 +491,17 @@
       "name": "Indiana Pacers",
       "players": [
         {
+          "id": "4396993",
+          "name": "Tyrese Haliburton",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-18T04:42Z",
+          "injury": "Leg",
+          "side": "Left",
+          "return_date": "2026-12-20",
+          "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
+          "details": "With Haliburton exiting Wednesday's game and not returning due to left leg soreness, Indiana will be without its starting point guard for at least one more contest. Head coach Carlisle's comments Thursday also suggest the team was already planning to sit Haliburton, but the star guard is likely headed for further testing to determine the severity of his latest issue."
+        },
+        {
           "id": "5157066",
           "name": "Johnny Furphy",
           "status": "Out",
@@ -489,17 +511,6 @@
           "return_date": "2026-12-20",
           "comment": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
           "details": "Furphy continues to work his way back from a torn ACL suffered in February. The third-year wing played 24 minutes for the G League's Noblesville Boom on Tuesday, suggesting he's progressing toward his season debut."
-        },
-        {
-          "id": "4396993",
-          "name": "Tyrese Haliburton",
-          "status": "Out",
-          "updated_at": "2026-12-17T18:20Z",
-          "injury": "Leg",
-          "side": "Left",
-          "return_date": "2026-12-20",
-          "comment": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
-          "details": "With Haliburton exiting Wednesday's game and not returning due to left leg soreness, Indiana will be without its starting point guard for at least one more contest. Head coach Carlisle's comments Thursday also suggest the team was already planning to sit Haliburton, but the star guard is likely headed for further testing to determine the severity of his latest issue."
         },
         {
           "id": "4592829",
@@ -636,7 +647,7 @@
           "updated_at": "2026-12-15T15:22Z",
           "injury": "Toe",
           "side": "Right",
-          "return_date": "2026-12-27",
+          "return_date": "2026-12-19",
           "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
           "details": "Isaiah Stewart will replace Lovering in the first unit for Tuesday's game. As a reserve this season, Lovering is averaging 1.3 rebounds in 7.6 minutes per game."
         },
@@ -863,7 +874,7 @@
           "updated_at": "2026-12-16T17:28Z",
           "injury": "Knee",
           "side": "Right",
-          "return_date": "2026-12-27",
+          "return_date": "2026-12-20",
           "comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
           "details": "Johnson is now available for the Pelicans' upcoming contests, coming off a nine-point and four-assist G League performance against the Mexico City Capitanes. The guard has failed to see meaningful action at the NBA level this season, serving as a second-unit option in all of his seven outings, so playing time is still far from guaranteed in the short term."
         }
@@ -1037,8 +1048,8 @@
         {
           "id": "4432446",
           "name": "Jabari Walker",
-          "status": "Out",
-          "updated_at": "2026-12-17T22:20Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-18T04:18Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-21",
@@ -1066,7 +1077,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-18T01:01Z",
+          "updated_at": "2026-12-18T05:01Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-20",
