@@ -307,6 +307,9 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 .spot-card summary { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 10px; cursor: pointer; }
 .spot-card summary small, .spot-card summary strong { display: block; }
 .spot-card summary small { color: var(--muted); }
+.spot-card .spot-context { grid-column: 1 / -1; }
+.spot-context { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 4px 0; }
+.spot-context small { color: var(--text); }
 .spot-rank { color: var(--spot-color); min-width: 24px; }
 .spot-detail { display: grid; gap: 6px; padding-top: 9px; }
 @media (max-width: 850px) { #home :is(#spotsCards,#regFrequencyCards) { grid-template-columns: minmax(0, 1fr); } }
@@ -340,7 +343,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">BASKETBALL<span>ANALYTICS</span></div><div class="game-selector" aria-label="Compétition"><button id="leagueNBA" aria-pressed="true">NBA</button><button id="leagueEL" aria-pressed="false">EuroLeague</button></div>
-        <div class="version">V0.12.28</div>
+        <div class="version">V0.12.29</div>
     </div>
 </header>
 
@@ -960,7 +963,7 @@ async function renderRegularity(){
  if(mate&&roster.has(mate)&&mode!=="all"){const q=m.players.find(q=>String(q.id)===mate&&String(q.team_id)===id);if(!q||((!q.did_not_play)!==(mode==="with")))continue}
  for(const q of m.players){const pid=String(q.id);if(String(q.team_id)!==id||q.did_not_play||out.has(pid)||role==="starter"&&!starters.has(pid))continue;if(!players.has(pid))players.set(pid,[]);players.get(pid).push(q)}}
  const list=[...players].sort((a,b)=>Number(starters.has(b[0]))-Number(starters.has(a[0]))||a[1][0].name.localeCompare(b[1][0].name));
- return '<section class="radar-group" data-game="'+escapeHTML(String(g.id))+'"><div class="reg-team">'+escapeHTML(g.away.abbreviation+" – "+g.home.abbreviation+" · "+team.name)+'</div><div class="reg-matrix-scroll"><table class="reg-matrix"><thead><tr><th>Joueur</th>'+cols.map(k=>'<th>'+k+' · moy. 10 MJ</th>').join("")+'</tr></thead><tbody>'+list.map(([pid,rows],i)=>{const starter=starters.has(pid);return (i===0||starter!==starters.has(list[i-1][0])?'<tr class="reg-role-heading"><td colspan="'+(cols.length+1)+'">'+(starter?'Titulaires estimés':'Autres joueurs')+'</td></tr>':'')+'<tr><th>'+escapeHTML(rows[0].name)+'</th>'+cols.map(k=>{const values=rows.map(q=>playerValue(q,k)).filter(x=>x!==null),key=[g.id,id,pid,k].join("-");if(!values.length)return '<td>—</td>';regData.set(key,{name:rows[0].name,key:k,values,game:String(g.id),pid});return '<td><button class="cut-open" data-cut-open="'+key+'">'+regAvg(values.slice(0,10))+' ›<small> '+Math.min(10,values.length)+' MJ</small></button></td>'}).join("")+'</tr><tr hidden class="cut-detail"><td colspan="'+(cols.length+1)+'"></td></tr>'}).join("")+'</tbody></table></div></section>';
+ return '<section class="radar-group" data-game="'+escapeHTML(String(g.id))+'"><div class="reg-team">'+escapeHTML(g.away.abbreviation+" – "+g.home.abbreviation+" · "+team.name)+'</div><div class="reg-matrix-scroll"><table class="reg-matrix"><thead><tr><th>Joueur</th>'+cols.map(k=>'<th>'+k+' · moy. 10 MJ</th>').join("")+'</tr></thead><tbody>'+list.map(([pid,rows],i)=>{const starter=starters.has(pid);return (i===0||starter!==starters.has(list[i-1][0])?'<tr class="reg-role-heading"><td colspan="'+(cols.length+1)+'">'+(starter?'Titulaires estimés':'Autres joueurs')+'</td></tr>':'')+'<tr><th>'+escapeHTML(rows[0].name)+'</th>'+cols.map(k=>{const values=rows.map(q=>playerValue(q,k)).filter(x=>x!==null),key=[g.id,id,pid,k].join("-");if(!values.length)return '<td>—</td>';regData.set(key,{name:rows[0].name,key:k,values,game:String(g.id),pid,teamId:id});return '<td><button class="cut-open" data-cut-open="'+key+'">'+regAvg(values.slice(0,10))+' ›<small> '+Math.min(10,values.length)+' MJ</small></button></td>'}).join("")+'</tr><tr hidden class="cut-detail"><td colspan="'+(cols.length+1)+'"></td></tr>'}).join("")+'</tbody></table></div></section>';
  })).join("");
  el("regStatus").textContent="Clique sur une moyenne pour analyser le cut et la forme. Fréquences historiques ; échantillons réels, DNP exclus. Avec/sans : lignes individuelles documentées uniquement.";syncGameTabs();
  }catch(e){el("regStatus").textContent="Données indisponibles."}finally{regBusy=false;if(regPending){regPending=false;renderRegularity()}}
@@ -1243,14 +1246,18 @@ function spotAnalysis({q,l,plus}){
 function renderFrequencyColumns(target,items,historical=false){
  const esc = value => escapeHTML(String(value));
  items.sort((a,b) => b.frequency-a.frequency || b.q.nWithout-a.q.nWithout || b.gap-a.gap || b.recent-a.recent || a.q.name.localeCompare(b.q.name,"fr"));
+ const gamesById=new Map(upcomingRadarGames().map(g=>[String(g.id),g]));
  const card = (item, best) => {
   const {q,l,plus,odds,hits}=item;
+   const game=gamesById.get(q.game);
+   const injury=liveCache?.injuries?.teams?.find(t=>String(t.id)===String(q.teamId))?.players?.find(p=>String(p.id)===String(q.pid));
+   const subject={id:"NBA|"+q.game+"|"+q.teamId+"|"+q.pid,start:game?.date_utc,reported:injury?.status,reportAt:liveCache?.injuries?.updated_at};
   const freq = (label,values) => '<div class="spot-freq"><small>'+label+'</small><strong>'+esc(radarFrequency(values,l.line,plus))+'</strong></div>';
   const market = (plus?"Plus de ":"Moins de ")+l.line.toLocaleString("fr-FR")+" · "+spotStats[q.key];
   return '<details class="spot-card'+(best ? ' spot-first' : '')+'"><summary>'+
    '<strong class="spot-rank">'+(best?'Meilleur spot':'')+'</strong><span><strong>'+esc(q.name)+'</strong><small>'+esc(market+(historical?' · '+q.match:''))+'</small></span>'+
    '<span><small>'+(historical?'Période':'Sans')+'</small><strong>'+hits+'/'+q.nWithout+'</strong></span>'+
-   '<span><small>Betclic</small><strong>'+esc([...odds].map(v=>v.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})).join(" / "))+'</strong></span></summary>'+
+   '<span><small>Betclic</small><strong>'+esc([...odds].map(v=>v.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})).join(" / "))+'</strong></span>'+spotCardContext(subject,spotNBAProjection(q.teamId,q.pid),q.recent,l.line,plus)+'</summary>'+
    '<div class="spot-detail"><div class="spot-match">'+esc(q.match+' · '+q.time+(historical?'':' · Sans '+q.absent))+'</div>'+
    '<div class="spot-frequencies">'+(historical?freq("Période",q.withoutValues):freq("Sans",q.withoutValues)+freq("Avec",q.withValues))+freq("5 MJ",q.recent.slice(0,5))+freq("10 MJ",q.recent.slice(0,10))+'</div>'+
    (historical?'':'<div class="spot-mean"><small>Moy. avec → sans</small><strong>'+esc(num(q.withMean)+' → '+num(q.withoutMean))+'</strong></div>')+(historical?'':'<div class="spot-analysis" data-analysis-index="'+item.analysisIndex+'"></div>')+'</div></details>';
@@ -1294,7 +1301,7 @@ function renderRegFrequencies(){
    if(!game) continue;
    const values = entry.values.slice(0,period);
    if(values.length < 5) continue;
-   const q = {name:entry.name,pid:entry.pid,key:entry.key,withoutValues:values,nWithout:values.length,recent:entry.values,match:game.away.abbreviation+" – "+game.home.abbreviation,time:game.time_fr};
+   const q = {name:entry.name,pid:entry.pid,key:entry.key,game:entry.game,teamId:entry.teamId,withoutValues:values,nWithout:values.length,recent:entry.values,match:game.away.abbreviation+" – "+game.home.abbreviation,time:game.time_fr};
    for(const l of radarLines(game,q.name,q.key)){
     for(const [plus,odds] of [[true,l.plus],[false,l.minus]]){
      if(!odds.size) continue;
@@ -1391,6 +1398,33 @@ function availState(a,now=Date.now()){
  if(!Number.isFinite(start)||start<=now)return {kind:"archive",label:"Archive · présence "+(valid&&check.status==="confirmed"?"vérifiée avant match":"non vérifiée avant match"),check:valid?check:null};
  if(valid&&check.status==="confirmed"&&!(ctxStatus(a.reported)==="uncertain"&&Date.parse(a.reportAt)>t))return {kind:"confirmed",label:"✓ Inscrit sur feuille · contrôle manuel",check};
  return {kind:"pending",label:"⚠ "+(a.reported?"Disponibilité signalée : "+a.reported+" · ":"")+"Présence non confirmée"};
+}
+function spotNBAProjection(teamId,pid){
+ const lineup=liveCache?.lineups?.teams?.find(t=>String(t.id)===String(teamId));
+ if(lineup?.status!=="estimated"||lineup.lineup?.length!==5)return null;
+ return lineup.lineup.some(p=>String(p.id)===String(pid))?"starter":"outside";
+}
+function spotFiveLabel(subject,projected=null){
+ const state=availState(subject);
+ if(state.kind==="out")return "Cinq · joueur absent";
+ if((state.kind==="confirmed"||state.kind==="archive")&&state.check?.status==="confirmed"){
+  if(state.check.role==="starter")return "Cinq confirmé · titulaire";
+  if(state.check.role==="bench")return "Cinq confirmé · remplaçant";
+ }
+ if(state.kind!=="archive"&&projected)return "Cinq prévisionnel · "+(projected==="starter"?"titulaire pressenti":"hors du cinq estimé");
+ return "Cinq · statut non renseigné";
+}
+function spotThresholdLabel(values,line,plus,binary=false){
+ if(binary)return "Pile au seuil · sans objet (Oui/Non)";
+ const threshold=plus?Math.floor(line)+1:Math.ceil(line)-1;
+ const counts=[5,10].map(n=>{
+  const sample=values.slice(0,n).filter(Number.isFinite);
+  return "L"+n+" "+(sample.length?sample.filter(v=>v===threshold).length+"/"+sample.length:"—");
+ });
+ return "Pile au seuil gagnant ("+threshold.toLocaleString("fr-FR")+") · "+counts.join(" · ")+" · tous terrains";
+}
+function spotCardContext(subject,projected,values,line,plus){
+ return '<div class="spot-context"><small>'+escapeHTML(spotFiveLabel(subject,projected))+'</small><small>'+escapeHTML(spotThresholdLabel(values,line,plus))+'</small></div>';
 }
 function availAccept(mode,a){return mode==="all"||availState(a).kind===mode}
 function availControl(parent,a,redraw){
@@ -1597,7 +1631,7 @@ function uRender(reset=true){
  }).filter(x=>x.frequency.n>=min&&x.frequency.rate>=uBand&&x.frequency.rate<upper).sort((a,b)=>(sort==="index"?((b.index.value??-1)-(a.index.value??-1)):0)||b.frequency.rate-a.frequency.rate||b.frequency.n-a.frequency.n||a.name.localeCompare(b.name,"fr")||a.line-b.line);
  el("uCount").textContent=uVisible.length+" palier(s) · "+(venue==="match"?"Lieu du match":venue==="home"?"Domicile":venue==="away"?"Extérieur":"Tous terrains")+" · L"+period+" · "+(uBand?uBand===100?"100 %":uBand+"–"+(upper-1)+" %":"Toutes fréquences");
  const shown=uVisible.slice(0,uLimit);
- el("uCards").innerHTML=shown.map(x=>'<details class="u-card" data-u-id="'+uEsc(x.id)+'" '+(opened.has(x.id)?"open":"")+'><summary><div class="u-card-top"><div><div class="u-card-name">'+uEsc(x.name)+'</div><small>'+uEsc(x.g.away.abbreviation+" – "+x.g.home.abbreviation+" · "+x.g.time_fr)+'</small></div><span class="u-pill '+(x.plus?"":"under")+'">'+(x.plus?"OVER":"UNDER")+'</span></div><div class="u-market">'+uEsc((x.plus?"Plus de ":"Moins de ")+x.line.toLocaleString("fr-FR")+" · "+spotStats[x.key])+'</div><div class="u-card-metrics"><div class="u-metric"><small>Betclic</small><strong>'+uEsc(x.odds.map(uOddsFmt).join(" / "))+'</strong></div><div class="u-metric"><small>L'+period+' · historique</small><strong>'+Math.round(x.frequency.rate)+' %</strong><small>'+x.frequency.hits+'/'+x.frequency.n+(x.frequency.ties?" · "+x.frequency.ties+" égalité(s)":"")+'</small></div></div><small>L5 : '+uEsc(uMeasure(x.rows.slice(0,5),x.key,x.line,x.plus).label)+' · L10 : '+uEsc(uMeasure(x.rows.slice(0,10),x.key,x.line,x.plus).label)+'</small><small>'+uEsc(minuteSummary(minuteNBA(x)))+'</small><small>'+uEsc(roleSummary(minuteNBA(x),x.line,x.plus,roleCurrent(availNBA(x),x.starter)))+'</small><small>'+uEsc(availState(availNBA(x)).label)+'</small><small>Indice contextuel : '+(x.index.value===null?"—":x.index.value+"/100")+' · couverture '+x.index.coverage+'/100</small><small>'+uEsc(ctxAlert(x.availability,x.group,x.plus)||((x.availability||[]).length?(x.availability||[]).length+" signalement(s) · "+x.contexts.length+" comparaison(s)":"Aucun signalement disponible"))+'</small><div class="u-open-hint">Analyse détaillée +</div></summary><div class="u-detail"></div></details>').join("")||'<p class="subtitle">Aucun palier pour ces filtres. Si aucune feuille vérifiée, choisir « À vérifier · provisoires ».</p>';
+ el("uCards").innerHTML=shown.map(x=>'<details class="u-card" data-u-id="'+uEsc(x.id)+'" '+(opened.has(x.id)?"open":"")+'><summary><div class="u-card-top"><div><div class="u-card-name">'+uEsc(x.name)+'</div><small>'+uEsc(x.g.away.abbreviation+" – "+x.g.home.abbreviation+" · "+x.g.time_fr)+'</small></div><span class="u-pill '+(x.plus?"":"under")+'">'+(x.plus?"OVER":"UNDER")+'</span></div><div class="u-market">'+uEsc((x.plus?"Plus de ":"Moins de ")+x.line.toLocaleString("fr-FR")+" · "+spotStats[x.key])+'</div>'+spotCardContext(availNBA(x),spotNBAProjection(x.team.id,x.pid),x.rows.slice(0,10).map(r=>playerValue(r.player,x.key)),x.line,x.plus)+'<div class="u-card-metrics"><div class="u-metric"><small>Betclic</small><strong>'+uEsc(x.odds.map(uOddsFmt).join(" / "))+'</strong></div><div class="u-metric"><small>L'+period+' · historique</small><strong>'+Math.round(x.frequency.rate)+' %</strong><small>'+x.frequency.hits+'/'+x.frequency.n+(x.frequency.ties?" · "+x.frequency.ties+" égalité(s)":"")+'</small></div></div><small>L5 : '+uEsc(uMeasure(x.rows.slice(0,5),x.key,x.line,x.plus).label)+' · L10 : '+uEsc(uMeasure(x.rows.slice(0,10),x.key,x.line,x.plus).label)+'</small><small>'+uEsc(minuteSummary(minuteNBA(x)))+'</small><small>'+uEsc(roleSummary(minuteNBA(x),x.line,x.plus,roleCurrent(availNBA(x),x.starter)))+'</small><small>'+uEsc(availState(availNBA(x)).label)+'</small><small>Indice contextuel : '+(x.index.value===null?"—":x.index.value+"/100")+' · couverture '+x.index.coverage+'/100</small><small>'+uEsc(ctxAlert(x.availability,x.group,x.plus)||((x.availability||[]).length?(x.availability||[]).length+" signalement(s) · "+x.contexts.length+" comparaison(s)":"Aucun signalement disponible"))+'</small><div class="u-open-hint">Analyse détaillée +</div></summary><div class="u-detail"></div></details>').join("")||'<p class="subtitle">Aucun palier pour ces filtres. Si aucune feuille vérifiée, choisir « À vérifier · provisoires ».</p>';
  for(const d of el("uCards").querySelectorAll("details")){const open=()=>{if(d.open&&!d.querySelector(".u-detail").hasChildNodes()){const item=shown.find(x=>x.id===d.dataset.uId);d.querySelector(".u-detail").innerHTML=uDetail(item);availControl(d.querySelector(".u-detail"),availNBA(item),()=>uRender(true))}};d.ontoggle=open;open()}
  el("uMore").hidden=uVisible.length<=uLimit;uCompare();
 }
@@ -2013,6 +2047,9 @@ function elRenderBetclic(root){
   const sum=make("summary",null,c);
   const top=make("div",null,sum);top.className="u-card-top";const name=make("div",null,top);make("div",r.player,name).className="u-card-name";make("small",r.match+" · "+elCrossTime(r.time),name);make("span",elCrossBinary(r)?(r.direction==="over"?"OUI":"NON"):(r.direction==="over"?"OVER":"UNDER"),top).className="u-pill "+(r.direction==="under"?"under":"");
   make("div",selection(r),sum).className="u-market";
+  const context=make("div",null,sum);context.className="spot-context";
+  make("small",spotFiveLabel(availEL(r,d)),context);
+  make("small",spotThresholdLabel(r.values,r.line,r.direction==="over",elCrossBinary(r)),context);
   const stats=make("div",null,sum);stats.className="u-card-metrics";metric(stats,"Betclic",elCrossFR(r.odds));metric(stats,pLabel+" · historique",Math.round(r.frequency.rate)+" %",r.frequency.hits+"/"+r.frequency.n);
   make("small","L5 : "+elCrossPair(r.l5)+" · L10 : "+r.hits+"/"+r.n+" · L20 : "+elCrossPair(r.l20),sum);
   make("small",availState(availEL(r,d)).label,sum);make("small",minuteSummary(minuteEL(r)),sum);make("small",roleSummary(minuteEL(r),r.line,r.direction==="over",roleCurrent(availEL(r,d))),sum);
@@ -2107,7 +2144,7 @@ function altRankRows(sources){
  return [...groups.values()].map(g=>({...g,levels:altGrid[g.key].filter(l=>l<=g.base).map(line=>({line,odds:[...(g.prices.get(line)||[])].sort((a,b)=>a-b),l5:altMeasure(g.values,line,5),l10:altMeasure(g.values,line,10),l20:altMeasure(g.values,line,20),h2h:altMeasure(g.h2h||[],line,1000)}))})).filter(g=>g.levels.length);
 }
 function altNBAData(){
- return uItems.map(x=>({matchId:String(x.g.id),match:x.g.away.abbreviation+" – "+x.g.home.abbreviation,time:x.g.date_utc,playerId:String(x.team.id)+"|"+x.pid,name:x.name,key:x.key,line:x.line,plus:x.plus,odds:x.odds,values:x.rows.map(r=>playerValue(r.player,x.key)).filter(Number.isFinite).slice(0,20),h2h:x.rows.filter(r=>r.opp===String(x.opp.id)).map(r=>playerValue(r.player,x.key)).filter(Number.isFinite),availability:x.selfStatus,subject:availNBA(x)}));
+ return uItems.map(x=>({matchId:String(x.g.id),match:x.g.away.abbreviation+" – "+x.g.home.abbreviation,time:x.g.date_utc,playerId:String(x.team.id)+"|"+x.pid,name:x.name,key:x.key,line:x.line,plus:x.plus,odds:x.odds,values:x.rows.map(r=>playerValue(r.player,x.key)).filter(Number.isFinite).slice(0,20),h2h:x.rows.filter(r=>r.opp===String(x.opp.id)).map(r=>playerValue(r.player,x.key)).filter(Number.isFinite),availability:x.selfStatus,subject:availNBA(x),projection:spotNBAProjection(x.team.id,x.pid)}));
 }
 function altELData(d){
  return d.matches.flatMap(m=>m.rows.map(r=>({matchId:m.time+"|"+m.match.join(" – "),match:m.match.join(" – "),time:m.time,playerId:r.team+"|"+(r.matched_player||r.player),name:r.player,key:elCrossKey[r.market],line:r.line,plus:r.direction==="over",odds:[r.odds],values:r.l20_values||r.values,h2h:r.h2h,availability:r.availability,subject:availEL({...r,time:m.time,match:m.match.join(" – ")},d)})));
@@ -2150,7 +2187,7 @@ function altRender(root,league,sources,asOf,refresh){
  const fmt=m=>m.n?Math.round(m.rate)+" % ("+m.hits+"/"+m.n+")":"—";
  for(const g of filtered.slice(0,f.limit)){
   const c=make("div",null,cards);c.className="u-card";
-  make("div",g.name,c).className="u-card-name";make("small",g.match+" · "+altLabels[g.key],c);make("p",availState(g.subject).label,c).className="subtitle";availControl(c,g.subject,redraw);
+  make("div",g.name,c).className="u-card-name";make("small",g.match+" · "+altLabels[g.key],c);make("small",spotFiveLabel(g.subject,g.projection),c);make("p",availState(g.subject).label,c).className="subtitle";availControl(c,g.subject,redraw);
   if(g.availability)make("p","Disponibilité signalée : "+g.availability,c).className="subtitle";
   if(Date.parse(g.time)<=Date.now())make("p","Match commencé / archive · cotes non actuelles.",c).className="subtitle";
   make("p","Ligne de référence : "+g.base.toLocaleString("fr-FR"),c).className="subtitle";
@@ -2162,7 +2199,8 @@ function altRender(root,league,sources,asOf,refresh){
    if(!f.level&&k.line===highest)make("small","Palier le plus haut du filtre",row);
    const stats=make("div",null,row);stats.style.cssText="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:6px 0";
    for(const [label,m] of [["L5",k.l5],["L10",k.l10],["L20",k.l20]]){const box=make("div",null,stats);box.className="u-metric";make("small",label,box);make("strong",m.n?Math.round(m.rate)+" %":"—",box);make("small",m.n?m.hits+"/"+m.n:"—",box)}
-   if(k.h2h.n)make("small","H2H : "+fmt(k.h2h),row);
+   make("small",spotThresholdLabel(g.values,k.line,true),row);
+    if(k.h2h.n)make("small","H2H : "+fmt(k.h2h),row);
   }
  }
  if(!filtered.length)make("p","Aucun palier pour ces filtres. Choisir « À vérifier · provisoires » si aucune feuille vérifiée.",cards).className="subtitle";
