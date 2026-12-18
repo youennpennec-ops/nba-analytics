@@ -2,7 +2,10 @@ name: Update EuroLeague radar
 on:
   workflow_dispatch:
   schedule:
-    - cron: '30 15 * * *'
+    - cron: '37 16 * * *'
+      timezone: Europe/Paris
+    - cron: '7 18 * * *'
+      timezone: Europe/Paris
   push:
     branches: [main]
     paths: ['scripts/import_euroleague_radar.py', '.github/workflows/update_euroleague_radar.yml', 'data/euroleague_absences.json']
@@ -16,16 +19,44 @@ concurrency:
 jobs:
   import:
     runs-on: ubuntu-latest
+    outputs:
+      skipped: ${{ steps.retry.outputs.skip }}
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Check whether the scheduled retry is needed
+        id: retry
+        env:
+          RETRY: ${{ github.event_name == 'schedule' && github.event.schedule == '7 18 * * *' }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+
+          skip = False
+          if os.environ["RETRY"] == "true":
+              try:
+                  snapshot = json.loads(Path("data/euroleague_radar.json").read_text())
+              except (OSError, ValueError):
+                  snapshot = {}
+              today = datetime.now(ZoneInfo("Europe/Paris")).date().isoformat()
+              is_current = snapshot.get("date_fr") == today
+              has_lines = any(match.get("matched", 0) > 0 for match in snapshot.get("matches", []))
+              skip = is_current and (snapshot.get("state") == "no_scheduled_games" or has_lines)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print(f"skip={str(skip).lower()}", file=output)
+          PY
       - uses: actions/cache@v4
+        if: steps.retry.outputs.skip != 'true'
         with:
           path: .euro-cache
           key: euro-box-v1-${{ github.run_id }}
           restore-keys: |
             euro-box-v1-
       - name: Validate and import derived EuroLeague radar
+        if: steps.retry.outputs.skip != 'true'
         env:
           PULSESCORE_API_KEY: ${{ secrets.PULSESCORE_API_KEY }}
           SPORTAPI_API_KEY: ${{ secrets.SPORTAPI_API_KEY }}
@@ -61,6 +92,7 @@ jobs:
           print("H2H player coverage",sum(bool(r["h2h"]) for m in d["matches"] for r in m["rows"]),"measurable absence delta",sum(any(a["delta_minutes"] is not None for a in r["absences"]) for m in d["matches"] for r in m["rows"]))
           PY
       - name: Save derived snapshot only
+        if: steps.retry.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -71,16 +103,20 @@ jobs:
             git push origin HEAD:main
           fi
       - uses: actions/configure-pages@v5
+        if: steps.retry.outputs.skip != 'true'
       - name: Prepare site
+        if: steps.retry.outputs.skip != 'true'
         run: |
           mkdir -p _site
           cp index.html _site/
           cp -r data _site/
       - uses: actions/upload-pages-artifact@v3
+        if: steps.retry.outputs.skip != 'true'
         with:
           path: _site
   deploy:
     needs: import
+    if: needs.import.outputs.skipped != 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
