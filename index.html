@@ -340,7 +340,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">BASKETBALL<span>ANALYTICS</span></div><div class="game-selector" aria-label="Compétition"><button id="leagueNBA" aria-pressed="true">NBA</button><button id="leagueEL" aria-pressed="false">EuroLeague</button></div>
-        <div class="version">V0.12.27</div>
+        <div class="version">V0.12.28</div>
     </div>
 </header>
 
@@ -1396,11 +1396,11 @@ function availAccept(mode,a){return mode==="all"||availState(a).kind===mode}
 function availControl(parent,a,redraw){
  const x=document.createElement("details");x.className="u-panel";const state=availState(a),add=(tag,txt)=>{const e=document.createElement(tag);e.textContent=txt;x.append(e);return e};
  add("summary","Contrôle de la feuille officielle · "+state.label);
- if(state.check){add("p","Contrôle : "+new Date(state.check.at).toLocaleString("fr-FR"));const link=add("a","Source déclarée");try{const u=new URL(state.check.source);if(u.protocol==="https:"){link.href=u.href;link.target="_blank";link.rel="noopener noreferrer"}}catch{}}
+ if(state.check){add("p","Contrôle : "+new Date(state.check.at).toLocaleString("fr-FR")+(state.check.role?" · "+(state.check.role==="starter"?"Titulaire annoncé":"Remplaçant inscrit"):""));const link=add("a","Source déclarée");try{const u=new URL(state.check.source);if(u.protocol==="https:"){link.href=u.href;link.target="_blank";link.rel="noopener noreferrer"}}catch{}}
  if(Date.parse(a.start)>Date.now()&&Date.parse(a.start)-Date.now()<=120*60000){
   const lab=add("label","Lien HTTPS de la feuille officielle du match");const input=document.createElement("input");input.type="url";input.placeholder="https://…";input.style.width="100%";lab.append(input);
-  const msg=add("p","Inscription sur feuille ≠ garantie de minutes. Confirme seulement après vérification de la liste de ce match.");
-  for(const [status,label] of [["confirmed","Inscrit sur la feuille"],["out","Absent de la feuille"]]){const b=add("button",label);b.type="button";b.onclick=()=>{try{const u=new URL(input.value);if(u.protocol!=="https:")throw Error();if(Date.parse(a.start)<=Date.now()||Date.parse(a.start)-Date.now()>120*60000)throw Error();const updated={...availChecks,[a.id]:{status,source:u.href,at:new Date().toISOString()}};localStorage.setItem(availStoreKey,JSON.stringify(updated));availChecks=updated;redraw()}catch{msg.textContent="Lien HTTPS et contrôle dans les 2 h avant le match requis ; stockage local nécessaire."}}}
+  const roleLabel=add("label","Rôle annoncé (facultatif, seulement si vérifié)");const roleSelect=document.createElement("select");for(const [v,t] of [["","Non renseigné"],["starter","Titulaire annoncé"],["bench","Remplaçant inscrit"]]){const opt=document.createElement("option");opt.value=v;opt.textContent=t;roleSelect.append(opt)}roleSelect.value=state.check?.role||"";roleLabel.append(roleSelect);const msg=add("p","Inscription sur feuille ≠ garantie de minutes. Une composition des cinq majeurs ne confirme pas à elle seule les remplaçants.");
+  for(const [status,label] of [["confirmed","Inscrit sur la feuille"],["out","Absent de la feuille"]]){const b=add("button",label);b.type="button";b.onclick=()=>{try{const u=new URL(input.value);if(u.protocol!=="https:")throw Error();if(Date.parse(a.start)<=Date.now()||Date.parse(a.start)-Date.now()>120*60000)throw Error();const updated={...availChecks,[a.id]:{status,source:u.href,at:new Date().toISOString(),role:status==="confirmed"&&["starter","bench"].includes(roleSelect.value)?roleSelect.value:null}};localStorage.setItem(availStoreKey,JSON.stringify(updated));availChecks=updated;redraw()}catch{msg.textContent="Lien HTTPS et contrôle dans les 2 h avant le match requis ; stockage local nécessaire."}}}
   if(state.check){const b=add("button","Annuler le contrôle");b.type="button";b.onclick=()=>{delete availChecks[a.id];try{localStorage.setItem(availStoreKey,JSON.stringify(availChecks))}catch{}redraw()}}
  }else add("p",Date.parse(a.start)>Date.now()?"Contrôle manuel disponible dans les 2 h avant le match.":"Match commencé : aucun contrôle d’avant-match ne peut être ajouté rétroactivement.");
  parent.append(x);
@@ -1509,8 +1509,8 @@ function uStatus(error=false){
 }
 function uLine(label,value){return '<div class="u-line"><span>'+uEsc(label)+'</span><strong>'+uEsc(value)+'</strong></div>'}
 
-function minuteNBA(x){return x.rows.filter(r=>!r.player.did_not_play&&playerValue(r.player,"MIN")!==0).slice(0,20).map(r=>({minutes:playerValue(r.player,"MIN"),value:playerValue(r.player,x.key)}))}
-function minuteEL(r){const values=Array.isArray(r.l20_values)?r.l20_values:r.values||[],minutes=Array.isArray(r.l20_minutes)&&r.l20_minutes.length===values.length?r.l20_minutes:r.last_min||[];return values.slice(0,20).map((value,i)=>({value,minutes:minutes[i]??null}))}
+function minuteNBA(x){return x.rows.filter(r=>!r.player.did_not_play&&playerValue(r.player,"MIN")!==0).slice(0,20).map(r=>({minutes:playerValue(r.player,"MIN"),value:playerValue(r.player,x.key),starter:typeof r.player.starter==="boolean"?r.player.starter:null}))}
+function minuteEL(r){const values=Array.isArray(r.l20_values)?r.l20_values:r.values||[],minutes=Array.isArray(r.l20_minutes)&&r.l20_minutes.length===values.length?r.l20_minutes:r.last_min||[];const roles=Array.isArray(r.l20_starters)&&r.l20_starters.length===values.length?r.l20_starters:[];return values.slice(0,20).map((value,i)=>({value,minutes:minutes[i]??null,starter:typeof roles[i]==="boolean"?roles[i]:null}))}
 function minuteStats(samples,n){
  const rows=samples.filter(r=>r.minutes!==0).slice(0,n),ms=rows.map(r=>r.minutes).filter(m=>Number.isFinite(m)&&m>0);
  const mean=ms.length?ms.reduce((a,b)=>a+b,0)/ms.length:null;
@@ -1538,6 +1538,43 @@ function minuteHtml(samples,line,plus,knownMeans={}){
  for(const a of b.bands)h+=uLine(a.label,a.n?minuteFmt(100*a.hits/a.n)+" % · "+a.hits+"/"+a.n+(a.ties?" · "+a.ties+" égalité(s)":"")+(a.n<5?" · petit échantillon":""):"—");
  return h+'<p class="subtitle">Tranches des minutes réellement jouées ; absences et données manquantes exclues, sans prédiction du prochain temps de jeu. Les archives peuvent être partielles.</p>';
 }
+
+function roleStats(samples,n,line,plus){
+ const rows=samples.filter(r=>r.minutes!==0).slice(0,n);
+ function group(starter){
+  const a=rows.filter(r=>r.starter===starter),v=a.filter(r=>Number.isFinite(r.value)),m=a.map(r=>r.minutes).filter(m=>Number.isFinite(m)&&m>0);
+  return {n:a.length,statN:v.length,hits:v.filter(r=>plus?r.value>line:r.value<line).length,ties:v.filter(r=>r.value===line).length,minN:m.length,mean:m.length?m.reduce((x,y)=>x+y,0)/m.length:null};
+ }
+ return {starter:group(true),bench:group(false),unknown:rows.filter(r=>typeof r.starter!=="boolean").length,total:rows.length};
+}
+function roleCurrent(a,projected=false){
+ const state=availState(a),r=state.check?.role;
+ if(state.kind==="out")return {key:null,label:"Absent annoncé"};
+ if((state.kind==="confirmed"||state.kind==="archive")&&state.check?.status==="confirmed"&&["starter","bench"].includes(r))return {key:r,label:r==="starter"?"Titulaire annoncé · vérifié":"Remplaçant inscrit · vérifié"};
+ return projected&&state.kind!=="archive"?{key:"starter",label:"Titulaire pressenti · non vérifié"}:{key:null,label:"Rôle non vérifié"};
+}
+function roleSummary(samples,line,plus,current){
+ const t=roleStats(samples,20,line,plus),known=t.starter.n+t.bench.n;
+ const g=current.key?t[current.key]:null,usual=known>=5?(t.starter.n>t.bench.n?"starter":t.bench.n>t.starter.n?"bench":null):null;
+ let label=current.label+" · L20 : "+t.starter.n+" titul. / "+t.bench.n+" rempl."+(t.unknown?" / "+t.unknown+" inconnus":"");
+ if(g){
+  label+=(usual&&usual!==current.key?" · ⚠ Changement de rôle habituel":"")+(g.statN<5?" · ⚠ Échantillon du rôle <5":"");
+ }
+ return label;
+}
+function roleHtml(samples,line,plus,current){
+ let h='<h3>Titulaire / remplaçant</h3>'+uLine("Rôle pour ce match",current.label)+'<p class="subtitle">'+uEsc(roleSummary(samples,line,plus,current))+'</p>';
+ for(const n of [5,10,20]){
+  const t=roleStats(samples,n,line,plus);
+  h+='<h4>L'+n+' · '+t.total+' MJ</h4>';
+  for(const [k,l] of [["starter","Titulaire"],["bench","Remplaçant"]]){
+   const g=t[k],rate=g.statN?minuteFmt(100*g.hits/g.statN)+" % · "+g.hits+"/"+g.statN+(g.ties?" · "+g.ties+" égalité(s)":""):"—";
+   h+=uLine(l,rate+(g.statN>0&&g.statN<5?" · petit échantillon":""))+uLine("Minutes moyennes",g.minN?minuteFmt(g.mean)+" min · "+g.minN+"/"+g.n+" MJ":"—");
+  }
+  if(t.unknown)h+=uLine("Rôle historique inconnu",t.unknown+" MJ");
+ }
+ return h+'<p class="subtitle">Fenêtres des derniers matchs joués, puis séparation par rôle réel. Les rôles inconnus sont exclus des sous-groupes. Un changement de rôle rend les fréquences globales moins représentatives ; aucun ajustement automatique de probabilité.</p>';
+}
 function uDetail(x){
  const f=(rows)=>uMeasure(rows,x.key,x.line,x.plus).label, home=x.rows.filter(r=>r.home),away=x.rows.filter(r=>!r.home),h2h=x.rows.filter(r=>r.opp===String(x.opp.id)),l5=x.rows.slice(0,5),l10=x.rows.slice(0,10);
  const role={PG:"point guards",SG:"shooting guards",SF:"small forwards",PF:"power forwards",C:"centers"}[x.position];
@@ -1547,7 +1584,7 @@ function uDetail(x){
  return uIndexHtml(x)+'<h3>Historique du palier</h3>'+uLine("L5",f(l5))+uLine("L10",f(l10))+uLine("Saison",f(x.rows))+uLine("Domicile",f(home))+uLine("Extérieur",f(away))+
  '<h3>Face à '+uEsc(x.opp.name)+'</h3>'+uLine("Confrontations",f(h2h))+uLine("Moyenne",uMean(h2h,x.key))+h2h.slice(0,5).map(r=>uLine(new Date(r.date).toLocaleDateString("fr-FR")+" · "+(r.home?"Dom.":"Ext."),String(playerValue(r.player,x.key)??"—")+" · "+String(playerValue(r.player,"MIN")??"—")+" min")).join("")+
  '<h3>Défense adverse par poste</h3>'+uDefenseHtml(x,query)+
- '<h3>Temps de jeu et production</h3>'+uLine("Minutes L5 / L10",uMean(l5,"MIN")+" / "+uMean(l10,"MIN"))+uLine("Statistique /36 L5",uPer36(l5,x.key))+uLine("Statistique /36 L10",uPer36(l10,x.key))+uLine("Statistique /36 saison",uPer36(x.rows,x.key))+minuteHtml(minuteNBA(x),x.line,x.plus)+
+ '<h3>Temps de jeu et production</h3>'+uLine("Minutes L5 / L10",uMean(l5,"MIN")+" / "+uMean(l10,"MIN"))+uLine("Statistique /36 L5",uPer36(l5,x.key))+uLine("Statistique /36 L10",uPer36(l10,x.key))+uLine("Statistique /36 saison",uPer36(x.rows,x.key))+minuteHtml(minuteNBA(x),x.line,x.plus)+roleHtml(minuteNBA(x),x.line,x.plus,roleCurrent(availNBA(x),x.starter))+
  '<h3>Volume offensif et contexte du match</h3>'+ctxOffenseHtml("L5 / L10",ctxOffense(l5),ctxOffense(l10))+uLine("Total points Betclic (ligne équilibrée)",Number.isFinite(x.total)?num(x.total):"Non relevé")+'<p class="subtitle">USG% estimé à partir de FGA, FTA, pertes de balle et minutes de l’équipe, uniquement si les données sont complètes. Ni le total ni les alertes ne modifient arbitrairement la fréquence.</p><h3>Impact des absences</h3>'+(x.availability||[]).map(a=>uLine(a.name,a.status+(a.group?" · "+a.group:" · poste non documenté"))).join("")+(ctxAlert(x.availability,x.group,x.plus)?'<p class="subtitle">⚠ '+uEsc(ctxAlert(x.availability,x.group,x.plus))+'</p>':"")+ctx+'<p class="subtitle">Sans = DNP explicitement enregistré ; écarts descriptifs. Une absence n’implique pas un effet causal.</p><button type="button" data-u-compare="'+uEsc(x.id)+'">'+(uChosen.has(x.id)?"Retirer du comparatif":"Ajouter au comparatif")+'</button> <button type="button" data-u-play="'+uEsc(x.id)+'">Pari joué</button> <button type="button" data-u-observe="'+uEsc(x.id)+'">'+(uAudit.some(a=>a.id===x.id)?'Observation enregistrée':'Observer pour backtest')+'</button>';
 }
 function uRender(reset=true){
@@ -1560,7 +1597,7 @@ function uRender(reset=true){
  }).filter(x=>x.frequency.n>=min&&x.frequency.rate>=uBand&&x.frequency.rate<upper).sort((a,b)=>(sort==="index"?((b.index.value??-1)-(a.index.value??-1)):0)||b.frequency.rate-a.frequency.rate||b.frequency.n-a.frequency.n||a.name.localeCompare(b.name,"fr")||a.line-b.line);
  el("uCount").textContent=uVisible.length+" palier(s) · "+(venue==="match"?"Lieu du match":venue==="home"?"Domicile":venue==="away"?"Extérieur":"Tous terrains")+" · L"+period+" · "+(uBand?uBand===100?"100 %":uBand+"–"+(upper-1)+" %":"Toutes fréquences");
  const shown=uVisible.slice(0,uLimit);
- el("uCards").innerHTML=shown.map(x=>'<details class="u-card" data-u-id="'+uEsc(x.id)+'" '+(opened.has(x.id)?"open":"")+'><summary><div class="u-card-top"><div><div class="u-card-name">'+uEsc(x.name)+'</div><small>'+uEsc(x.g.away.abbreviation+" – "+x.g.home.abbreviation+" · "+x.g.time_fr)+'</small></div><span class="u-pill '+(x.plus?"":"under")+'">'+(x.plus?"OVER":"UNDER")+'</span></div><div class="u-market">'+uEsc((x.plus?"Plus de ":"Moins de ")+x.line.toLocaleString("fr-FR")+" · "+spotStats[x.key])+'</div><div class="u-card-metrics"><div class="u-metric"><small>Betclic</small><strong>'+uEsc(x.odds.map(uOddsFmt).join(" / "))+'</strong></div><div class="u-metric"><small>L'+period+' · historique</small><strong>'+Math.round(x.frequency.rate)+' %</strong><small>'+x.frequency.hits+'/'+x.frequency.n+(x.frequency.ties?" · "+x.frequency.ties+" égalité(s)":"")+'</small></div></div><small>L5 : '+uEsc(uMeasure(x.rows.slice(0,5),x.key,x.line,x.plus).label)+' · L10 : '+uEsc(uMeasure(x.rows.slice(0,10),x.key,x.line,x.plus).label)+'</small><small>'+uEsc(minuteSummary(minuteNBA(x)))+'</small><small>'+uEsc(availState(availNBA(x)).label)+'</small><small>Indice contextuel : '+(x.index.value===null?"—":x.index.value+"/100")+' · couverture '+x.index.coverage+'/100</small><small>'+uEsc(ctxAlert(x.availability,x.group,x.plus)||((x.availability||[]).length?(x.availability||[]).length+" signalement(s) · "+x.contexts.length+" comparaison(s)":"Aucun signalement disponible"))+'</small><div class="u-open-hint">Analyse détaillée +</div></summary><div class="u-detail"></div></details>').join("")||'<p class="subtitle">Aucun palier pour ces filtres. Si aucune feuille vérifiée, choisir « À vérifier · provisoires ».</p>';
+ el("uCards").innerHTML=shown.map(x=>'<details class="u-card" data-u-id="'+uEsc(x.id)+'" '+(opened.has(x.id)?"open":"")+'><summary><div class="u-card-top"><div><div class="u-card-name">'+uEsc(x.name)+'</div><small>'+uEsc(x.g.away.abbreviation+" – "+x.g.home.abbreviation+" · "+x.g.time_fr)+'</small></div><span class="u-pill '+(x.plus?"":"under")+'">'+(x.plus?"OVER":"UNDER")+'</span></div><div class="u-market">'+uEsc((x.plus?"Plus de ":"Moins de ")+x.line.toLocaleString("fr-FR")+" · "+spotStats[x.key])+'</div><div class="u-card-metrics"><div class="u-metric"><small>Betclic</small><strong>'+uEsc(x.odds.map(uOddsFmt).join(" / "))+'</strong></div><div class="u-metric"><small>L'+period+' · historique</small><strong>'+Math.round(x.frequency.rate)+' %</strong><small>'+x.frequency.hits+'/'+x.frequency.n+(x.frequency.ties?" · "+x.frequency.ties+" égalité(s)":"")+'</small></div></div><small>L5 : '+uEsc(uMeasure(x.rows.slice(0,5),x.key,x.line,x.plus).label)+' · L10 : '+uEsc(uMeasure(x.rows.slice(0,10),x.key,x.line,x.plus).label)+'</small><small>'+uEsc(minuteSummary(minuteNBA(x)))+'</small><small>'+uEsc(roleSummary(minuteNBA(x),x.line,x.plus,roleCurrent(availNBA(x),x.starter)))+'</small><small>'+uEsc(availState(availNBA(x)).label)+'</small><small>Indice contextuel : '+(x.index.value===null?"—":x.index.value+"/100")+' · couverture '+x.index.coverage+'/100</small><small>'+uEsc(ctxAlert(x.availability,x.group,x.plus)||((x.availability||[]).length?(x.availability||[]).length+" signalement(s) · "+x.contexts.length+" comparaison(s)":"Aucun signalement disponible"))+'</small><div class="u-open-hint">Analyse détaillée +</div></summary><div class="u-detail"></div></details>').join("")||'<p class="subtitle">Aucun palier pour ces filtres. Si aucune feuille vérifiée, choisir « À vérifier · provisoires ».</p>';
  for(const d of el("uCards").querySelectorAll("details")){const open=()=>{if(d.open&&!d.querySelector(".u-detail").hasChildNodes()){const item=shown.find(x=>x.id===d.dataset.uId);d.querySelector(".u-detail").innerHTML=uDetail(item);availControl(d.querySelector(".u-detail"),availNBA(item),()=>uRender(true))}};d.ontoggle=open;open()}
  el("uMore").hidden=uVisible.length<=uLimit;uCompare();
 }
@@ -1978,7 +2015,7 @@ function elRenderBetclic(root){
   make("div",selection(r),sum).className="u-market";
   const stats=make("div",null,sum);stats.className="u-card-metrics";metric(stats,"Betclic",elCrossFR(r.odds));metric(stats,pLabel+" · historique",Math.round(r.frequency.rate)+" %",r.frequency.hits+"/"+r.frequency.n);
   make("small","L5 : "+elCrossPair(r.l5)+" · L10 : "+r.hits+"/"+r.n+" · L20 : "+elCrossPair(r.l20),sum);
-  make("small",availState(availEL(r,d)).label,sum);make("small",minuteSummary(minuteEL(r)),sum);
+  make("small",availState(availEL(r,d)).label,sum);make("small",minuteSummary(minuteEL(r)),sum);make("small",roleSummary(minuteEL(r),r.line,r.direction==="over",roleCurrent(availEL(r,d))),sum);
   make("small","Indice contextuel : "+(r.index.value??"—")+"/100 · couverture "+r.index.coverage+"/100",sum);
   make("small",r.availability?"Disponibilité signalée : "+r.availability:ctxAlert(r.contextAvailability,r.position,r.direction==="over")||r.contextAvailability.length+" absence(s) / incertitude(s) signalée(s) · "+((r.absences||[]).some(a=>Number.isFinite(a.delta_minutes))?"comparaison documentée":"impact non mesurable"),sum);
   if(stale||Date.parse(r.time)<=Date.now())make("small","Match commencé / archive · cote non actuelle.",sum);
@@ -1996,7 +2033,7 @@ function elRenderBetclic(root){
    make("h3","Défense adverse par poste",detail);const pos={G:"Arrières",F:"Ailiers",C:"Pivots"};
    line(detail,"Groupe de poste",pos[r.position]||"Non renseigné");if(!elCrossBinary(r)){line(detail,"Production adverse /36",r.defense?elCrossFR(r.defense.per36):"—");line(detail,"Échantillon",r.defense?r.defense.games+" matchs · "+r.defense.player_games+" joueurs-matchs":"Insuffisant")}else make("p","Défense /36 non applicable à un événement oui/non.",detail).className="subtitle";
    make("p","Production du groupe de poste adverse, non mesure d’un duel individuel.",detail).className="subtitle";
-   make("h3","Temps de jeu et production",detail);line(detail,"Minutes L5 / L10",elCrossFR(r.last_min.length?r.last_min.reduce((a,b)=>a+b,0)/r.last_min.length:null)+" / "+elCrossFR(r.mean_min));if(!elCrossBinary(r))line(detail,"Production L10 /36",elCrossFR(r.per36));line(detail,"Minutes L20",elCrossFR(r.l20_mean_min));if(!elCrossBinary(r))line(detail,"Production L20 /36",elCrossFR(r.l20_per36));line(detail,"Minutes récentes",r.last_min.map(elCrossFR).join(" · "));const minutesSection=make("section",null,detail);minutesSection.innerHTML=minuteHtml(minuteEL(r),r.line,r.direction==="over",{10:r.mean_min,20:r.l20_mean_min});
+   make("h3","Temps de jeu et production",detail);line(detail,"Minutes L5 / L10",elCrossFR(r.last_min.length?r.last_min.reduce((a,b)=>a+b,0)/r.last_min.length:null)+" / "+elCrossFR(r.mean_min));if(!elCrossBinary(r))line(detail,"Production L10 /36",elCrossFR(r.per36));line(detail,"Minutes L20",elCrossFR(r.l20_mean_min));if(!elCrossBinary(r))line(detail,"Production L20 /36",elCrossFR(r.l20_per36));line(detail,"Minutes récentes",r.last_min.map(elCrossFR).join(" · "));const minutesSection=make("section",null,detail);minutesSection.innerHTML=minuteHtml(minuteEL(r),r.line,r.direction==="over",{10:r.mean_min,20:r.l20_mean_min})+roleHtml(minuteEL(r),r.line,r.direction==="over",roleCurrent(availEL(r,d)));
    make("h3","Volume offensif et contexte du match",detail);
    function offenseLines(a,b,label){for(const [k,l] of [["fga","Tirs tentés"],["fta","Lancers tentés"],["usg","USG% estimé"]])line(detail,l+" "+label,ctxFmt(a?.[k])+(b?" / "+ctxFmt(b[k]):""))}
    offenseLines(r.offense?.l5,r.offense?.l10||{},"L5 / L10");
