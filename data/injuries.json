@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-18T15:52:56.700407+01:00",
+  "updated_at": "2026-12-18T16:45:31.309475+01:00",
   "teams": [
     {
       "id": "1",
@@ -107,15 +107,15 @@
       "name": "Brooklyn Nets",
       "players": [
         {
-          "id": "3150844",
-          "name": "Moritz Wagner",
-          "status": "Out",
-          "updated_at": "2026-12-17T21:04Z",
-          "injury": "Knee",
-          "side": "Left",
+          "id": "5175643",
+          "name": "Egor Demin",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-18T15:32Z",
+          "injury": "Illness",
+          "side": null,
           "return_date": "2026-12-18",
-          "comment": "Wagner (left knee injury management) is probable for Friday's game against the Magic.",
-          "details": "The Nets have held Wagner out for roughly three weeks to manage his surgically repaired left knee, but it looks like Brooklyn is ready to welcome the veteran big man back into the fray. Grant Nelson has been working as the team's primary backup center, but he could be removed from the rotation altogether in Wagner's anticipated return."
+          "comment": "Demin ended with 16 points (5-13 FG, 4-11 3Pt, 2-2 FT), two assists and one steal across 21 minutes during Wednesday's 124-118 loss to Dallas.",
+          "details": "Demin has scored in double digits in three consecutive games, something particularly encouraging considering his struggles earlier this month. The second-year guard has converted eight of his 19 three-point attempts over that stretch, though his season-long mark of 29.9 percent highlights his inconsistency from distance. Demin's fantasy ceiling remains somewhat limited by his reserve role and the emergence of Mikel Brown as an increasingly prominent offensive option in Brooklyn's backcourt. As long as he remains on a bench role, his upside will be limited."
         },
         {
           "id": "5279130",
@@ -887,13 +887,24 @@
         {
           "id": "5289900",
           "name": "Mohamed Diawara",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-17T14:55Z",
+          "status": "Out",
+          "updated_at": "2026-12-18T15:23Z",
           "injury": "Calf",
           "side": "Left",
-          "return_date": "2026-12-18",
-          "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
-          "details": "Diawara left Monday's win over the Rockets due to a left calf strain after eight minutes of play. He's now been ruled out a full day in advance, which typically is not a great sign. Landry Shamet should absorb some of Diawara's vacated minutes, while Pacome Dadiet could earn more opportunities off the bench."
+          "return_date": "2026-12-21",
+          "comment": "Diawara (calf) has been ruled out for Friday's game against the Wizards.",
+          "details": "Diawara remains sidelined after suffering a left calf strain Monday against Houston. Landry Shamet and Pacome Dadiet could absorb additional minutes off the bench. Diawara's next opportunity to return comes Monday against Cleveland."
+        },
+        {
+          "id": "4431823",
+          "name": "Miles McBride",
+          "status": "Out",
+          "updated_at": "2026-12-18T15:22Z",
+          "injury": "Groin",
+          "side": "Left",
+          "return_date": "2026-12-21",
+          "comment": "McBride (groin) has been ruled out for Friday's game against the Wizards.",
+          "details": "McBride will remain on the inactive list for a fourth straight game. Tyler Kolek will likely continue seeing increased burn in McBride's stead, and his next chance to play will come Monday at Cleveland."
         },
         {
           "id": "2528426",
@@ -905,17 +916,6 @@
           "return_date": "2026-12-23",
           "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
           "details": "The veteran guard, who's been battling nagging plantar fasciitis in his right foot for several weeks, hasn't progressed to basketball activities. Clarkson's ongoing rehabilitation should continue to leave Jose Alvarado and Tyler Kolek in a timeshare for the backup point guard minutes behind Jalen Brunson."
-        },
-        {
-          "id": "4431823",
-          "name": "Miles McBride",
-          "status": "Out",
-          "updated_at": "2026-12-15T22:48Z",
-          "injury": "Groin",
-          "side": "Left",
-          "return_date": "2026-12-18",
-          "comment": "McBride (groin) won't play Wednesday in New Orleans.",
-          "details": "This will be McBride's third consecutive game on the inactive list. His next chance to play will come Friday against the Wizards."
         }
       ]
     },
@@ -1077,10 +1077,10 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-18T14:00Z",
+          "updated_at": "2026-12-18T15:32Z",
           "injury": "Back",
           "side": null,
-          "return_date": "2026-12-20",
+          "return_date": "2026-12-18",
           "comment": "Kennard (back) won't play in Friday's game against the Bucks.",
           "details": "Kennard is set to miss his fifth straight game due to a cervical thoracic sprain, and his next chance to play will come against the Grizzlies on Sunday. Jordan Goodwin and Jamaree Bouyea should continue to see the majority of the vacated minutes."
         },

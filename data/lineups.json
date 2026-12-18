@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-18T15:53:05.869818+01:00",
+  "updated_at": "2026-12-18T16:45:42.365740+01:00",
   "teams": [
     {
       "id": "10",
@@ -1976,8 +1976,8 @@
             "name": "Egor Demin",
             "position": "PG",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T15:33Z"
           },
           {
             "id": "4702177",
@@ -2018,8 +2018,8 @@
             "name": "Egor Demin",
             "position": "SG",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-18T15:33Z"
           },
           {
             "id": "4277956",
@@ -2216,8 +2216,8 @@
             "name": "Moritz Wagner",
             "position": "C",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-17T21:04Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5107173",
@@ -2323,7 +2323,7 @@
             "position": "PG",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-15T22:48Z"
+            "injury_updated_at": "2026-12-18T15:22Z"
           },
           {
             "id": "2528426",
@@ -2357,7 +2357,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-15T22:48Z"
+            "injury_updated_at": "2026-12-18T15:22Z"
           },
           {
             "id": "3914044",
@@ -2480,8 +2480,8 @@
             "name": "Mohamed Diawara",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T14:55Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-18T15:23Z"
           },
           {
             "id": "3914044",
@@ -3273,7 +3273,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T14:00Z"
+            "injury_updated_at": "2026-12-18T15:35Z"
           },
           {
             "id": "4278402",
@@ -3323,7 +3323,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T14:00Z"
+            "injury_updated_at": "2026-12-18T15:35Z"
           },
           {
             "id": "4278402",
@@ -3389,7 +3389,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T14:00Z"
+            "injury_updated_at": "2026-12-18T15:35Z"
           },
           {
             "id": "4888725",
