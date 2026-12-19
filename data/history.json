@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-18T22:57:31.389327+01:00",
+  "updated_at": "2026-12-19T06:08:49.022331+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -82,10 +82,11 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "failed_dates": [],
-  "total_games": 399,
+  "total_games": 411,
   "games": [
     {
       "id": "401909088",
@@ -11292,6 +11293,342 @@
       },
       "total_points": 237,
       "margin": -7
+    },
+    {
+      "id": "401910133",
+      "date_utc": "2026-12-19T00:00Z",
+      "home": {
+        "id": "30",
+        "name": "Charlotte Hornets",
+        "score": 121,
+        "periods": [
+          25.0,
+          33.0,
+          38.0,
+          25.0
+        ]
+      },
+      "away": {
+        "id": "25",
+        "name": "Oklahoma City Thunder",
+        "score": 109,
+        "periods": [
+          31.0,
+          26.0,
+          29.0,
+          23.0
+        ]
+      },
+      "total_points": 230,
+      "margin": 12
+    },
+    {
+      "id": "401910135",
+      "date_utc": "2026-12-19T00:00Z",
+      "home": {
+        "id": "27",
+        "name": "Washington Wizards",
+        "score": 108,
+        "periods": [
+          35.0,
+          21.0,
+          29.0,
+          23.0
+        ]
+      },
+      "away": {
+        "id": "18",
+        "name": "New York Knicks",
+        "score": 105,
+        "periods": [
+          26.0,
+          26.0,
+          23.0,
+          30.0
+        ]
+      },
+      "total_points": 213,
+      "margin": 3
+    },
+    {
+      "id": "401910139",
+      "date_utc": "2026-12-19T00:00Z",
+      "home": {
+        "id": "28",
+        "name": "Toronto Raptors",
+        "score": 115,
+        "periods": [
+          33.0,
+          21.0,
+          32.0,
+          29.0
+        ]
+      },
+      "away": {
+        "id": "9",
+        "name": "Golden State Warriors",
+        "score": 112,
+        "periods": [
+          20.0,
+          29.0,
+          35.0,
+          28.0
+        ]
+      },
+      "total_points": 227,
+      "margin": 3
+    },
+    {
+      "id": "401910136",
+      "date_utc": "2026-12-19T00:30Z",
+      "home": {
+        "id": "2",
+        "name": "Boston Celtics",
+        "score": 144,
+        "periods": [
+          29.0,
+          42.0,
+          44.0,
+          29.0
+        ]
+      },
+      "away": {
+        "id": "26",
+        "name": "Utah Jazz",
+        "score": 129,
+        "periods": [
+          23.0,
+          28.0,
+          34.0,
+          44.0
+        ]
+      },
+      "total_points": 273,
+      "margin": 15
+    },
+    {
+      "id": "401910137",
+      "date_utc": "2026-12-19T00:30Z",
+      "home": {
+        "id": "17",
+        "name": "Brooklyn Nets",
+        "score": 97,
+        "periods": [
+          27.0,
+          29.0,
+          17.0,
+          24.0
+        ]
+      },
+      "away": {
+        "id": "19",
+        "name": "Orlando Magic",
+        "score": 101,
+        "periods": [
+          18.0,
+          35.0,
+          22.0,
+          26.0
+        ]
+      },
+      "total_points": 198,
+      "margin": -4
+    },
+    {
+      "id": "401910138",
+      "date_utc": "2026-12-19T00:30Z",
+      "home": {
+        "id": "8",
+        "name": "Detroit Pistons",
+        "score": 118,
+        "periods": [
+          33.0,
+          27.0,
+          30.0,
+          28.0
+        ]
+      },
+      "away": {
+        "id": "5",
+        "name": "Cleveland Cavaliers",
+        "score": 109,
+        "periods": [
+          26.0,
+          27.0,
+          27.0,
+          29.0
+        ]
+      },
+      "total_points": 227,
+      "margin": 9
+    },
+    {
+      "id": "401910134",
+      "date_utc": "2026-12-19T01:00Z",
+      "home": {
+        "id": "14",
+        "name": "Miami Heat",
+        "score": 117,
+        "periods": [
+          30.0,
+          28.0,
+          36.0,
+          23.0
+        ]
+      },
+      "away": {
+        "id": "12",
+        "name": "LA Clippers",
+        "score": 106,
+        "periods": [
+          33.0,
+          20.0,
+          23.0,
+          30.0
+        ]
+      },
+      "total_points": 223,
+      "margin": 11
+    },
+    {
+      "id": "401910140",
+      "date_utc": "2026-12-19T01:00Z",
+      "home": {
+        "id": "29",
+        "name": "Memphis Grizzlies",
+        "score": 104,
+        "periods": [
+          19.0,
+          30.0,
+          27.0,
+          28.0
+        ]
+      },
+      "away": {
+        "id": "10",
+        "name": "Houston Rockets",
+        "score": 131,
+        "periods": [
+          35.0,
+          32.0,
+          36.0,
+          28.0
+        ]
+      },
+      "total_points": 235,
+      "margin": -27
+    },
+    {
+      "id": "401910141",
+      "date_utc": "2026-12-19T01:00Z",
+      "home": {
+        "id": "15",
+        "name": "Milwaukee Bucks",
+        "score": 113,
+        "periods": [
+          24.0,
+          21.0,
+          32.0,
+          36.0
+        ]
+      },
+      "away": {
+        "id": "21",
+        "name": "Phoenix Suns",
+        "score": 119,
+        "periods": [
+          24.0,
+          36.0,
+          29.0,
+          30.0
+        ]
+      },
+      "total_points": 232,
+      "margin": -6
+    },
+    {
+      "id": "401910142",
+      "date_utc": "2026-12-19T01:00Z",
+      "home": {
+        "id": "16",
+        "name": "Minnesota Timberwolves",
+        "score": 116,
+        "periods": [
+          34.0,
+          26.0,
+          34.0,
+          22.0
+        ]
+      },
+      "away": {
+        "id": "13",
+        "name": "Los Angeles Lakers",
+        "score": 131,
+        "periods": [
+          30.0,
+          36.0,
+          33.0,
+          32.0
+        ]
+      },
+      "total_points": 247,
+      "margin": -15
+    },
+    {
+      "id": "401910143",
+      "date_utc": "2026-12-19T01:00Z",
+      "home": {
+        "id": "3",
+        "name": "New Orleans Pelicans",
+        "score": 112,
+        "periods": [
+          24.0,
+          33.0,
+          26.0,
+          29.0
+        ]
+      },
+      "away": {
+        "id": "23",
+        "name": "Sacramento Kings",
+        "score": 123,
+        "periods": [
+          31.0,
+          28.0,
+          30.0,
+          34.0
+        ]
+      },
+      "total_points": 235,
+      "margin": -11
+    },
+    {
+      "id": "401910144",
+      "date_utc": "2026-12-19T01:00Z",
+      "home": {
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "score": 107,
+        "periods": [
+          20.0,
+          30.0,
+          31.0,
+          26.0
+        ]
+      },
+      "away": {
+        "id": "4",
+        "name": "Chicago Bulls",
+        "score": 111,
+        "periods": [
+          22.0,
+          24.0,
+          29.0,
+          36.0
+        ]
+      },
+      "total_points": 218,
+      "margin": -4
     }
   ]
 }
