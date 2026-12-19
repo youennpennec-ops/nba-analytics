@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-19T21:59:15.990229+01:00",
+  "updated_at": "2026-12-20T00:49:49.956051+01:00",
   "teams": [
     {
       "id": "1",
@@ -21,7 +21,7 @@
             "position": "PG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T22:07Z"
+            "injury_updated_at": "2026-12-19T21:43Z"
           },
           {
             "id": "4278039",
@@ -87,7 +87,7 @@
             "position": "SG",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T22:07Z"
+            "injury_updated_at": "2026-12-19T21:43Z"
           },
           {
             "id": "4397020",
@@ -137,7 +137,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T22:07Z"
+            "injury_updated_at": "2026-12-19T21:43Z"
           },
           {
             "id": "4280151",
@@ -203,7 +203,7 @@
             "position": "PF",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-18T22:07Z"
+            "injury_updated_at": "2026-12-19T21:43Z"
           },
           {
             "id": "4280151",
@@ -862,8 +862,8 @@
             "name": "Wendell Carter Jr.",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T18:22Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4566434",
@@ -960,8 +960,8 @@
             "name": "Wendell Carter Jr.",
             "position": "C",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T18:22Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4397204",
@@ -1011,8 +1011,8 @@
           "name": "Wendell Carter Jr.",
           "position": "PF",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-19T18:22Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4348700",
@@ -1050,8 +1050,8 @@
             "name": "Jrue Holiday",
             "position": "PG",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-18T22:04Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4683678",
@@ -1116,8 +1116,8 @@
             "name": "Jrue Holiday",
             "position": "SG",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-18T22:04Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4279888",
@@ -1190,8 +1190,8 @@
             "name": "Jrue Holiday",
             "position": "SF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-18T22:04Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5081727",
@@ -1322,8 +1322,8 @@
             "name": "Yang Hansen",
             "position": "C",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-18T22:08Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4066399",
@@ -1446,8 +1446,8 @@
             "name": "Brandon Miller",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T18:26Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4395651",
@@ -1488,8 +1488,8 @@
             "name": "Brandon Miller",
             "position": "SF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T18:26Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4066218",
@@ -1687,8 +1687,8 @@
           "name": "Brandon Miller",
           "position": "SF",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-19T18:26Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4396971",
@@ -1727,7 +1727,7 @@
             "position": "PG",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T19:40Z"
+            "injury_updated_at": "2026-12-19T23:26Z"
           },
           {
             "id": "4898010",
@@ -1769,7 +1769,7 @@
             "position": "SG",
             "rank": 4,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T19:40Z"
+            "injury_updated_at": "2026-12-19T23:26Z"
           },
           {
             "id": "4683750",
@@ -1826,8 +1826,8 @@
             "name": "Noa Essengue",
             "position": "SF",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T19:36Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-19T23:45Z"
           },
           {
             "id": "4848625",
@@ -1868,8 +1868,8 @@
             "name": "Noa Essengue",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T19:36Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-19T23:45Z"
           },
           {
             "id": "4431687",
@@ -1892,8 +1892,8 @@
             "name": "Jalen Smith",
             "position": "PF",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T19:43Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-19T23:41Z"
           },
           {
             "id": "4066650",
@@ -1934,8 +1934,8 @@
             "name": "Jalen Smith",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T19:43Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-19T23:41Z"
           },
           {
             "id": "4278067",
@@ -2005,12 +2005,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4397189",
-          "name": "Jalen Smith",
+          "id": "4278067",
+          "name": "Nic Claxton",
           "position": "C",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-19T19:43Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -2057,7 +2057,7 @@
             "position": "PG",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T19:30Z"
+            "injury_updated_at": "2026-12-19T23:24Z"
           }
         ],
         "sg": [
@@ -2099,7 +2099,7 @@
             "position": "SG",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T19:30Z"
+            "injury_updated_at": "2026-12-19T23:24Z"
           },
           {
             "id": "5148538",
