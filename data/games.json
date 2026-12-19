@@ -2,7 +2,7 @@
   "version": "0.1.0",
   "source": "ESPN",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-12-19T20:06:33.731831+01:00",
+  "updated_at": "2026-12-20T00:52:10.009383+01:00",
   "night": "2026-12-19",
   "total_games": 4,
   "games": [
@@ -17,7 +17,7 @@
         "abbreviation": "CHA",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
         "color": "008ca8",
-        "score": "0"
+        "score": "40"
       },
       "away": {
         "id": "22",
@@ -25,9 +25,9 @@
         "abbreviation": "POR",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
         "color": "e03a3e",
-        "score": "0"
+        "score": "37"
       },
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "completed": false,
       "venue": "Spectrum Center"
     },

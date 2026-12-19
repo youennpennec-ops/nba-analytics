@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-20T00:49:46.767757+01:00",
+  "updated_at": "2026-12-20T00:52:13.667061+01:00",
   "teams": [
     {
       "id": "1",
@@ -130,26 +130,26 @@
       "name": "Chicago Bulls",
       "players": [
         {
-          "id": "4395626",
-          "name": "Tre Jones",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-19T23:26Z",
-          "injury": null,
-          "side": null,
-          "return_date": null,
-          "comment": "Jones (illness) has been upgraded to probable ahead of Saturday's matchup with the Mavericks.",
-          "details": "Jones is trending toward suiting up for Saturday's game. He's averaging 12.1 points, 4.6 assists and 1.0 steals per game this season."
+          "id": "5242496",
+          "name": "Noa Essengue",
+          "status": "Out",
+          "updated_at": "2026-12-19T23:46Z",
+          "injury": "Pelvis",
+          "side": "Left",
+          "return_date": "2026-12-21",
+          "comment": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
+          "details": "Essengue will miss a second consecutive game due to a left pelvic contusion, and his next chance to suit up will arrive Monday in Miami. Patrick Williams, who's listed as probable due to a hamstring) injury, should continue earning additional opportunities off the bench if he's able to play."
         },
         {
-          "id": "2595516",
-          "name": "Norman Powell",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-19T19:47Z",
-          "injury": null,
-          "side": null,
-          "return_date": null,
-          "comment": "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.",
-          "details": "Powell recorded 24 points across 31 minutes in Friday's 111-107 win over the Spurs. However, he is under the weather, so he may not be on the floor for the second game of a back-to-back. If Powell is ruled out, Buddy Hield is the favorite to replace him in the starting lineup."
+          "id": "4397189",
+          "name": "Jalen Smith",
+          "status": "Out",
+          "updated_at": "2026-12-19T23:44Z",
+          "injury": "Calf",
+          "side": "Left",
+          "return_date": "2026-12-21",
+          "comment": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
+          "details": "Smith was doubtful to play due to soreness in his left calf, and he'll now officially be sidelined for the second night of Chicago's back-to-back set. Nic Claxton should earn the starting nod in Smith's absence, while Patrick Williams (hamstring), who's listed as probable, and Zach Collins will provide depth in the frontcourt off the bench."
         },
         {
           "id": "4431687",
@@ -161,28 +161,6 @@
           "return_date": "2026-12-19",
           "comment": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks.",
           "details": "A strained right hamstring caused Williams to appear on the injury report leading up to Saturday's contest, but it isn't expected to prevent him from playing."
-        },
-        {
-          "id": "4397189",
-          "name": "Jalen Smith",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-19T19:43Z",
-          "injury": "Calf",
-          "side": "Left",
-          "return_date": "2026-12-21",
-          "comment": "Smith (calf) is listed as doubtful for Saturday's game versus Dallas.",
-          "details": "Smith logged 28 minutes in Friday's 111-107 victory over the Spurs but is now expected to miss Saturday's meeting with the Mavericks due to calf tightness/soreness. If that happens, Nic Claxton would be in line to make his third start of the 2026-27 campaign."
-        },
-        {
-          "id": "5242496",
-          "name": "Noa Essengue",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-19T19:36Z",
-          "injury": "Pelvis",
-          "side": "Left",
-          "return_date": "2026-12-19",
-          "comment": "Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion.",
-          "details": "Essengue sat out the first half of this back-to-back set due to neck soreness, and a bruised pelvis now appears to be standing in the way of him playing Saturday. Patrick Williams could continue to receive increased minutes if Essengue is ruled out."
         },
         {
           "id": "4871145",
@@ -1149,7 +1127,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-19T23:38Z",
+          "updated_at": "2026-12-19T23:36Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-20",

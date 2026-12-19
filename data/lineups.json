@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-20T00:49:49.956051+01:00",
+  "updated_at": "2026-12-20T00:52:16.860487+01:00",
   "teams": [
     {
       "id": "1",
@@ -1726,8 +1726,8 @@
             "name": "Tre Jones",
             "position": "PG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T23:26Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4898010",
@@ -1744,8 +1744,8 @@
             "name": "Norman Powell",
             "position": "SG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T19:47Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "2990984",
@@ -1768,8 +1768,8 @@
             "name": "Tre Jones",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T23:26Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4683750",
@@ -1810,8 +1810,8 @@
             "name": "Norman Powell",
             "position": "SF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T19:47Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "2990984",
@@ -1827,7 +1827,7 @@
             "position": "SF",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T23:45Z"
+            "injury_updated_at": "2026-12-19T23:46Z"
           },
           {
             "id": "4848625",
@@ -1869,7 +1869,7 @@
             "position": "PF",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T23:45Z"
+            "injury_updated_at": "2026-12-19T23:46Z"
           },
           {
             "id": "4431687",
@@ -1893,7 +1893,7 @@
             "position": "PF",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T23:41Z"
+            "injury_updated_at": "2026-12-19T23:44Z"
           },
           {
             "id": "4066650",
@@ -1935,7 +1935,7 @@
             "position": "C",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T23:41Z"
+            "injury_updated_at": "2026-12-19T23:44Z"
           },
           {
             "id": "4278067",
@@ -1985,8 +1985,8 @@
           "name": "Norman Powell",
           "position": "SG",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-19T19:47Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4432822",
