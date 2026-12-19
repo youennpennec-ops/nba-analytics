@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-19T06:09:06.978290+01:00",
+  "updated_at": "2026-12-19T12:07:30.262683+01:00",
   "teams": [
     {
       "id": "1",
@@ -165,8 +165,8 @@
         {
           "id": "5242496",
           "name": "Noa Essengue",
-          "status": "Out",
-          "updated_at": "2026-12-18T23:48Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-19T04:59Z",
           "injury": "Neck",
           "side": null,
           "return_date": "2026-12-19",
@@ -322,17 +322,6 @@
           "return_date": "2026-12-19",
           "comment": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
           "details": "The trade that sent Dunn to Denver has not yet been finalized, but there's a decent chance all the paperwork will be in place by Saturday. Dunn will help fill minutes behind Jamal Murray, but as a reserve, it'll be tough for him to earn enough minutes to make a difference in fantasy leagues."
-        },
-        {
-          "id": "4592427",
-          "name": "Spencer Jones",
-          "status": "Out",
-          "updated_at": "2026-12-17T00:06Z",
-          "injury": "Thumb",
-          "side": "Left",
-          "return_date": "2026-12-23",
-          "comment": "Jones (thumb) has been ruled out for Thursday's game against the Hawks.",
-          "details": "Jones hasn't played since Nov. 29 due to a left thumb sprain and remains without a clear timetable to return. He can be considered week-to-week until Denver provides an update on his progress."
         }
       ]
     },
@@ -465,8 +454,8 @@
         {
           "id": "2991235",
           "name": "Steven Adams",
-          "status": "Out",
-          "updated_at": "2026-12-18T23:47Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-19T05:11Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-20",
@@ -530,6 +519,28 @@
       "name": "LA Clippers",
       "players": [
         {
+          "id": "4431690",
+          "name": "Zeke Nnaji",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-19T05:11Z",
+          "injury": "Not Injury Related",
+          "side": null,
+          "return_date": "2026-12-20",
+          "comment": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
+          "details": "With Nnaji recently acquired by the Clippers in a trade from Denver, his absence means he won't be available for a potential team debut Friday. He hadn't been part of a regular rotation role before the move, so his short-term fantasy impact remains limited."
+        },
+        {
+          "id": "3064290",
+          "name": "Aaron Gordon",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-19T05:11Z",
+          "injury": "Not Injury Related",
+          "side": null,
+          "return_date": "2026-12-20",
+          "comment": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
+          "details": "The 31-year-old veteran was having a down year in Denver, but perhaps with a change of scenery and some increased offensive opportunity, he'll be able to turn things around a bit in Los Angeles. With Gordon unavailable for Friday's game, expect more minutes for Kobe Sanders and Gradey Dick."
+        },
+        {
           "id": "3913176",
           "name": "Brandon Ingram",
           "status": "Day-To-Day",
@@ -550,28 +561,6 @@
           "return_date": "2026-12-20",
           "comment": "Jackson won't return to Friday's game against the Heat due to a head contusion, Tomer Azarly of ClutchPoints.com reports.",
           "details": "A Giannis Antetokounmpo elbow to the head will end Jackson's evening, and he'll finish with two points on 1-for-2 shooting over three minutes. For now, Jackson should be considered questionable for Sunday's game against the Pacers."
-        },
-        {
-          "id": "3064290",
-          "name": "Aaron Gordon",
-          "status": "Out",
-          "updated_at": "2026-12-18T22:43Z",
-          "injury": "Not Injury Related",
-          "side": null,
-          "return_date": "2026-12-20",
-          "comment": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
-          "details": "The 31-year-old veteran was having a down year in Denver, but perhaps with a change of scenery and some increased offensive opportunity, he'll be able to turn things around a bit in Los Angeles. With Gordon unavailable for Friday's game, expect more minutes for Kobe Sanders and Gradey Dick."
-        },
-        {
-          "id": "4431690",
-          "name": "Zeke Nnaji",
-          "status": "Out",
-          "updated_at": "2026-12-17T22:16Z",
-          "injury": "Not Injury Related",
-          "side": null,
-          "return_date": "2026-12-20",
-          "comment": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
-          "details": "With Nnaji recently acquired by the Clippers in a trade from Denver, his absence means he won't be available for a potential team debut Friday. He hadn't been part of a regular rotation role before the move, so his short-term fantasy impact remains limited."
         },
         {
           "id": "6580",
@@ -632,8 +621,8 @@
         {
           "id": "4593016",
           "name": "Quinten Post",
-          "status": "Out",
-          "updated_at": "2026-12-19T00:32Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-19T05:10Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-20",
@@ -713,26 +702,26 @@
       "name": "Miami Heat",
       "players": [
         {
-          "id": "4278053",
-          "name": "Davion Mitchell",
-          "status": "Out",
-          "updated_at": "2026-12-18T23:20Z",
-          "injury": "Hamstring",
-          "side": null,
-          "return_date": "2026-12-20",
-          "comment": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
-          "details": "The breakout point guard is missing his first outing of the campaign Friday. Rookie first-rounder Ryan Conwell stands out as a prime choice to replace Mitchell in the starting lineup."
-        },
-        {
           "id": "3059319",
           "name": "Andrew Wiggins",
-          "status": "Out",
-          "updated_at": "2026-12-18T18:06Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-19T05:12Z",
           "injury": "Personal",
           "side": null,
           "return_date": "2026-12-20",
           "comment": "Wiggins (personal) is out for Friday's game against the Clippers.",
           "details": "The veteran wing is away from the Heat for at least one contest for personal reasons. Nikola Jovic should see a rise in playing time in the frontcourt Friday."
+        },
+        {
+          "id": "4278053",
+          "name": "Davion Mitchell",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-19T05:12Z",
+          "injury": "Hamstring",
+          "side": null,
+          "return_date": "2026-12-20",
+          "comment": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
+          "details": "The breakout point guard is missing his first outing of the campaign Friday. Rookie first-rounder Ryan Conwell stands out as a prime choice to replace Mitchell in the starting lineup."
         }
       ]
     },
@@ -854,8 +843,8 @@
         {
           "id": "4576086",
           "name": "Bryce McGowens",
-          "status": "Out",
-          "updated_at": "2026-12-18T18:33Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-19T05:09Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-20",
@@ -1138,7 +1127,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-19T05:02Z",
+          "updated_at": "2026-12-19T10:01Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-20",
@@ -1259,8 +1248,8 @@
         {
           "id": "4594327",
           "name": "Keegan Murray",
-          "status": "Out",
-          "updated_at": "2026-12-17T22:52Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-19T05:09Z",
           "injury": "Ankle",
           "side": null,
           "return_date": "2026-12-20",
