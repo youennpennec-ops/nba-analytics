@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-19T18:55:22.220292+01:00",
+  "updated_at": "2026-12-19T20:06:36.899328+01:00",
   "teams": [
     {
       "id": "1",
@@ -138,12 +138,12 @@
           "id": "4433287",
           "name": "Brandon Miller",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-19T02:50Z",
+          "updated_at": "2026-12-19T18:26Z",
           "injury": "Head",
           "side": null,
           "return_date": "2026-12-19",
-          "comment": "Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), five rebounds and four assists across 16 minutes.",
-          "details": "Miller said at halftime that he didn't feel comfortable playing in the second half after getting hit in the head, per Rod Boone of The Charlotte Observer, so the Hornets kept him sidelined for the remainder of the game. Miller hasn't yet been formally diagnosed with a concussion, so his status will be worth monitoring leading up to Saturday's game versus Portland. Grant Williams may claim a spot in the starting lineup if Miller isn't able to play by then."
+          "comment": "Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers.",
+          "details": "Miller exited and didn't return to Friday's 121-109 win over the Thunder. However, he appears to have avoided a serious injury and is expected to play Saturday against Portland. If Miller suffers a setback and can't get on the floor, Grant Williams would be considered a favorite to replace him in the starting lineup."
         },
         {
           "id": "5061575",
@@ -1027,12 +1027,12 @@
           "id": "4277847",
           "name": "Wendell Carter Jr.",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-19T04:55Z",
+          "updated_at": "2026-12-19T18:22Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-19",
-          "comment": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
-          "details": "Carter will miss his first game of the season Friday, and for now, he should be considered questionable for Saturday's meeting in Atlanta. Carter's absence will open up minutes for Goga Bitadze, Nikola Vucevic and Tristan da Silva."
+          "comment": "Carter (ankle) is listed as questionable for Saturday's game in Atlanta.",
+          "details": "Carter didn't play Friday versus the Nets, marking his first absence of the 2026-27 campaign. He's in danger of missing a second consecutive contest. If that happens, Nikola Vucevic might remain in the starting lineup."
         },
         {
           "id": "5214637",
@@ -1127,7 +1127,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-19T17:01Z",
+          "updated_at": "2026-12-19T18:24Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-20",

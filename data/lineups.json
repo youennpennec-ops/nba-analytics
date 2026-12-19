@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-19T18:55:26.190272+01:00",
+  "updated_at": "2026-12-19T20:06:39.971633+01:00",
   "teams": [
     {
       "id": "1",
@@ -863,7 +863,7 @@
             "position": "PF",
             "rank": 1,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T04:55Z"
+            "injury_updated_at": "2026-12-19T18:22Z"
           },
           {
             "id": "4566434",
@@ -961,7 +961,7 @@
             "position": "C",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T04:55Z"
+            "injury_updated_at": "2026-12-19T18:22Z"
           },
           {
             "id": "4397204",
@@ -1012,7 +1012,7 @@
           "position": "PF",
           "rank": 1,
           "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-19T04:55Z"
+          "injury_updated_at": "2026-12-19T18:22Z"
         },
         {
           "id": "4348700",
@@ -1447,7 +1447,7 @@
             "position": "SG",
             "rank": 4,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T02:50Z"
+            "injury_updated_at": "2026-12-19T18:26Z"
           },
           {
             "id": "4395651",
@@ -1489,7 +1489,7 @@
             "position": "SF",
             "rank": 1,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T02:50Z"
+            "injury_updated_at": "2026-12-19T18:26Z"
           },
           {
             "id": "4066218",
@@ -1688,7 +1688,7 @@
           "position": "SF",
           "rank": 1,
           "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-19T02:50Z"
+          "injury_updated_at": "2026-12-19T18:26Z"
         },
         {
           "id": "4396971",
