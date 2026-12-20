@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-20T20:04:45.824643+01:00",
+  "updated_at": "2026-12-20T20:22:29.948851+01:00",
   "teams": [
     {
       "id": "1",
@@ -336,6 +336,17 @@
       "name": "Golden State Warriors",
       "players": [
         {
+          "id": "4997536",
+          "name": "Gui Santos",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-20T18:54Z",
+          "injury": "Pelvis",
+          "side": "Right",
+          "return_date": "2026-12-20",
+          "comment": "Santos (pelvis) has been upgraded to probable for Sunday's game against Milwaukee.",
+          "details": "Santos hasn't missed a game since Nov. 5 and is trending toward suiting up Sunday after initially drawing a questionable tag due to a pelvic contusion. He's started six straight games, averaging 11.5 points, 3.0 rebounds, 3.0 assists and 1.3 triples in 24.2 minutes per showing during that span."
+        },
+        {
           "id": "6589",
           "name": "Draymond Green",
           "status": "Out",
@@ -345,17 +356,6 @@
           "return_date": "2026-12-22",
           "comment": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
           "details": "Green will miss a second consecutive contest due to an abdominal injury, and the veteran big man's next chance to play will come Tuesday against Dallas. Charles Bassey will likely continue to start in Green's stead, while Al Horford could see an uptick in minutes off the bench."
-        },
-        {
-          "id": "4997536",
-          "name": "Gui Santos",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-19T23:13Z",
-          "injury": "Pelvis",
-          "side": "Right",
-          "return_date": "2026-12-20",
-          "comment": "Santos (pelvic contusion) is listed as questionable for Sunday's game versus Milwaukee.",
-          "details": "Santos was downgraded to questionable due to a right pelvic contusion. He's started the last six games for the Warriors, and with Stephen Curry (elbow) and De'Anthony Melton (knee) also questionable for Sunday, Will Richard, Gary Payton and LJ Cryer could all see a bump in minutes depending on who's available against the Bucks."
         },
         {
           "id": "4066436",
@@ -1121,7 +1121,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-20T18:57Z",
+          "updated_at": "2026-12-20T19:12Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-20",
@@ -1296,48 +1296,26 @@
       "name": "Toronto Raptors",
       "players": [
         {
-          "id": "4431893",
-          "name": "Jamison Battle",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-19T21:36Z",
-          "injury": "Back",
-          "side": null,
-          "return_date": "2026-12-20",
-          "comment": "Battle (back) is questionable for Sunday's game versus the Rockets.",
-          "details": "Battle is in danger of missing his third consecutive game Sunday, but we'll have a better idea on his status based on his activity level at shootaround. If Battle can't give it a go, Collin Murray-Boyles and Allen Graves will help pick up the slack."
-        },
-        {
           "id": "3134908",
           "name": "Jakob Poeltl",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-19T21:36Z",
+          "status": "Out",
+          "updated_at": "2026-12-20T19:10Z",
           "injury": "Oblique",
           "side": "Right",
-          "return_date": "2026-12-20",
-          "comment": "Poeltl (oblique) is listed as questionable for Sunday's game against the Rockets.",
-          "details": "Poeltl wasn't able to make it back into Friday's game against the Warriors after suffering an oblique strain, which may now also cost him Sunday's contest. Collin Murray-Boyles figures to enter the starting five if Poeltl can't play."
-        },
-        {
-          "id": "4432241",
-          "name": "Jamal Shead",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-19T21:31Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-20",
-          "comment": "Shead is questionable to play Saturday against the Rockets due to an illness.",
-          "details": "Shead is feeling under the weather and may not be able to give it a go Sunday. If he's forced to the sidelines, Malachi Smith would have the chance for some extended minutes."
+          "return_date": "2026-12-22",
+          "comment": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
+          "details": "Poeltl sustained an oblique strain in Friday's 115-112 victory over Golden State. His next opportunity to get on the floor will come Tuesday in Washington. With Trayce Jackson-Davis (ankle) sidelined, Collin Murray-Boyles will presumably handle the bulk of the minutes in the middle. The Raptors may also have to play smaller than usual, meaning Kyle Anderson might spend some time at the five."
         },
         {
           "id": "4433134",
           "name": "Scottie Barnes",
           "status": "Out",
-          "updated_at": "2026-12-19T21:29Z",
+          "updated_at": "2026-12-20T19:05Z",
           "injury": "Knee",
           "side": "Right",
           "return_date": "2026-12-28",
-          "comment": "Barnes (knee) is out for Sunday's tilt with the Rockets.",
-          "details": "This will be Barnes' second straight game on the sidelines, which could result in another start for Allen Graves and extended minutes for Collin Murray-Boyles. For now, Barnes should be considered questionable for Tuesday's matchup with the Wizards, the first game of a back-to-back set."
+          "comment": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
+          "details": "Barnes sustained the knee injury in Wednesday's loss to the Spurs and will remain sidelined until Dec. 28 against the Pelicans at the very earliest. With the star forward sidelined, Allen Graves, Jamal Shead and Collin Murray-Boyles are candidates for increased playing time."
         },
         {
           "id": "6450",

@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-20T20:04:53.262645+01:00",
+  "updated_at": "2026-12-20T20:22:37.303651+01:00",
   "teams": [
     {
       "id": "1",
@@ -2661,7 +2661,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-20T19:01Z"
+            "injury_updated_at": "2026-12-20T19:15Z"
           },
           {
             "id": "4278402",
@@ -2711,7 +2711,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-20T19:01Z"
+            "injury_updated_at": "2026-12-20T19:15Z"
           },
           {
             "id": "4278402",
@@ -2777,7 +2777,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-20T19:01Z"
+            "injury_updated_at": "2026-12-20T19:15Z"
           },
           {
             "id": "4888725",
@@ -4294,8 +4294,8 @@
             "name": "Tre Johnson",
             "position": "PG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T21:56Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T19:16Z"
           },
           {
             "id": "4845374",
@@ -4336,8 +4336,8 @@
             "name": "Tre Johnson",
             "position": "SG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T21:56Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T19:16Z"
           },
           {
             "id": "5144126",
@@ -4418,8 +4418,8 @@
             "name": "Tre Johnson",
             "position": "SF",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T21:56Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T19:16Z"
           },
           {
             "id": "4432907",
@@ -4640,8 +4640,8 @@
             "name": "Jamal Shead",
             "position": "PG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T21:31Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4433134",
@@ -4649,7 +4649,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T21:29Z"
+            "injury_updated_at": "2026-12-20T19:05Z"
           },
           {
             "id": "4684272",
@@ -4706,8 +4706,8 @@
             "name": "Jamal Shead",
             "position": "SG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T21:31Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4397784",
@@ -4764,8 +4764,8 @@
             "name": "Jamison Battle",
             "position": "SF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T21:36Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4684272",
@@ -4781,7 +4781,7 @@
             "position": "SF",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T21:29Z"
+            "injury_updated_at": "2026-12-20T19:05Z"
           },
           {
             "id": "2993874",
@@ -4792,18 +4792,10 @@
             "injury_updated_at": null
           },
           {
-            "id": "4411057",
-            "name": "Kevin McCullar Jr.",
-            "position": "SF",
-            "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-17T16:15Z"
-          },
-          {
             "id": "6450",
             "name": "Kawhi Leonard",
             "position": "SF",
-            "rank": 8,
+            "rank": 7,
             "status": "Out",
             "injury_updated_at": "2026-12-17T19:26Z"
           }
@@ -4815,15 +4807,15 @@
             "position": "PF",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T21:29Z"
+            "injury_updated_at": "2026-12-20T19:05Z"
           },
           {
             "id": "4431893",
             "name": "Jamison Battle",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T21:36Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5093267",
@@ -4864,8 +4856,8 @@
             "name": "Jakob Poeltl",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T21:36Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T19:10Z"
           },
           {
             "id": "5093267",
@@ -4888,8 +4880,8 @@
             "name": "Jamison Battle",
             "position": "C",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T21:36Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432586",
@@ -4931,16 +4923,16 @@
           "name": "Jamison Battle",
           "position": "PF",
           "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-19T21:36Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
-          "id": "3134908",
-          "name": "Jakob Poeltl",
+          "id": "5093267",
+          "name": "Collin Murray-Boyles",
           "position": "C",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-19T21:36Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -5070,8 +5062,8 @@
             "name": "Olivier-Maxence Prosper",
             "position": "SF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-20T19:21Z"
           },
           {
             "id": "4433083",
@@ -5152,8 +5144,8 @@
             "name": "Olivier-Maxence Prosper",
             "position": "PF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-20T19:21Z"
           },
           {
             "id": "4432810",
@@ -5242,8 +5234,8 @@
             "name": "Olivier-Maxence Prosper",
             "position": "C",
             "rank": 6,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-20T19:21Z"
           },
           {
             "id": "5041935",
