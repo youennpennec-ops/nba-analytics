@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-20T00:52:16.860487+01:00",
+  "updated_at": "2026-12-20T05:57:04.447157+01:00",
   "teams": [
     {
       "id": "1",
@@ -432,8 +432,8 @@
             "name": "Matisse Thybulle",
             "position": "SG",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T20:14Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T00:41Z"
           },
           {
             "id": "4592691",
@@ -482,8 +482,8 @@
             "name": "Matisse Thybulle",
             "position": "SF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T20:14Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T00:41Z"
           },
           {
             "id": "4433137",
@@ -522,8 +522,8 @@
             "name": "Adou Thiero",
             "position": "SF",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T20:17Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T00:37Z"
           },
           {
             "id": "4868423",
@@ -564,8 +564,8 @@
             "name": "Adou Thiero",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T20:17Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T00:37Z"
           },
           {
             "id": "4278077",
@@ -596,8 +596,8 @@
             "name": "Matisse Thybulle",
             "position": "PF",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T20:14Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T00:41Z"
           },
           {
             "id": "4433599",
@@ -669,12 +669,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "3907498",
-          "name": "Matisse Thybulle",
+          "id": "4433137",
+          "name": "Ziaire Williams",
           "position": "SF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-19T20:14Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4592691",
@@ -944,8 +944,8 @@
             "name": "Goga Bitadze",
             "position": "C",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T02:47Z"
           },
           {
             "id": "6478",
@@ -1015,10 +1015,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "4348700",
-          "name": "Goga Bitadze",
+          "id": "6478",
+          "name": "Nikola Vucevic",
           "position": "C",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         }
@@ -1718,8 +1718,8 @@
             "name": "Josh Giddey",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T19:36Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4395626",
@@ -1802,8 +1802,8 @@
             "name": "Patrick Williams",
             "position": "SF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T19:44Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "2595516",
@@ -1876,8 +1876,8 @@
             "name": "Patrick Williams",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T19:44Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4848625",
@@ -1977,8 +1977,8 @@
           "name": "Josh Giddey",
           "position": "PG",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-19T19:36Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "2595516",

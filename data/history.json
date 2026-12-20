@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-20T00:52:10.940120+01:00",
+  "updated_at": "2026-12-20T05:56:53.797872+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -87,7 +87,7 @@
     "2026-12-20"
   ],
   "failed_dates": [],
-  "total_games": 411,
+  "total_games": 415,
   "games": [
     {
       "id": "401909088",
@@ -11630,6 +11630,120 @@
       },
       "total_points": 218,
       "margin": -4
+    },
+    {
+      "id": "401910145",
+      "date_utc": "2026-12-19T23:00Z",
+      "home": {
+        "id": "30",
+        "name": "Charlotte Hornets",
+        "score": 108,
+        "periods": [
+          20.0,
+          36.0,
+          27.0,
+          23.0,
+          2.0
+        ]
+      },
+      "away": {
+        "id": "22",
+        "name": "Portland Trail Blazers",
+        "score": 119,
+        "periods": [
+          26.0,
+          23.0,
+          32.0,
+          25.0,
+          13.0
+        ]
+      },
+      "total_points": 227,
+      "margin": -11
+    },
+    {
+      "id": "401910146",
+      "date_utc": "2026-12-20T00:00Z",
+      "home": {
+        "id": "1",
+        "name": "Atlanta Hawks",
+        "score": 99,
+        "periods": [
+          18.0,
+          39.0,
+          20.0,
+          22.0
+        ]
+      },
+      "away": {
+        "id": "19",
+        "name": "Orlando Magic",
+        "score": 91,
+        "periods": [
+          22.0,
+          28.0,
+          21.0,
+          20.0
+        ]
+      },
+      "total_points": 190,
+      "margin": 8
+    },
+    {
+      "id": "401910147",
+      "date_utc": "2026-12-20T01:00Z",
+      "home": {
+        "id": "6",
+        "name": "Dallas Mavericks",
+        "score": 128,
+        "periods": [
+          33.0,
+          27.0,
+          30.0,
+          38.0
+        ]
+      },
+      "away": {
+        "id": "4",
+        "name": "Chicago Bulls",
+        "score": 107,
+        "periods": [
+          19.0,
+          26.0,
+          31.0,
+          31.0
+        ]
+      },
+      "total_points": 235,
+      "margin": 21
+    },
+    {
+      "id": "401910148",
+      "date_utc": "2026-12-20T02:00Z",
+      "home": {
+        "id": "7",
+        "name": "Denver Nuggets",
+        "score": 106,
+        "periods": [
+          34.0,
+          26.0,
+          26.0,
+          20.0
+        ]
+      },
+      "away": {
+        "id": "13",
+        "name": "Los Angeles Lakers",
+        "score": 114,
+        "periods": [
+          26.0,
+          35.0,
+          23.0,
+          30.0
+        ]
+      },
+      "total_points": 220,
+      "margin": -8
     }
   ]
 }
