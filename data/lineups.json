@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-20T14:09:44.235489+01:00",
+  "updated_at": "2026-12-20T15:54:21.698791+01:00",
   "teams": [
     {
       "id": "1",
@@ -2661,7 +2661,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-20T13:01Z"
+            "injury_updated_at": "2026-12-20T14:47Z"
           },
           {
             "id": "4278402",
@@ -2711,7 +2711,7 @@
             "position": "SG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-20T13:01Z"
+            "injury_updated_at": "2026-12-20T14:47Z"
           },
           {
             "id": "4278402",
@@ -2777,7 +2777,7 @@
             "position": "SF",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-20T13:01Z"
+            "injury_updated_at": "2026-12-20T14:47Z"
           },
           {
             "id": "4888725",

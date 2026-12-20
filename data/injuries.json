@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-20T14:09:34.191917+01:00",
+  "updated_at": "2026-12-20T15:54:14.249740+01:00",
   "teams": [
     {
       "id": "1",
@@ -658,7 +658,7 @@
           "updated_at": "2026-12-15T15:22Z",
           "injury": "Toe",
           "side": "Right",
-          "return_date": "2026-12-19",
+          "return_date": "2026-12-21",
           "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
           "details": "Isaiah Stewart will replace Lovering in the first unit for Tuesday's game. As a reserve this season, Lovering is averaging 1.3 rebounds in 7.6 minutes per game."
         },
@@ -1127,7 +1127,7 @@
           "id": "3913174",
           "name": "Luke Kennard",
           "status": "Out",
-          "updated_at": "2026-12-20T12:00Z",
+          "updated_at": "2026-12-20T14:41Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-20",
