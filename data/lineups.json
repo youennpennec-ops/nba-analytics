@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-21T17:45:54.210700+01:00",
+  "updated_at": "2026-12-21T22:03:17.728154+01:00",
   "teams": [
     {
       "id": "11",
@@ -358,8 +358,8 @@
             "name": "Darius Garland",
             "position": "PG",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T20:33Z"
           },
           {
             "id": "5254165",
@@ -524,8 +524,8 @@
             "name": "Aaron Gordon",
             "position": "PF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-20T01:25Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4702352",
@@ -582,16 +582,16 @@
             "name": "Isaiah Jackson",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T04:33Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T20:38Z"
           },
           {
             "id": "5108024",
             "name": "Yanic Konan Niederhauser",
             "position": "C",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-20T20:33Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5075626",
@@ -613,10 +613,10 @@
       },
       "lineup": [
         {
-          "id": "4396907",
-          "name": "Darius Garland",
+          "id": "5254165",
+          "name": "Keaton Wagler",
           "position": "PG",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         },
@@ -637,10 +637,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "4702352",
-          "name": "Kobe Sanders",
+          "id": "3064290",
+          "name": "Aaron Gordon",
           "position": "PF",
-          "rank": 2,
+          "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
@@ -1103,7 +1103,7 @@
             "position": "SF",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:22Z"
+            "injury_updated_at": "2026-12-21T18:04Z"
           },
           {
             "id": "6475",
@@ -1177,7 +1177,7 @@
             "position": "PF",
             "rank": 4,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:22Z"
+            "injury_updated_at": "2026-12-21T18:04Z"
           },
           {
             "id": "3899664",
@@ -1316,8 +1316,8 @@
             "name": "Caris LeVert",
             "position": "PG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:27Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T19:33Z"
           },
           {
             "id": "5214640",
@@ -1350,8 +1350,8 @@
             "name": "Tyler Herro",
             "position": "SG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:27Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T19:18Z"
           },
           {
             "id": "4397475",
@@ -1382,8 +1382,8 @@
             "name": "Caris LeVert",
             "position": "SG",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:27Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T19:33Z"
           },
           {
             "id": "4277843",
@@ -1417,23 +1417,23 @@
             "position": "SF",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T22:44Z"
+            "injury_updated_at": "2026-12-21T19:22Z"
           },
           {
             "id": "5164559",
             "name": "Nate Ament",
             "position": "SF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-20T18:06Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "2991043",
             "name": "Caris LeVert",
             "position": "SF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:27Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T19:33Z"
           },
           {
             "id": "4997526",
@@ -1482,8 +1482,8 @@
             "name": "Kyle Kuzma",
             "position": "PF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T19:30Z"
           },
           {
             "id": "4997526",
@@ -1498,8 +1498,8 @@
             "name": "Nate Ament",
             "position": "PF",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-20T18:06Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5105623",
@@ -1595,26 +1595,26 @@
           "injury_updated_at": null
         },
         {
-          "id": "4395725",
-          "name": "Tyler Herro",
+          "id": "4397475",
+          "name": "AJ Green",
           "position": "SG",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-21T15:27Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
-          "id": "2991043",
-          "name": "Caris LeVert",
+          "id": "5164559",
+          "name": "Nate Ament",
           "position": "SF",
-          "rank": 3,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-21T15:27Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
-          "id": "3134907",
-          "name": "Kyle Kuzma",
+          "id": "4997526",
+          "name": "Ousmane Dieng",
           "position": "PF",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         },
@@ -1654,8 +1654,8 @@
             "name": "Bones Hyland",
             "position": "PG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-20T22:57Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T18:30Z"
           },
           {
             "id": "4592979",
@@ -1704,8 +1704,8 @@
             "name": "Bones Hyland",
             "position": "SG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-20T22:57Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T18:30Z"
           },
           {
             "id": "4432847",
@@ -1968,8 +1968,8 @@
             "name": "Mikel Brown Jr.",
             "position": "PG",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T18:20Z"
           },
           {
             "id": "4277956",
@@ -1984,8 +1984,8 @@
             "name": "Egor Demin",
             "position": "PG",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-21T18:32Z"
           },
           {
             "id": "4702177",
@@ -2018,16 +2018,16 @@
             "name": "Trey Murphy III",
             "position": "SG",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T18:18Z"
           },
           {
             "id": "5175643",
             "name": "Egor Demin",
             "position": "SG",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-21T18:32Z"
           },
           {
             "id": "4277956",
@@ -2050,8 +2050,8 @@
             "name": "Mikel Brown Jr.",
             "position": "SG",
             "rank": 5,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T18:20Z"
           },
           {
             "id": "5037873",
@@ -2100,8 +2100,8 @@
             "name": "Trey Murphy III",
             "position": "SF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T18:18Z"
           },
           {
             "id": "4687718",
@@ -2166,8 +2166,8 @@
             "name": "Trey Murphy III",
             "position": "PF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T18:18Z"
           },
           {
             "id": "4687718",
@@ -2208,8 +2208,8 @@
             "name": "Day'Ron Sharpe",
             "position": "C",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-21T18:27Z"
           },
           {
             "id": "4702670",
@@ -2255,20 +2255,20 @@
       },
       "lineup": [
         {
-          "id": "5101761",
-          "name": "Mikel Brown Jr.",
+          "id": "4277956",
+          "name": "Jordan Poole",
           "position": "PG",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "4397688",
-          "name": "Trey Murphy III",
+          "id": "5175643",
+          "name": "Egor Demin",
           "position": "SG",
-          "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 2,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-21T18:32Z"
         },
         {
           "id": "5107173",
@@ -2291,8 +2291,8 @@
           "name": "Day'Ron Sharpe",
           "position": "C",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-21T18:27Z"
         }
       ],
       "status": "estimated"
@@ -3024,8 +3024,8 @@
             "name": "Rayan Rupert",
             "position": "SG",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-20T22:18Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T17:50Z"
           },
           {
             "id": "4433144",
@@ -3090,8 +3090,8 @@
             "name": "Rayan Rupert",
             "position": "SF",
             "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-20T22:18Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T17:50Z"
           }
         ],
         "pf": [
@@ -3148,8 +3148,8 @@
             "name": "Rayan Rupert",
             "position": "PF",
             "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-20T22:18Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T17:50Z"
           }
         ],
         "c": [
@@ -3265,7 +3265,7 @@
             "position": "PG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T23:55Z"
+            "injury_updated_at": "2026-12-21T19:36Z"
           },
           {
             "id": "3913174",
@@ -3339,7 +3339,7 @@
             "position": "SG",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T23:55Z"
+            "injury_updated_at": "2026-12-21T19:36Z"
           },
           {
             "id": "3907497",
@@ -3372,8 +3372,8 @@
             "name": "Dillon Brooks",
             "position": "SF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:20Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T19:23Z"
           },
           {
             "id": "4278402",
@@ -3430,8 +3430,8 @@
             "name": "Dillon Brooks",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:20Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T19:23Z"
           },
           {
             "id": "4278402",
@@ -3447,7 +3447,7 @@
             "position": "PF",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T23:57Z"
+            "injury_updated_at": "2026-12-21T19:37Z"
           },
           {
             "id": "5105977",
@@ -3513,7 +3513,7 @@
             "position": "C",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T23:57Z"
+            "injury_updated_at": "2026-12-21T19:37Z"
           },
           {
             "id": "5105977",
@@ -3551,12 +3551,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "3155526",
-          "name": "Dillon Brooks",
+          "id": "4278402",
+          "name": "Jordan Goodwin",
           "position": "SF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-21T15:20Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4066383",
@@ -4064,8 +4064,8 @@
             "name": "Keegan Murray",
             "position": "SF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:22Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T17:51Z"
           },
           {
             "id": "4395650",
@@ -4106,8 +4106,8 @@
             "name": "Keegan Murray",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:22Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T17:51Z"
           },
           {
             "id": "4431679",
@@ -4251,12 +4251,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4594327",
-          "name": "Keegan Murray",
+          "id": "4431679",
+          "name": "Precious Achiuwa",
           "position": "PF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-21T15:22Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "3155942",
@@ -4402,8 +4402,8 @@
             "name": "Devin Vassell",
             "position": "SF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T18:02Z"
           },
           {
             "id": "4713010",
@@ -4428,8 +4428,8 @@
             "name": "Devin Vassell",
             "position": "PF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T18:02Z"
           },
           {
             "id": "6440",
@@ -4502,8 +4502,8 @@
             "name": "Victor Wembanyama",
             "position": "C",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T18:00Z"
           },
           {
             "id": "3064560",
@@ -4557,18 +4557,18 @@
           "injury_updated_at": null
         },
         {
-          "id": "4395630",
-          "name": "Devin Vassell",
+          "id": "6440",
+          "name": "Tobias Harris",
           "position": "PF",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "5104157",
-          "name": "Victor Wembanyama",
+          "id": "3064560",
+          "name": "Luke Kornet",
           "position": "C",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         }
@@ -4733,7 +4733,7 @@
             "position": "SF",
             "rank": 8,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T23:30Z"
+            "injury_updated_at": "2026-12-21T19:11Z"
           },
           {
             "id": "4683934",
@@ -4759,7 +4759,7 @@
             "position": "PF",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-20T16:03Z"
+            "injury_updated_at": "2026-12-21T19:18Z"
           },
           {
             "id": "4594326",
@@ -4798,8 +4798,8 @@
             "name": "Isaiah Stewart",
             "position": "PF",
             "rank": 6,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-21T19:06Z"
           },
           {
             "id": "5112087",
@@ -4815,7 +4815,7 @@
             "position": "PF",
             "rank": 8,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T23:30Z"
+            "injury_updated_at": "2026-12-21T19:11Z"
           },
           {
             "id": "5105550",
@@ -4840,30 +4840,22 @@
             "name": "Isaiah Stewart",
             "position": "C",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
-          },
-          {
-            "id": "4596528",
-            "name": "Lawson Lovering",
-            "position": "C",
-            "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-15T15:22Z"
+            "injury_updated_at": "2026-12-21T19:06Z"
           },
           {
             "id": "4593016",
             "name": "Quinten Post",
             "position": "C",
-            "rank": 4,
+            "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-19T23:29Z"
+            "injury_updated_at": "2026-12-21T19:08Z"
           },
           {
             "id": "4684806",
             "name": "Taylor Hendricks",
             "position": "C",
-            "rank": 5,
+            "rank": 4,
             "status": null,
             "injury_updated_at": null
           },
@@ -4871,7 +4863,7 @@
             "id": "4595400",
             "name": "Olivier-Maxence Prosper",
             "position": "C",
-            "rank": 6,
+            "rank": 5,
             "status": null,
             "injury_updated_at": null
           },
@@ -4879,9 +4871,9 @@
             "id": "5041935",
             "name": "Cameron Boozer",
             "position": "C",
-            "rank": 7,
+            "rank": 6,
             "status": "Out",
-            "injury_updated_at": "2026-12-20T16:03Z"
+            "injury_updated_at": "2026-12-21T19:18Z"
           }
         ]
       },
@@ -5038,8 +5030,8 @@
             "name": "Michael Porter Jr.",
             "position": "SF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-21T18:24Z"
           },
           {
             "id": "4277813",
@@ -5097,7 +5089,7 @@
             "position": "PF",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:24Z"
+            "injury_updated_at": "2026-12-21T18:25Z"
           },
           {
             "id": "4869780",
@@ -5120,8 +5112,8 @@
             "name": "Michael Porter Jr.",
             "position": "PF",
             "rank": 5,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-21T18:24Z"
           },
           {
             "id": "4277813",
@@ -5187,7 +5179,7 @@
             "position": "C",
             "rank": 4,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:24Z"
+            "injury_updated_at": "2026-12-21T18:25Z"
           },
           {
             "id": "4395628",
@@ -5245,8 +5237,8 @@
           "name": "Michael Porter Jr.",
           "position": "SF",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-21T18:24Z"
         },
         {
           "id": "4395628",
@@ -6004,8 +5996,8 @@
             "name": "Peyton Watson",
             "position": "SF",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-21T17:35Z"
           },
           {
             "id": "5041951",
@@ -6094,8 +6086,8 @@
             "name": "Peyton Watson",
             "position": "PF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-21T17:35Z"
           },
           {
             "id": "5106268",
