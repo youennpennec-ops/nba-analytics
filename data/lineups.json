@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-20T23:19:11.882796+01:00",
+  "updated_at": "2026-12-21T01:23:38.341543+01:00",
   "teams": [
     {
       "id": "1",
@@ -1440,8 +1440,8 @@
             "name": "Andrew Wiggins",
             "position": "SF",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T22:18Z"
           },
           {
             "id": "6475",
@@ -1514,8 +1514,8 @@
             "name": "Andrew Wiggins",
             "position": "PF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T22:18Z"
           },
           {
             "id": "3899664",
@@ -1688,8 +1688,8 @@
             "name": "Tyler Herro",
             "position": "SG",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T00:06Z"
           },
           {
             "id": "4397475",
@@ -1933,10 +1933,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "4395725",
-          "name": "Tyler Herro",
+          "id": "4397475",
+          "name": "AJ Green",
           "position": "SG",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         },
@@ -2554,8 +2554,8 @@
             "name": "Neemias Queta",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T21:21Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T23:18Z"
           },
           {
             "id": "4351852",
@@ -2625,12 +2625,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4397424",
-          "name": "Neemias Queta",
+          "id": "4351852",
+          "name": "Mitchell Robinson",
           "position": "C",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-19T21:21Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -3824,8 +3824,8 @@
             "name": "Jaylin Williams",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T22:52Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T22:34Z"
           },
           {
             "id": "3133626",
@@ -3890,8 +3890,8 @@
             "name": "Jaylin Williams",
             "position": "C",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T22:52Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T22:34Z"
           },
           {
             "id": "3133626",
@@ -5308,8 +5308,8 @@
             "name": "Bryce McGowens",
             "position": "PG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T22:23Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4437244",
@@ -5358,8 +5358,8 @@
             "name": "Bryce McGowens",
             "position": "SG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T22:23Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4683634",
@@ -5424,8 +5424,8 @@
             "name": "Bryce McGowens",
             "position": "SF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T22:23Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4703115",
@@ -5458,8 +5458,8 @@
             "name": "Trendon Watford",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T22:23Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T22:31Z"
           },
           {
             "id": "4869780",
@@ -5548,8 +5548,8 @@
             "name": "Trendon Watford",
             "position": "C",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T22:23Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-20T22:31Z"
           },
           {
             "id": "4395628",
@@ -6084,8 +6084,8 @@
             "name": "Javonte Green",
             "position": "SF",
             "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-19T22:36Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4700852",
@@ -6134,8 +6134,8 @@
             "name": "Javonte Green",
             "position": "PF",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-19T22:36Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5107818",
@@ -6168,8 +6168,8 @@
             "name": "Paul Reed",
             "position": "C",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-19T22:32Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4397882",
@@ -6239,10 +6239,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "4397882",
-          "name": "Tolu Smith",
+          "id": "4278562",
+          "name": "Paul Reed",
           "position": "C",
-          "rank": 3,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         }
@@ -6258,8 +6258,8 @@
             "name": "Stephen Curry",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T22:59Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4397040",
@@ -6274,8 +6274,8 @@
             "name": "De'Anthony Melton",
             "position": "PG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T23:09Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T00:19Z"
           },
           {
             "id": "4709138",
@@ -6316,8 +6316,8 @@
             "name": "De'Anthony Melton",
             "position": "SG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-19T23:09Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T00:19Z"
           },
           {
             "id": "3134903",
@@ -6549,8 +6549,8 @@
           "name": "Stephen Curry",
           "position": "PG",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-19T22:59Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4709138",
