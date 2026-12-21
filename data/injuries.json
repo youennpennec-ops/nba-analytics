@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-21T02:23:14.096117+01:00",
+  "updated_at": "2026-12-21T11:30:25.964959+01:00",
   "teams": [
     {
       "id": "1",
@@ -276,8 +276,8 @@
           "injury": "Thumb",
           "side": "Right",
           "return_date": "2026-12-23",
-          "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
-          "details": "Brazile flirted with a double-double while starting Thursday's game against the Hawks, posting 11 points and nine rebounds, but his thumb will keep him from building momentum. His next chance to play will come Monday against the Clippers."
+          "comment": "Brazile (thumb) is out for Monday's game against the Clippers.",
+          "details": "Brazile will miss a second straight game due to a right thumb sprain. His next chance to suit up comes Wednesday against the Lakers."
         }
       ]
     },
@@ -416,24 +416,13 @@
         {
           "id": "5105854",
           "name": "Braden Smith",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-20T01:08Z",
+          "status": "Out",
+          "updated_at": "2026-12-21T02:55Z",
           "injury": "Shoulder",
           "side": "Right",
-          "return_date": "2026-12-20",
-          "comment": "Smith (shoulder) is listed as questionable for Sunday's game against the Clippers.",
-          "details": "Smith is dealing with a right shoulder strain, putting his status for Sunday's road tilt against the Clippers in jeopardy. If he's unable to play, Andrew Nembhard and T.J. McConnell would be tasked with handling the playmaking duties for Indiana."
-        },
-        {
-          "id": "5157066",
-          "name": "Johnny Furphy",
-          "status": "Out",
-          "updated_at": "2026-12-20T01:05Z",
-          "injury": "Knee",
-          "side": null,
-          "return_date": "2026-12-20",
-          "comment": "Furphy (reconditioning) is listed as questionable for Sunday's game against the Clippers.",
-          "details": "Furphy is questionable to make his season debut on Sunday as he continues to ramp up in his recovery from a torn ACL in February. If he's unable to suit up, his next chance to do so will come Monday against the Lakers."
+          "return_date": "2026-12-21",
+          "comment": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
+          "details": "Smith was listed on the injury report because of a shoulder issue, though the latest update doesn't mention it. Regardless, Andrew Nembhard and T.J. McConnell will handle most of the minutes at the one. Jalen Slawson will enter the starting lineup for the second time this season."
         },
         {
           "id": "4396993",
@@ -475,6 +464,17 @@
       "name": "LA Clippers",
       "players": [
         {
+          "id": "4432170",
+          "name": "Isaiah Jackson",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T04:33Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-21",
+          "comment": "Jackson will not return to Sunday's game against the Pacers due to an illness, Tomer Azarly of ClutchPoints.com reports.",
+          "details": "Jackson concludes the contest with three rebounds, two steals and a block across eight minutes. His status for Monday's game against the Nuggets is now in question."
+        },
+        {
           "id": "5108024",
           "name": "Yanic Konan Niederhauser",
           "status": "Out",
@@ -484,28 +484,6 @@
           "return_date": "2026-12-21",
           "comment": "Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports.",
           "details": "Niederhauser was initially listed as questionable but has since been downgraded for the first game of a back-to-back for the Clippers. However, with Isaiah Jackson (head) upgraded to probable, Niederhauser's absence won't be as massive of a blow to the rotation."
-        },
-        {
-          "id": "3913176",
-          "name": "Brandon Ingram",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-20T20:27Z",
-          "injury": "Head",
-          "side": null,
-          "return_date": "2026-12-20",
-          "comment": "Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports.",
-          "details": "Ingram was injured in Friday's 117-106 loss to Miami and didn't return. He was initially listed as questionable for Sunday's meeting with the Pacers, though it seems as if he will be cleared to suit up for that contest. Ingram has appeared in 10 regular-season games for the Clippers, averaging 16.7 points, 5.2 rebounds and 4.6 assists over 29.7 minutes per outing."
-        },
-        {
-          "id": "4432170",
-          "name": "Isaiah Jackson",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-20T20:26Z",
-          "injury": "Head",
-          "side": null,
-          "return_date": "2026-12-20",
-          "comment": "Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports.",
-          "details": "The big man sustained a head contusion in Friday's loss to the Heat but is trending in the right direction Sunday. With Yanic Konan Niederhauser (toe) sidelined, Jackson would likely see increased burn if he's cleared to play."
         },
         {
           "id": "3064290",
@@ -547,48 +525,26 @@
       "name": "Los Angeles Lakers",
       "players": [
         {
-          "id": "5060631",
-          "name": "Adou Thiero",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-20T15:30Z",
-          "injury": "Face",
-          "side": null,
-          "return_date": "2026-12-21",
-          "comment": "Thiero (face) is out for Saturday's game against the Nuggets.",
-          "details": "With Thiero unavailable, Jarred Vanderbilt might be able to get into the rotation. Theiro's next chance to play will come Monday against the Pacers."
-        },
-        {
           "id": "3907498",
           "name": "Matisse Thybulle",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-20T15:29Z",
+          "updated_at": "2026-12-21T01:20Z",
           "injury": "Knee",
           "side": "Right",
           "return_date": "2026-12-21",
-          "comment": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
-          "details": "Thybulle was initially listed as questionable following an early exit from Friday's win over Minnesota, but he's officially been downgraded to out and will miss his first game of the season due to a right knee contusion. Ziaire Williams, Sandro Mamukelashvili and Jarred Vanderbilt could all see a boost in playing time, especially considering Adou Thiero (orbital contusion) is also sidelined for Saturday's road tilt on the second leg of a back-to-back for the Lakers."
+          "comment": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+          "details": "Thybulle could miss a second straight game due to a right knee contusion. Ziaire Williams and Sandro Mamukelashvili could see extra minutes if Thybulle is unavailable."
         },
         {
-          "id": "3945274",
-          "name": "Luka Doncic",
+          "id": "5060631",
+          "name": "Adou Thiero",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-20T15:29Z",
-          "injury": null,
-          "side": null,
-          "return_date": null,
-          "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
-          "details": "Doncic has given the Lakers 42 points in each of his last two appearances, but a bruised calf will keep him from playing in the second half of this back-to-back set. Collin Sexton and Quentin Grimes should see additional minutes as a result; meanwhile, Austin Reaves figures to take over as the main playmaker."
-        },
-        {
-          "id": "4683774",
-          "name": "Bronny James",
-          "status": "Out",
-          "updated_at": "2026-12-19T20:13Z",
-          "injury": "Illness",
+          "updated_at": "2026-12-21T01:16Z",
+          "injury": "Face",
           "side": null,
           "return_date": "2026-12-21",
-          "comment": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
-          "details": "This will be James' fourth straight game on the inactive list due to an illness. His next chance to play will come Monday against the Pacers."
+          "comment": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+          "details": "Thiero could miss a second straight game due to a left orbital contusion. Ziaire Williams and Jarred Vanderbilt could see extra minutes if Thiero is unavailable."
         }
       ]
     },
@@ -858,7 +814,7 @@
           "updated_at": "2026-12-16T17:28Z",
           "injury": "Knee",
           "side": "Right",
-          "return_date": "2026-12-20",
+          "return_date": "2026-12-21",
           "comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
           "details": "Johnson is now available for the Pelicans' upcoming contests, coming off a nine-point and four-assist G League performance against the Mexico City Capitanes. The guard has failed to see meaningful action at the NBA level this season, serving as a second-unit option in all of his seven outings, so playing time is still far from guaranteed in the short term."
         }
@@ -1185,6 +1141,17 @@
       "name": "Portland Trail Blazers",
       "players": [
         {
+          "id": "3995",
+          "name": "Jrue Holiday",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T01:34Z",
+          "injury": "Shoulder",
+          "side": "Left",
+          "return_date": "2026-12-21",
+          "comment": "Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.",
+          "details": "Holiday returned to the lineup Saturday after missing five games with a shoulder injury. That same shoulder now has his status in question for Monday. If he is unavailable, Scoot Henderson and Sidy Cissoko could see extra minutes."
+        },
+        {
           "id": "6606",
           "name": "Damian Lillard",
           "status": "Out",
@@ -1251,17 +1218,6 @@
       "id": "24",
       "name": "San Antonio Spurs",
       "players": [
-        {
-          "id": "6440",
-          "name": "Tobias Harris",
-          "status": "Out",
-          "updated_at": "2026-12-20T00:07Z",
-          "injury": "Calf",
-          "side": "Left",
-          "return_date": "2026-12-21",
-          "comment": "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports.",
-          "details": "Harris logged 23 minutes during Friday's loss to Chicago, and he'll now sit out Sunday's road tilt in New Orleans due to left calf injury management. It's worth noting that Sunday is the first leg of a back-to-back set for the Spurs, so Harris could potentially return to the court Monday versus Milwaukee. Carter Bryant and Harrison Barnes could see additional minutes off the bench due to Harris being sidelined."
-        },
         {
           "id": "5101845",
           "name": "Jayden Quaintance",

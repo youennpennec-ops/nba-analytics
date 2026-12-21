@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-21T01:23:24.256658+01:00",
+  "updated_at": "2026-12-21T11:30:15.572969+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -88,7 +88,7 @@
     "2026-12-21"
   ],
   "failed_dates": [],
-  "total_games": 418,
+  "total_games": 425,
   "games": [
     {
       "id": "401909088",
@@ -11829,6 +11829,202 @@
       },
       "total_points": 201,
       "margin": -9
+    },
+    {
+      "id": "401910152",
+      "date_utc": "2026-12-20T23:00Z",
+      "home": {
+        "id": "5",
+        "name": "Cleveland Cavaliers",
+        "score": 119,
+        "periods": [
+          25.0,
+          40.0,
+          23.0,
+          31.0
+        ]
+      },
+      "away": {
+        "id": "26",
+        "name": "Utah Jazz",
+        "score": 115,
+        "periods": [
+          33.0,
+          29.0,
+          28.0,
+          25.0
+        ]
+      },
+      "total_points": 234,
+      "margin": 4
+    },
+    {
+      "id": "401910153",
+      "date_utc": "2026-12-20T23:00Z",
+      "home": {
+        "id": "14",
+        "name": "Miami Heat",
+        "score": 119,
+        "periods": [
+          36.0,
+          30.0,
+          29.0,
+          24.0
+        ]
+      },
+      "away": {
+        "id": "23",
+        "name": "Sacramento Kings",
+        "score": 107,
+        "periods": [
+          23.0,
+          34.0,
+          25.0,
+          25.0
+        ]
+      },
+      "total_points": 226,
+      "margin": 12
+    },
+    {
+      "id": "401910154",
+      "date_utc": "2026-12-21T00:00Z",
+      "home": {
+        "id": "1",
+        "name": "Atlanta Hawks",
+        "score": 110,
+        "periods": [
+          24.0,
+          28.0,
+          31.0,
+          27.0
+        ]
+      },
+      "away": {
+        "id": "25",
+        "name": "Oklahoma City Thunder",
+        "score": 120,
+        "periods": [
+          29.0,
+          25.0,
+          37.0,
+          29.0
+        ]
+      },
+      "total_points": 230,
+      "margin": -10
+    },
+    {
+      "id": "401910155",
+      "date_utc": "2026-12-21T00:00Z",
+      "home": {
+        "id": "3",
+        "name": "New Orleans Pelicans",
+        "score": 96,
+        "periods": [
+          28.0,
+          19.0,
+          18.0,
+          31.0
+        ]
+      },
+      "away": {
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "score": 109,
+        "periods": [
+          28.0,
+          25.0,
+          30.0,
+          26.0
+        ]
+      },
+      "total_points": 205,
+      "margin": -13
+    },
+    {
+      "id": "401910156",
+      "date_utc": "2026-12-21T01:00Z",
+      "home": {
+        "id": "2",
+        "name": "Boston Celtics",
+        "score": 118,
+        "periods": [
+          33.0,
+          32.0,
+          26.0,
+          27.0
+        ]
+      },
+      "away": {
+        "id": "8",
+        "name": "Detroit Pistons",
+        "score": 115,
+        "periods": [
+          37.0,
+          26.0,
+          29.0,
+          23.0
+        ]
+      },
+      "total_points": 233,
+      "margin": 3
+    },
+    {
+      "id": "401910157",
+      "date_utc": "2026-12-21T01:00Z",
+      "home": {
+        "id": "15",
+        "name": "Milwaukee Bucks",
+        "score": 101,
+        "periods": [
+          25.0,
+          28.0,
+          22.0,
+          26.0
+        ]
+      },
+      "away": {
+        "id": "9",
+        "name": "Golden State Warriors",
+        "score": 116,
+        "periods": [
+          21.0,
+          26.0,
+          36.0,
+          33.0
+        ]
+      },
+      "total_points": 217,
+      "margin": -15
+    },
+    {
+      "id": "401910158",
+      "date_utc": "2026-12-21T03:00Z",
+      "home": {
+        "id": "12",
+        "name": "LA Clippers",
+        "score": 124,
+        "periods": [
+          35.0,
+          32.0,
+          31.0,
+          26.0
+        ]
+      },
+      "away": {
+        "id": "11",
+        "name": "Indiana Pacers",
+        "score": 132,
+        "periods": [
+          38.0,
+          29.0,
+          38.0,
+          27.0
+        ]
+      },
+      "total_points": 256,
+      "margin": -8
     }
   ]
 }
