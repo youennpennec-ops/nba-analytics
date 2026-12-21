@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-21T22:03:17.728154+01:00",
+  "updated_at": "2026-12-22T00:38:53.372776+01:00",
   "teams": [
     {
       "id": "11",
@@ -12,16 +12,16 @@
             "name": "Braden Smith",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:28Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T21:05Z"
           },
           {
             "id": "2530530",
             "name": "T.J. McConnell",
             "position": "PG",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-21T21:06Z"
           },
           {
             "id": "4395712",
@@ -94,8 +94,8 @@
             "name": "Braden Smith",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T15:28Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T21:05Z"
           },
           {
             "id": "4683935",
@@ -110,8 +110,8 @@
             "name": "Johnny Furphy",
             "position": "SG",
             "rank": 6,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-21T21:11Z"
           },
           {
             "id": "4433076",
@@ -176,8 +176,8 @@
             "name": "Johnny Furphy",
             "position": "SF",
             "rank": 6,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-21T21:11Z"
           },
           {
             "id": "4433076",
@@ -307,12 +307,12 @@
       },
       "lineup": [
         {
-          "id": "5105854",
-          "name": "Braden Smith",
+          "id": "2530530",
+          "name": "T.J. McConnell",
           "position": "PG",
-          "rank": 1,
+          "rank": 2,
           "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-21T15:28Z"
+          "injury_updated_at": "2026-12-21T21:06Z"
         },
         {
           "id": "4395712",
@@ -820,8 +820,8 @@
             "name": "Adou Thiero",
             "position": "SF",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T01:16Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T21:13Z"
           },
           {
             "id": "4868423",
@@ -862,8 +862,8 @@
             "name": "Adou Thiero",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T01:16Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T21:13Z"
           },
           {
             "id": "4278077",
@@ -1102,8 +1102,8 @@
             "name": "Andrew Wiggins",
             "position": "SF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T18:04Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "6475",
@@ -1176,8 +1176,8 @@
             "name": "Andrew Wiggins",
             "position": "PF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T18:04Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3899664",
@@ -1646,8 +1646,8 @@
             "name": "Terrence Shannon Jr.",
             "position": "PG",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-20T23:01Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4592492",
@@ -1712,8 +1712,8 @@
             "name": "Terrence Shannon Jr.",
             "position": "SG",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-20T23:01Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432247",
@@ -1794,8 +1794,8 @@
             "name": "Terrence Shannon Jr.",
             "position": "SF",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-20T23:01Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432247",
@@ -1852,8 +1852,8 @@
             "name": "Terrence Shannon Jr.",
             "position": "PF",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-20T23:01Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4433569",
@@ -2208,8 +2208,8 @@
             "name": "Day'Ron Sharpe",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T18:27Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T21:38Z"
           },
           {
             "id": "4702670",
@@ -2287,12 +2287,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4432194",
-          "name": "Day'Ron Sharpe",
+          "id": "4702670",
+          "name": "Grant Nelson",
           "position": "C",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-21T18:27Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -2307,7 +2307,7 @@
             "position": "PG",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-20T22:45Z"
+            "injury_updated_at": "2026-12-21T22:55Z"
           },
           {
             "id": "4277869",
@@ -3108,8 +3108,8 @@
             "name": "Dominick Barlow",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-20T22:05Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3912848",
@@ -3174,8 +3174,8 @@
             "name": "Dominick Barlow",
             "position": "C",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-20T22:05Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432446",
@@ -3602,8 +3602,8 @@
             "name": "Jrue Holiday",
             "position": "PG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T01:34Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4683678",
@@ -3668,8 +3668,8 @@
             "name": "Jrue Holiday",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T01:34Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4279888",
@@ -3742,8 +3742,8 @@
             "name": "Jrue Holiday",
             "position": "SF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T01:34Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5081727",
@@ -5706,8 +5706,8 @@
             "name": "Noa Essengue",
             "position": "SF",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-20T22:23Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4848625",
@@ -5748,8 +5748,8 @@
             "name": "Noa Essengue",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-20T22:23Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4431687",
@@ -5822,8 +5822,8 @@
             "name": "Nic Claxton",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-20T22:13Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4066650",
@@ -5889,8 +5889,8 @@
           "name": "Nic Claxton",
           "position": "C",
           "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-20T22:13Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -5996,8 +5996,8 @@
             "name": "Peyton Watson",
             "position": "SF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T17:35Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T23:13Z"
           },
           {
             "id": "5041951",
@@ -6086,8 +6086,8 @@
             "name": "Peyton Watson",
             "position": "PF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T17:35Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-21T23:13Z"
           },
           {
             "id": "5106268",
