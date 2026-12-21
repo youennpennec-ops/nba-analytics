@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-21T14:39:38.684970+01:00",
+  "updated_at": "2026-12-21T17:45:47.399464+01:00",
   "teams": [
     {
       "id": "1",
@@ -81,8 +81,8 @@
         {
           "id": "4397424",
           "name": "Neemias Queta",
-          "status": "Out",
-          "updated_at": "2026-12-20T23:18Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:26Z",
           "injury": "Knee",
           "side": "Right",
           "return_date": "2026-12-23",
@@ -197,6 +197,17 @@
       "name": "Dallas Mavericks",
       "players": [
         {
+          "id": "4683688",
+          "name": "Dereck Lively II",
+          "status": "Out",
+          "updated_at": "2026-12-21T15:08Z",
+          "injury": "Foot",
+          "side": "Right",
+          "return_date": "2026-12-26",
+          "comment": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
+          "details": "Lively will continue to advance through his return-to-play protocol and appears to be close to returning to game action after undergoing right foot surgery last December. The big man will likely face restrictions upon his return, though his presence will leave fewer minutes for guys like Moussa Cisse, Santi Aldama and Morez Johnson."
+        },
+        {
           "id": "6442",
           "name": "Kyrie Irving",
           "status": "Day-To-Day",
@@ -250,17 +261,6 @@
           "return_date": "2026-12-26",
           "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
           "details": "After being diagnosed with a left finger sprain, Washington could be sidelined for as many as 10 days. With the 28-year-old in line to sit out at least Dallas' next five games, the likes of Caleb Martin, Zaccharie Risacher and Naji Marshall should all compete for streaming attention in fantasy leagues."
-        },
-        {
-          "id": "4683688",
-          "name": "Dereck Lively II",
-          "status": "Out",
-          "updated_at": "2026-12-07T15:11Z",
-          "injury": "Foot",
-          "side": "Right",
-          "return_date": "2026-12-22",
-          "comment": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
-          "details": "Lively underwent right foot surgery last December and hasn't seen game action since. The big man appears to be making some progress, though he'll need more time to ramp up."
         }
       ]
     },
@@ -288,8 +288,8 @@
         {
           "id": "4433621",
           "name": "Jalen Duren",
-          "status": "Out",
-          "updated_at": "2026-12-20T18:34Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:26Z",
           "injury": "Hamstring",
           "side": "Right",
           "return_date": "2026-12-22",
@@ -325,6 +325,17 @@
       "name": "Golden State Warriors",
       "players": [
         {
+          "id": "6589",
+          "name": "Draymond Green",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:26Z",
+          "injury": "Abdomen",
+          "side": null,
+          "return_date": "2026-12-22",
+          "comment": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
+          "details": "Green will miss a second consecutive contest due to an abdominal injury, and the veteran big man's next chance to play will come Tuesday against Dallas. Charles Bassey will likely continue to start in Green's stead, while Al Horford could see an uptick in minutes off the bench."
+        },
+        {
           "id": "4066436",
           "name": "De'Anthony Melton",
           "status": "Out",
@@ -334,17 +345,6 @@
           "return_date": "2026-12-22",
           "comment": "Melton (knee) is listed as out for Sunday's game versus Milwaukee.",
           "details": "Melton will miss a third consecutive game due to left knee soreness. Without him, Gary Payton and Brandon Williams are expected to receive more minutes in the backcourt."
-        },
-        {
-          "id": "6589",
-          "name": "Draymond Green",
-          "status": "Out",
-          "updated_at": "2026-12-20T18:51Z",
-          "injury": "Abdomen",
-          "side": null,
-          "return_date": "2026-12-22",
-          "comment": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
-          "details": "Green will miss a second consecutive contest due to an abdominal injury, and the veteran big man's next chance to play will come Tuesday against Dallas. Charles Bassey will likely continue to start in Green's stead, while Al Horford could see an uptick in minutes off the bench."
         },
         {
           "id": "4432171",
@@ -386,6 +386,17 @@
       "name": "Houston Rockets",
       "players": [
         {
+          "id": "2991235",
+          "name": "Steven Adams",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:19Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-23",
+          "comment": "Adams (back) won't play Sunday in Toronto.",
+          "details": "This will be Adams' second straight game on the sidelines due to the back issue, which should help Clint Capela remain in the rotation. Adams' next chance to play will come Wednesday in Philadelphia."
+        },
+        {
           "id": "4432639",
           "name": "Jabari Smith Jr.",
           "status": "Day-To-Day",
@@ -395,17 +406,6 @@
           "return_date": "2026-12-23",
           "comment": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
           "details": "Smith tweaked his right ankle in the second quarter after stepping on the foot of Alperen Sengun. The Rockets don't play again until Wednesday in Philadelphia, though he should still at least be considered questionable for that contest. In the meantime, Tari Eason is in line for more minutes."
-        },
-        {
-          "id": "2991235",
-          "name": "Steven Adams",
-          "status": "Out",
-          "updated_at": "2026-12-19T22:26Z",
-          "injury": "Back",
-          "side": null,
-          "return_date": "2026-12-23",
-          "comment": "Adams (back) won't play Sunday in Toronto.",
-          "details": "This will be Adams' second straight game on the sidelines due to the back issue, which should help Clint Capela remain in the rotation. Adams' next chance to play will come Wednesday in Philadelphia."
         }
       ]
     },
@@ -416,8 +416,8 @@
         {
           "id": "5105854",
           "name": "Braden Smith",
-          "status": "Out",
-          "updated_at": "2026-12-21T02:55Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:28Z",
           "injury": "Shoulder",
           "side": "Right",
           "return_date": "2026-12-21",
@@ -638,8 +638,8 @@
         {
           "id": "3059319",
           "name": "Andrew Wiggins",
-          "status": "Out",
-          "updated_at": "2026-12-20T22:18Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:22Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-21",
@@ -653,26 +653,26 @@
       "name": "Milwaukee Bucks",
       "players": [
         {
-          "id": "4395725",
-          "name": "Tyler Herro",
-          "status": "Out",
-          "updated_at": "2026-12-21T00:06Z",
-          "injury": "Back",
-          "side": null,
-          "return_date": "2026-12-21",
-          "comment": "Herro (back) is listed as out for Sunday's game against the Warriors.",
-          "details": "Herro didn't play in Friday's 119-113 loss to the Suns because of a foot injury. He was removed from the injury report, suggesting he would be available versus Golden State. However, the 26-year-old will miss a second consecutive contest due to back spasms. With Nate Ament (back) and Caris LeVert (knee) also sidelined, Brayden Burries is in line to remain in the starting lineup."
-        },
-        {
           "id": "2991043",
           "name": "Caris LeVert",
-          "status": "Out",
-          "updated_at": "2026-12-20T18:07Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:27Z",
           "injury": "Knee",
           "side": "Not Specified",
           "return_date": "2026-12-21",
           "comment": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
           "details": "LeVert will miss a second straight game due to left patellar tendinopathy. The veteran wing's next chance to suit up will come at San Antonio on Monday."
+        },
+        {
+          "id": "4395725",
+          "name": "Tyler Herro",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:27Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-21",
+          "comment": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+          "details": "Herro didn't play in Friday's 119-113 loss to the Suns because of a foot injury. He was removed from the injury report, suggesting he would be available versus Golden State. However, the 26-year-old will miss a second consecutive contest due to back spasms. With Nate Ament (back) and Caris LeVert (knee) also sidelined, Brayden Burries is in line to remain in the starting lineup."
         },
         {
           "id": "5164559",
@@ -777,8 +777,8 @@
         {
           "id": "4431675",
           "name": "Trendon Watford",
-          "status": "Out",
-          "updated_at": "2026-12-20T22:31Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:24Z",
           "injury": "Ankle",
           "side": "Right",
           "return_date": "2026-12-21",
@@ -806,17 +806,6 @@
           "return_date": "2026-12-26",
           "comment": "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs.",
           "details": "It will be the eighth consecutive game that Matkovic has missed as he continues to battle left Achilles tendinitis, and it remains unclear how long it will be before the 25-year-old big man is cleared to return."
-        },
-        {
-          "id": "5170947",
-          "name": "AJ Johnson",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-16T17:28Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-21",
-          "comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
-          "details": "Johnson is now available for the Pelicans' upcoming contests, coming off a nine-point and four-assist G League performance against the Mexico City Capitanes. The guard has failed to see meaningful action at the NBA level this season, serving as a second-unit option in all of his seven outings, so playing time is still far from guaranteed in the short term."
         }
       ]
     },
@@ -888,8 +877,8 @@
         {
           "id": "4432823",
           "name": "Jaylin Williams",
-          "status": "Out",
-          "updated_at": "2026-12-20T22:34Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:24Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-22",
@@ -899,8 +888,8 @@
         {
           "id": "2991350",
           "name": "Alex Caruso",
-          "status": "Out",
-          "updated_at": "2026-12-19T22:54Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:24Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-22",
@@ -969,6 +958,28 @@
       "name": "Orlando Magic",
       "players": [
         {
+          "id": "4432573",
+          "name": "Paolo Banchero",
+          "status": "Out",
+          "updated_at": "2026-12-21T16:20Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2026-12-29",
+          "comment": "Banchero (ankle) has been ruled out for Monday's game against the Kings.",
+          "details": "Banchero hasn't played since Oct. 23 due to a high-ankle sprain, and he remains without a clear timetable to return. The star forward can be considered week-to-week until Orlando offers an update on his progress. Tristan da Silva should continue seeing increased burn in Banchero's absence."
+        },
+        {
+          "id": "4566434",
+          "name": "Franz Wagner",
+          "status": "Out",
+          "updated_at": "2026-12-21T16:18Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-29",
+          "comment": "Wagner (ankle) has been ruled out for Monday's game against Sacramento.",
+          "details": "Wagner hasn't played since Dec. 12 due to a sprained left ankle but is expected to be re-evaluated in the near future. He can be considered week-to-week until the Magic provide an update on his progress."
+        },
+        {
           "id": "4348700",
           "name": "Goga Bitadze",
           "status": "Out",
@@ -1000,28 +1011,6 @@
           "return_date": "2026-12-29",
           "comment": "Isaac (knee) won't play Wednesday versus the Cavs.",
           "details": "The Magic have not provided any updates on Isaac, but continue to rule him out 24 hours in advance of tipoff, suggesting he's still not close. He should be viewed as week-to-week moving forward."
-        },
-        {
-          "id": "4432573",
-          "name": "Paolo Banchero",
-          "status": "Out",
-          "updated_at": "2026-12-15T22:33Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2026-12-23",
-          "comment": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.",
-          "details": "Banchero remains limited to non-contact work at practice, per Jason Beede of the Orlando Sentinel. The star forward can be considered out indefinitely until he's cleared for full basketball activities, leaving Tristan da Silva in a position for heightened fantasy appeal in the interim."
-        },
-        {
-          "id": "4566434",
-          "name": "Franz Wagner",
-          "status": "Out",
-          "updated_at": "2026-12-13T21:38Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-23",
-          "comment": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
-          "details": "Wagner was forced out of Saturday's 118-100 win over the 76ers due to a sprained left ankle, and he'll now miss an extended period of time because of the injury. The result of his MRI is a positive sign for Wagner, though he should still be considered week-to-week until the Magic provide an update following the star forward's re-evaluation. Anthony Black and Tristan da Silva should see a noticeable uptick in minutes while Wagner is on the shelf."
         },
         {
           "id": "5107251",
@@ -1093,8 +1082,8 @@
         {
           "id": "3155526",
           "name": "Dillon Brooks",
-          "status": "Out",
-          "updated_at": "2026-12-20T19:47Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:20Z",
           "injury": "Knee",
           "side": "Left",
           "return_date": "2026-12-21",
@@ -1193,8 +1182,8 @@
         {
           "id": "4594327",
           "name": "Keegan Murray",
-          "status": "Out",
-          "updated_at": "2026-12-19T22:22Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:22Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-21",
@@ -1260,8 +1249,8 @@
         {
           "id": "3134908",
           "name": "Jakob Poeltl",
-          "status": "Out",
-          "updated_at": "2026-12-20T19:10Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:20Z",
           "injury": "Oblique",
           "side": "Right",
           "return_date": "2026-12-22",
@@ -1338,8 +1327,8 @@
         {
           "id": "5238230",
           "name": "Tre Johnson",
-          "status": "Out",
-          "updated_at": "2026-12-20T19:16Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-21T15:19Z",
           "injury": "Knee",
           "side": "Right",
           "return_date": "2026-12-22",
