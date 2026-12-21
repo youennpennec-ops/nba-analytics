@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-21T01:23:30.579842+01:00",
+  "updated_at": "2026-12-21T02:23:14.096117+01:00",
   "teams": [
     {
       "id": "1",
@@ -271,11 +271,11 @@
         {
           "id": "4698719",
           "name": "Trevon Brazile",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-20T15:30Z",
+          "status": "Out",
+          "updated_at": "2026-12-21T01:10Z",
           "injury": "Thumb",
           "side": "Right",
-          "return_date": "2026-12-21",
+          "return_date": "2026-12-23",
           "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
           "details": "Brazile flirted with a double-double while starting Thursday's game against the Hawks, posting 11 points and nine rebounds, but his thumb will keep him from building momentum. His next chance to play will come Monday against the Clippers."
         }
@@ -328,23 +328,12 @@
           "id": "4066436",
           "name": "De'Anthony Melton",
           "status": "Out",
-          "updated_at": "2026-12-21T00:19Z",
+          "updated_at": "2026-12-21T00:20Z",
           "injury": "Knee",
           "side": "Left",
           "return_date": "2026-12-22",
-          "comment": "Melton (knee) is listed as questionable for Sunday's game against the Bucks.",
-          "details": "Melton has missed Golden State's last two games due to left knee injury management, and he was listed as questionable prior to being ruled out for both outings. If he's forced to miss a third straight, Will Richard, Gary Payton and LJ Cryer could all earn additional minutes."
-        },
-        {
-          "id": "4997536",
-          "name": "Gui Santos",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-20T18:54Z",
-          "injury": "Pelvis",
-          "side": "Right",
-          "return_date": "2026-12-20",
-          "comment": "Santos (pelvis) has been upgraded to probable for Sunday's game against Milwaukee.",
-          "details": "Santos hasn't missed a game since Nov. 5 and is trending toward suiting up Sunday after initially drawing a questionable tag due to a pelvic contusion. He's started six straight games, averaging 11.5 points, 3.0 rebounds, 3.0 assists and 1.3 triples in 24.2 minutes per showing during that span."
+          "comment": "Melton (knee) is listed as out for Sunday's game versus Milwaukee.",
+          "details": "Melton will miss a third consecutive game due to left knee soreness. Without him, Gary Payton and Brandon Williams are expected to receive more minutes in the backcourt."
         },
         {
           "id": "6589",
@@ -584,9 +573,9 @@
           "name": "Luka Doncic",
           "status": "Day-To-Day",
           "updated_at": "2026-12-20T15:29Z",
-          "injury": "Calf",
-          "side": "Right",
-          "return_date": "2026-12-21",
+          "injury": null,
+          "side": null,
+          "return_date": null,
           "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
           "details": "Doncic has given the Lakers 42 points in each of his last two appearances, but a bruised calf will keep him from playing in the second half of this back-to-back set. Collin Sexton and Quentin Grimes should see additional minutes as a result; meanwhile, Austin Reaves figures to take over as the main playmaker."
         },
