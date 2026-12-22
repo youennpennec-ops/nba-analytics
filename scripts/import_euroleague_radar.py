@@ -319,6 +319,7 @@ def impact(history,tid,ks,reported):
         entry["delta_minutes"]=round(b["minutes"]-a["minutes"],1) if min(a["n"],b["n"])>=2 else None
         result.append(entry)
     return result
+chart_games = {}
 report=[]
 for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
     ids=[str(g[s]["id"]) for s in ("home","away")]
@@ -356,6 +357,12 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
         opp=ids[1] if tid==ids[0] else ids[0]
         side="home" if tid==ids[0] else "away"
         h2h=sample([r for h in h2h_games[str(g["id"])] for r in boxes.get(str(h["id"]),[]) if r.get("played") and r["team_id"]==tid and str(r["player"]["id"])==pid],ks)
+        chart_recent = [r["gid"] for _, r in long_data]
+        chart_h2h = [[r["gid"], round(r["minutes"], 3)] for _, r in h2h]
+        for gid in chart_recent + [gid for gid, _ in chart_h2h]:
+            if gid not in chart_games:
+                game = needed[gid]
+                chart_games[gid] = {"date": game["start"], "home": game["home"]["name"], "away": game["away"]["name"]}
         pos=position(history[0])
         defn=defense(opp,pos,ks)
         reported=[x for x in absence_doc.get("players",[]) if norm(x["team"])==norm(g[side]["name"])]
@@ -397,6 +404,8 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
             row_context={"offense":offense,"joint_impact":joint_impact,"l20_values":[v for v,r in long_data],"l20_minutes":[round(r["minutes"],3) for v,r in long_data],"l20_starters":[r.get("starter") if type(r.get("starter")) is bool else None for v,r in long_data],"l20":[count(long_data,line,plus),len(long_data)],"l20_mean_min":round(statistics.mean(r["minutes"] for v,r in long_data),1),"l20_per36":round(sum(v for v,r in long_data)*36/sum(r["minutes"] for v,r in long_data),1),"venue_samples":venue_samples,"side":side,"absence_index_samples":absence_samples}
             row={"player":name,"team":g[side]["name"],"market":m["canonicalMarket"],"line":line,"direction":"over" if plus else "under","odds":t["odds"],"n":n,"hits":k,"l5":[k5,len(l5)],"values":[v for v,r in data],"mean_min":round(statistics.mean(r["minutes"] for v,r in data),1),"last_min":[round(r["minutes"],1) for v,r in l5],"per36":round(sum(v for v,r in data)*36/sum(r["minutes"] for v,r in data),1),"h2h":[v for v,r in h2h],"same_venue":[count(same,line,plus),len(same)],"gap":round(100*(k/n-1/t["odds"]),1),"position":pos,"defense":defn,"absences":impacts,"availability":next((x["status"] for x in reported if norm(x["player"])==norm(name)),None),"home":[count(sample([r for r in history if r["side"]=="home"],ks),line,plus),len([r for r in history if r["side"]=="home" and val(r,ks) is not None])],"away":[count(sample([r for r in history if r["side"]=="away"],ks),line,plus),len([r for r in history if r["side"]=="away" and val(r,ks) is not None])],"h2h_dates":[r["date"][:10] for v,r in h2h]}
             row.update(row_context)
+            row["chart_recent"] = chart_recent
+            row["chart_h2h"] = chart_h2h
             row["matched_player"]=history[0]["player"]["name"]
             row["player_match_method"]=match_method
             if m["canonicalMarket"] in binary:
@@ -416,4 +425,4 @@ for e,g in sorted(pairs,key=lambda q:q[0]["startTime"]):
     report.append(result)
     print("MATCH_SUMMARY",json.dumps({k:v for k,v in result.items() if k!="rows"},ensure_ascii=False),flush=True)
 if not any(r["matched"] for r in report):raise SystemExit("No usable matched lines")
-save({"schema_version":1,"l20_version":1,"market_version":3,"offense_version":1,"market_availability":{k:available[k] for k in keys},"market_unrecognized":{k:v for k,v in available.items() if k.startswith("PLAYER_") and k not in keys},"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})
+save({"schema_version":1,"l20_version":1,"market_version":3,"offense_version":1,"market_availability":{k:available[k] for k in keys},"market_unrecognized":{k:v for k,v in available.items() if k.startswith("PLAYER_") and k not in keys},"as_of":now.isoformat(),"date_fr":day,"season":season,"state":"imported","source":"PulseScore / Betclic + SportAPI","stats_requests":calls,"validated_boxes":len(boxes),"needed_boxes":len(needed),"chart_games":chart_games,"matches":report,"scheduled_count":len(today_games),"absence_source":absence_doc.get("source"),"absence_date":absence_doc.get("date_fr")})

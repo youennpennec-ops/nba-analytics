@@ -348,6 +348,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 }
 .spot-chart-portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
 .spot-chart-portrait img.is-loaded { opacity: 1; }
+.spot-chart-portrait img.is-tall { object-position: center top; }
 .spot-chart-periods { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
 .spot-chart .spot-chart-periods button {
   flex: 1 0 auto; min-height: 44px; padding: 6px 9px; border: 1px solid var(--border);
@@ -391,7 +392,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">BASKETBALL<span>ANALYTICS</span></div><div class="game-selector" aria-label="Compétition"><button id="leagueNBA" aria-pressed="true">NBA</button><button id="leagueEL" aria-pressed="false">EuroLeague</button></div>
-        <div class="version">V0.12.32</div>
+        <div class="version">V0.12.33</div>
     </div>
 </header>
 
@@ -1691,33 +1692,47 @@ function roleHtml(samples,line,plus,current){
  return h+'<p class="subtitle">Fenêtres des derniers matchs joués, puis séparation par rôle réel. Les rôles inconnus sont exclus des sous-groupes. Un changement de rôle rend les fréquences globales moins représentatives ; aucun ajustement automatique de probabilité.</p>';
 }
 
-const nbaSpotChartRanges = [["5", "5 matchs"], ["10", "10 matchs"], ["20", "20 matchs"], ["h2h", "Face à l’adversaire"]];
-const nbaSpotChartShortDate = new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", day:"2-digit", month:"2-digit"});
-const nbaSpotChartFullDate = new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", day:"2-digit", month:"long", year:"numeric"});
+const spotChartRanges = [["5", "5 matchs"], ["10", "10 matchs"], ["20", "20 matchs"], ["h2h", "Face à l’adversaire"]];
+const spotChartShortDate = new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", day:"2-digit", month:"2-digit"});
+const spotChartFullDate = new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", day:"2-digit", month:"long", year:"numeric"});
 
 function mountNBASpotChart(root, {rows, opp, key, line, plus, pid, name}, initialRange = "5") {
  const teams = new Map((history || []).flatMap(match => [[String(match.home.id), match.home], [String(match.away.id), match.away]]));
- const points = rows.map(row => {
-  const value = playerValue(row.player, key);
-  const minutes = playerValue(row.player, "MIN");
-  const opponent = teams.get(row.opp);
-  const date = new Date(row.date);
+ const match = row => ({
+  value:playerValue(row.player, key), minutes:playerValue(row.player, "MIN"), date:row.date,
+  home:row.home, opponent:teams.get(row.opp)?.name
+ });
+ const photo = /^\d+$/.test(String(pid)) ? "https://a.espncdn.com/combiner/i?img=/i/headshots/nba/players/full/"+pid+".png&w=160" : null;
+ mountSpotChart(root, {recent:rows.slice(0,20).map(match), direct:rows.filter(row => row.opp === String(opp.id)).map(match),
+  opponent:opp.name, stat:spotStats[key], line, plus, name, photo}, initialRange);
+}
+
+function mountSpotChart(root, {recent, direct, opponent, stat, line, plus, name, photo, binary = false}, initialRange = "5") {
+ const valueLabel = value => binary ? (value ? "Oui" : "Non") : value.toLocaleString("fr-FR");
+ const point = ({value, minutes, date, home, opponent}) => {
+  const matchDate = date == null ? null : new Date(date);
+  const knownDate = matchDate && Number.isFinite(matchDate.getTime()) ? matchDate : null;
   const result = value === null ? "missing" : value === line ? "tie" : (plus ? value > line : value < line) ? "hit" : "miss";
   const label = {missing:"Statistique indisponible", tie:"Égalité au seuil", hit:"Palier réussi", miss:"Palier manqué"}[result];
   const mark = {missing:"—", tie:"=", hit:"✓", miss:"×"}[result];
-  const reading = [nbaSpotChartFullDate.format(date), (row.home ? "Domicile · " : "Extérieur · ") + (opponent?.name || "Adversaire non renseigné"),
-   value === null ? label : spotStats[key] + " " + value.toLocaleString("fr-FR") + " · " + label,
-   minutes === null ? "Minutes indisponibles" : minuteFmt(minutes) + " min"].join(" · ");
-  return {row, value, date, result, mark, reading};
- });
+  const reading = [
+   knownDate ? spotChartFullDate.format(knownDate) : "Date indisponible",
+   home == null ? null : home ? "Domicile" : "Extérieur",
+   opponent,
+   value === null ? label : stat + " " + valueLabel(value) + " · " + label,
+   Number.isFinite(minutes) ? minuteFmt(minutes) + " min" : "Minutes indisponibles"
+  ].filter(Boolean).join(" · ");
+  return {value, date:knownDate, result, mark, reading};
+ };
  const playerName = name || "";
  const initials = playerName.trim().split(/\s+/).slice(0, 2).map(word => word.charAt(0)).join("").toUpperCase();
  root.innerHTML = '<div class="spot-chart-player"><div class="spot-chart-portrait" aria-hidden="true"><span>'+uEsc(initials)+'</span></div>'+
   '<div><strong>'+uEsc(playerName)+'</strong><h3>Historique du palier</h3></div></div>'+
   '<div class="spot-chart-periods" role="group" aria-label="Période du graphique">'+
-  nbaSpotChartRanges.map(([range, label]) => '<button type="button" data-chart-range="'+range+'" aria-pressed="false">'+label+'</button>').join("")+
+  spotChartRanges.map(([range, label]) => '<button type="button" data-chart-range="'+range+'" aria-pressed="false">'+label+'</button>').join("")+
   '</div><div class="spot-chart-frame"></div>';
- if (/^\d+$/.test(String(pid))) {
+ Promise.resolve(photo).then(url => {
+  if (!url || !root.isConnected) return;
   const box = root.querySelector(".spot-chart-portrait");
   const portrait = document.createElement("img");
   portrait.alt = "";
@@ -1727,24 +1742,25 @@ function mountNBASpotChart(root, {rows, opp, key, line, plus, pid, name}, initia
   portrait.height = 116;
   portrait.addEventListener("load", () => {
    box.firstElementChild.hidden = true;
+   portrait.classList.toggle("is-tall", portrait.naturalHeight > portrait.naturalWidth);
    portrait.classList.add("is-loaded");
   }, {once:true});
   portrait.addEventListener("error", () => portrait.remove(), {once:true});
-  portrait.src = "https://a.espncdn.com/combiner/i?img=/i/headshots/nba/players/full/"+pid+".png&w=160";
+  portrait.src = url;
   box.append(portrait);
- }
+ });
  const frame = root.querySelector(".spot-chart-frame");
  const tabs = [...root.querySelectorAll("[data-chart-range]")];
 
  function render(range) {
   tabs.forEach(tab => tab.setAttribute("aria-pressed", String(tab.dataset.chartRange === range)));
   const versus = range === "h2h";
-  const sample = (versus ? points.filter(point => point.row.opp === String(opp.id)) : points.slice(0, Number(range))).reverse();
+  const sample = (versus ? direct : recent.slice(0, Number(range))).map(point).reverse();
   const measured = sample.filter(point => point.value !== null);
   const hits = measured.filter(point => point.result === "hit").length;
   const count = measured.length;
-  const label = (versus ? "Face à "+opp.name+" · " : "") + (count ? hits+"/"+count+" réussis" : "Aucune statistique disponible");
-  const thresholdLabel = "Seuil · "+(plus ? "Plus de " : "Moins de ")+line.toLocaleString("fr-FR");
+  const label = (versus ? "Face à "+(opponent || "l’adversaire")+" · " : "") + (count ? hits+"/"+count+" réussis" : "Aucune statistique disponible");
+  const thresholdLabel = binary ? "Objectif · "+(plus ? "Oui" : "Non") : "Seuil · "+(plus ? "Plus de " : "Moins de ")+line.toLocaleString("fr-FR");
   const heading = '<div class="spot-chart-heading"><strong>'+uEsc(label)+'</strong><span class="spot-chart-threshold">'+uEsc(thresholdLabel)+'</span></div>';
   if (!sample.length) {
    frame.innerHTML = heading+'<p class="spot-chart-legend">'+(versus ? "Aucune confrontation disponible avec son équipe actuelle." : "Aucun match joué dans l’historique disponible.")+'</p>';
@@ -1753,9 +1769,9 @@ function mountNBASpotChart(root, {rows, opp, key, line, plus, pid, name}, initia
   const ceiling = Math.max(1, line, ...measured.map(point => point.value))*1.12;
   const bars = sample.map(({value, date, result, mark, reading}, index) =>
    '<button type="button" class="spot-chart-bar" data-chart-index="'+index+'" data-result="'+result+'" aria-pressed="false" aria-label="'+uEsc(reading)+'">'+
-   '<strong aria-hidden="true">'+mark+(value === null ? "" : " "+value.toLocaleString("fr-FR"))+'</strong>'+
+   '<strong aria-hidden="true">'+mark+(value === null ? "" : " "+valueLabel(value))+'</strong>'+
    '<span class="spot-chart-plot" aria-hidden="true"><span class="spot-chart-fill" style="--spot-chart-value:'+((value ?? 0)/ceiling*100)+'%"></span></span>'+
-   '<span class="spot-chart-date" aria-hidden="true">'+nbaSpotChartShortDate.format(date)+'</span></button>').join("");
+   '<span class="spot-chart-date" aria-hidden="true">'+(date ? spotChartShortDate.format(date) : index + 1)+'</span></button>').join("");
   frame.innerHTML = heading+'<div class="spot-chart-scroll"><div class="spot-chart-series" role="group" aria-label="Matchs du plus ancien au plus récent" style="--spot-chart-count:'+sample.length+';--spot-chart-threshold:'+(1-line/ceiling)+'">'+bars+
    '</div></div><p class="spot-chart-legend">✓ Réussi · × Manqué · = Égalité'+(count < sample.length ? ' · — Statistique indisponible' : '')+
    '</p><p class="spot-chart-game" role="status" aria-atomic="true">Touchez une barre pour voir le détail du match.</p>';
@@ -2181,6 +2197,55 @@ function elSettleCrossAudit(){
  }
  if(changed)uSaveAudit();
 }
+
+const elSpotPortraits = new Map();
+
+function elSpotPortrait(season, name) {
+ const year = String(season || "").match(/^(\d{4})-\d{2,4}$/)?.[1];
+ if (!year) return null;
+ const signature = value => String(value || "").split(/[,\s]+/).map(radarNorm).filter(Boolean).sort().join(" ");
+ if (!elSpotPortraits.has(year)) {
+  const url = "https://api-live.euroleague.net/v2/competitions/E/seasons/E"+year+"/people?limit=2000";
+  elSpotPortraits.set(year, fetch(url)
+   .then(response => response.ok ? response.json() : null)
+   .then(doc => {
+    const players = new Map();
+    for (const entry of doc?.data || []) {
+     const person = entry.person;
+     if (entry.type !== "J" || !person?.code || !person.name) continue;
+     const key = signature(person.name);
+     const url = entry.images?.headshot || person.images?.headshot;
+     if (!players.has(key)) players.set(key, new Map());
+     const people = players.get(key);
+     const portrait = /^https:\/\/media-cdn\.(?:cortextech\.io|incrowdsports\.com)\//.test(url || "") ? url : null;
+     if (!people.has(person.code) || (entry.active && portrait)) people.set(person.code, portrait || people.get(person.code) || null);
+    }
+    return players;
+   }).catch(() => new Map()));
+ }
+ return elSpotPortraits.get(year).then(players => {
+  const matches = players.get(signature(name));
+  return matches?.size === 1 ? matches.values().next().value : null;
+ });
+}
+
+function euroLeagueChart(r, data) {
+ const opponent = r.chartOpponent;
+ const match = (value, gameId, minutes, fallbackDate = null, fallbackOpponent = null) => {
+  const game = data.chart_games?.[gameId];
+  const home = game && r.team === game.home ? true : game && r.team === game.away ? false : null;
+  return {value:Number.isFinite(value) ? value : null, minutes, date:game?.date || fallbackDate, home,
+   opponent:home === null ? fallbackOpponent : home ? game.away : game.home};
+ };
+ const values = r.l20_values?.length ? r.l20_values : r.values;
+ const minutes = r.l20_minutes?.length === values.length ? r.l20_minutes : r.last_min;
+ const recent = values.map((value, i) => match(value, r.chart_recent?.[i], minutes?.[i]));
+ const direct = (r.h2h || []).map((value, i) => match(value, r.chart_h2h?.[i]?.[0], r.chart_h2h?.[i]?.[1], r.h2h_dates?.[i], opponent));
+ const name = r.matched_player || r.player;
+ return {recent, direct, opponent, stat:elCrossLabels[r.market], line:r.line, plus:r.direction==="over",
+  name, binary:elCrossBinary(r), photo:elSpotPortrait(data.season, name)};
+}
+
 function elRenderBetclic(root){
  const make=(tag,txt,parent=root)=>{const e=document.createElement(tag);if(txt!==null)e.textContent=txt;parent.append(e);return e};
  const panel=make("div",null);panel.className="u-panel";
@@ -2208,7 +2273,7 @@ function elRenderBetclic(root){
  const oddLabel=make("label","Cote minimum",adv),odd=make("input",null,oddLabel);odd.type="number";odd.min="1";odd.step=".05";odd.placeholder="Toutes";odd.value=elCrossFilter.odds;odd.onchange=()=>{elCrossFilter.odds=odd.value;elCrossLimit=30;elRenderRadar()};
  const source=make("div",null,panel);source.className="u-source";make("span","Betclic/PulseScore · "+new Date(d.as_of).toLocaleString("fr-FR",{timeZone:"Europe/Paris"})+" · "+d.matches.length+" matchs · "+d.matches.reduce((n,m)=>n+m.rows.length,0)+" lignes"+(d.market_version>=2?" / "+Object.values(d.market_availability||{}).reduce((a,b)=>a+b,0)+" proposées":"")+(stale?" · ARCHIVE":"")+(elCrossError?" · "+elCrossError:""),source).className="subtitle";source.append(elButton("Actualiser",()=>{elFetchCross(true);elRenderRadar()}));
  make("p","Fréquences historiques, non prédictives. L5/L10/L20 : matchs joués avec l’équipe actuelle, saison en cours, dans la limite des 20 derniers matchs de l’équipe. Échantillon réel affiché ; indice descriptif distinct des fréquences.",panel).className="subtitle";
- const rows=d.matches.flatMap(m=>m.rows.map(r=>({...r,match:m.match.join(" – "),time:m.time,id:[m.time,m.match.join(" – "),r.player,r.market,r.line,r.direction].join("|"),h2hCoverage:[m.h2h_games,m.h2h_requested],total:m.total_line,contextAvailability:elContextAvailability(r,d)})));
+ const rows=d.matches.flatMap(m=>m.rows.map(r=>({...r,chartOpponent:r.side==="home"?m.match[1]:r.side==="away"?m.match[0]:null,match:m.match.join(" – "),time:m.time,id:[m.time,m.match.join(" – "),r.player,r.market,r.line,r.direction].join("|"),h2hCoverage:[m.h2h_games,m.h2h_requested],total:m.total_line,contextAvailability:elContextAvailability(r,d)})));
  function selection(r){return elCrossSelection(r)}
  const selected=rows.filter(r=>elCrossCompare.has(r.id));
  if(selected.length){
@@ -2245,6 +2310,9 @@ function elRenderBetclic(root){
   function open(){
    if(c.open)elCrossOpened.add(r.id);else {elCrossOpened.delete(r.id);return}
    if(detail.hasChildNodes())return;
+   const chart = make("section", null, detail);
+   chart.className = "spot-chart";
+   mountSpotChart(chart, euroLeagueChart(r,d), String(period));
    availControl(detail,availEL(r,d),()=>elRenderRadar());
    make("h3","Historique du palier",detail);line(detail,"L5",elCrossPair(r.l5));line(detail,"L10",r.hits+"/"+r.n);line(detail,"L20",elCrossPair(r.l20));line(detail,"Domicile (L"+period+")",elCrossPair(r.venue_samples?.[period]?.home||(period===10?r.home:null)));line(detail,"Extérieur (L"+period+")",elCrossPair(r.venue_samples?.[period]?.away||(period===10?r.away:null)));
    const trend=make("div",null,detail);trend.className="el-form";for(const v of [...(r.l20_values||r.values).slice(0,period)].reverse()){const ok=r.direction==="over"?v>r.line:v<r.line;const tag=make("span",(ok?"✓ ":"× ")+elCrossFR(v),trend);tag.className=ok?"el-win":"el-loss";tag.title=ok?"Ligne franchie":"Ligne non franchie"}
@@ -2334,7 +2402,7 @@ function altNBAData(){
  });
 }
 function altELData(d){
- return d.matches.flatMap(m=>m.rows.map(r=>({matchId:m.time+"|"+m.match.join(" – "),match:m.match.join(" – "),time:m.time,playerId:r.team+"|"+(r.matched_player||r.player),name:r.player,key:elCrossKey[r.market],line:r.line,plus:r.direction==="over",odds:[r.odds],values:r.l20_values||r.values,h2h:r.h2h,availability:r.availability,subject:availEL({...r,time:m.time,match:m.match.join(" – ")},d)})));
+ return d.matches.flatMap(m=>m.rows.map(r=>({matchId:m.time+"|"+m.match.join(" – "),match:m.match.join(" – "),time:m.time,playerId:r.team+"|"+(r.matched_player||r.player),name:r.player,key:elCrossKey[r.market],line:r.line,plus:r.direction==="over",odds:[r.odds],values:r.l20_values||r.values,h2h:r.h2h,availability:r.availability,chartRow:{...r,chartOpponent:r.side==="home"?m.match[1]:r.side==="away"?m.match[0]:null},chartData:d,subject:availEL({...r,time:m.time,match:m.match.join(" – ")},d)})));
 }
 function altRenderNBA(){
  const root=el("nbaAltRadar");root.replaceChildren();
@@ -2391,15 +2459,15 @@ function altRender(root,league,sources,asOf,refresh){
    make("small",spotThresholdLabel(g.values,k.line,true),row);
    make("small",spotRankingLabel(k.ranking),row);
    if(k.h2h.n)make("small","H2H : "+fmt(k.h2h),row);
-   if (league === "NBA") {
-    const details = make("details", null, row);
-    make("summary", "Graphique du palier", details).className = "u-open-hint";
-    const chart = make("section", null, details);
-    chart.className = "spot-chart";
-    details.ontoggle = () => {
-     if (details.open && !chart.hasChildNodes()) mountNBASpotChart(chart, {...g, line:k.line, plus:true}, f.period);
-    };
-   }
+   const details = make("details", null, row);
+   make("summary", "Graphique du palier", details).className = "u-open-hint";
+   const chart = make("section", null, details);
+   chart.className = "spot-chart";
+   details.ontoggle = () => {
+    if (!details.open || chart.hasChildNodes()) return;
+    if (league === "NBA") mountNBASpotChart(chart, {...g, line:k.line, plus:true}, f.period);
+    else mountSpotChart(chart, euroLeagueChart({...g.chartRow,line:k.line,direction:"over"},g.chartData), f.period);
+   };
   }
  }
  if(!filtered.length)make("p","Aucun palier pour ces filtres. Choisir « À vérifier · provisoires » si aucune feuille vérifiée.",cards).className="subtitle";
