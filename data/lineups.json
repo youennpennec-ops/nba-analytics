@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-22T20:18:33.847529+01:00",
+  "updated_at": "2026-12-23T00:27:41.814339+01:00",
   "teams": [
     {
       "id": "25",
@@ -210,8 +210,8 @@
             "name": "Jaylin Williams",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T23:05Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-22T23:17Z"
           },
           {
             "id": "5174983",
@@ -284,8 +284,8 @@
             "name": "Jaylin Williams",
             "position": "C",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T23:05Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-22T23:17Z"
           },
           {
             "id": "3133626",
@@ -331,12 +331,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4432823",
-          "name": "Jaylin Williams",
+          "id": "5174983",
+          "name": "Aday Mara",
           "position": "PF",
-          "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-21T23:05Z"
+          "rank": 3,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4222252",
@@ -366,8 +366,8 @@
             "name": "Tre Johnson",
             "position": "PG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T22:04Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4845374",
@@ -408,16 +408,16 @@
             "name": "Tre Johnson",
             "position": "SG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T22:04Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5144126",
             "name": "Will Riley",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T22:06Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4845374",
@@ -474,8 +474,8 @@
             "name": "Will Riley",
             "position": "SF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T22:06Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5174563",
@@ -490,8 +490,8 @@
             "name": "Tre Johnson",
             "position": "SF",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T22:04Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432907",
@@ -524,8 +524,8 @@
             "name": "Will Riley",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T22:06Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "6609",
@@ -928,8 +928,8 @@
             "name": "Jakob Poeltl",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-21T21:31Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-22T22:42Z"
           },
           {
             "id": "5093267",
@@ -999,12 +999,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "3134908",
-          "name": "Jakob Poeltl",
+          "id": "5093267",
+          "name": "Collin Murray-Boyles",
           "position": "C",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-21T21:31Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -1101,7 +1101,7 @@
             "position": "SG",
             "rank": 6,
             "status": "Out",
-            "injury_updated_at": "2026-12-22T00:35Z"
+            "injury_updated_at": "2026-12-22T20:43Z"
           }
         ],
         "sf": [
@@ -1183,7 +1183,7 @@
             "position": "SF",
             "rank": 10,
             "status": "Out",
-            "injury_updated_at": "2026-12-22T00:35Z"
+            "injury_updated_at": "2026-12-22T20:43Z"
           }
         ],
         "pf": [
@@ -1257,7 +1257,7 @@
             "position": "PF",
             "rank": 9,
             "status": "Out",
-            "injury_updated_at": "2026-12-22T00:35Z"
+            "injury_updated_at": "2026-12-22T20:43Z"
           }
         ],
         "c": [
@@ -1670,8 +1670,8 @@
             "name": "Stephen Curry",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-22T15:02Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-22T20:21Z"
           },
           {
             "id": "4397040",
@@ -1852,16 +1852,16 @@
             "name": "Al Horford",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-22T01:23Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-22T20:24Z"
           },
           {
             "id": "6589",
             "name": "Draymond Green",
             "position": "PF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-22T01:23Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-22T20:23Z"
           },
           {
             "id": "4997536",
@@ -1918,24 +1918,24 @@
             "name": "Draymond Green",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-22T01:23Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-22T20:23Z"
           },
           {
             "id": "4397886",
             "name": "Charles Bassey",
             "position": "C",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-22T20:27Z"
           },
           {
             "id": "3213",
             "name": "Al Horford",
             "position": "C",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-22T01:23Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-22T20:24Z"
           },
           {
             "id": "4703396",
@@ -1957,12 +1957,12 @@
       },
       "lineup": [
         {
-          "id": "3975",
-          "name": "Stephen Curry",
+          "id": "4397040",
+          "name": "Brandon Williams",
           "position": "PG",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-22T15:02Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4709138",
@@ -1989,12 +1989,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "6589",
-          "name": "Draymond Green",
+          "id": "4397886",
+          "name": "Charles Bassey",
           "position": "C",
-          "rank": 1,
+          "rank": 2,
           "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-22T01:23Z"
+          "injury_updated_at": "2026-12-22T20:27Z"
         }
       ],
       "status": "estimated"
