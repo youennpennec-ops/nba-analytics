@@ -2298,7 +2298,10 @@ function altRankRows(sources){
  return [...groups.values()].map(g=>({...g,levels:altGrid[g.key].filter(l=>l<=g.base).map(line=>({line,odds:[...(g.prices.get(line)||[])].sort((a,b)=>a-b),l5:altMeasure(g.values,line,5),l10:altMeasure(g.values,line,10),l20:altMeasure(g.values,line,20),ranking:spotMarginRanking(g.values,line,true),h2h:altMeasure(g.h2h||[],line,1000)}))})).filter(g=>g.levels.length);
 }
 function altNBAData(){
- return uItems.map(x=>({matchId:String(x.g.id),match:x.g.away.abbreviation+" – "+x.g.home.abbreviation,time:x.g.date_utc,playerId:String(x.team.id)+"|"+x.pid,name:x.name,key:x.key,line:x.line,plus:x.plus,odds:x.odds,rows:x.rows,opp:x.opp,values:x.rows.map(r=>playerValue(r.player,x.key)).filter(Number.isFinite).slice(0,20),h2h:x.rows.filter(r=>r.opp===String(x.opp.id)).map(r=>playerValue(r.player,x.key)).filter(Number.isFinite),availability:x.selfStatus,subject:availNBA(x),projection:spotNBAProjection(x.team.id,x.pid)}));
+ return uItems.map(x=>{
+  const rows=x.rows.filter(r=>Number.isFinite(playerValue(r.player,x.key)));
+  return {matchId:String(x.g.id),match:x.g.away.abbreviation+" – "+x.g.home.abbreviation,time:x.g.date_utc,playerId:String(x.team.id)+"|"+x.pid,name:x.name,key:x.key,line:x.line,plus:x.plus,odds:x.odds,rows,opp:x.opp,values:rows.slice(0,20).map(r=>playerValue(r.player,x.key)),h2h:rows.filter(r=>r.opp===String(x.opp.id)).map(r=>playerValue(r.player,x.key)),availability:x.selfStatus,subject:availNBA(x),projection:spotNBAProjection(x.team.id,x.pid)};
+ });
 }
 function altELData(d){
  return d.matches.flatMap(m=>m.rows.map(r=>({matchId:m.time+"|"+m.match.join(" – "),match:m.match.join(" – "),time:m.time,playerId:r.team+"|"+(r.matched_player||r.player),name:r.player,key:elCrossKey[r.market],line:r.line,plus:r.direction==="over",odds:[r.odds],values:r.l20_values||r.values,h2h:r.h2h,availability:r.availability,subject:availEL({...r,time:m.time,match:m.match.join(" – ")},d)})));
