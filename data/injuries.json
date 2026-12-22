@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-22T14:03:03.163710+01:00",
+  "updated_at": "2026-12-22T19:25:03.869117+01:00",
   "teams": [
     {
       "id": "1",
@@ -98,8 +98,8 @@
         {
           "id": "4432194",
           "name": "Day'Ron Sharpe",
-          "status": "Out",
-          "updated_at": "2026-12-21T21:38Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:44Z",
           "injury": "Hip",
           "side": "Right",
           "return_date": "2026-12-23",
@@ -107,26 +107,26 @@
           "details": "Sharpe is dealing with a right hip impingement and will miss his first game of the season. His next chance to play will come Wednesday against the Spurs. Grant Nelson and Moritz Wagner will likely split the center minutes in Sharpe's stead."
         },
         {
-          "id": "5101761",
-          "name": "Mikel Brown Jr.",
-          "status": "Out",
-          "updated_at": "2026-12-21T18:20Z",
-          "injury": "Rest",
-          "side": null,
-          "return_date": "2026-12-23",
-          "comment": "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers.",
-          "details": "Brown ended with 20 points (7-14 FG, 4-7 3Pt, 2-2 FT), eight rebounds, four assists and one steal across 32 minutes in Sunday's 105-102 victory over Washington, but he won't play in the second half of Brooklyn's back-to-back set. With the Nets resting multiple starters, Jordan Poole, Danny Wolf and Noah Clowney are candidates for increased usage."
-        },
-        {
           "id": "4397688",
           "name": "Trey Murphy III",
-          "status": "Out",
-          "updated_at": "2026-12-21T18:18Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:43Z",
           "injury": "Rest",
           "side": null,
           "return_date": "2026-12-23",
           "comment": "Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers.",
           "details": "Murphy contributed 22 points (6-9 FG, 5-8 3Pt, 5-6 FT), two assists and two steals over 33 minutes during Sunday's 105-102 win over Washington, but he'll take a seat for the second half of Brooklyn's back-to-back set. With the Nets opting to rest multiple starters, Danny Wolf, Jordan Poole and Noah Clowney are candidates for increased usage."
+        },
+        {
+          "id": "5101761",
+          "name": "Mikel Brown Jr.",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:43Z",
+          "injury": "Rest",
+          "side": null,
+          "return_date": "2026-12-23",
+          "comment": "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers.",
+          "details": "Brown ended with 20 points (7-14 FG, 4-7 3Pt, 2-2 FT), eight rebounds, four assists and one steal across 32 minutes in Sunday's 105-102 victory over Washington, but he won't play in the second half of Brooklyn's back-to-back set. With the Nets resting multiple starters, Jordan Poole, Danny Wolf and Noah Clowney are candidates for increased usage."
         },
         {
           "id": "5279130",
@@ -165,8 +165,8 @@
         {
           "id": "4397189",
           "name": "Jalen Smith",
-          "status": "Out",
-          "updated_at": "2026-12-20T22:12Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:48Z",
           "injury": "Calf",
           "side": "Left",
           "return_date": "2026-12-23",
@@ -193,8 +193,8 @@
         {
           "id": "4576087",
           "name": "Peyton Watson",
-          "status": "Out",
-          "updated_at": "2026-12-21T23:13Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:40Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-23",
@@ -304,8 +304,8 @@
         {
           "id": "4698719",
           "name": "Trevon Brazile",
-          "status": "Out",
-          "updated_at": "2026-12-21T01:10Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:56Z",
           "injury": "Thumb",
           "side": "Right",
           "return_date": "2026-12-23",
@@ -357,6 +357,17 @@
       "id": "9",
       "name": "Golden State Warriors",
       "players": [
+        {
+          "id": "3975",
+          "name": "Stephen Curry",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:02Z",
+          "injury": "Elbow",
+          "side": "Right",
+          "return_date": "2026-12-22",
+          "comment": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
+          "details": "Tuesday's game will be the first of a back-to-back, so Curry may get hit with a maintenance day. If he is forced to the sidelines, Brandon Williams would have a chance to start and Brandin Podziemski would see an uptick in usage."
+        },
         {
           "id": "3134903",
           "name": "Gary Payton II",
@@ -441,26 +452,15 @@
       "name": "Houston Rockets",
       "players": [
         {
-          "id": "2991235",
-          "name": "Steven Adams",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-21T15:19Z",
-          "injury": "Back",
-          "side": null,
-          "return_date": "2026-12-23",
-          "comment": "Adams (back) won't play Sunday in Toronto.",
-          "details": "This will be Adams' second straight game on the sidelines due to the back issue, which should help Clint Capela remain in the rotation. Adams' next chance to play will come Wednesday in Philadelphia."
-        },
-        {
           "id": "4432639",
           "name": "Jabari Smith Jr.",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-20T22:10Z",
+          "status": "Out",
+          "updated_at": "2026-12-22T17:27Z",
           "injury": "Ankle",
           "side": "Right",
-          "return_date": "2026-12-23",
-          "comment": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
-          "details": "Smith tweaked his right ankle in the second quarter after stepping on the foot of Alperen Sengun. The Rockets don't play again until Wednesday in Philadelphia, though he should still at least be considered questionable for that contest. In the meantime, Tari Eason is in line for more minutes."
+          "return_date": "2026-12-27",
+          "comment": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
+          "details": "Smith sprained his right ankle in Sunday's loss to Toronto and will hit the inactive list Wednesday, though head coach Ime Udoka said he doesn't expect the 23-year-old to be sidelined for long. His next chance to play will come Sunday against the Thunder. Tari Eason will likely see increased playing time in Smith's stead."
         }
       ]
     },
@@ -469,26 +469,26 @@
       "name": "Indiana Pacers",
       "players": [
         {
-          "id": "2530530",
-          "name": "T.J. McConnell",
-          "status": "Out",
-          "updated_at": "2026-12-22T02:18Z",
-          "injury": "Hamstring",
-          "side": "Left",
-          "return_date": "2026-12-23",
-          "comment": "McConnell (hamstring) is out for Monday's meeting with the Lakers.",
-          "details": "With McConnell joining Tyrese Haliburton (hamstring), Ben Sheppard (knee), Quenton Jackson (foot) and Braden Smith (illness) on the inactive list, Andrew Nembhard and Blake Wesley will be the only available point guards for the Pacers on Monday. For now, McConnell should be considered questionable for Wednesday's game in Phoenix."
-        },
-        {
           "id": "5105854",
           "name": "Braden Smith",
-          "status": "Out",
-          "updated_at": "2026-12-21T21:05Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:55Z",
           "injury": "Illness",
           "side": "Not Specified",
           "return_date": "2026-12-23",
           "comment": "Smith (illness) has been ruled out for Monday's game against the Lakers.",
           "details": "Smith missed Sunday's win over the Clippers and will remain sidelined Monday due to an illness. With Tyrese Haliburton (hamstring) also sidelined, Jalen Slawson and Blake Wesley are candidates for increased playing time Monday."
+        },
+        {
+          "id": "2530530",
+          "name": "T.J. McConnell",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:55Z",
+          "injury": "Hamstring",
+          "side": "Left",
+          "return_date": "2026-12-23",
+          "comment": "McConnell (hamstring) is out for Monday's meeting with the Lakers.",
+          "details": "With McConnell joining Tyrese Haliburton (hamstring), Ben Sheppard (knee), Quenton Jackson (foot) and Braden Smith (illness) on the inactive list, Andrew Nembhard and Blake Wesley will be the only available point guards for the Pacers on Monday. For now, McConnell should be considered questionable for Wednesday's game in Phoenix."
         },
         {
           "id": "4396993",
@@ -530,26 +530,26 @@
       "name": "LA Clippers",
       "players": [
         {
-          "id": "4432170",
-          "name": "Isaiah Jackson",
-          "status": "Out",
-          "updated_at": "2026-12-21T20:38Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-23",
-          "comment": "Jackson (illness) has been ruled out for Monday's game against Denver.",
-          "details": "Jackson exited Sunday's loss to the Pacers with an illness and did not return, and he'll now miss the second leg of this back-to-back set. Yanic Konan Niederhauser will likely see increased burn behind Brook Lopez in Jackson's absence Monday. His next chance to play will come Wednesday versus Golden State."
-        },
-        {
           "id": "4396907",
           "name": "Darius Garland",
-          "status": "Out",
-          "updated_at": "2026-12-21T20:33Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:57Z",
           "injury": "Rest",
           "side": null,
           "return_date": "2026-12-23",
           "comment": "Garland (rest) has been ruled out for Monday's game against the Nuggets.",
           "details": "Garland accumulated 18 points (8-21 FG, 1-7 3Pt, 1-1 FT), three rebounds and 13 assists over 37 minutes during Sunday's 132-124 loss to the Pacers, but he'll sit during the second half of the Clippers' back-to-back set. Keaton Wagler could slide into the starting lineup in Garland's absence, while the veteran's next chance to suit up will come Wednesday against Golden State."
+        },
+        {
+          "id": "4432170",
+          "name": "Isaiah Jackson",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:56Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-23",
+          "comment": "Jackson (illness) has been ruled out for Monday's game against Denver.",
+          "details": "Jackson exited Sunday's loss to the Pacers with an illness and did not return, and he'll now miss the second leg of this back-to-back set. Yanic Konan Niederhauser will likely see increased burn behind Brook Lopez in Jackson's absence Monday. His next chance to play will come Wednesday versus Golden State."
         },
         {
           "id": "6580",
@@ -582,8 +582,8 @@
         {
           "id": "5060631",
           "name": "Adou Thiero",
-          "status": "Out",
-          "updated_at": "2026-12-21T21:13Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:56Z",
           "injury": "Face",
           "side": "Left",
           "return_date": "2026-12-23",
@@ -636,7 +636,7 @@
           "updated_at": "2026-12-15T15:22Z",
           "injury": "Toe",
           "side": "Right",
-          "return_date": "2026-12-21",
+          "return_date": "2026-12-27",
           "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
           "details": "Isaiah Stewart will replace Lovering in the first unit for Tuesday's game. As a reserve this season, Lovering is averaging 1.3 rebounds in 7.6 minutes per game."
         },
@@ -743,8 +743,8 @@
         {
           "id": "4592492",
           "name": "Bones Hyland",
-          "status": "Out",
-          "updated_at": "2026-12-21T18:30Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:55Z",
           "injury": "Ankle",
           "side": "Right",
           "return_date": "2026-12-23",
@@ -819,10 +819,21 @@
       "name": "New York Knicks",
       "players": [
         {
+          "id": "3914044",
+          "name": "Landry Shamet",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:38Z",
+          "injury": "Calf",
+          "side": "Right",
+          "return_date": "2026-12-23",
+          "comment": "Shamet (calf) is out for Monday's game against the Cavaliers.",
+          "details": "Shamet will miss a second straight game due to a right calf injury. Jose Alvarado and Pacome Dadiet are candidates for increased roles with Shamet sidelined."
+        },
+        {
           "id": "3934672",
           "name": "Jalen Brunson",
-          "status": "Out",
-          "updated_at": "2026-12-21T22:55Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:38Z",
           "injury": "Wrist",
           "side": "Left",
           "return_date": "2026-12-23",
@@ -839,17 +850,6 @@
           "return_date": "2026-12-23",
           "comment": "McBride (groin) is listed as out for Monday's game versus Cleveland, Stefan Bondy of The New York Post reports.",
           "details": "McBride is out for a fifth consecutive game, meaning his next opportunity to play will come Wednesday versus Utah. With Jalen Brunson (wrist) also sidelined, Jose Alvarado and Tyler Kolek are expected to handle nearly all of the minutes at the one."
-        },
-        {
-          "id": "3914044",
-          "name": "Landry Shamet",
-          "status": "Out",
-          "updated_at": "2026-12-20T22:49Z",
-          "injury": "Calf",
-          "side": "Right",
-          "return_date": "2026-12-23",
-          "comment": "Shamet (calf) is out for Monday's game against the Cavaliers.",
-          "details": "Shamet will miss a second straight game due to a right calf injury. Jose Alvarado and Pacome Dadiet are candidates for increased roles with Shamet sidelined."
         },
         {
           "id": "5289900",
@@ -1037,8 +1037,8 @@
         {
           "id": "5099752",
           "name": "Rayan Rupert",
-          "status": "Out",
-          "updated_at": "2026-12-21T17:50Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:41Z",
           "injury": "Personal",
           "side": null,
           "return_date": "2026-12-23",
@@ -1074,6 +1074,17 @@
       "name": "Phoenix Suns",
       "players": [
         {
+          "id": "3155526",
+          "name": "Dillon Brooks",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:54Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-23",
+          "comment": "Brooks (knee) has been ruled out for Monday's game at Minnesota.",
+          "details": "Brooks has been diagnosed with a left knee tendon strain and will miss a second consecutive contest. Ryan Dunn will likely continue to see an expanded role for as long as Brooks is sidelined. His next chance to play will come Wednesday against the Pacers."
+        },
+        {
           "id": "4278585",
           "name": "Collin Gillespie",
           "status": "Out",
@@ -1096,17 +1107,6 @@
           "details": "Peat continues to recover from his ankle injury, with no definitive return timetable established. The rookie's next opportunity to suit up comes Wednesday against Indiana."
         },
         {
-          "id": "3155526",
-          "name": "Dillon Brooks",
-          "status": "Out",
-          "updated_at": "2026-12-21T19:23Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-23",
-          "comment": "Brooks (knee) has been ruled out for Monday's game at Minnesota.",
-          "details": "Brooks has been diagnosed with a left knee tendon strain and will miss a second consecutive contest. Ryan Dunn will likely continue to see an expanded role for as long as Brooks is sidelined. His next chance to play will come Wednesday against the Pacers."
-        },
-        {
           "id": "4701232",
           "name": "Mark Williams",
           "status": "Out",
@@ -1124,26 +1124,26 @@
       "name": "Portland Trail Blazers",
       "players": [
         {
+          "id": "4279888",
+          "name": "Ja Morant",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:42Z",
+          "injury": "Nose",
+          "side": null,
+          "return_date": "2026-12-23",
+          "comment": "Morant (nose) won't return to Monday's game versus the Nets.",
+          "details": "Morant will end his evening with 11 points (5-10 FG, 1-2 3Pt), one rebound, five assists and one turnover across 17 minutes. Scoot Henderson will see an uptick in minutes sans Morant, while Deni Avdija will be tasked with the heavy lifting on offense. For now, Morant should be considered questionable for Wednesday's game in Boston."
+        },
+        {
           "id": "4066211",
           "name": "Robert Williams III",
           "status": "Day-To-Day",
           "updated_at": "2026-12-22T02:29Z",
           "injury": "Knee",
           "side": "Left",
-          "return_date": "2026-12-21",
+          "return_date": "2026-12-23",
           "comment": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn.",
           "details": "Williams will not return to the contest due to a left knee injury. Portland should provide an update once it becomes available."
-        },
-        {
-          "id": "4279888",
-          "name": "Ja Morant",
-          "status": "Out",
-          "updated_at": "2026-12-22T02:27Z",
-          "injury": "Nose",
-          "side": null,
-          "return_date": "2026-12-23",
-          "comment": "Morant (nose) won't return to Monday's game versus the Nets.",
-          "details": "Morant will end his evening with 11 points (5-10 FG, 1-2 3Pt), one rebound, five assists and one turnover across 17 minutes. Scoot Henderson will see an uptick in minutes sans Morant, while Deni Avdija will be tasked with the heavy lifting on offense. For now, Morant should be considered questionable for Wednesday's game in Boston."
         },
         {
           "id": "6606",
@@ -1213,10 +1213,21 @@
       "name": "San Antonio Spurs",
       "players": [
         {
+          "id": "5105337",
+          "name": "Maliq Brown",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T16:11Z",
+          "injury": "Lower Leg",
+          "side": "Left",
+          "return_date": "2026-12-27",
+          "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
+          "details": "Brown missed the preseason opener against the Hawks on Thursday due to a back injury, but he was one of seven bench players to log double-digit minutes in this matchup. A second-round pick out of Duke in the 2026 NBA Draft, Brown isn't expected to have a big role with the Spurs in 2026-27, and it wouldn't be surprising if he spent most of his rookie year in the G League."
+        },
+        {
           "id": "4395630",
           "name": "Devin Vassell",
-          "status": "Out",
-          "updated_at": "2026-12-21T18:02Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:54Z",
           "injury": "Hip",
           "side": "Right",
           "return_date": "2026-12-23",
@@ -1226,8 +1237,8 @@
         {
           "id": "5104157",
           "name": "Victor Wembanyama",
-          "status": "Out",
-          "updated_at": "2026-12-21T18:00Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T15:53Z",
           "injury": "Rest",
           "side": null,
           "return_date": "2026-12-23",
