@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-22T03:40:36.548741+01:00",
+  "updated_at": "2026-12-22T11:09:51.709540+01:00",
   "teams": [
     {
       "id": "1",
@@ -600,12 +600,12 @@
           "id": "5112087",
           "name": "Jaylen Wells",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-22T02:23Z",
-          "injury": "Undisclosed",
+          "updated_at": "2026-12-22T07:22Z",
+          "injury": "Neck",
           "side": "Not Specified",
-          "return_date": "2026-12-21",
-          "comment": "Wells finished with eight points (3-5 FG, 2-3 3Pt), four rebounds and three assists across 20 minutes in Saturday's 136-103 win over Milwaukee.",
-          "details": "Wells has started in every game this season. However, he has been inconsistent offensively, especially of late, failing to hit the double-digit scoring mark in each of his previous four appearances. After averaging a career-best 12.5 points throughout the 2025-26 campaign, the 23-year-old is putting up 10.8 points in 2026-27. Wells has at least been efficient, shooting 49.0 percent from the field and 41.8 percent from downtown."
+          "return_date": "2026-12-23",
+          "comment": "Wells (neck) did not return to Monday's 102-90 win over the Pelicans, finishing with seven points (3-4 FG, 1-2 3Pt), two rebounds and one turnover in 11 minutes.",
+          "details": "The Grizzlies did not provide an update on Wells after the game, so for now, Wells should be considered highly questionable for Wednesday's meeting with the Raptors. If he needs to miss time, his minutes will likely be divvied up amongst Jerami Grant, Scotty Pippen and Kris Murray."
         },
         {
           "id": "5231919",
@@ -1124,26 +1124,26 @@
       "name": "Portland Trail Blazers",
       "players": [
         {
-          "id": "4279888",
-          "name": "Ja Morant",
-          "status": "Out",
-          "updated_at": "2026-12-22T02:28Z",
-          "injury": "Nose",
-          "side": null,
-          "return_date": "2026-12-23",
-          "comment": "Morant is questionable to return to Monday's game in Brooklyn due to a nose contusion.",
-          "details": "Scoot Henderson started the second half with Morant back in the locker room, so he stands to benefit if Morant misses time. There will also be more minutes available for Jrue Holiday, and Deni Avdija will be asked to carry a heavy load on offense."
-        },
-        {
           "id": "4066211",
           "name": "Robert Williams III",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-22T01:54Z",
+          "updated_at": "2026-12-22T02:29Z",
           "injury": "Knee",
           "side": "Left",
           "return_date": "2026-12-21",
-          "comment": "Williams is questionable to return to Monday's game against the Nets due to a left knee injury.",
-          "details": "Williams tallied four points (2-3 FG) and three rebounds across nine minutes prior to his exit. Micah Potter and Yang Hansen could see a bump in minutes in the meantime."
+          "comment": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn.",
+          "details": "Williams will not return to the contest due to a left knee injury. Portland should provide an update once it becomes available."
+        },
+        {
+          "id": "4279888",
+          "name": "Ja Morant",
+          "status": "Out",
+          "updated_at": "2026-12-22T02:27Z",
+          "injury": "Nose",
+          "side": null,
+          "return_date": "2026-12-23",
+          "comment": "Morant (nose) won't return to Monday's game versus the Nets.",
+          "details": "Morant will end his evening with 11 points (5-10 FG, 1-2 3Pt), one rebound, five assists and one turnover across 17 minutes. Scoot Henderson will see an uptick in minutes sans Morant, while Deni Avdija will be tasked with the heavy lifting on offense. For now, Morant should be considered questionable for Wednesday's game in Boston."
         },
         {
           "id": "6606",

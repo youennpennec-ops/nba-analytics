@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-22T03:40:29.357648+01:00",
+  "updated_at": "2026-12-22T11:09:41.726984+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -89,7 +89,7 @@
     "2026-12-22"
   ],
   "failed_dates": [],
-  "total_games": 428,
+  "total_games": 435,
   "games": [
     {
       "id": "401909088",
@@ -12110,6 +12110,202 @@
       },
       "total_points": 239,
       "margin": 33
+    },
+    {
+      "id": "401910162",
+      "date_utc": "2026-12-22T00:30Z",
+      "home": {
+        "id": "17",
+        "name": "Brooklyn Nets",
+        "score": 112,
+        "periods": [
+          32.0,
+          31.0,
+          33.0,
+          16.0
+        ]
+      },
+      "away": {
+        "id": "22",
+        "name": "Portland Trail Blazers",
+        "score": 95,
+        "periods": [
+          26.0,
+          23.0,
+          26.0,
+          20.0
+        ]
+      },
+      "total_points": 207,
+      "margin": 17
+    },
+    {
+      "id": "401910163",
+      "date_utc": "2026-12-22T00:30Z",
+      "home": {
+        "id": "14",
+        "name": "Miami Heat",
+        "score": 128,
+        "periods": [
+          40.0,
+          25.0,
+          30.0,
+          33.0
+        ]
+      },
+      "away": {
+        "id": "4",
+        "name": "Chicago Bulls",
+        "score": 122,
+        "periods": [
+          28.0,
+          25.0,
+          29.0,
+          40.0
+        ]
+      },
+      "total_points": 250,
+      "margin": 6
+    },
+    {
+      "id": "401910164",
+      "date_utc": "2026-12-22T01:00Z",
+      "home": {
+        "id": "16",
+        "name": "Minnesota Timberwolves",
+        "score": 113,
+        "periods": [
+          26.0,
+          32.0,
+          27.0,
+          28.0
+        ]
+      },
+      "away": {
+        "id": "21",
+        "name": "Phoenix Suns",
+        "score": 119,
+        "periods": [
+          34.0,
+          31.0,
+          24.0,
+          30.0
+        ]
+      },
+      "total_points": 232,
+      "margin": -6
+    },
+    {
+      "id": "401910165",
+      "date_utc": "2026-12-22T01:00Z",
+      "home": {
+        "id": "3",
+        "name": "New Orleans Pelicans",
+        "score": 90,
+        "periods": [
+          26.0,
+          17.0,
+          15.0,
+          32.0
+        ]
+      },
+      "away": {
+        "id": "29",
+        "name": "Memphis Grizzlies",
+        "score": 102,
+        "periods": [
+          30.0,
+          22.0,
+          20.0,
+          30.0
+        ]
+      },
+      "total_points": 192,
+      "margin": -12
+    },
+    {
+      "id": "401910166",
+      "date_utc": "2026-12-22T01:00Z",
+      "home": {
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "score": 118,
+        "periods": [
+          31.0,
+          19.0,
+          28.0,
+          40.0
+        ]
+      },
+      "away": {
+        "id": "15",
+        "name": "Milwaukee Bucks",
+        "score": 103,
+        "periods": [
+          19.0,
+          28.0,
+          28.0,
+          28.0
+        ]
+      },
+      "total_points": 221,
+      "margin": 15
+    },
+    {
+      "id": "401910167",
+      "date_utc": "2026-12-22T03:00Z",
+      "home": {
+        "id": "13",
+        "name": "Los Angeles Lakers",
+        "score": 109,
+        "periods": [
+          32.0,
+          23.0,
+          29.0,
+          25.0
+        ]
+      },
+      "away": {
+        "id": "11",
+        "name": "Indiana Pacers",
+        "score": 108,
+        "periods": [
+          20.0,
+          35.0,
+          26.0,
+          27.0
+        ]
+      },
+      "total_points": 217,
+      "margin": 1
+    },
+    {
+      "id": "401910168",
+      "date_utc": "2026-12-22T03:30Z",
+      "home": {
+        "id": "12",
+        "name": "LA Clippers",
+        "score": 88,
+        "periods": [
+          20.0,
+          26.0,
+          16.0,
+          26.0
+        ]
+      },
+      "away": {
+        "id": "7",
+        "name": "Denver Nuggets",
+        "score": 126,
+        "periods": [
+          32.0,
+          29.0,
+          33.0,
+          32.0
+        ]
+      },
+      "total_points": 214,
+      "margin": -38
     }
   ]
 }
