@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-22T19:25:06.207145+01:00",
+  "updated_at": "2026-12-22T20:18:33.847529+01:00",
   "teams": [
     {
       "id": "25",
@@ -1522,8 +1522,8 @@
             "name": "John Collins",
             "position": "PF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-22T18:48Z"
           },
           {
             "id": "4684742",
@@ -1596,8 +1596,8 @@
             "name": "John Collins",
             "position": "C",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-22T18:48Z"
           },
           {
             "id": "5037878",
@@ -1647,8 +1647,8 @@
           "name": "John Collins",
           "position": "PF",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-22T18:48Z"
         },
         {
           "id": "4278562",

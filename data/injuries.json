@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-22T19:25:03.869117+01:00",
+  "updated_at": "2026-12-22T20:18:30.926480+01:00",
   "teams": [
     {
       "id": "1",
@@ -318,6 +318,17 @@
       "id": "8",
       "name": "Detroit Pistons",
       "players": [
+        {
+          "id": "3908845",
+          "name": "John Collins",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-22T18:48Z",
+          "injury": "Hamstring",
+          "side": null,
+          "return_date": "2026-12-22",
+          "comment": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder.",
+          "details": "Collins is a late addition to the injury report. With Jalen Duren already sidelined with a hamstring issue of his own, Paul Reed could be thrust into a big role at center for the Pistons on Tuesday."
+        },
         {
           "id": "4433621",
           "name": "Jalen Duren",
@@ -869,7 +880,7 @@
           "updated_at": "2026-12-16T23:48Z",
           "injury": "Foot",
           "side": "Right",
-          "return_date": "2026-12-23",
+          "return_date": "2026-12-25",
           "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
           "details": "The veteran guard, who's been battling nagging plantar fasciitis in his right foot for several weeks, hasn't progressed to basketball activities. Clarkson's ongoing rehabilitation should continue to leave Jose Alvarado and Tyler Kolek in a timeshare for the backup point guard minutes behind Jalen Brunson."
         }
@@ -1335,26 +1346,26 @@
       "name": "Utah Jazz",
       "players": [
         {
+          "id": "4432811",
+          "name": "Josh Green",
+          "status": "Out",
+          "updated_at": "2026-12-22T18:34Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2026-12-26",
+          "comment": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
+          "details": "Green has been out with a sprained right ankle, and the Jazz have not yet announced a new return date or post-re-evaluation timeline. Utah indicated Dec. 5 that the 26-year-old was slated for re-evaluation in roughly 10 days, a window that has passed without a confirmed update on his status, so Green can be considered out indefinitely until that happens."
+        },
+        {
           "id": "5041955",
           "name": "Darryn Peterson",
           "status": "Out",
           "updated_at": "2026-12-15T17:32Z",
           "injury": "Groin",
           "side": "Right",
-          "return_date": "2026-12-23",
+          "return_date": "2026-12-26",
           "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
           "details": "Peterson suffered the groin injury after logging 10 minutes in Monday's loss to Minnesota, and he's set to miss at least the next three games. This is a significant blow to a Utah team that just got Jaren Jackson and Lauri Markkanen back from their respective injuries. With Peterson sidelined, Brice Sensabaugh, Svi Mykhailiuk and Cam Thomas could see increased playing time."
-        },
-        {
-          "id": "4432811",
-          "name": "Josh Green",
-          "status": "Out",
-          "updated_at": "2026-12-05T21:34Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2026-12-23",
-          "comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
-          "details": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined."
         }
       ]
     },
