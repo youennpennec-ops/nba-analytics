@@ -337,7 +337,17 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 #radarCards .mini-stats>div{align-items:center;min-width:0}#radarCards .mini-stats strong{text-align:right;min-width:0}#radarCards .radar-pct{display:block;font-size:.9em;white-space:nowrap;font-weight:600}
 
 .spot-chart { min-width: 0; margin: 0 0 16px; }
-.spot-chart h3 { margin: 0 0 10px; font-size: 16px; }
+.spot-chart h3 { margin: 0; font-size: 16px; }
+.spot-chart-player { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.spot-chart-player strong { display: block; font-size: 16px; margin-bottom: 3px; }
+.spot-chart-player h3 { font-size: 13px; font-weight: normal; color: var(--muted); }
+.spot-chart-portrait {
+  position: relative; display: grid; place-items: center; flex: 0 0 72px; height: 54px;
+  overflow: hidden; border-radius: 9px; background: var(--bg); border: 1px solid var(--border);
+  color: var(--muted); font-size: 16px; font-weight: 700;
+}
+.spot-chart-portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+.spot-chart-portrait img.is-loaded { opacity: 1; }
 .spot-chart-periods { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
 .spot-chart .spot-chart-periods button {
   flex: 1 0 auto; min-height: 44px; padding: 6px 9px; border: 1px solid var(--border);
@@ -381,7 +391,7 @@ button,select{font:inherit;color:var(--text);background:var(--panel);border:1px 
 <header>
     <div class="header-content">
         <div class="brand">BASKETBALL<span>ANALYTICS</span></div><div class="game-selector" aria-label="Compétition"><button id="leagueNBA" aria-pressed="true">NBA</button><button id="leagueEL" aria-pressed="false">EuroLeague</button></div>
-        <div class="version">V0.12.31</div>
+        <div class="version">V0.12.32</div>
     </div>
 </header>
 
@@ -1283,7 +1293,7 @@ function renderSpotAnalysis(panel, {q,l,plus}){
    ["Minutes / match",avg(withMate,"MIN"),avg(without,"MIN")],
    ...["PTS","REB","AST"].map(key=>[key+" / 36",per36(withMate,key),per36(without,key)])
   ])+'<small>Sans = aucune participation enregistrée. Les écarts décrivent les matchs disponibles.</small>';
- mountNBASpotChart(panel.querySelector(".spot-chart"), {rows, opp:opponent, key:q.key, line:l.line, plus});
+ mountNBASpotChart(panel.querySelector(".spot-chart"), {rows, opp:opponent, key:q.key, line:l.line, plus, pid:q.pid, name:q.name});
 }
 function renderFrequencyColumns(target,items,historical=false){
  const esc = value => escapeHTML(String(value));
@@ -1685,7 +1695,7 @@ const nbaSpotChartRanges = [["5", "5 matchs"], ["10", "10 matchs"], ["20", "20 m
 const nbaSpotChartShortDate = new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", day:"2-digit", month:"2-digit"});
 const nbaSpotChartFullDate = new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", day:"2-digit", month:"long", year:"numeric"});
 
-function mountNBASpotChart(root, {rows, opp, key, line, plus}, initialRange = "5") {
+function mountNBASpotChart(root, {rows, opp, key, line, plus, pid, name}, initialRange = "5") {
  const teams = new Map((history || []).flatMap(match => [[String(match.home.id), match.home], [String(match.away.id), match.away]]));
  const points = rows.map(row => {
   const value = playerValue(row.player, key);
@@ -1700,9 +1710,29 @@ function mountNBASpotChart(root, {rows, opp, key, line, plus}, initialRange = "5
    minutes === null ? "Minutes indisponibles" : minuteFmt(minutes) + " min"].join(" · ");
   return {row, value, date, result, mark, reading};
  });
- root.innerHTML = '<h3>Historique du palier</h3><div class="spot-chart-periods" role="group" aria-label="Période du graphique">'+
+ const playerName = name || "";
+ const initials = playerName.trim().split(/\s+/).slice(0, 2).map(word => word.charAt(0)).join("").toUpperCase();
+ root.innerHTML = '<div class="spot-chart-player"><div class="spot-chart-portrait" aria-hidden="true"><span>'+uEsc(initials)+'</span></div>'+
+  '<div><strong>'+uEsc(playerName)+'</strong><h3>Historique du palier</h3></div></div>'+
+  '<div class="spot-chart-periods" role="group" aria-label="Période du graphique">'+
   nbaSpotChartRanges.map(([range, label]) => '<button type="button" data-chart-range="'+range+'" aria-pressed="false">'+label+'</button>').join("")+
   '</div><div class="spot-chart-frame"></div>';
+ if (/^\d+$/.test(String(pid))) {
+  const box = root.querySelector(".spot-chart-portrait");
+  const portrait = document.createElement("img");
+  portrait.alt = "";
+  portrait.loading = "lazy";
+  portrait.decoding = "async";
+  portrait.width = 160;
+  portrait.height = 116;
+  portrait.addEventListener("load", () => {
+   box.firstElementChild.hidden = true;
+   portrait.classList.add("is-loaded");
+  }, {once:true});
+  portrait.addEventListener("error", () => portrait.remove(), {once:true});
+  portrait.src = "https://a.espncdn.com/combiner/i?img=/i/headshots/nba/players/full/"+pid+".png&w=160";
+  box.append(portrait);
+ }
  const frame = root.querySelector(".spot-chart-frame");
  const tabs = [...root.querySelectorAll("[data-chart-range]")];
 
@@ -2300,7 +2330,7 @@ function altRankRows(sources){
 function altNBAData(){
  return uItems.map(x=>{
   const rows=x.rows.filter(r=>Number.isFinite(playerValue(r.player,x.key)));
-  return {matchId:String(x.g.id),match:x.g.away.abbreviation+" – "+x.g.home.abbreviation,time:x.g.date_utc,playerId:String(x.team.id)+"|"+x.pid,name:x.name,key:x.key,line:x.line,plus:x.plus,odds:x.odds,rows,opp:x.opp,values:rows.slice(0,20).map(r=>playerValue(r.player,x.key)),h2h:rows.filter(r=>r.opp===String(x.opp.id)).map(r=>playerValue(r.player,x.key)),availability:x.selfStatus,subject:availNBA(x),projection:spotNBAProjection(x.team.id,x.pid)};
+  return {matchId:String(x.g.id),match:x.g.away.abbreviation+" – "+x.g.home.abbreviation,time:x.g.date_utc,playerId:String(x.team.id)+"|"+x.pid,pid:x.pid,name:x.name,key:x.key,line:x.line,plus:x.plus,odds:x.odds,rows,opp:x.opp,values:rows.slice(0,20).map(r=>playerValue(r.player,x.key)),h2h:rows.filter(r=>r.opp===String(x.opp.id)).map(r=>playerValue(r.player,x.key)),availability:x.selfStatus,subject:availNBA(x),projection:spotNBAProjection(x.team.id,x.pid)};
  });
 }
 function altELData(d){
