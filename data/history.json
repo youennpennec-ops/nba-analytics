@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-23T02:23:21.241628+01:00",
+  "updated_at": "2026-12-23T10:55:56.017030+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -90,7 +90,7 @@
     "2026-12-23"
   ],
   "failed_dates": [],
-  "total_games": 435,
+  "total_games": 438,
   "games": [
     {
       "id": "401909088",
@@ -12307,6 +12307,90 @@
       },
       "total_points": 214,
       "margin": -38
+    },
+    {
+      "id": "401910169",
+      "date_utc": "2026-12-23T00:00Z",
+      "home": {
+        "id": "27",
+        "name": "Washington Wizards",
+        "score": 109,
+        "periods": [
+          29.0,
+          25.0,
+          24.0,
+          31.0
+        ]
+      },
+      "away": {
+        "id": "28",
+        "name": "Toronto Raptors",
+        "score": 102,
+        "periods": [
+          21.0,
+          35.0,
+          27.0,
+          19.0
+        ]
+      },
+      "total_points": 211,
+      "margin": 7
+    },
+    {
+      "id": "401910170",
+      "date_utc": "2026-12-23T01:00Z",
+      "home": {
+        "id": "25",
+        "name": "Oklahoma City Thunder",
+        "score": 117,
+        "periods": [
+          32.0,
+          28.0,
+          35.0,
+          22.0
+        ]
+      },
+      "away": {
+        "id": "8",
+        "name": "Detroit Pistons",
+        "score": 127,
+        "periods": [
+          32.0,
+          37.0,
+          35.0,
+          23.0
+        ]
+      },
+      "total_points": 244,
+      "margin": -10
+    },
+    {
+      "id": "401910171",
+      "date_utc": "2026-12-23T03:30Z",
+      "home": {
+        "id": "9",
+        "name": "Golden State Warriors",
+        "score": 118,
+        "periods": [
+          32.0,
+          26.0,
+          32.0,
+          28.0
+        ]
+      },
+      "away": {
+        "id": "6",
+        "name": "Dallas Mavericks",
+        "score": 128,
+        "periods": [
+          34.0,
+          32.0,
+          37.0,
+          25.0
+        ]
+      },
+      "total_points": 246,
+      "margin": -10
     }
   ]
 }
