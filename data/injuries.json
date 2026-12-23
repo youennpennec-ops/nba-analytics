@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-23T18:41:44.550320+01:00",
+  "updated_at": "2026-12-23T19:58:38.130674+01:00",
   "teams": [
     {
       "id": "1",
@@ -322,12 +322,12 @@
           "id": "4433621",
           "name": "Jalen Duren",
           "status": "Out",
-          "updated_at": "2026-12-21T23:09Z",
+          "updated_at": "2026-12-23T18:36Z",
           "injury": "Hamstring",
           "side": "Right",
-          "return_date": "2026-12-23",
-          "comment": "Duren (hamstring) has been ruled out for Tuesday's game against the Thunder.",
-          "details": "Duren will miss the front end of this back-to-back set due to right hamstring injury management, marking his third straight game on the inactive list. The big man has appeared in just one game since Oct. 23. John Collins will likely get the starting nod at center in Duren's stead, while Paul Reed could see increased playing time off the bench."
+          "return_date": "2026-12-26",
+          "comment": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks.",
+          "details": "With Duren missing a third consecutive contest, it's unclear if he suffered a setback or if Detroit is just playing it safe with the star big man. In the meantime, Paul Reed and John Collins should both remain rostered in most fantasy leagues."
         },
         {
           "id": "4432166",
@@ -846,15 +846,26 @@
       "name": "New Orleans Pelicans",
       "players": [
         {
+          "id": "4395628",
+          "name": "Zion Williamson",
+          "status": "Out",
+          "updated_at": "2026-12-23T17:51Z",
+          "injury": "Personal",
+          "side": null,
+          "return_date": "2026-12-26",
+          "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
+          "details": "Williamson's absence opens up significant offensive opportunities for Michael Porter Jr. and Jalen Green. Saddiq Bey and Trendon Watford could see expanded frontcourt roles, while Derik Queen may also receive additional playing time."
+        },
+        {
           "id": "4997538",
           "name": "Karlo Matkovic",
           "status": "Out",
-          "updated_at": "2026-12-22T22:34Z",
+          "updated_at": "2026-12-23T17:46Z",
           "injury": "Achilles",
           "side": "Left",
-          "return_date": "2026-12-23",
-          "comment": "Matkovic (Achilles) is listed as questionable for Wednesday's game against the Thunder.",
-          "details": "Matkovic has missed the last nine games due to left Achilles tendinitis, but an upgrade to questionable is at least a positive sign that he's nearing a return to the court. If he's ruled out again, however, his next chance to suit up will arrive Saturday in Brooklyn."
+          "return_date": "2026-12-26",
+          "comment": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder.",
+          "details": "Matkovic will miss a ninth consecutive contest due to left Achilles tendinitis, and his next chance to play will come Saturday at Brooklyn. With Zion Williamson (personal) also unavailable, Derik Queen, Herbert Jones and Saddiq Bey are all candidates for increased burn."
         },
         {
           "id": "4683634",
@@ -1212,6 +1223,17 @@
       "name": "Portland Trail Blazers",
       "players": [
         {
+          "id": "4279888",
+          "name": "Ja Morant",
+          "status": "Out",
+          "updated_at": "2026-12-23T18:19Z",
+          "injury": "Nose",
+          "side": null,
+          "return_date": "2026-12-26",
+          "comment": "Morant (nose) is out for Wednesday's game against the Celtics.",
+          "details": "After leaving early Monday in Brooklyn, Morant is missing at least one contest with a nasal fracture. With Damian Lillard (calf) still awaiting clearance to play, Deni Avdija and Scoot Henderson should take on the bulk of the ball-handling responsibilities for the Trail Blazers on Wednesday."
+        },
+        {
           "id": "4066211",
           "name": "Robert Williams III",
           "status": "Day-To-Day",
@@ -1221,17 +1243,6 @@
           "return_date": "2026-12-23",
           "comment": "Williams (knee) is questionable for Wednesday's game in Boston.",
           "details": "Williams tweaked his knee during Monday's 112-95 loss to the Nets and now he's in danger of missing Wednesday's game. If he can't give it a go, there will be more minutes available for Yang Hansen and Micah Potter."
-        },
-        {
-          "id": "4279888",
-          "name": "Ja Morant",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-22T22:09Z",
-          "injury": "Nose",
-          "side": null,
-          "return_date": "2026-12-23",
-          "comment": "Morant (nose) is doubtful for Wednesday's game against the Celtics.",
-          "details": "After leaving early Monday in Brooklyn, Morant is expected to miss at least one contest with a nasal fracture. With Damian Lillard (calf) still awaiting clearance for action, Deni Avdija and Scoot Henderson should handle the majority of the ball-handling duties for Portland on Wednesday."
         },
         {
           "id": "6606",
