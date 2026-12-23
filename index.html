@@ -746,7 +746,7 @@ async function renderMatchOdds(g){
   if(!oddsSnapshotPromise)oddsSnapshotPromise=fetch("data/odds.json?t="+Date.now()).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).catch(e=>{oddsSnapshotPromise=null;throw e});
   const data=await oddsSnapshotPromise;if(activeGame!==g||!root.isConnected)return;
   const norm=x=>String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
-  const team=(a,b)=>norm(a)===norm(b.name)||norm(a)===norm(b.displayName)||norm(a)===norm(b.abbreviation);
+  const team=nbaOddsTeamMatch;
   const hits=(data.events||[]).filter(e=>team(e.home,g.home)&&team(e.away,g.away)&&Math.abs(Date.parse(e.startTime)-Date.parse(g.date_utc))<=3600000);
   root.replaceChildren();
   const add=(tag,t,parent=root)=>{const n=document.createElement(tag);n.textContent=t;parent.append(n);return n};
@@ -888,8 +888,12 @@ function radarInjuries(g){
 let radarOdds=null;
 const radarMarketKeys={PLAYER_POINTS:"PTS",PLAYER_REBOUNDS:"REB",PLAYER_ASSISTS:"AST",PLAYER_THREES_MADE:"3PM",PLAYER_POINTS_REBOUNDS:"PR",PLAYER_POINTS_ASSISTS:"PA",PLAYER_REBOUNDS_ASSISTS:"RA",PLAYER_POINTS_REBOUNDS_ASSISTS:"PRA"};
 function radarNorm(x){return String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"")}
+function nbaOddsTeamMatch(a,b){
+ const canonical=x=>{const n=radarNorm(x);return ({philadelphie76ers:"philadelphia76ers",losangelesclippers:"laclippers"})[n]||n};
+ return [b.name,b.displayName,b.abbreviation].some(v=>v&&canonical(a)===canonical(v));
+}
 function radarLines(g,name,key){
- const team=(a,b)=>[b.name,b.displayName,b.abbreviation].some(v=>v&&radarNorm(a)===radarNorm(v));
+ const team=nbaOddsTeamMatch;
  const events=(radarOdds?.events||[]).filter(e=>team(e.home,g.home)&&team(e.away,g.away)&&Math.abs(Date.parse(e.startTime)-Date.parse(g.date_utc))<=3600000);
  if(events.length!==1)return [];
  const lines=new Map();
