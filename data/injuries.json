@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-23T02:23:24.427213+01:00",
+  "updated_at": "2026-12-23T04:34:02.378441+01:00",
   "teams": [
     {
       "id": "1",
@@ -241,17 +241,6 @@
           "details": "Biberovic isn't quite ready to make his NBA debut. His next chance to do so comes Wednesday, when the Mavericks take on the Kings."
         },
         {
-          "id": "4278594",
-          "name": "Naji Marshall",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-22T00:38Z",
-          "injury": "Shoulder",
-          "side": "Right",
-          "return_date": "2026-12-22",
-          "comment": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
-          "details": "Marshall hasn't missed a game since Oct. 30, though his appearance on the injury report could threaten that against Golden State. If he's unable to suit up, Walter Clayton, Santi Aldama and Max Christie could all see an uptick in opportunities off the bench."
-        },
-        {
           "id": "5105806",
           "name": "Jett Howard",
           "status": "Out",
@@ -261,17 +250,6 @@
           "return_date": "2026-12-23",
           "comment": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
           "details": "This will be Howard's fourth consecutive game on the sidelines due to the knee issue. His next chance to play will come Wednesday in Sacramento."
-        },
-        {
-          "id": "5279129",
-          "name": "Sergio de Larrea",
-          "status": "Out",
-          "updated_at": "2026-12-22T00:35Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-22",
-          "comment": "De Larrea (knee) is probable for Tuesday's game against the Warriors.",
-          "details": "De Larrea is trending in the right direction and could be in line to return from a 23-game absence Tuesday. He hasn't suited up for Dallas since Oct. 26 and has averaged just 5.3 points and 2.0 rebounds per game in four appearances off the bench."
         },
         {
           "id": "6442",
@@ -369,15 +347,15 @@
       "name": "Golden State Warriors",
       "players": [
         {
-          "id": "4397886",
-          "name": "Charles Bassey",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-22T20:27Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-22",
-          "comment": "Bassey (illness) is expected to play Tuesday against Dallas.",
-          "details": "Bassey is a late addition to the injury report. The Warriors are very thin at center Tuesday, which should amplify Bassey's streaming value in fantasy leagues."
+          "id": "4066436",
+          "name": "De'Anthony Melton",
+          "status": "Out",
+          "updated_at": "2026-12-23T02:39Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-23",
+          "comment": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
+          "details": "Melton will now miss his fourth consecutive game due to left knee soreness after being listed as questionable earlier Tuesday. Stephen Curry (elbow) has also been ruled out, meaning Gary Payton, Will Richard and Brandon Williams should all see expanded roles versus Dallas."
         },
         {
           "id": "3213",
@@ -411,28 +389,6 @@
           "return_date": "2026-12-23",
           "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
           "details": "With Curry unavailable after entering the day as questionable with an elbow issue, the Warriors will be without their lead guard Tuesday. His absence should open up extra backcourt minutes and usage for De'Anthony Melton (knee), if available, and Brandon Williams."
-        },
-        {
-          "id": "3134903",
-          "name": "Gary Payton II",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-22T01:28Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-22",
-          "comment": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain.",
-          "details": "Payton is a new addition to the injury report, and his absence could further thin the backcourt. Moses Moody (knee) is out while Stephen Curry (elbow) and De'Anthony Melton (knee) are questionable. If Payton doesn't suit up Tuesday, look for Brandon Williams and LJ Cryer to get more minutes. Payton is averaging 5.3 points and 2.4 rebounds per game this season."
-        },
-        {
-          "id": "4066436",
-          "name": "De'Anthony Melton",
-          "status": "Out",
-          "updated_at": "2026-12-22T01:25Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-22",
-          "comment": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
-          "details": "Melton has missed the Warriors' last three games due to left knee soreness, and the questionable tag casts doubt on his availability for Tuesday. If he can't play, Brandon Williams should be in line for more minutes, as Gary Payton (ankle) is also questionable."
         },
         {
           "id": "4432171",
@@ -599,12 +555,12 @@
           "id": "4432170",
           "name": "Isaiah Jackson",
           "status": "Out",
-          "updated_at": "2026-12-23T01:06Z",
+          "updated_at": "2026-12-23T01:07Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-26",
-          "comment": "Jackson (illness) has been ruled out for Monday's game against Denver.",
-          "details": "Jackson exited Sunday's loss to the Pacers with an illness and did not return, and he'll now miss the second leg of this back-to-back set. Yanic Konan Niederhauser will likely see increased burn behind Brook Lopez in Jackson's absence Monday. His next chance to play will come Wednesday versus Golden State."
+          "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
+          "details": "Jackson will now miss his second consecutive outing due to an illness, which also forced him out of Sunday's loss to Indiana after eight minutes of play. Brook Lopez and Yanic Konan Niederhauser will handle the minutes at the five. Jackson's next chance to return to the court will arrive Saturday against the Grizzlies."
         },
         {
           "id": "5254165",
@@ -1284,15 +1240,48 @@
       "name": "Sacramento Kings",
       "players": [
         {
-          "id": "4594327",
-          "name": "Keegan Murray",
-          "status": "Out",
-          "updated_at": "2026-12-21T17:51Z",
+          "id": "4395650",
+          "name": "Leaky Black",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-23T01:25Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-23",
-          "comment": "Murray (ankle) has been ruled out for Monday's game against the Magic.",
-          "details": "Murray will miss a third consecutive contest due to a left ankle injury, opening the door for Precious Achiuwa to draw another start. Leaky Black and Dylan Cardwell are also candidates for an uptick in minutes in Murray's stead. His next opportunity to play will come Wednesday against Dallas."
+          "comment": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas.",
+          "details": "Black looks to be headed towards his first absence since Oct. 31 due to left ankle soreness. If he's unable to play, his next chance to do so will come Sunday against the Jazz. Malik Monk and Daeqwon Plowden (shoulder), who's listed as questionable, would stand to benefit in Black's stead."
+        },
+        {
+          "id": "3155942",
+          "name": "Domantas Sabonis",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-23T01:21Z",
+          "injury": "Thigh",
+          "side": "Left",
+          "return_date": "2026-12-23",
+          "comment": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
+          "details": "Sabonis is in danger of missing just his second game of the season due to left thigh soreness. If the veteran center is unable to suit up, Maxime Raynaud and Dylan Cardwell would likely see increased playing time. Sabonis has racked up three double-doubles in his last four appearances, averaging 15.8 points, 13.3 rebounds, 2.8 assists and 1.0 steals across 29.0 minutes per showing during that span."
+        },
+        {
+          "id": "4594327",
+          "name": "Keegan Murray",
+          "status": "Out",
+          "updated_at": "2026-12-23T01:21Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-27",
+          "comment": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.",
+          "details": "Murray will miss his fourth consecutive game due to left ankle injury management, and his next chance to suit up will have to wait until Sunday against the Jazz. Precious Achiuwa should continue to start with Murray sidelined, while Dylan Cardwell could earn more minutes off the bench, especially if Leaky Black (ankle) is ultimately ruled out."
+        },
+        {
+          "id": "4279318",
+          "name": "Daeqwon Plowden",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-23T01:20Z",
+          "injury": "Shoulder",
+          "side": "Left",
+          "return_date": "2026-12-23",
+          "comment": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
+          "details": "If Plowden can't play Wednesday, Alex Karaban might be able to get into the rotation. Plowden is averaging 9.8 minutes per game off the bench this season."
         },
         {
           "id": "3907387",

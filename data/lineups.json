@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-23T02:23:27.335396+01:00",
+  "updated_at": "2026-12-23T04:34:05.008064+01:00",
   "teams": [
     {
       "id": "25",
@@ -1050,8 +1050,8 @@
             "name": "Sergio de Larrea",
             "position": "PG",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-22T00:35Z"
+            "status": null,
+            "injury_updated_at": null
           }
         ],
         "sg": [
@@ -1092,8 +1092,8 @@
             "name": "Sergio de Larrea",
             "position": "SG",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-22T00:35Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5148538",
@@ -1118,8 +1118,8 @@
             "name": "Naji Marshall",
             "position": "SF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-22T00:38Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432582",
@@ -1208,8 +1208,8 @@
             "name": "Naji Marshall",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-22T00:38Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3138160",
@@ -1687,7 +1687,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Out",
-            "injury_updated_at": "2026-12-22T01:25Z"
+            "injury_updated_at": "2026-12-23T02:39Z"
           },
           {
             "id": "4709138",
@@ -1729,15 +1729,15 @@
             "position": "SG",
             "rank": 2,
             "status": "Out",
-            "injury_updated_at": "2026-12-22T01:25Z"
+            "injury_updated_at": "2026-12-23T02:39Z"
           },
           {
             "id": "3134903",
             "name": "Gary Payton II",
             "position": "SG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-22T01:28Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4897262",
@@ -1786,8 +1786,8 @@
             "name": "Gary Payton II",
             "position": "SF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-22T01:28Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "2990969",
@@ -1926,8 +1926,8 @@
             "name": "Charles Bassey",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-22T20:27Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3213",
@@ -1993,8 +1993,8 @@
           "name": "Charles Bassey",
           "position": "C",
           "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-22T20:27Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
