@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-23T00:27:38.682489+01:00",
+  "updated_at": "2026-12-23T02:23:24.427213+01:00",
   "teams": [
     {
       "id": "1",
@@ -315,13 +315,13 @@
         {
           "id": "4698719",
           "name": "Trevon Brazile",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-22T15:56Z",
+          "status": "Out",
+          "updated_at": "2026-12-23T01:03Z",
           "injury": "Thumb",
           "side": "Right",
-          "return_date": "2026-12-23",
-          "comment": "Brazile (thumb) is out for Monday's game against the Clippers.",
-          "details": "Brazile will miss a second straight game due to a right thumb sprain. His next chance to suit up comes Wednesday against the Lakers."
+          "return_date": "2026-12-25",
+          "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
+          "details": "This will be Brazile's third straight game on the sidelines. His next chance to play will come Friday against the Warriors."
         }
       ]
     },
@@ -329,17 +329,6 @@
       "id": "8",
       "name": "Detroit Pistons",
       "players": [
-        {
-          "id": "3908845",
-          "name": "John Collins",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-22T18:48Z",
-          "injury": "Hamstring",
-          "side": null,
-          "return_date": "2026-12-22",
-          "comment": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder.",
-          "details": "Collins is a late addition to the injury report. With Jalen Duren already sidelined with a hamstring issue of his own, Paul Reed could be thrust into a big role at center for the Pistons on Tuesday."
-        },
         {
           "id": "4433621",
           "name": "Jalen Duren",
@@ -524,26 +513,48 @@
       "name": "Indiana Pacers",
       "players": [
         {
-          "id": "5105854",
-          "name": "Braden Smith",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-22T15:55Z",
-          "injury": "Illness",
-          "side": "Not Specified",
-          "return_date": "2026-12-23",
-          "comment": "Smith (illness) has been ruled out for Monday's game against the Lakers.",
-          "details": "Smith missed Sunday's win over the Clippers and will remain sidelined Monday due to an illness. With Tyrese Haliburton (hamstring) also sidelined, Jalen Slawson and Blake Wesley are candidates for increased playing time Monday."
-        },
-        {
           "id": "2530530",
           "name": "T.J. McConnell",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-22T15:55Z",
+          "updated_at": "2026-12-23T00:13Z",
           "injury": "Hamstring",
           "side": "Left",
           "return_date": "2026-12-23",
-          "comment": "McConnell (hamstring) is out for Monday's meeting with the Lakers.",
-          "details": "With McConnell joining Tyrese Haliburton (hamstring), Ben Sheppard (knee), Quenton Jackson (foot) and Braden Smith (illness) on the inactive list, Andrew Nembhard and Blake Wesley will be the only available point guards for the Pacers on Monday. For now, McConnell should be considered questionable for Wednesday's game in Phoenix."
+          "comment": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix.",
+          "details": "McConnell missed Monday's loss to the Lakers due to left hamstring injury management, though it's worth noting the contest was the second leg of a back-to-back set on the road for Indiana. With Tyrese Haliburton (hamstring) out and Braden Smith (illness) questionable, McConnell could be thrust into his first starting nod of the season."
+        },
+        {
+          "id": "5157066",
+          "name": "Johnny Furphy",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-23T00:10Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-23",
+          "comment": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns.",
+          "details": "Furphy is questionable to suit up due to left knee injury management, as he missed the first 27 games of the season while recovering from a torn ACL. He played a combined 17 minutes across his two outings, a back-to-back set in Los Angeles, so it wouldn't be surprising to see Furphy getting the green light versus Phoenix."
+        },
+        {
+          "id": "5105854",
+          "name": "Braden Smith",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-23T00:05Z",
+          "injury": "Illness",
+          "side": "Not Specified",
+          "return_date": "2026-12-23",
+          "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
+          "details": "Smith is under the weather and could remain on the inactive list for a third consecutive contest. The two-way player has averaged just 6.3 minutes per game in his last three appearances (two starts), so his potential absence wouldn't have a significant impact on the rotation."
+        },
+        {
+          "id": "4017837",
+          "name": "Ivica Zubac",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-23T00:03Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-23",
+          "comment": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness.",
+          "details": "We'll have a better idea on Zubac's status for Wednesday's game based on his activity level at shootaround, but if he is forced to the sidelines, Jay Huff would likely draw the start. There would also be more minutes available for Larry Nance."
         },
         {
           "id": "4396993",
@@ -585,26 +596,26 @@
       "name": "LA Clippers",
       "players": [
         {
-          "id": "4396907",
-          "name": "Darius Garland",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-22T15:57Z",
-          "injury": "Rest",
-          "side": null,
-          "return_date": "2026-12-23",
-          "comment": "Garland (rest) has been ruled out for Monday's game against the Nuggets.",
-          "details": "Garland accumulated 18 points (8-21 FG, 1-7 3Pt, 1-1 FT), three rebounds and 13 assists over 37 minutes during Sunday's 132-124 loss to the Pacers, but he'll sit during the second half of the Clippers' back-to-back set. Keaton Wagler could slide into the starting lineup in Garland's absence, while the veteran's next chance to suit up will come Wednesday against Golden State."
-        },
-        {
           "id": "4432170",
           "name": "Isaiah Jackson",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-22T15:56Z",
+          "status": "Out",
+          "updated_at": "2026-12-23T01:06Z",
           "injury": "Illness",
           "side": null,
-          "return_date": "2026-12-23",
+          "return_date": "2026-12-26",
           "comment": "Jackson (illness) has been ruled out for Monday's game against Denver.",
           "details": "Jackson exited Sunday's loss to the Pacers with an illness and did not return, and he'll now miss the second leg of this back-to-back set. Yanic Konan Niederhauser will likely see increased burn behind Brook Lopez in Jackson's absence Monday. His next chance to play will come Wednesday versus Golden State."
+        },
+        {
+          "id": "5254165",
+          "name": "Keaton Wagler",
+          "status": "Out",
+          "updated_at": "2026-12-23T01:04Z",
+          "injury": "Groin",
+          "side": "Left",
+          "return_date": "2026-12-26",
+          "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
+          "details": "Wagler will miss his first outing of the season due to left groin soreness. He earned his first career start in Monday's loss to Denver due to the absence of Darius Garland (rest), though it was certainly not one to remember for the 2026 first-round pick. Garland is expected to return to the lineup against Golden State, and Jalen Pickett should see an expanded role off the bench with Wagler sidelined."
         },
         {
           "id": "6580",
@@ -638,12 +649,12 @@
           "id": "5060631",
           "name": "Adou Thiero",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-22T15:56Z",
+          "updated_at": "2026-12-23T01:06Z",
           "injury": "Face",
           "side": "Left",
           "return_date": "2026-12-23",
-          "comment": "Thiero (face) has been ruled out for Monday's game against the Pacers.",
-          "details": "Thiero will miss a second consecutive contest due to a left orbital contusion. The forward's next opportunity to suit up will come against the Nuggets on Wednesday."
+          "comment": "Thiero (face) is questionable for Wednesday's game versus the Nuggets.",
+          "details": "Thiero is in danger of missing his third consecutive game Wednesday. If he's out again, Jarred Vanderbilt will have another chance to get into the rotation."
         }
       ]
     },
@@ -957,6 +968,17 @@
       "name": "Oklahoma City Thunder",
       "players": [
         {
+          "id": "4432823",
+          "name": "Jaylin Williams",
+          "status": "Out",
+          "updated_at": "2026-12-22T23:17Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-23",
+          "comment": "Williams (back) is out for Tuesday's game against the Pistons.",
+          "details": "This will be Williams' second straight game on the sidelines, which should result in more minutes for Kenrich Williams and Aday Mara. For now, Williams should be considered questionable for Wednesday's game in New Orleans."
+        },
+        {
           "id": "2991350",
           "name": "Alex Caruso",
           "status": "Out",
@@ -966,17 +988,6 @@
           "return_date": "2026-12-23",
           "comment": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
           "details": "Caruso will now miss his third consecutive game due to a sprained left ankle, and his next chance to play will arrive Wednesday in New Orleans. Jaylin Williams (back) is questionable to suit up, leaving Kenrich Williams, Aday Mara and Bennett Stirtz to absorb additional minutes if needed."
-        },
-        {
-          "id": "4432823",
-          "name": "Jaylin Williams",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-21T23:05Z",
-          "injury": "Back",
-          "side": null,
-          "return_date": "2026-12-23",
-          "comment": "Williams (back) is listed as questionable for Tuesday's game against the Pistons.",
-          "details": "Williams sat out Sunday's win over Atlanta due to lower-back spasms, a lingering issue that's forced him to miss several outings this season. If he's unable to suit up Tuesday, Kenrich Williams and Aday Mara will pick up the slack for the injury-riddled Thunder."
         },
         {
           "id": "4900671",
@@ -1164,35 +1175,35 @@
         {
           "id": "3155526",
           "name": "Dillon Brooks",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-22T15:54Z",
+          "status": "Out",
+          "updated_at": "2026-12-23T00:20Z",
           "injury": "Knee",
           "side": "Left",
-          "return_date": "2026-12-23",
-          "comment": "Brooks (knee) has been ruled out for Monday's game at Minnesota.",
-          "details": "Brooks has been diagnosed with a left knee tendon strain and will miss a second consecutive contest. Ryan Dunn will likely continue to see an expanded role for as long as Brooks is sidelined. His next chance to play will come Wednesday against the Pacers."
-        },
-        {
-          "id": "4278585",
-          "name": "Collin Gillespie",
-          "status": "Out",
-          "updated_at": "2026-12-21T23:51Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2026-12-23",
-          "comment": "Gillespie (ankle) has been ruled out for Monday's game against the Timberwolves.",
-          "details": "Gillespie will miss his fourth straight game due to a sprained right ankle, and his next chance to suit up will come Wednesday at home against the Pacers. Dejounte Murray will continue to start while Jordan Goodwin earns additional minutes off the bench."
+          "return_date": "2026-12-26",
+          "comment": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers.",
+          "details": "Brooks is set to miss a third consecutive game due to a left knee strain, meaning Ryan Dunn and Luke Kennard will continue to earn additional minutes. Brooks' next chance to suit up will come Saturday against the Mavericks."
         },
         {
           "id": "5041953",
           "name": "Koa Peat",
           "status": "Out",
-          "updated_at": "2026-12-21T19:37Z",
+          "updated_at": "2026-12-23T00:20Z",
           "injury": "Ankle",
           "side": "Left",
+          "return_date": "2026-12-26",
+          "comment": "Peat (ankle) has been ruled out for Wednesday's game against Pacers.",
+          "details": "Peat will miss a sixth consecutive contest due to a left ankle injury. The rookie forward's next opportunity to play will come Saturday at Dallas."
+        },
+        {
+          "id": "4278585",
+          "name": "Collin Gillespie",
+          "status": "Out",
+          "updated_at": "2026-12-23T00:19Z",
+          "injury": "Ankle",
+          "side": "Right",
           "return_date": "2026-12-23",
-          "comment": "Peat (ankle) has been ruled out for Monday's game against Minnesota due to left ankle bone edema.",
-          "details": "Peat continues to recover from his ankle injury, with no definitive return timetable established. The rookie's next opportunity to suit up comes Wednesday against Indiana."
+          "comment": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers.",
+          "details": "Gillespie has missed the past four games, but this is the first time he's received the questionable tag since going down with the ankle injury, so maybe he'll be able to get back out there versus Indiana. His return would likely result in fewer minutes for Luke Kennard and Jordan Goodwin."
         },
         {
           "id": "4701232",
