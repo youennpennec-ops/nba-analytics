@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-23T22:33:02.841034+01:00",
+  "updated_at": "2026-12-23T23:15:19.164634+01:00",
   "teams": [
     {
       "id": "1",
@@ -258,7 +258,7 @@
           "updated_at": "2026-12-23T21:07Z",
           "injury": "Knee",
           "side": "Right",
-          "return_date": "2026-12-26",
+          "return_date": "2026-12-29",
           "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
           "details": "A right knee sprain continues to bother Howard. Dallas has not yet offered up a timeline for the two-way player's return to the floor."
         },
@@ -291,7 +291,7 @@
           "updated_at": "2026-12-21T15:08Z",
           "injury": "Foot",
           "side": "Right",
-          "return_date": "2026-12-26",
+          "return_date": "2026-12-29",
           "comment": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
           "details": "Lively will continue to advance through his return-to-play protocol and appears to be close to returning to game action after undergoing right foot surgery last December. The big man will likely face restrictions upon his return, though his presence will leave fewer minutes for guys like Moussa Cisse, Santi Aldama and Morez Johnson."
         },
@@ -302,7 +302,7 @@
           "updated_at": "2026-12-16T23:07Z",
           "injury": "Finger",
           "side": "Left",
-          "return_date": "2026-12-26",
+          "return_date": "2026-12-29",
           "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
           "details": "After being diagnosed with a left finger sprain, Washington could be sidelined for as many as 10 days. With the 28-year-old in line to sit out at least Dallas' next five games, the likes of Caleb Martin, Zaccharie Risacher and Naji Marshall should all compete for streaming attention in fantasy leagues."
         }
@@ -1309,12 +1309,12 @@
           "id": "4395650",
           "name": "Leaky Black",
           "status": "Out",
-          "updated_at": "2026-12-23T21:18Z",
+          "updated_at": "2026-12-23T21:22Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-27",
-          "comment": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas.",
-          "details": "Black looks to be headed towards his first absence since Oct. 31 due to left ankle soreness. If he's unable to play, his next chance to do so will come Sunday against the Jazz. Malik Monk and Daeqwon Plowden (shoulder), who's listed as questionable, would stand to benefit in Black's stead."
+          "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
+          "details": "Black is out with ankle soreness Wednesday. Sunday's matchup with the Jazz marks his next chance to suit up."
         },
         {
           "id": "4594327",
