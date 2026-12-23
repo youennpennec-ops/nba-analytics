@@ -1579,7 +1579,7 @@ function uBuild(){
  const out=[],hist=new Map(history.map(h=>[String(h.id),h])),past=[...radarPlayerHistory.values()].filter(m=>Date.parse(m.date_utc)<Date.now()).sort((a,b)=>Date.parse(b.date_utc)-Date.parse(a.date_utc));
  uInitDefense(past,hist);const games=upcomingRadarGames();updateRadarMatchOptions("uMatch");
  for(const g of games){
-  const team=(a,b)=>[b.name,b.displayName,b.abbreviation].some(v=>v&&radarNorm(a)===radarNorm(v));
+  const team=nbaOddsTeamMatch;
   const events=(radarOdds?.events||[]).filter(e=>team(e.home,g.home)&&team(e.away,g.away)&&Math.abs(Date.parse(e.startTime)-Date.parse(g.date_utc))<=3600000);
   if(events.length!==1)continue;
   const markets=new Map();
