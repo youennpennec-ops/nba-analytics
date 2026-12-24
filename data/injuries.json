@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-24T02:28:17.520846+01:00",
+  "updated_at": "2026-12-24T11:18:32.222204+01:00",
   "teams": [
     {
       "id": "1",
@@ -113,6 +113,28 @@
       "name": "Charlotte Hornets",
       "players": [
         {
+          "id": "4395651",
+          "name": "Coby White",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-24T01:36Z",
+          "injury": "Groin",
+          "side": "Left",
+          "return_date": "2026-12-26",
+          "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
+          "details": "White will end his evening with seven points (1-6 FG, 0-4 3Pt, 5-5 FT), two rebounds, three assists and one steal over 12 minutes. For now, he should be considered questionable for Saturday's game in Atlanta."
+        },
+        {
+          "id": "3135045",
+          "name": "Grayson Allen",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-24T01:33Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2026-12-26",
+          "comment": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes.",
+          "details": "Allen exited to the locker room early in the opening quarter but started the second. However, he didn't start the second half and was ruled out for the remainder of the game shortly thereafter. If the veteran wing misses additional time, Tidjane Salaun, Dennis Schroder and Sion James would be candidates for increased playing time."
+        },
+        {
           "id": "4433249",
           "name": "Moussa Diabate",
           "status": "Out",
@@ -219,6 +241,28 @@
       "name": "Dallas Mavericks",
       "players": [
         {
+          "id": "5148538",
+          "name": "Tarik Biberovic",
+          "status": "Out",
+          "updated_at": "2026-12-24T02:50Z",
+          "injury": "Heel",
+          "side": "Right",
+          "return_date": "2026-12-26",
+          "comment": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+          "details": "Biberovic will have to wait a little longer to make his NBA debut thanks to right heel bursitis. His next opportunity to do so will arrive Saturday against Phoenix."
+        },
+        {
+          "id": "4278594",
+          "name": "Naji Marshall",
+          "status": "Out",
+          "updated_at": "2026-12-24T02:48Z",
+          "injury": "Shoulder",
+          "side": "Right",
+          "return_date": "2026-12-26",
+          "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
+          "details": "Marshall will miss his fourth game of the season, and his first since Oct. 30, due to a right shoulder stinger, though it's worth noting Wednesday's tilt is the second leg of a back-to-back for Dallas. His next chance to play will come Saturday against the Suns. Caleb Martin, Walter Clayton and Max Christie will divvy up the extra minutes in Marshall's stead."
+        },
+        {
           "id": "5106040",
           "name": "Tobi Lawal",
           "status": "Out",
@@ -230,17 +274,6 @@
           "details": "Lawal will miss another outing due to a right ankle impingement, though it shouldn't have any effect on the Mavericks' rotation. His next chance to suit up will arrive Saturday versus the Suns."
         },
         {
-          "id": "5148538",
-          "name": "Tarik Biberovic",
-          "status": "Out",
-          "updated_at": "2026-12-23T21:08Z",
-          "injury": "Heel",
-          "side": "Right",
-          "return_date": "2026-12-23",
-          "comment": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.",
-          "details": "Biberovic is aiming to make his league debut following a long recovery from a nagging heel injury. He'll presumably have heavy restrictions once cleared to play."
-        },
-        {
           "id": "5105806",
           "name": "Jett Howard",
           "status": "Out",
@@ -250,17 +283,6 @@
           "return_date": "2026-12-29",
           "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
           "details": "A right knee sprain continues to bother Howard. Dallas has not yet offered up a timeline for the two-way player's return to the floor."
-        },
-        {
-          "id": "4278594",
-          "name": "Naji Marshall",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-23T20:56Z",
-          "injury": "Shoulder",
-          "side": null,
-          "return_date": "2026-12-23",
-          "comment": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
-          "details": "Marshall is a candidate to sit out the second part of this back-to-back set. Zaccharie Risacher's streaming appeal would be bolstered if Marshall winds up sitting out Wednesday."
         },
         {
           "id": "6442",
@@ -358,17 +380,6 @@
       "name": "Golden State Warriors",
       "players": [
         {
-          "id": "4397886",
-          "name": "Charles Bassey",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-23T21:03Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-23",
-          "comment": "Bassey (illness) is probable for Wednesday's game against the Clippers.",
-          "details": "For the second day in a row, Bassey is expected to fight through an illness. His streaming prospects are largely contingent upon the status of Draymond Green (abdomen), who's listed as questionable to play Wednesday."
-        },
-        {
           "id": "4066436",
           "name": "De'Anthony Melton",
           "status": "Out",
@@ -378,28 +389,6 @@
           "return_date": "2026-12-25",
           "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
           "details": "Melton will now miss his fifth consecutive game. His next chance to play comes Friday, when the Warriors face the Nuggets."
-        },
-        {
-          "id": "6589",
-          "name": "Draymond Green",
-          "status": "Out",
-          "updated_at": "2026-12-23T20:52Z",
-          "injury": "Abdomen",
-          "side": null,
-          "return_date": "2026-12-23",
-          "comment": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers",
-          "details": "The veteran big man is a question mark for the second half of this back-to-back set. Al Horford and Charles Bassey (illness), who's likely to play, could be needed to absorb more playing time."
-        },
-        {
-          "id": "3975",
-          "name": "Stephen Curry",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-23T20:50Z",
-          "injury": "Elbow",
-          "side": "Right",
-          "return_date": "2026-12-23",
-          "comment": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.",
-          "details": "The star point guard is a question mark for the second leg of this back-to-back set. With De'Anthony Melton (knee) already ruled out, Brandon Williams and Gary Payton could be needed to soak up more playing time."
         },
         {
           "id": "4432171",
@@ -508,6 +497,17 @@
       "name": "LA Clippers",
       "players": [
         {
+          "id": "5254165",
+          "name": "Keaton Wagler",
+          "status": "Out",
+          "updated_at": "2026-12-24T01:47Z",
+          "injury": "Groin",
+          "side": "Left",
+          "return_date": "2026-12-26",
+          "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
+          "details": "Wagler will miss his first game of the season Wednesday, but it doesn't sound like he'll be out long. His next chance to play will come Saturday against the Grizzlies."
+        },
+        {
           "id": "4432170",
           "name": "Isaiah Jackson",
           "status": "Out",
@@ -517,17 +517,6 @@
           "return_date": "2026-12-26",
           "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
           "details": "Jackson will now miss his second consecutive outing due to an illness, which also forced him out of Sunday's loss to Indiana after eight minutes of play. Brook Lopez and Yanic Konan Niederhauser will handle the minutes at the five. Jackson's next chance to return to the court will arrive Saturday against the Grizzlies."
-        },
-        {
-          "id": "5254165",
-          "name": "Keaton Wagler",
-          "status": "Out",
-          "updated_at": "2026-12-23T01:04Z",
-          "injury": "Groin",
-          "side": "Left",
-          "return_date": "2026-12-26",
-          "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-          "details": "Wagler will miss his first outing of the season due to left groin soreness. He earned his first career start in Monday's loss to Denver due to the absence of Darius Garland (rest), though it was certainly not one to remember for the 2026 first-round pick. Garland is expected to return to the lineup against Golden State, and Jalen Pickett should see an expanded role off the bench with Wagler sidelined."
         },
         {
           "id": "6580",
@@ -550,6 +539,23 @@
           "return_date": "2027-03-02",
           "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
           "details": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation."
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Los Angeles Lakers",
+      "players": [
+        {
+          "id": "3945274",
+          "name": "Luka Doncic",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-24T05:47Z",
+          "injury": "Quadriceps",
+          "side": "Right",
+          "return_date": "2026-12-25",
+          "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
+          "details": "Doncic never returned after leaving Wednesday's contest, but assuming he won't need imaging, a crisis for the Lakers and Luka managers may have been averted. We'll see if he's able to suit up for the Christmas Day game against former teammate LeBron James and the 76ers."
         }
       ]
     },
