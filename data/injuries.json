@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-24T15:44:58.517141+01:00",
+  "updated_at": "2026-12-24T19:43:44.164023+01:00",
   "teams": [
     {
       "id": "1",
@@ -497,6 +497,17 @@
       "name": "LA Clippers",
       "players": [
         {
+          "id": "4396907",
+          "name": "Darius Garland",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-24T15:59Z",
+          "injury": "Ankle",
+          "side": null,
+          "return_date": "2026-12-26",
+          "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
+          "details": "Garland played eight minutes prior to exiting and ultimately missed the rest of the contest, finishing with two points, two assists and two steals. Farbod Esnaashari of SI.com postgame that head coach Ty Lue said he's not sure how long Garland will be out for, but that \"we'll see going forward\". He should be considered questionable at best to for Saturday's home tilt versus Memphis. If Garland is sidelined, Jalen Pickett and Kobe Sanders would likely see a boost in playing time."
+        },
+        {
           "id": "5254165",
           "name": "Keaton Wagler",
           "status": "Out",
@@ -717,17 +728,6 @@
           "return_date": "2026-12-28",
           "comment": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
           "details": "Edwards underwent arthroscopic right knee surgery in late October and remains without a firm timetable to return. The superstar guard can be considered week-to-week until the Timberwolves offer an update on his progress."
-        },
-        {
-          "id": "3934673",
-          "name": "Donte DiVincenzo",
-          "status": "Out",
-          "updated_at": "2026-12-20T18:24Z",
-          "injury": "Achilles",
-          "side": "Right",
-          "return_date": "2027-01-03",
-          "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-          "details": "DiVincenzo was cleared for team basketball activities in late November. He is targeting a return near the start of 2027 and appears to be trending in the right direction. The veteran guard will likely face heavy restrictions upon his return, though his presence could eat into the minutes of Terrence Shannon and Bones Hyland."
         },
         {
           "id": "5279133",
