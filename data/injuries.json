@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-24T19:43:44.164023+01:00",
+  "updated_at": "2026-12-25T02:18:56.290972+01:00",
   "teams": [
     {
       "id": "1",
@@ -82,12 +82,12 @@
           "id": "4702745",
           "name": "Amari Williams",
           "status": "Out",
-          "updated_at": "2026-12-23T16:32Z",
+          "updated_at": "2026-12-24T20:15Z",
           "injury": "Teeth",
           "side": null,
-          "return_date": "2026-12-25",
-          "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
-          "details": "Williams has appeared in just one game for Boston this season while spending most of his time in the G League. His absence should have minimal impact on the Celtics' frontcourt rotation."
+          "return_date": "2026-12-28",
+          "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
+          "details": "Williams is set to miss another contest following a dental procedure, but his absence should have little effect on Boston's rotation. The center has appeared in just one game for the Celtics this season while spending most of his time in the G League."
         }
       ]
     },
@@ -324,15 +324,37 @@
       "name": "Denver Nuggets",
       "players": [
         {
+          "id": "4592427",
+          "name": "Spencer Jones",
+          "status": "Out",
+          "updated_at": "2026-12-25T01:03Z",
+          "injury": "Thumb",
+          "side": "Left",
+          "return_date": "2026-12-27",
+          "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
+          "details": "Jones appeared in Denver's previous two games but will be unavailable Christmas Day due to a right thumb sprain suffered Nov. 29 that had previously sidelined him for eight contests. The 25-year-old's absence could lead to more minutes for Derrick Jones and Julian Strawther. Jones' next chance to suit up will come Sunday against Indiana."
+        },
+        {
           "id": "4698719",
           "name": "Trevon Brazile",
           "status": "Out",
-          "updated_at": "2026-12-23T01:03Z",
+          "updated_at": "2026-12-25T00:53Z",
           "injury": "Thumb",
           "side": "Right",
-          "return_date": "2026-12-25",
-          "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
-          "details": "This will be Brazile's third straight game on the sidelines. His next chance to play will come Friday against the Warriors."
+          "return_date": "2026-12-27",
+          "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State.",
+          "details": "Brazile will be inactive for a fourth straight game due to a right thumb sprain. His next chance to suit up will come Sunday against Indiana."
+        },
+        {
+          "id": "3978",
+          "name": "DeMar DeRozan",
+          "status": "Out",
+          "updated_at": "2026-12-24T23:30Z",
+          "injury": "Personal",
+          "side": null,
+          "return_date": "2027-01-02",
+          "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
+          "details": "DeRozan exited Wednesday's win over the Lakers early on his own accord, and this development leaves his standing with Denver even murkier. The veteran forward's absence from the team leaves more playing time available on the wing for the likes of Derrick Jones, Spencer Jones and Julian Strawther for the foreseeable future."
         }
       ]
     },
@@ -383,12 +405,34 @@
           "id": "4066436",
           "name": "De'Anthony Melton",
           "status": "Out",
-          "updated_at": "2026-12-23T20:54Z",
+          "updated_at": "2026-12-25T00:52Z",
           "injury": "Knee",
           "side": "Left",
+          "return_date": "2026-12-27",
+          "comment": "Melton (knee) has been ruled out for Friday's game against Denver.",
+          "details": "Melton will miss his sixth consecutive game while tending to a left knee injury. In his absence, Gary Payton, Brandon Williams and Will Richard figure to continue seeing increased opportunities off the bench. Melton's next chance to suit up will come Sunday against Minnesota."
+        },
+        {
+          "id": "6589",
+          "name": "Draymond Green",
+          "status": "Out",
+          "updated_at": "2026-12-25T00:48Z",
+          "injury": "Abdomen",
+          "side": "Left",
           "return_date": "2026-12-25",
-          "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
-          "details": "Melton will now miss his fifth consecutive game. His next chance to play comes Friday, when the Warriors face the Nuggets."
+          "comment": "Green (abdomen) is probable for Friday's game against the Nuggets.",
+          "details": "Green has been dealing with a left abdominal injury, though he was able to suit up in Wednesday's loss to the Clippers, and a probable tag bodes well for his availability Christmas Day. In five December appearances, the veteran is averaging 5.2 points, 6.0 assists, 4.2 rebounds and 1.2 steals in 27.6 minutes per contest."
+        },
+        {
+          "id": "3975",
+          "name": "Stephen Curry",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-25T00:43Z",
+          "injury": "Elbow",
+          "side": "Right",
+          "return_date": "2026-12-25",
+          "comment": "Curry (elbow) is questionable for Friday's game against Denver.",
+          "details": "Curry is dealing with a nagging right elbow injury that could threaten his availability for Christmas Day. In seven appearances since returning from a nine-game absence due to an oblique abdominal tear, the 38-year-old has thrived, averaging 30.9 points, 4.3 rebounds and 4.3 assists while shooting 52.0 percent from the field and 47.6 percent from beyond the arc. Should Curry be unable to suit up against Denver, reserves Brandon Williams, Gary Payton and Will Richard could see expanded roles."
         },
         {
           "id": "4432171",
@@ -560,11 +604,11 @@
         {
           "id": "3945274",
           "name": "Luka Doncic",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-24T05:47Z",
+          "status": "Out",
+          "updated_at": "2026-12-25T01:11Z",
           "injury": "Quadriceps",
           "side": "Right",
-          "return_date": "2026-12-25",
+          "return_date": "2026-12-27",
           "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
           "details": "Doncic never returned after leaving Wednesday's contest, but assuming he won't need imaging, a crisis for the Lakers and Luka managers may have been averted. We'll see if he's able to suit up for the Christmas Day game against former teammate LeBron James and the 76ers."
         }
@@ -708,37 +752,70 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
+          "id": "3934673",
+          "name": "Donte DiVincenzo",
+          "status": "Out",
+          "updated_at": "2026-12-24T23:22Z",
+          "injury": "Achilles",
+          "side": "Right",
+          "return_date": "2026-12-25",
+          "comment": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
+          "details": "Shams Charania and Dave McMenamin of ESPN reported Thursday that DiVincenzo will make his season debut Friday after recovering from a torn right Achilles tendon, though he's officially listed as questionable ahead of the contest. Across 82 regular-season appearances last season, the veteran averaged 12.2 points, 4.1 rebounds, 3.8 assists and 1.3 steals in 30.4 minutes per contest. However, Minnesota figures to ease DiVincenzo back into action, potentially imposing a minutes restriction."
+        },
+        {
           "id": "4432847",
           "name": "Terrence Shannon Jr.",
           "status": "Out",
-          "updated_at": "2026-12-23T17:14Z",
+          "updated_at": "2026-12-24T23:12Z",
           "injury": "Wrist",
           "side": "Left",
-          "return_date": "2026-12-25",
-          "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
-          "details": "Shannon returned from a five-game absence Monday, scoring 16 points in 24 minutes against Phoenix. With Anthony Edwards (knee) also sidelined and Bones Hyland (ankle) questionable, Ayo Dosunmu and Zyon Pullin could see expanded roles."
+          "return_date": "2026-12-27",
+          "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
+          "details": "Shannon will miss his second consecutive game due to a left wrist contusion. With Bones Hyland (ankle) also sidelined, Zyon Pullin and Jaylen Clark are in line for expanded roles off the bench in Friday's home contest. Shannon's next chance to suit up will come Sunday at Golden State."
         },
         {
-          "id": "4594268",
-          "name": "Anthony Edwards",
+          "id": "4592492",
+          "name": "Bones Hyland",
           "status": "Out",
-          "updated_at": "2026-12-20T22:56Z",
-          "injury": "Knee",
+          "updated_at": "2026-12-24T23:09Z",
+          "injury": "Ankle",
           "side": "Right",
-          "return_date": "2026-12-28",
-          "comment": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
-          "details": "Edwards underwent arthroscopic right knee surgery in late October and remains without a firm timetable to return. The superstar guard can be considered week-to-week until the Timberwolves offer an update on his progress."
+          "return_date": "2026-12-27",
+          "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
+          "details": "It's uncertain if Hyland, who just returned after sitting out Monday's loss to Phoenix, has suffered a setback with the injury or if Minnesota is simply managing his reps. Zyon Pullin should serve as the backup point guard behind LaMelo Ball on Friday."
         },
         {
           "id": "5279133",
           "name": "Joan Beringer",
           "status": "Out",
-          "updated_at": "2026-12-16T17:45Z",
+          "updated_at": "2026-12-24T23:06Z",
           "injury": "Knee",
           "side": "Left",
           "return_date": "2026-12-27",
-          "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
-          "details": "Beringer suffered the knee injury in Monday's win over Utah and is now set to miss at least the next four games for Minnesota. With the second-year center sidelined, Rudy Gobert and Trey Lyles are candidates for increased burn, while Johni Broome could remain in the rotation for the time being."
+          "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
+          "details": "Beringer will miss his fifth consecutive contest due to a left knee posterior capsule sprain. Minnesota announced Dec. 16 that the young big man would be re-evaluated in 7-10 days, so an update on his health is likely to come ahead of his next opportunity to suit up Sunday at Golden State. On the year, Beringer is averaging 5.3 points, 6.2 rebounds and 1.4 blocks in 17.5 minutes across 25 appearances (two starts)."
+        },
+        {
+          "id": "4433247",
+          "name": "Jonathan Kuminga",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-24T23:06Z",
+          "injury": "Foot",
+          "side": null,
+          "return_date": "2026-12-25",
+          "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
+          "details": "Kumina has dealt with the issue previously but hasn't sat out since Nov. 17 against Portland. If he's unable to go Friday, Trey Lyles would be worth streaming in most fantasy leagues and Cody Williams in deeper setups."
+        },
+        {
+          "id": "4594268",
+          "name": "Anthony Edwards",
+          "status": "Out",
+          "updated_at": "2026-12-24T19:06Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2027-01-18",
+          "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
+          "details": "Minnesota has been without its franchise cornerstone since late October, but a rough timetable for his return has come to light. Edwards has begun on-court workouts, putting him on track to get back onto the floor at some point in the next several weeks. Until Edwards is ready to come back from knee surgery, more pressure will continue to fall on Ayo Dosunmu and Bones Hyland in the backcourt."
         }
       ]
     },
@@ -789,23 +866,34 @@
           "id": "4431823",
           "name": "Miles McBride",
           "status": "Out",
-          "updated_at": "2026-12-22T22:23Z",
+          "updated_at": "2026-12-24T21:52Z",
           "injury": "Groin",
           "side": "Left",
-          "return_date": "2026-12-25",
-          "comment": "McBride (groin) won't play in Wednesday's game against the Jazz.",
-          "details": "McBride will miss his sixth straight game due to a groin injury, and his next opportunity to return to the court will arrive at home against the Spurs on Christmas. Jose Alvarado and Tyler Kolek will continue to split additional playmaking duties, especially if Jalen Brunson (wrist) is forced to miss his second consecutive outing."
+          "return_date": "2026-12-27",
+          "comment": "McBride (groin) won't play in Friday's game against the Spurs.",
+          "details": "McBride will miss his seventh straight game due to a groin injury and lacks a timeline for a return. Mikal Bridges has played even heavier minutes amid McBride's absence and should continue to do so going forward."
         },
         {
           "id": "3914044",
           "name": "Landry Shamet",
           "status": "Out",
-          "updated_at": "2026-12-22T22:18Z",
+          "updated_at": "2026-12-24T21:50Z",
           "injury": "Calf",
           "side": "Right",
+          "return_date": "2026-12-27",
+          "comment": "Shamet (calf) won't play Friday against the Spurs.",
+          "details": "Shamet will miss his fourth consecutive outing due to a right calf strain and carries no timetable for a return. Jose Alvarado should maintain a significant role in the backcourt for as long as Shamet is sidelined."
+        },
+        {
+          "id": "2528426",
+          "name": "Jordan Clarkson",
+          "status": "Out",
+          "updated_at": "2026-12-24T21:48Z",
+          "injury": "Foot",
+          "side": "Right",
           "return_date": "2026-12-25",
-          "comment": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
-          "details": "Shamet will miss his third consecutive outing due to a right calf strain, and his next chance to suit up will arrive against the Spurs on Christmas. Jose Alvarado, Pacome Dadiet and Dalton Knecht should continue to see a bump in minutes while Shamet is on the shelf."
+          "comment": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
+          "details": "The veteran guard, who's been battling nagging plantar fasciitis in his right foot for several weeks, has a chance to return Friday. Clarkson's absence has left Jose Alvarado and Tyler Kolek in a timeshare for the backup point guard minutes behind Jalen Brunson."
         },
         {
           "id": "5289900",
@@ -817,17 +905,6 @@
           "return_date": "2026-12-27",
           "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
           "details": "Diawara is dealing with a strained left calf and needs to miss some time. Pacome Dadiet and Dalton Knecht will battle for a rotation spot in the interim."
-        },
-        {
-          "id": "2528426",
-          "name": "Jordan Clarkson",
-          "status": "Out",
-          "updated_at": "2026-12-16T23:48Z",
-          "injury": "Foot",
-          "side": "Right",
-          "return_date": "2026-12-25",
-          "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
-          "details": "The veteran guard, who's been battling nagging plantar fasciitis in his right foot for several weeks, hasn't progressed to basketball activities. Clarkson's ongoing rehabilitation should continue to leave Jose Alvarado and Tyler Kolek in a timeshare for the backup point guard minutes behind Jalen Brunson."
         }
       ]
     },
@@ -839,23 +916,12 @@
           "id": "4432823",
           "name": "Jaylin Williams",
           "status": "Out",
-          "updated_at": "2026-12-23T19:35Z",
+          "updated_at": "2026-12-24T22:04Z",
           "injury": "Illness",
           "side": null,
-          "return_date": "2026-12-25",
-          "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
-          "details": "After leaving early Friday against Charlotte with a back issue, Williams is now sitting out with an illness. Kenrich Williams remains a viable streaming choice in most fantasy leagues Wednesday."
-        },
-        {
-          "id": "2991350",
-          "name": "Alex Caruso",
-          "status": "Out",
-          "updated_at": "2026-12-23T19:33Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-25",
-          "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-          "details": "With Caruso set to miss a fourth straight contest, Oklahoma City is without one of its key defensive wings indefinitely. Rookie first-rounder Bennett Stirtz should remain in the starting lineup for the Thunder on Wednesday."
+          "return_date": "2026-12-27",
+          "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",
+          "details": "Williams is set to miss another game, so Oklahoma City will again be without one of its frontcourt options. He was also sidelined for Wednesday's game against the Pelicans due to an illness after overcoming a back problem, but Alex Caruso (ankle) is ready to return from a multi-game absence to help shore up the frontcourt."
         },
         {
           "id": "4900671",
@@ -1004,8 +1070,8 @@
         {
           "id": "1966",
           "name": "LeBron James",
-          "status": "Out",
-          "updated_at": "2026-12-22T22:14Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-24T18:41Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-25",
