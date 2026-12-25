@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-25T16:58:12.526245+01:00",
+  "updated_at": "2026-12-25T19:42:24.165531+01:00",
   "teams": [
     {
       "id": "13",
@@ -1847,7 +1847,7 @@
             "position": "C",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-20T22:08Z"
+            "injury_updated_at": "2026-12-25T16:11Z"
           },
           {
             "id": "5105637",
