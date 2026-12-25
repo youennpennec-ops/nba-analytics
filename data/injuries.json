@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-25T19:42:20.442670+01:00",
+  "updated_at": "2026-12-25T22:14:46.776007+01:00",
   "teams": [
     {
       "id": "1",
@@ -323,6 +323,17 @@
       "id": "7",
       "name": "Denver Nuggets",
       "players": [
+        {
+          "id": "4066648",
+          "name": "Rui Hachimura",
+          "status": "Out",
+          "updated_at": "2026-12-25T20:34Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-27",
+          "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
+          "details": "Hachimura popped up on Friday's injury report due to an illness, which is severe enough for him to not play against Golden State. Derrick Jones figures to enter the Nuggets' starting five in the absence of Hachimura, whose next chance to play is Sunday against the Pacers."
+        },
         {
           "id": "4592427",
           "name": "Spencer Jones",
@@ -752,6 +763,17 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
+          "id": "4433247",
+          "name": "Jonathan Kuminga",
+          "status": "Out",
+          "updated_at": "2026-12-25T19:20Z",
+          "injury": "Foot",
+          "side": null,
+          "return_date": "2026-12-27",
+          "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
+          "details": "Kuminga will miss his first game since Nov. 17 as Minnesota manages his right foot and heel injury. Trey Lyles and Jaden McDaniels could see expanded roles. Kuminga's next opportunity to play will come Sunday against Brooklyn."
+        },
+        {
           "id": "3934673",
           "name": "Donte DiVincenzo",
           "status": "Out",
@@ -794,17 +816,6 @@
           "return_date": "2026-12-27",
           "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
           "details": "Beringer will miss his fifth consecutive contest due to a left knee posterior capsule sprain. Minnesota announced Dec. 16 that the young big man would be re-evaluated in 7-10 days, so an update on his health is likely to come ahead of his next opportunity to suit up Sunday at Golden State. On the year, Beringer is averaging 5.3 points, 6.2 rebounds and 1.4 blocks in 17.5 minutes across 25 appearances (two starts)."
-        },
-        {
-          "id": "4433247",
-          "name": "Jonathan Kuminga",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-24T23:06Z",
-          "injury": "Foot",
-          "side": null,
-          "return_date": "2026-12-25",
-          "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
-          "details": "Kumina has dealt with the issue previously but hasn't sat out since Nov. 17 against Portland. If he's unable to go Friday, Trey Lyles would be worth streaming in most fantasy leagues and Cody Williams in deeper setups."
         },
         {
           "id": "4594268",
@@ -1066,17 +1077,6 @@
           "return_date": "2026-12-29",
           "comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
           "details": "Embiid will miss his third consecutive contest due to a left ankle sprain and bone bruise and is expected to be re-evaluated around Dec. 27. Adem Bona (hamstring) should continue filling in as Philadelphia's starting center if available."
-        },
-        {
-          "id": "5105637",
-          "name": "Adem Bona",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-25T01:23Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2026-12-25",
-          "comment": "Bona (hamstring) is probable for Friday's game against the Lakers.",
-          "details": "Bona is dealing with right hamstring soreness, though a probable tag suggests he's likely to be available Christmas Day. Over his past 10 games (three starts), the big man is averaging 4.4 points and 4.8 rebounds in 16.0 minutes per tilt. Provided he's cleared to play, Bona is in line to make his third consecutive start in place of the injured Joel Embiid (ankle)."
         },
         {
           "id": "1966",

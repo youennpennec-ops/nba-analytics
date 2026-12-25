@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-25T19:42:24.165531+01:00",
+  "updated_at": "2026-12-25T22:14:51.425736+01:00",
   "teams": [
     {
       "id": "13",
@@ -780,8 +780,8 @@
             "name": "Jonathan Kuminga",
             "position": "SF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-24T23:06Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-25T19:20Z"
           },
           {
             "id": "3934673",
@@ -870,8 +870,8 @@
             "name": "Jonathan Kuminga",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-24T23:06Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-25T19:20Z"
           },
           {
             "id": "4432847",
@@ -959,12 +959,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4433247",
-          "name": "Jonathan Kuminga",
+          "id": "4592979",
+          "name": "Zyon Pullin",
           "position": "SF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-24T23:06Z"
+          "rank": 3,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4431671",
@@ -1828,8 +1828,8 @@
             "name": "Adem Bona",
             "position": "PF",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T01:23Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5099752",
@@ -1854,8 +1854,8 @@
             "name": "Adem Bona",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T01:23Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4870562",
@@ -1929,8 +1929,8 @@
           "name": "Adem Bona",
           "position": "C",
           "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-25T01:23Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -2738,8 +2738,8 @@
             "name": "Rui Hachimura",
             "position": "PF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-25T20:34Z"
           },
           {
             "id": "3936099",
@@ -2875,10 +2875,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "4066648",
-          "name": "Rui Hachimura",
+          "id": "3936099",
+          "name": "Derrick Jones Jr.",
           "position": "PF",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         },
