@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-25T02:18:56.290972+01:00",
+  "updated_at": "2026-12-25T11:27:31.557723+01:00",
   "teams": [
     {
       "id": "1",
@@ -605,12 +605,12 @@
           "id": "3945274",
           "name": "Luka Doncic",
           "status": "Out",
-          "updated_at": "2026-12-25T01:11Z",
+          "updated_at": "2026-12-25T01:17Z",
           "injury": "Quadriceps",
           "side": "Right",
           "return_date": "2026-12-27",
-          "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
-          "details": "Doncic never returned after leaving Wednesday's contest, but assuming he won't need imaging, a crisis for the Lakers and Luka managers may have been averted. We'll see if he's able to suit up for the Christmas Day game against former teammate LeBron James and the 76ers."
+          "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+          "details": "Doncic suffered a right quadriceps contusion in Wednesday's loss to the Nuggets and will be held out of action Christmas Day. In the star guard's absence, Quentin Grimes is likely to step into the starting five. Doncic's next chance to suit up will come Sunday against the Grizzlies."
         }
       ]
     },
@@ -1068,15 +1068,26 @@
       "name": "Philadelphia 76ers",
       "players": [
         {
+          "id": "5105637",
+          "name": "Adem Bona",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-25T01:23Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2026-12-25",
+          "comment": "Bona (hamstring) is probable for Friday's game against the Lakers.",
+          "details": "Bona is dealing with right hamstring soreness, though a probable tag suggests he's likely to be available Christmas Day. Over his past 10 games (three starts), the big man is averaging 4.4 points and 4.8 rebounds in 16.0 minutes per tilt. Provided he's cleared to play, Bona is in line to make his third consecutive start in place of the injured Joel Embiid (ankle)."
+        },
+        {
           "id": "1966",
           "name": "LeBron James",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-24T18:41Z",
+          "updated_at": "2026-12-25T01:07Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-25",
-          "comment": "James (back) won't play in Wednesday's game against the Rockets.",
-          "details": "James has appeared in six consecutive outings, most recently a 107-96 loss to Charlotte on Monday, but he's set to miss his seventh game of the season due to lower back/sciatica management. With Joel Embiid (ankle) also sidelined versus Houston, Dominick Barlow, Dean Wade and Jabari Walker should all receive additional minutes. James should be ready and available for his first visit to LA to face his former Lakers squad on Christmas Day."
+          "comment": "James (back) is probable for Friday's game against the Lakers.",
+          "details": "James sat out Wednesday's loss to the Rockets to manage his ongoing lower-back and sciatica issues, but the 41-year-old is likely to return to action Christmas Day. Through 23 games in his first season with the 76ers, the superstar forward is averaging 17.8 points, 6.5 assists, 6.4 rebounds and 1.0 steals in 32.9 minutes per tilt. Dean Wade figures to revert to a reserve role should James be cleared to play."
         },
         {
           "id": "3059318",

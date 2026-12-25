@@ -2,8 +2,134 @@
   "version": "0.1.0",
   "source": "ESPN",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-12-25T02:18:52.375829+01:00",
-  "night": "2026-12-24",
-  "total_games": 0,
-  "games": []
+  "updated_at": "2026-12-25T11:27:27.612726+01:00",
+  "night": "2026-12-25",
+  "total_games": 5,
+  "games": [
+    {
+      "id": "401909097",
+      "date_utc": "2026-12-25T17:00:00+00:00",
+      "date_fr": "2026-12-25T18:00:00+01:00",
+      "time_fr": "18:00",
+      "home": {
+        "id": "18",
+        "name": "New York Knicks",
+        "abbreviation": "NY",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+        "color": "1d428a",
+        "score": "0"
+      },
+      "away": {
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "abbreviation": "SA",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "color": "000000",
+        "score": "0"
+      },
+      "status": "STATUS_SCHEDULED",
+      "completed": false,
+      "venue": "Madison Square Garden"
+    },
+    {
+      "id": "401909098",
+      "date_utc": "2026-12-25T19:30:00+00:00",
+      "date_fr": "2026-12-25T20:30:00+01:00",
+      "time_fr": "20:30",
+      "home": {
+        "id": "2",
+        "name": "Boston Celtics",
+        "abbreviation": "BOS",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "color": "008348",
+        "score": "0"
+      },
+      "away": {
+        "id": "14",
+        "name": "Miami Heat",
+        "abbreviation": "MIA",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+        "color": "98002e",
+        "score": "0"
+      },
+      "status": "STATUS_SCHEDULED",
+      "completed": false,
+      "venue": "TD Garden"
+    },
+    {
+      "id": "401909099",
+      "date_utc": "2026-12-25T22:00:00+00:00",
+      "date_fr": "2026-12-25T23:00:00+01:00",
+      "time_fr": "23:00",
+      "home": {
+        "id": "13",
+        "name": "Los Angeles Lakers",
+        "abbreviation": "LAL",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "color": "552583",
+        "score": "0"
+      },
+      "away": {
+        "id": "20",
+        "name": "Philadelphia 76ers",
+        "abbreviation": "PHI",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "color": "1d428a",
+        "score": "0"
+      },
+      "status": "STATUS_SCHEDULED",
+      "completed": false,
+      "venue": "crypto.com Arena"
+    },
+    {
+      "id": "401909100",
+      "date_utc": "2026-12-26T01:00:00+00:00",
+      "date_fr": "2026-12-26T02:00:00+01:00",
+      "time_fr": "02:00",
+      "home": {
+        "id": "16",
+        "name": "Minnesota Timberwolves",
+        "abbreviation": "MIN",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "color": "266092",
+        "score": "0"
+      },
+      "away": {
+        "id": "25",
+        "name": "Oklahoma City Thunder",
+        "abbreviation": "OKC",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+        "color": "007ac1",
+        "score": "0"
+      },
+      "status": "STATUS_SCHEDULED",
+      "completed": false,
+      "venue": "Target Center"
+    },
+    {
+      "id": "401909101",
+      "date_utc": "2026-12-26T03:30:00+00:00",
+      "date_fr": "2026-12-26T04:30:00+01:00",
+      "time_fr": "04:30",
+      "home": {
+        "id": "9",
+        "name": "Golden State Warriors",
+        "abbreviation": "GS",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "color": "fdb927",
+        "score": "0"
+      },
+      "away": {
+        "id": "7",
+        "name": "Denver Nuggets",
+        "abbreviation": "DEN",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "color": "0e2240",
+        "score": "0"
+      },
+      "status": "STATUS_SCHEDULED",
+      "completed": false,
+      "venue": "Chase Center"
+    }
+  ]
 }
