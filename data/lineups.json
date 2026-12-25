@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-25T15:38:40.123627+01:00",
+  "updated_at": "2026-12-25T16:58:12.526245+01:00",
   "teams": [
     {
       "id": "13",
@@ -1026,8 +1026,8 @@
             "name": "Jordan Clarkson",
             "position": "PG",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-24T21:48Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4683730",
@@ -1068,8 +1068,8 @@
             "name": "Jordan Clarkson",
             "position": "SG",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-24T21:48Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5211983",
@@ -1134,8 +1134,8 @@
             "name": "Jordan Clarkson",
             "position": "SF",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-24T21:48Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5211983",

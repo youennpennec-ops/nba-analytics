@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-25T15:38:35.066075+01:00",
+  "updated_at": "2026-12-25T16:58:08.330651+01:00",
   "teams": [
     {
       "id": "1",
@@ -493,8 +493,8 @@
         {
           "id": "5105854",
           "name": "Braden Smith",
-          "status": "Out",
-          "updated_at": "2026-12-24T01:04Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-25T15:49Z",
           "injury": "Illness",
           "side": "Not Specified",
           "return_date": "2026-12-26",
@@ -826,8 +826,8 @@
         {
           "id": "4395628",
           "name": "Zion Williamson",
-          "status": "Out",
-          "updated_at": "2026-12-23T17:51Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-25T15:53Z",
           "injury": "Personal",
           "side": null,
           "return_date": "2026-12-26",
@@ -883,17 +883,6 @@
           "return_date": "2026-12-27",
           "comment": "Shamet (calf) won't play Friday against the Spurs.",
           "details": "Shamet will miss his fourth consecutive outing due to a right calf strain and carries no timetable for a return. Jose Alvarado should maintain a significant role in the backcourt for as long as Shamet is sidelined."
-        },
-        {
-          "id": "2528426",
-          "name": "Jordan Clarkson",
-          "status": "Out",
-          "updated_at": "2026-12-24T21:48Z",
-          "injury": "Foot",
-          "side": "Right",
-          "return_date": "2026-12-25",
-          "comment": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
-          "details": "The veteran guard, who's been battling nagging plantar fasciitis in his right foot for several weeks, has a chance to return Friday. Clarkson's absence has left Jose Alvarado and Tyler Kolek in a timeshare for the backup point guard minutes behind Jalen Brunson."
         },
         {
           "id": "5289900",
@@ -1170,8 +1159,8 @@
         {
           "id": "4279888",
           "name": "Ja Morant",
-          "status": "Out",
-          "updated_at": "2026-12-23T18:19Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-25T15:43Z",
           "injury": "Nose",
           "side": null,
           "return_date": "2026-12-26",
@@ -1398,8 +1387,8 @@
         {
           "id": "6583",
           "name": "Anthony Davis",
-          "status": "Out",
-          "updated_at": "2026-12-23T23:01Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-25T15:44Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-26",
