@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-26T02:09:46.124670+01:00",
+  "updated_at": "2026-12-26T10:54:49.405705+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -93,7 +93,7 @@
     "2026-12-26"
   ],
   "failed_dates": [],
-  "total_games": 456,
+  "total_games": 458,
   "games": [
     {
       "id": "401909088",
@@ -12900,6 +12900,62 @@
       },
       "total_points": 230,
       "margin": -22
+    },
+    {
+      "id": "401909100",
+      "date_utc": "2026-12-26T01:00Z",
+      "home": {
+        "id": "16",
+        "name": "Minnesota Timberwolves",
+        "score": 107,
+        "periods": [
+          35.0,
+          21.0,
+          22.0,
+          29.0
+        ]
+      },
+      "away": {
+        "id": "25",
+        "name": "Oklahoma City Thunder",
+        "score": 114,
+        "periods": [
+          26.0,
+          26.0,
+          28.0,
+          34.0
+        ]
+      },
+      "total_points": 221,
+      "margin": -7
+    },
+    {
+      "id": "401909101",
+      "date_utc": "2026-12-26T03:30Z",
+      "home": {
+        "id": "9",
+        "name": "Golden State Warriors",
+        "score": 108,
+        "periods": [
+          30.0,
+          29.0,
+          25.0,
+          24.0
+        ]
+      },
+      "away": {
+        "id": "7",
+        "name": "Denver Nuggets",
+        "score": 116,
+        "periods": [
+          24.0,
+          31.0,
+          37.0,
+          24.0
+        ]
+      },
+      "total_points": 224,
+      "margin": -8
     }
   ]
 }

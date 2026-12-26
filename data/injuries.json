@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-26T02:09:53.385392+01:00",
+  "updated_at": "2026-12-26T10:54:54.888816+01:00",
   "teams": [
     {
       "id": "1",
@@ -424,28 +424,6 @@
           "details": "Melton will miss his sixth consecutive game while tending to a left knee injury. In his absence, Gary Payton, Brandon Williams and Will Richard figure to continue seeing increased opportunities off the bench. Melton's next chance to suit up will come Sunday against Minnesota."
         },
         {
-          "id": "6589",
-          "name": "Draymond Green",
-          "status": "Out",
-          "updated_at": "2026-12-25T00:48Z",
-          "injury": "Abdomen",
-          "side": "Left",
-          "return_date": "2026-12-25",
-          "comment": "Green (abdomen) is probable for Friday's game against the Nuggets.",
-          "details": "Green has been dealing with a left abdominal injury, though he was able to suit up in Wednesday's loss to the Clippers, and a probable tag bodes well for his availability Christmas Day. In five December appearances, the veteran is averaging 5.2 points, 6.0 assists, 4.2 rebounds and 1.2 steals in 27.6 minutes per contest."
-        },
-        {
-          "id": "3975",
-          "name": "Stephen Curry",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-25T00:43Z",
-          "injury": "Elbow",
-          "side": "Right",
-          "return_date": "2026-12-25",
-          "comment": "Curry (elbow) is questionable for Friday's game against Denver.",
-          "details": "Curry is dealing with a nagging right elbow injury that could threaten his availability for Christmas Day. In seven appearances since returning from a nine-game absence due to an oblique abdominal tear, the 38-year-old has thrived, averaging 30.9 points, 4.3 rebounds and 4.3 assists while shooting 52.0 percent from the field and 47.6 percent from beyond the arc. Should Curry be unable to suit up against Denver, reserves Brandon Williams, Gary Payton and Will Richard could see expanded roles."
-        },
-        {
           "id": "4432171",
           "name": "Moses Moody",
           "status": "Out",
@@ -502,17 +480,6 @@
       "name": "Indiana Pacers",
       "players": [
         {
-          "id": "5105854",
-          "name": "Braden Smith",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-25T15:49Z",
-          "injury": "Illness",
-          "side": "Not Specified",
-          "return_date": "2026-12-26",
-          "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
-          "details": "Smith is under the weather and could remain on the inactive list for a third consecutive contest. The two-way player has averaged just 6.3 minutes per game in his last three appearances (two starts), so his potential absence wouldn't have a significant impact on the rotation."
-        },
-        {
           "id": "4396993",
           "name": "Tyrese Haliburton",
           "status": "Out",
@@ -552,37 +519,26 @@
       "name": "LA Clippers",
       "players": [
         {
-          "id": "4432170",
-          "name": "Isaiah Jackson",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-25T16:10Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-26",
-          "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-          "details": "Jackson will now miss his second consecutive outing due to an illness, which also forced him out of Sunday's loss to Indiana after eight minutes of play. Brook Lopez and Yanic Konan Niederhauser will handle the minutes at the five. Jackson's next chance to return to the court will arrive Saturday against the Grizzlies."
-        },
-        {
-          "id": "5254165",
-          "name": "Keaton Wagler",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-25T16:09Z",
-          "injury": "Groin",
-          "side": "Left",
-          "return_date": "2026-12-26",
-          "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
-          "details": "Wagler will miss his first game of the season Wednesday, but it doesn't sound like he'll be out long. His next chance to play will come Saturday against the Grizzlies."
-        },
-        {
           "id": "4396907",
           "name": "Darius Garland",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-24T15:59Z",
+          "status": "Out",
+          "updated_at": "2026-12-26T01:43Z",
           "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-27",
+          "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
+          "details": "Garland tweaked his ankle in Wednesday's 114-109 victory over Golden State. He will miss his first game because of the issue, and it's possible he will be sidelined beyond Saturday's meeting with the Grizzlies. Keaton Wagler (groin), who is not listed on the injury report, is expected to replace Garland in the starting lineup. Jalen Pickett should also remain more involved."
+        },
+        {
+          "id": "4432170",
+          "name": "Isaiah Jackson",
+          "status": "Out",
+          "updated_at": "2026-12-26T01:37Z",
+          "injury": "Illness",
           "side": null,
-          "return_date": "2026-12-26",
-          "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
-          "details": "Garland played eight minutes prior to exiting and ultimately missed the rest of the contest, finishing with two points, two assists and two steals. Farbod Esnaashari of SI.com postgame that head coach Ty Lue said he's not sure how long Garland will be out for, but that \"we'll see going forward\". He should be considered questionable at best to for Saturday's home tilt versus Memphis. If Garland is sidelined, Jalen Pickett and Kobe Sanders would likely see a boost in playing time."
+          "return_date": "2026-12-27",
+          "comment": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.",
+          "details": "Jackson will miss a third straight game due to an illness, meaning the Clippers will continue to use Brook Lopez and Yanic Konan Niederhauser at the five. Jackson's next chance to play will come Sunday against the 76ers."
         },
         {
           "id": "6580",
@@ -633,12 +589,12 @@
           "id": "4593016",
           "name": "Quinten Post",
           "status": "Out",
-          "updated_at": "2026-12-22T23:08Z",
+          "updated_at": "2026-12-26T01:09Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-26",
-          "comment": "Post (ankle) has been ruled out for Wednesday's game against the Raptors.",
-          "details": "Post is set to miss a fifth consecutive game due to a sprained left ankle. His next chance to take the court will arrive Saturday against the Clippers."
+          "return_date": "2026-12-27",
+          "comment": "Post (ankle) is listed as out for Saturday's game versus the Clippers.",
+          "details": "Post will miss a sixth consecutive game Saturday. His next opportunity to play will come Sunday against the Lakers, the second of a back-to-back for the Grizzlies. Post logged a combined seven minutes in his previous three appearances, so his absence won't have much of an effect on the rotation."
         },
         {
           "id": "5231919",
@@ -765,8 +721,8 @@
         {
           "id": "4433247",
           "name": "Jonathan Kuminga",
-          "status": "Out",
-          "updated_at": "2026-12-25T19:20Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-26T03:56Z",
           "injury": "Foot",
           "side": null,
           "return_date": "2026-12-27",
@@ -774,10 +730,21 @@
           "details": "Kuminga will miss his first game since Nov. 17 as Minnesota manages his right foot and heel injury. Trey Lyles and Jaden McDaniels could see expanded roles. Kuminga's next opportunity to play will come Sunday against Brooklyn."
         },
         {
+          "id": "4432247",
+          "name": "Jaylen Clark",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-26T03:56Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2026-12-27",
+          "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
+          "details": "Clark started in place of Jonathan Kuminga (foot). He didn't play well, and his night got even worse after he exited the contest due to right hamstring soreness. Clark should be considered day-to-day. In the meantime, Zyon Pullin is in line for more minutes."
+        },
+        {
           "id": "4432847",
           "name": "Terrence Shannon Jr.",
-          "status": "Out",
-          "updated_at": "2026-12-24T23:12Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-26T03:55Z",
           "injury": "Wrist",
           "side": "Left",
           "return_date": "2026-12-27",
@@ -787,8 +754,8 @@
         {
           "id": "4592492",
           "name": "Bones Hyland",
-          "status": "Out",
-          "updated_at": "2026-12-24T23:09Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-26T03:55Z",
           "injury": "Ankle",
           "side": "Right",
           "return_date": "2026-12-27",
