@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-26T20:00:39.429488+01:00",
+  "updated_at": "2026-12-26T22:48:09.083703+01:00",
   "teams": [
     {
       "id": "1",
@@ -116,12 +116,23 @@
           "id": "4395651",
           "name": "Coby White",
           "status": "Out",
-          "updated_at": "2026-12-25T22:36Z",
+          "updated_at": "2026-12-26T19:42Z",
           "injury": "Groin",
           "side": "Left",
+          "return_date": "2026-12-29",
+          "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+          "details": "White will miss both halves of this back-to-back set due to a left groin strain he sustained in Wednesday's win over Orlando. With the 26-year-old guard sidelined, Christian Anderson and Dennis Schroder are candidates for increased playing time."
+        },
+        {
+          "id": "3135045",
+          "name": "Grayson Allen",
+          "status": "Out",
+          "updated_at": "2026-12-26T19:03Z",
+          "injury": "Knee",
+          "side": "Right",
           "return_date": "2026-12-27",
-          "comment": "White (groin) has been ruled out for Saturday's game against the Hawks.",
-          "details": "White was unable to return to Wednesday's contest after suffering a left groin injury, and he'll now have to wait until at least Sunday for his next opportunity to play. Christian Anderson is likely to enter the starting unit while White sits."
+          "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
+          "details": "Allen will miss his first game since Nov. 25 due to right knee inflammation, and his next chance to suit up will come Sunday at Miami. With the veteran wing and Coby White (groin) both sidelined, Christian Anderson and Dennis Schroder are both candidates to see increased burn."
         },
         {
           "id": "4433249",
@@ -133,17 +144,6 @@
           "return_date": "2026-12-27",
           "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
           "details": "Diabate will miss at least the first half of Charlotte's upcoming back-to-back set as he continues to battle concussion-like symptoms. Ryan Kalkbrenner is expected to remain in the starting lineup."
-        },
-        {
-          "id": "3135045",
-          "name": "Grayson Allen",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-25T22:25Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-26",
-          "comment": "Allen (knee) is listed as questionable for Saturday's game against the Hawks.",
-          "details": "Knee inflammation forced Allen to make an early exit from Wednesday's game, and the Hornets may be without his services for Saturday's contest as well. Tidjane Salaun, Dennis Schroder and Sion James stand to benefit from increased burn if Allen doesn't play."
         },
         {
           "id": "5061575",
@@ -791,37 +791,37 @@
       "name": "New York Knicks",
       "players": [
         {
-          "id": "4431823",
-          "name": "Miles McBride",
+          "id": "5289900",
+          "name": "Mohamed Diawara",
           "status": "Out",
-          "updated_at": "2026-12-24T21:52Z",
-          "injury": "Groin",
+          "updated_at": "2026-12-26T21:39Z",
+          "injury": "Calf",
           "side": "Left",
-          "return_date": "2026-12-27",
-          "comment": "McBride (groin) won't play in Friday's game against the Spurs.",
-          "details": "McBride will miss his seventh straight game due to a groin injury and lacks a timeline for a return. Mikal Bridges has played even heavier minutes amid McBride's absence and should continue to do so going forward."
+          "return_date": "2026-12-30",
+          "comment": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
+          "details": "Diawara will miss a sixth consecutive contest due to a left calf strain. He can be considered doubtful for Wednesday's game at Utah until the Knicks offer an update on his progress."
         },
         {
           "id": "3914044",
           "name": "Landry Shamet",
           "status": "Out",
-          "updated_at": "2026-12-24T21:50Z",
+          "updated_at": "2026-12-26T21:36Z",
           "injury": "Calf",
           "side": "Right",
           "return_date": "2026-12-27",
-          "comment": "Shamet (calf) won't play Friday against the Spurs.",
-          "details": "Shamet will miss his fourth consecutive outing due to a right calf strain and carries no timetable for a return. Jose Alvarado should maintain a significant role in the backcourt for as long as Shamet is sidelined."
+          "comment": "Shamet (calf) is listed as questionable for Sunday's game against the Nets.",
+          "details": "Shamet has a chance to return from a four-game absence due to a right calf strain, which would leave fewer minutes available for the likes of Jordan Clarkson and Tyler Kolek. Shamet has averaged 12.4 points, 3.9 rebounds, 2.1 assists and 1.0 steals in 30.6 minutes per game over seven appearances this month."
         },
         {
-          "id": "5289900",
-          "name": "Mohamed Diawara",
+          "id": "4431823",
+          "name": "Miles McBride",
           "status": "Out",
-          "updated_at": "2026-12-18T22:56Z",
-          "injury": "Calf",
+          "updated_at": "2026-12-26T21:36Z",
+          "injury": "Groin",
           "side": "Left",
-          "return_date": "2026-12-27",
-          "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
-          "details": "Diawara is dealing with a strained left calf and needs to miss some time. Pacome Dadiet and Dalton Knecht will battle for a rotation spot in the interim."
+          "return_date": "2026-12-30",
+          "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
+          "details": "McBride's stretch of absences will reach eight games Sunday as he continues to battle a left groin injury. His next opportunity to return to action will come Wednesday against the Jazz, though he remains without a clear return timeline."
         }
       ]
     },
@@ -1252,48 +1252,37 @@
       "name": "Utah Jazz",
       "players": [
         {
-          "id": "4066336",
-          "name": "Lauri Markkanen",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-26T00:21Z",
-          "injury": "Calf",
-          "side": "Left",
-          "return_date": "2026-12-26",
-          "comment": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana.",
-          "details": "Markkanen is battling a calf injury, so he's in danger of missing his first game since Dec. 6. If he can't suit up versus the Pacers, Brice Sensabaugh and Jaxson Hayes could receive more minutes."
-        },
-        {
           "id": "3102530",
           "name": "Jusuf Nurkic",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-26T00:15Z",
+          "status": "Out",
+          "updated_at": "2026-12-26T21:14Z",
           "injury": "Foot",
           "side": "Right",
-          "return_date": "2026-12-26",
-          "comment": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.",
-          "details": "Nurkic has averaged 7.0 points, 7.7 rebounds, 5.8 assists and 1.2 steals in 21.4 minutes over Utah's last 10 games, but the Jazz may be without his services Saturday. Jaxson Hayes would be the favorite to start at the five if Nurkic can't play."
+          "return_date": "2026-12-27",
+          "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
+          "details": "Nurkic will be held out of action Saturday to manage a right foot injury, opening the door for Jaxson Hayes to serve as Utah's starting center. Nurkic's next opportunity to play will come Sunday against the Kings."
         },
         {
           "id": "4432811",
           "name": "Josh Green",
           "status": "Out",
-          "updated_at": "2026-12-22T18:34Z",
+          "updated_at": "2026-12-26T20:08Z",
           "injury": "Ankle",
           "side": "Right",
           "return_date": "2026-12-30",
-          "comment": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
-          "details": "Green has been out with a sprained right ankle, and the Jazz have not yet announced a new return date or post-re-evaluation timeline. Utah indicated Dec. 5 that the 26-year-old was slated for re-evaluation in roughly 10 days, a window that has passed without a confirmed update on his status, so Green can be considered out indefinitely until that happens."
+          "comment": "Green (ankle) was cleared to return to practice Saturday.",
+          "details": "Green had already been seen participating in shooting drills, and his return to practice Saturday marks another step forward in his recovery from a right ankle sprain. It remains unclear how far the 26-year-old is from playing in games, but the Jazz will continue to provide updates as he checks off boxes."
         },
         {
           "id": "5041955",
           "name": "Darryn Peterson",
           "status": "Out",
-          "updated_at": "2026-12-15T17:32Z",
+          "updated_at": "2026-12-26T20:06Z",
           "injury": "Groin",
           "side": "Right",
-          "return_date": "2026-12-30",
-          "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
-          "details": "Peterson suffered the groin injury after logging 10 minutes in Monday's loss to Minnesota, and he's set to miss at least the next three games. This is a significant blow to a Utah team that just got Jaren Jackson and Lauri Markkanen back from their respective injuries. With Peterson sidelined, Brice Sensabaugh, Svi Mykhailiuk and Cam Thomas could see increased playing time."
+          "return_date": "2027-01-04",
+          "comment": "Peterson (adductor) will be re-evaluated in one week.",
+          "details": "Peterson is making progress in his recovery but will need to miss at least one more week due to a right adductor strain. In the meantime, Brice Sensabaugh, Svi Mykhailiuk and Cam Thomas are all candidates for increased minutes."
         }
       ]
     },

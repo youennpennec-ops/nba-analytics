@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-26T18:39:49.945473+01:00",
+  "updated_at": "2026-12-26T22:48:05.328745+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -93,7 +93,7 @@
     "2026-12-26"
   ],
   "failed_dates": [],
-  "total_games": 458,
+  "total_games": 459,
   "games": [
     {
       "id": "401909088",
@@ -12956,6 +12956,34 @@
       },
       "total_points": 224,
       "margin": -8
+    },
+    {
+      "id": "401910187",
+      "date_utc": "2026-12-26T18:00Z",
+      "home": {
+        "id": "27",
+        "name": "Washington Wizards",
+        "score": 123,
+        "periods": [
+          36.0,
+          28.0,
+          31.0,
+          28.0
+        ]
+      },
+      "away": {
+        "id": "22",
+        "name": "Portland Trail Blazers",
+        "score": 113,
+        "periods": [
+          22.0,
+          34.0,
+          28.0,
+          29.0
+        ]
+      },
+      "total_points": 236,
+      "margin": 10
     }
   ]
 }

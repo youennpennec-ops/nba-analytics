@@ -2,7 +2,7 @@
   "version": "0.1.0",
   "source": "ESPN",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-12-26T18:39:49.031833+01:00",
+  "updated_at": "2026-12-26T22:48:04.911120+01:00",
   "night": "2026-12-26",
   "total_games": 8,
   "games": [
@@ -17,7 +17,7 @@
         "abbreviation": "WSH",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "color": "e31837",
-        "score": "0"
+        "score": "123"
       },
       "away": {
         "id": "22",
@@ -25,10 +25,10 @@
         "abbreviation": "POR",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
         "color": "e03a3e",
-        "score": "0"
+        "score": "113"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Capital One Arena"
     },
     {
@@ -42,7 +42,7 @@
         "abbreviation": "ATL",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
         "color": "c8102e",
-        "score": "0"
+        "score": "66"
       },
       "away": {
         "id": "30",
@@ -50,9 +50,9 @@
         "abbreviation": "CHA",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
         "color": "008ca8",
-        "score": "0"
+        "score": "62"
       },
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "completed": false,
       "venue": "State Farm Arena"
     },
