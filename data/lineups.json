@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-26T15:03:02.299494+01:00",
+  "updated_at": "2026-12-26T18:40:00.835332+01:00",
   "teams": [
     {
       "id": "1",
@@ -1388,8 +1388,8 @@
             "name": "Jase Richardson",
             "position": "PG",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T22:06Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-26T16:51Z"
           },
           {
             "id": "4593034",
@@ -1438,8 +1438,8 @@
             "name": "Jase Richardson",
             "position": "SG",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T22:06Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-26T16:51Z"
           },
           {
             "id": "3133635",
@@ -2742,8 +2742,8 @@
             "name": "Kyshawn George",
             "position": "SG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T21:52Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-26T17:07Z"
           },
           {
             "id": "5104155",
@@ -2832,8 +2832,8 @@
             "name": "Kyshawn George",
             "position": "SF",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T21:52Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-26T17:07Z"
           },
           {
             "id": "5238230",
@@ -2866,8 +2866,8 @@
             "name": "Anthony Davis",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T21:54Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-26T17:07Z"
           },
           {
             "id": "5144126",
@@ -2956,16 +2956,16 @@
             "name": "Anthony Davis",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T21:54Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-26T17:07Z"
           },
           {
             "id": "4278129",
             "name": "Deandre Ayton",
             "position": "C",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-26T17:12Z"
           },
           {
             "id": "2581184",
@@ -3011,12 +3011,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "5174563",
-          "name": "Kyshawn George",
+          "id": "5104155",
+          "name": "Bilal Coulibaly",
           "position": "SG",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-25T21:52Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "5142718",
@@ -3027,12 +3027,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "6583",
-          "name": "Anthony Davis",
+          "id": "5144126",
+          "name": "Will Riley",
           "position": "PF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-25T21:54Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "5160992",

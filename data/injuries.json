@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-26T15:02:56.721536+01:00",
+  "updated_at": "2026-12-26T18:39:53.100009+01:00",
   "teams": [
     {
       "id": "1",
@@ -81,8 +81,8 @@
         {
           "id": "4702745",
           "name": "Amari Williams",
-          "status": "Out",
-          "updated_at": "2026-12-24T20:15Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-26T16:29Z",
           "injury": "Teeth",
           "side": null,
           "return_date": "2026-12-28",
@@ -326,8 +326,8 @@
         {
           "id": "4066648",
           "name": "Rui Hachimura",
-          "status": "Out",
-          "updated_at": "2026-12-25T20:34Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-26T16:31Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-27",
@@ -465,8 +465,8 @@
         {
           "id": "4432639",
           "name": "Jabari Smith Jr.",
-          "status": "Out",
-          "updated_at": "2026-12-22T17:27Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-26T16:32Z",
           "injury": "Ankle",
           "side": "Right",
           "return_date": "2026-12-27",
@@ -571,8 +571,8 @@
         {
           "id": "3945274",
           "name": "Luka Doncic",
-          "status": "Out",
-          "updated_at": "2026-12-25T01:17Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-26T16:30Z",
           "injury": "Quadriceps",
           "side": "Right",
           "return_date": "2026-12-27",
@@ -660,8 +660,8 @@
         {
           "id": "5164559",
           "name": "Nate Ament",
-          "status": "Out",
-          "updated_at": "2026-12-24T00:00Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-26T16:33Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-27",
@@ -932,13 +932,13 @@
         {
           "id": "5239561",
           "name": "Jase Richardson",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-25T22:06Z",
+          "status": "Out",
+          "updated_at": "2026-12-26T16:51Z",
           "injury": "Concussion",
           "side": null,
-          "return_date": "2026-12-26",
-          "comment": "Richardson (concussion) is questionable for Saturday's game against the Raptors.",
-          "details": "Richardson was unable to clear the league's concussion protocol before Wednesday's game against Charlotte, and it remains to be seen whether he'll be cleared to face Toronto."
+          "return_date": "2026-12-27",
+          "comment": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
+          "details": "Richardson initially drew a questionable tag but is now set to miss a second consecutive contest while in the league's concussion protocol. His next opportunity to suit up will come against Milwaukee on Sunday in the second leg of this back-to-back set."
         },
         {
           "id": "4566434",
@@ -1130,6 +1130,17 @@
       "name": "Sacramento Kings",
       "players": [
         {
+          "id": "4395650",
+          "name": "Leaky Black",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-26T16:36Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-27",
+          "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
+          "details": "Black is out with ankle soreness Wednesday. Sunday's matchup with the Jazz marks his next chance to suit up."
+        },
+        {
           "id": "4594327",
           "name": "Keegan Murray",
           "status": "Out",
@@ -1139,17 +1150,6 @@
           "return_date": "2026-12-31",
           "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
           "details": "An MRI revealed no structural damage to Murray's left ankle, but he continues to deal with capsulitis, so the Kings will shut him down for at least one more week. That means Murray's earliest possible return date will come Dec. 31 against the Nets. Leaky Black and Precious Achiuwa will continue to help pick up the slack in Murray's absence."
-        },
-        {
-          "id": "4395650",
-          "name": "Leaky Black",
-          "status": "Out",
-          "updated_at": "2026-12-23T21:22Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-27",
-          "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
-          "details": "Black is out with ankle soreness Wednesday. Sunday's matchup with the Jazz marks his next chance to suit up."
         },
         {
           "id": "3907387",
@@ -1330,26 +1330,37 @@
       "name": "Washington Wizards",
       "players": [
         {
-          "id": "6583",
-          "name": "Anthony Davis",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-25T21:54Z",
-          "injury": "Back",
+          "id": "4278129",
+          "name": "Deandre Ayton",
+          "status": "Out",
+          "updated_at": "2026-12-26T17:12Z",
+          "injury": "Illness",
           "side": null,
           "return_date": "2026-12-26",
-          "comment": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers.",
-          "details": "Davis was unable to play against the Cavaliers on Wednesday due to mid-back soreness. The Wizards have another back-to-back set this weekend, so the veteran center could be held out for one of those games. Bilal Coulibaly would likely stay in the starting lineup if Davis doesn't play Saturday."
+          "comment": "Ayton is questionable to face the Trail Blazers on Saturday due to an illness.",
+          "details": "Ayton woke up feeling under the weather Saturday, putting his availability for Washington's game against Portland in jeopardy. With Anthony Davis (back) already having been ruled out, an absence for Ayton could allow Anthony Gill to see the floor."
         },
         {
           "id": "5174563",
           "name": "Kyshawn George",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-25T21:52Z",
+          "status": "Out",
+          "updated_at": "2026-12-26T17:07Z",
           "injury": "Groin",
           "side": "Right",
-          "return_date": "2026-12-26",
-          "comment": "George (groin) is questionable for Saturday's game against Portland.",
-          "details": "George may have tweaked his groin during the Wizards' 125-112 loss to the Cavaliers on Wednesday, when he played 35 minutes and finished with 26 points, five assists, two rebounds and one steal. Bilal Coulibaly, Khris Middleton and Tre Johnson would all be in line for larger workloads if George is not cleared to play in the first leg of the Wizards' back-to-back set Saturday."
+          "return_date": "2026-12-27",
+          "comment": "George (groin) has been ruled out for Saturday's game against Portland.",
+          "details": "George will miss his first game of the season due to right groin soreness, and his next opportunity to play will come Sunday at Cleveland. With Anthony Davis (back) also sidelined, Bilal Coulibaly and Will Riley are candidates for expanded roles, while Tre Johnson and Bub Carrington could see a bump in playing time as well."
+        },
+        {
+          "id": "6583",
+          "name": "Anthony Davis",
+          "status": "Out",
+          "updated_at": "2026-12-26T17:07Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-27",
+          "comment": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers.",
+          "details": "Davis will miss a second consecutive game due to mid-back soreness, though he'll have another opportunity to play in the latter half of this back-to-back set Sunday. Bilal Coulibaly is likely to remain in the starting lineup while Davis sits."
         },
         {
           "id": "4997537",
