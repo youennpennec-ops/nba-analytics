@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-25T19:42:17.661003+01:00",
+  "updated_at": "2026-12-26T02:09:46.124670+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -89,10 +89,11 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ],
   "failed_dates": [],
-  "total_games": 453,
+  "total_games": 456,
   "games": [
     {
       "id": "401909088",
@@ -12815,6 +12816,90 @@
       },
       "total_points": 223,
       "margin": 5
+    },
+    {
+      "id": "401909097",
+      "date_utc": "2026-12-25T17:00Z",
+      "home": {
+        "id": "18",
+        "name": "New York Knicks",
+        "score": 91,
+        "periods": [
+          18.0,
+          24.0,
+          19.0,
+          30.0
+        ]
+      },
+      "away": {
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "score": 93,
+        "periods": [
+          21.0,
+          33.0,
+          14.0,
+          25.0
+        ]
+      },
+      "total_points": 184,
+      "margin": -2
+    },
+    {
+      "id": "401909098",
+      "date_utc": "2026-12-25T19:30Z",
+      "home": {
+        "id": "2",
+        "name": "Boston Celtics",
+        "score": 131,
+        "periods": [
+          33.0,
+          27.0,
+          33.0,
+          38.0
+        ]
+      },
+      "away": {
+        "id": "14",
+        "name": "Miami Heat",
+        "score": 85,
+        "periods": [
+          24.0,
+          17.0,
+          18.0,
+          26.0
+        ]
+      },
+      "total_points": 216,
+      "margin": 46
+    },
+    {
+      "id": "401909099",
+      "date_utc": "2026-12-25T22:00Z",
+      "home": {
+        "id": "13",
+        "name": "Los Angeles Lakers",
+        "score": 104,
+        "periods": [
+          39.0,
+          22.0,
+          27.0,
+          16.0
+        ]
+      },
+      "away": {
+        "id": "20",
+        "name": "Philadelphia 76ers",
+        "score": 126,
+        "periods": [
+          26.0,
+          37.0,
+          32.0,
+          31.0
+        ]
+      },
+      "total_points": 230,
+      "margin": -22
     }
   ]
 }
