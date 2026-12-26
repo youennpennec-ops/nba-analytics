@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-26T18:40:00.835332+01:00",
+  "updated_at": "2026-12-26T20:00:47.816809+01:00",
   "teams": [
     {
       "id": "1",
@@ -2964,8 +2964,8 @@
             "name": "Deandre Ayton",
             "position": "C",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-26T17:12Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "2581184",
@@ -3780,8 +3780,8 @@
             "name": "Bennedict Mathurin",
             "position": "SG",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-25T22:45Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3907823",
@@ -3854,8 +3854,8 @@
             "name": "Bennedict Mathurin",
             "position": "SF",
             "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-25T22:45Z"
+            "status": null,
+            "injury_updated_at": null
           }
         ],
         "pf": [
@@ -3912,8 +3912,8 @@
             "name": "Karlo Matkovic",
             "position": "PF",
             "rank": 7,
-            "status": "Out",
-            "injury_updated_at": "2026-12-25T22:48Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4683742",
@@ -3978,8 +3978,8 @@
             "name": "Karlo Matkovic",
             "position": "C",
             "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-25T22:48Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4683742",
@@ -4466,8 +4466,8 @@
             "name": "Patrick Williams",
             "position": "SF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T23:18Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-26T17:46Z"
           },
           {
             "id": "2595516",
@@ -4491,7 +4491,7 @@
             "position": "SF",
             "rank": 5,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T23:06Z"
+            "injury_updated_at": "2026-12-26T17:50Z"
           },
           {
             "id": "4848625",
@@ -4515,7 +4515,7 @@
             "position": "SF",
             "rank": 8,
             "status": "Out",
-            "injury_updated_at": "2026-12-25T23:49Z"
+            "injury_updated_at": "2026-12-26T17:38Z"
           }
         ],
         "pf": [
@@ -4533,15 +4533,15 @@
             "position": "PF",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T23:06Z"
+            "injury_updated_at": "2026-12-26T17:50Z"
           },
           {
             "id": "4431687",
             "name": "Patrick Williams",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T23:18Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-26T17:46Z"
           },
           {
             "id": "4848625",
@@ -4589,7 +4589,7 @@
             "position": "PF",
             "rank": 9,
             "status": "Out",
-            "injury_updated_at": "2026-12-25T23:49Z"
+            "injury_updated_at": "2026-12-26T17:38Z"
           }
         ],
         "c": [
@@ -4771,7 +4771,7 @@
             "position": "SG",
             "rank": 6,
             "status": "Out",
-            "injury_updated_at": "2026-12-25T23:35Z"
+            "injury_updated_at": "2026-12-26T17:57Z"
           }
         ],
         "sf": [
@@ -4789,7 +4789,7 @@
             "position": "SF",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T23:31Z"
+            "injury_updated_at": "2026-12-26T17:44Z"
           },
           {
             "id": "4432582",
@@ -4837,7 +4837,7 @@
             "position": "SF",
             "rank": 8,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T23:42Z"
+            "injury_updated_at": "2026-12-26T17:53Z"
           },
           {
             "id": "5105806",
@@ -4853,7 +4853,7 @@
             "position": "SF",
             "rank": 10,
             "status": "Out",
-            "injury_updated_at": "2026-12-25T23:35Z"
+            "injury_updated_at": "2026-12-26T17:57Z"
           }
         ],
         "pf": [
@@ -4879,7 +4879,7 @@
             "position": "PF",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T23:31Z"
+            "injury_updated_at": "2026-12-26T17:44Z"
           },
           {
             "id": "3138160",
@@ -4903,7 +4903,7 @@
             "position": "PF",
             "rank": 6,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-25T23:42Z"
+            "injury_updated_at": "2026-12-26T17:53Z"
           },
           {
             "id": "4278078",
@@ -4927,7 +4927,7 @@
             "position": "PF",
             "rank": 9,
             "status": "Out",
-            "injury_updated_at": "2026-12-25T23:35Z"
+            "injury_updated_at": "2026-12-26T17:57Z"
           }
         ],
         "c": [
