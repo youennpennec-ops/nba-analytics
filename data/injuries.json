@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-26T22:48:09.083703+01:00",
+  "updated_at": "2026-12-26T23:44:01.466789+01:00",
   "teams": [
     {
       "id": "1",
@@ -374,6 +374,17 @@
       "name": "Detroit Pistons",
       "players": [
         {
+          "id": "4432166",
+          "name": "Cade Cunningham",
+          "status": "Out",
+          "updated_at": "2026-12-26T22:11Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2027-01-10",
+          "comment": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
+          "details": "Cunningham hasn't played since Nov. 22 due to right knee tendinopathy. He'll miss at least the next couple of weeks while he continues the recovery process, and Detroit will provide another update in two weeks. Daniss Jenkins and Ausar Thompson will keep operating as the primary playmakers until Cunningham returns to game action."
+        },
+        {
           "id": "4433621",
           "name": "Jalen Duren",
           "status": "Out",
@@ -383,17 +394,6 @@
           "return_date": "2026-12-27",
           "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
           "details": "Duren will miss a fifth consecutive contest as he continues to manage a right hamstring injury. John Collins and Paul Reed should both continue to receive increased opportunities."
-        },
-        {
-          "id": "4432166",
-          "name": "Cade Cunningham",
-          "status": "Out",
-          "updated_at": "2026-12-10T20:24Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-27",
-          "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
-          "details": "Cunningham has already piled up seven consecutive absences for the Pistons, and he'll remain sidelined for another extended period of time. The superstar point guard's continued absence should keep more backcourt playmaking responsibilities available particularly for Daniss Jenkins and Ausar Thompson."
         },
         {
           "id": "2990962",
@@ -658,48 +658,59 @@
       "name": "Milwaukee Bucks",
       "players": [
         {
-          "id": "5164559",
-          "name": "Nate Ament",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-26T16:33Z",
-          "injury": "Back",
-          "side": null,
-          "return_date": "2026-12-27",
-          "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
-          "details": "Ament will miss his fourth game over the last eight days after returning from a three-game absence for Monday's loss to the Spurs. With the rookie forward sidelined, Pete Nance and Ousmane Dieng are candidates for increased playing time."
-        },
-        {
-          "id": "4395725",
-          "name": "Tyler Herro",
+          "id": "3134907",
+          "name": "Kyle Kuzma",
           "status": "Out",
-          "updated_at": "2026-12-23T19:07Z",
-          "injury": "Back",
-          "side": null,
-          "return_date": "2026-12-27",
-          "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
-          "details": "The lowly Bucks are without the star guard for a fourth consecutive contest Wednesday. Herro's continued absence should keep rookie first-rounder Brayden Burries, who's started three straight games for Milwaukee, close to must-roster fantasy territory."
+          "updated_at": "2026-12-26T22:28Z",
+          "injury": "Abdomen",
+          "side": "Not Specified",
+          "return_date": "2026-12-29",
+          "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
+          "details": "Kuzma will miss his seventh outing of the season, and his fifth in the last eight games, due to abdominal soreness. Jaime Jaquez (ankle) and Ousmane Dieng (finger) have also been ruled out for the contest, meaning Pete Nance and Nate Ament should see additional minutes."
         },
         {
           "id": "2991043",
           "name": "Caris LeVert",
           "status": "Out",
-          "updated_at": "2026-12-22T22:51Z",
+          "updated_at": "2026-12-26T22:27Z",
           "injury": "Knee",
           "side": "Left",
           "return_date": "2026-12-27",
-          "comment": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota.",
-          "details": "LeVert will miss his fourth straight game due to left patellar tendinopathy, and his next chance to suit up will come Sunday against the Magic. Gary Trent and AJ Green should continue to see additional minutes off the bench in the meantime."
+          "comment": "LeVert (knee) is probable for Sunday's game against Orlando.",
+          "details": "LeVert has missed the Bucks' last four games due to left patellar tendinopathy, but the probable tag suggests the veteran guard is expected to suit up against Orlando. LeVert has been a bench option for the Bucks all season long and has started in just two of his 11 appearances, averaging 2.6 points and 1.5 boards per game while shooting 22.2 percent from three-point range,"
+        },
+        {
+          "id": "4997526",
+          "name": "Ousmane Dieng",
+          "status": "Out",
+          "updated_at": "2026-12-26T22:26Z",
+          "injury": "Finger",
+          "side": "Left",
+          "return_date": "2026-12-29",
+          "comment": "Dieng (finger) won't play in Sunday's game against the Magic.",
+          "details": "Dieng will miss his first game since Nov. 27 due to a left finger fracture, and his next chance to play will come against the Thunder on Tuesday. Jaime Jaquez (ankle) remains sidelined, and Kyle Kuzma (abdomen) will also miss Sunday's road tilt in Orlando, leaving Pete Nance and Nate Ament to fill the void in Milwaukee's frontcourt."
+        },
+        {
+          "id": "5105623",
+          "name": "Kel'el Ware",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-26T22:25Z",
+          "injury": "Hamstring",
+          "side": "Left",
+          "return_date": "2026-12-27",
+          "comment": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic.",
+          "details": "Ware's streak of perfect attendance this season may come to an end due to left hamstring soreness. If the big man joins Myles Turner (knee) on the inactive list, Pete Nance and Jericho Sims would be candidates for increased burn."
         },
         {
           "id": "4432848",
           "name": "Jaime Jaquez Jr.",
           "status": "Out",
-          "updated_at": "2026-12-22T22:51Z",
+          "updated_at": "2026-12-26T22:22Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-27",
-          "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota.",
-          "details": "The reeling Bucks have been pretty quiet about the recovery of Jaquez, who's facing a sixth straight absence Wednesday. His void in the lineup frees up more playing time for Ousmane Dieng and Pete Nance."
+          "return_date": "2026-12-29",
+          "comment": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic.",
+          "details": "Jaquez will miss his seventh straight outing due to left ankle synovitis, and his next chance to take the court will arrive Tuesday in Oklahoma City. With Kyle Kuzma (abdomen) and Ousmane Dieng (finger) also ruled out, Pete Nance and rookie Nate Ament should absorb the vacated minutes in the Bucks' frontcourt."
         },
         {
           "id": "3133628",
@@ -1104,13 +1115,13 @@
         {
           "id": "4395650",
           "name": "Leaky Black",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-26T16:36Z",
+          "status": "Out",
+          "updated_at": "2026-12-26T22:02Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-27",
-          "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
-          "details": "Black is out with ankle soreness Wednesday. Sunday's matchup with the Jazz marks his next chance to suit up."
+          "return_date": "2026-12-29",
+          "comment": "Black (ankle) won't play in Sunday's game against the Jazz.",
+          "details": "Black will miss his second consecutive game due to left ankle soreness. His next chance to suit up will come Tuesday against the 76ers."
         },
         {
           "id": "4594327",

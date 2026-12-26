@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-26T22:48:14.678635+01:00",
+  "updated_at": "2026-12-26T23:44:07.736211+01:00",
   "teams": [
     {
       "id": "1",
@@ -5059,7 +5059,7 @@
             "position": "PG",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-10T20:24Z"
+            "injury_updated_at": "2026-12-26T22:11Z"
           }
         ],
         "sg": [
