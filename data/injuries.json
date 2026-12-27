@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-27T02:58:12.793490+01:00",
+  "updated_at": "2026-12-27T06:42:06.992064+01:00",
   "teams": [
     {
       "id": "1",
@@ -333,12 +333,12 @@
           "id": "3908845",
           "name": "John Collins",
           "status": "Out",
-          "updated_at": "2026-12-27T01:46Z",
+          "updated_at": "2026-12-27T01:49Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-27",
-          "comment": "Collins exited to the locker room during Saturday's game against the Bulls due to a lower body injury, Coty M. Davis of The Detroit News reports.",
-          "details": "Collins sustained the lower body injury after just one minute of play, and he should be considered questionable to return to the contest. Paul Reed and Tolu Smith will handle the minutes at center in the meantime."
+          "comment": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
+          "details": "Collins didn't last long before suffering a left ankle injury. The veteran should be considered questionable for Sunday's game against Portland. With Collins ruled out, Paul Reed is expected to absorb most of his minutes the rest of the way."
         },
         {
           "id": "4432166",
@@ -719,15 +719,26 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
+          "id": "4432847",
+          "name": "Terrence Shannon Jr.",
+          "status": "Out",
+          "updated_at": "2026-12-27T01:54Z",
+          "injury": "Wrist",
+          "side": "Left",
+          "return_date": "2026-12-28",
+          "comment": "Shannon (wrist) is listed as out for Sunday's game against the Warriors.",
+          "details": "Shannon will miss a third consecutive game, meaning his next opportunity to suit up will come Monday in Denver. With Bones Hyland (ankle) also sidelined, Zyon Pullin is in line for more minutes once again."
+        },
+        {
           "id": "4592492",
           "name": "Bones Hyland",
           "status": "Out",
-          "updated_at": "2026-12-27T01:41Z",
+          "updated_at": "2026-12-27T01:44Z",
           "injury": "Ankle",
           "side": "Right",
           "return_date": "2026-12-28",
-          "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
-          "details": "It's uncertain if Hyland, who just returned after sitting out Monday's loss to Phoenix, has suffered a setback with the injury or if Minnesota is simply managing his reps. Zyon Pullin should serve as the backup point guard behind LaMelo Ball on Friday."
+          "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
+          "details": "Hyland didn't play in the 114-107 loss to Oklahoma City on Christmas. He will miss a second consecutive game Sunday. With Minnesota also down Terrence Shannon (wrist) and Donte DiVincenzo (Achilles), Zyon Pullin remains in line for increased playing time."
         },
         {
           "id": "3934673",
@@ -772,17 +783,6 @@
           "return_date": "2026-12-28",
           "comment": "Beringer (knee) has been ruled out for Sunday's game against the Warriors.",
           "details": "Beringer will now miss a sixth consecutive game due to a left knee sprain, and his next opportunity to play arrives Monday in Denver. Rudy Gobert and Trey Lyles should keep getting additional minutes in Beringer's absence, and Johni Broome will likely continue to earn limited minutes off the bench."
-        },
-        {
-          "id": "4432847",
-          "name": "Terrence Shannon Jr.",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-26T03:55Z",
-          "injury": "Wrist",
-          "side": "Left",
-          "return_date": "2026-12-28",
-          "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
-          "details": "Shannon will miss his second consecutive game due to a left wrist contusion. With Bones Hyland (ankle) also sidelined, Zyon Pullin and Jaylen Clark are in line for expanded roles off the bench in Friday's home contest. Shannon's next chance to suit up will come Sunday at Golden State."
         },
         {
           "id": "4594268",
@@ -1067,17 +1067,6 @@
       "id": "21",
       "name": "Phoenix Suns",
       "players": [
-        {
-          "id": "4888725",
-          "name": "Ryan Dunn",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T01:40Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-26",
-          "comment": "Dunn exited to the locker room during Saturday's game against the Mavericks after limping badly on his left ankle, Ron Harrod Jr. reports.",
-          "details": "Dunn limped back to the Suns' locker room due to a left ankle injury, grabbing one rebound in five minutes prior to his exit. Luke Kennard and Rasheer Fleming should get increased burn off the bench in the meantime."
-        },
         {
           "id": "3155526",
           "name": "Dillon Brooks",

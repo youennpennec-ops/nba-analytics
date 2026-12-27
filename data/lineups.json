@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-27T02:58:20.455484+01:00",
+  "updated_at": "2026-12-27T06:42:14.199142+01:00",
   "teams": [
     {
       "id": "1",
@@ -1834,8 +1834,8 @@
             "name": "Ryan Dunn",
             "position": "SF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-27T01:40Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5105977",
@@ -1860,8 +1860,8 @@
             "name": "Ryan Dunn",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-27T01:40Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3155526",
