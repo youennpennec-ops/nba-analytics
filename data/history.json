@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-27T06:41:57.612254+01:00",
+  "updated_at": "2026-12-27T13:13:21.903937+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -94,7 +94,7 @@
     "2026-12-27"
   ],
   "failed_dates": [],
-  "total_games": 465,
+  "total_games": 466,
   "games": [
     {
       "id": "401909088",
@@ -13153,6 +13153,34 @@
       },
       "total_points": 226,
       "margin": 8
+    },
+    {
+      "id": "401910194",
+      "date_utc": "2026-12-27T03:30Z",
+      "home": {
+        "id": "12",
+        "name": "LA Clippers",
+        "score": 100,
+        "periods": [
+          19.0,
+          28.0,
+          31.0,
+          22.0
+        ]
+      },
+      "away": {
+        "id": "29",
+        "name": "Memphis Grizzlies",
+        "score": 122,
+        "periods": [
+          32.0,
+          36.0,
+          31.0,
+          23.0
+        ]
+      },
+      "total_points": 222,
+      "margin": -22
     }
   ]
 }

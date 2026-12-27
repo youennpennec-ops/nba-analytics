@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-27T06:42:06.992064+01:00",
+  "updated_at": "2026-12-27T13:13:25.747241+01:00",
   "teams": [
     {
       "id": "1",
@@ -163,6 +163,17 @@
       "name": "Chicago Bulls",
       "players": [
         {
+          "id": "4431687",
+          "name": "Patrick Williams",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-27T06:02Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2026-12-29",
+          "comment": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
+          "details": "Williams will miss a second straight game due to right hamstring soreness, and his next opportunity to play will come Tuesday at Atlanta. Leonard Miller and Noa Essengue (hip) are candidates for increased playing time in Williams' absence, though it's worth noting that Caleb Wilson (hand) is now listed as probable."
+        },
+        {
           "id": "4397189",
           "name": "Jalen Smith",
           "status": "Out",
@@ -172,17 +183,6 @@
           "return_date": "2027-01-04",
           "comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
           "details": "Smith was ruled out ahead of Saturday's meeting with Detroit, marking his fourth consecutive absence. The latest update means the 26-year-old will miss at least the next three games. In the meantime, Nic Claxton is in line to remain with the first unit."
-        },
-        {
-          "id": "4431687",
-          "name": "Patrick Williams",
-          "status": "Out",
-          "updated_at": "2026-12-26T17:46Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2026-12-29",
-          "comment": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
-          "details": "Williams will miss a second straight game due to right hamstring soreness, and his next opportunity to play will come Tuesday at Atlanta. Leonard Miller and Noa Essengue (hip) are candidates for increased playing time in Williams' absence, though it's worth noting that Caleb Wilson (hand) is now listed as probable."
         }
       ]
     },
@@ -221,8 +221,8 @@
         {
           "id": "5106040",
           "name": "Tobi Lawal",
-          "status": "Out",
-          "updated_at": "2026-12-27T00:20Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-27T05:41Z",
           "injury": "Ankle",
           "side": "Right",
           "return_date": "2026-12-29",
@@ -332,8 +332,8 @@
         {
           "id": "3908845",
           "name": "John Collins",
-          "status": "Out",
-          "updated_at": "2026-12-27T01:49Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-27T05:41Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-27",
@@ -499,8 +499,8 @@
         {
           "id": "4396907",
           "name": "Darius Garland",
-          "status": "Out",
-          "updated_at": "2026-12-26T01:43Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-27T06:01Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-27",
@@ -946,26 +946,26 @@
       "name": "Orlando Magic",
       "players": [
         {
-          "id": "4397140",
-          "name": "Kevin Porter Jr.",
-          "status": "Out",
-          "updated_at": "2026-12-27T01:39Z",
-          "injury": "Hip",
-          "side": "Right",
-          "return_date": "2026-12-27",
-          "comment": "Porter (hip) won't return to Saturday's game against Toronto.",
-          "details": "Porter logged five minutes before exiting in the first quarter because of right hip soreness. He should be considered questionable for Sunday's meeting with the Bucks, his former team. While Porter is on the shelf, Anthony Black and Jevon Carter are expected to receive more playing time the rest of the way."
-        },
-        {
           "id": "5239561",
           "name": "Jase Richardson",
-          "status": "Out",
-          "updated_at": "2026-12-26T16:51Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-27T05:39Z",
           "injury": "Concussion",
           "side": null,
           "return_date": "2026-12-27",
           "comment": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
           "details": "Richardson initially drew a questionable tag but is now set to miss a second consecutive contest while in the league's concussion protocol. His next opportunity to suit up will come against Milwaukee on Sunday in the second leg of this back-to-back set."
+        },
+        {
+          "id": "4397140",
+          "name": "Kevin Porter Jr.",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-27T05:39Z",
+          "injury": "Hip",
+          "side": "Right",
+          "return_date": "2026-12-27",
+          "comment": "Porter (hip) won't return to Saturday's game against Toronto.",
+          "details": "Porter logged five minutes before exiting in the first quarter because of right hip soreness. He should be considered questionable for Sunday's meeting with the Bucks, his former team. While Porter is on the shelf, Anthony Black and Jevon Carter are expected to receive more playing time the rest of the way."
         },
         {
           "id": "4566434",
@@ -1248,8 +1248,8 @@
         {
           "id": "4431893",
           "name": "Jamison Battle",
-          "status": "Out",
-          "updated_at": "2026-12-26T22:59Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-27T05:39Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-28",
