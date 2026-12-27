@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-27T23:14:45.076979+01:00",
+  "updated_at": "2026-12-28T00:45:19.948132+01:00",
   "teams": [
     {
       "id": "1",
@@ -4690,8 +4690,8 @@
             "name": "Stephon Castle",
             "position": "SG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-27T20:50Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "6578",
@@ -4915,8 +4915,8 @@
           "name": "Stephon Castle",
           "position": "SG",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-27T20:50Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4592479",
@@ -4954,8 +4954,8 @@
             "name": "Shai Gilgeous-Alexander",
             "position": "PG",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-26T23:23Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-27T23:21Z"
           },
           {
             "id": "5159925",
@@ -5036,8 +5036,8 @@
             "name": "Alex Caruso",
             "position": "SG",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-26T23:27Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-27T23:21Z"
           },
           {
             "id": "5105800",
@@ -5086,8 +5086,8 @@
             "name": "Alex Caruso",
             "position": "SF",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-26T23:27Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-27T23:21Z"
           },
           {
             "id": "4432185",
@@ -5144,8 +5144,8 @@
             "name": "Alex Caruso",
             "position": "PF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-26T23:27Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-27T23:21Z"
           },
           {
             "id": "4432823",
@@ -5210,8 +5210,8 @@
             "name": "Isaiah Hartenstein",
             "position": "C",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-26T23:31Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-27T23:21Z"
           },
           {
             "id": "5174983",
@@ -5249,12 +5249,12 @@
       },
       "lineup": [
         {
-          "id": "5159925",
-          "name": "Nikola Topic",
+          "id": "4278073",
+          "name": "Shai Gilgeous-Alexander",
           "position": "PG",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-27T23:21Z"
         },
         {
           "id": "4683778",
@@ -5273,20 +5273,20 @@
           "injury_updated_at": null
         },
         {
-          "id": "4702384",
-          "name": "Nique Clifford",
+          "id": "2991350",
+          "name": "Alex Caruso",
           "position": "PF",
-          "rank": 5,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-27T23:21Z"
         },
         {
-          "id": "5174983",
-          "name": "Aday Mara",
+          "id": "4222252",
+          "name": "Isaiah Hartenstein",
           "position": "C",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-27T23:21Z"
         }
       ],
       "status": "estimated"
@@ -5672,8 +5672,8 @@
             "name": "Will Riley",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-27T17:41Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4845374",
@@ -5730,8 +5730,8 @@
             "name": "Will Riley",
             "position": "SF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-27T17:41Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5174563",
@@ -5780,8 +5780,8 @@
             "name": "Will Riley",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-27T17:41Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "6609",
@@ -7092,8 +7092,8 @@
             "name": "Rui Hachimura",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-27T00:10Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-27T23:24Z"
           },
           {
             "id": "3936099",
@@ -7229,12 +7229,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4066648",
-          "name": "Rui Hachimura",
+          "id": "3936099",
+          "name": "Derrick Jones Jr.",
           "position": "PF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-27T00:10Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "3112335",
@@ -7480,8 +7480,8 @@
             "name": "Tolu Smith",
             "position": "C",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-27T18:39Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-27T22:20Z"
           },
           {
             "id": "3908845",

@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-27T23:14:36.575726+01:00",
+  "updated_at": "2026-12-28T00:45:10.579206+01:00",
   "teams": [
     {
       "id": "1",
@@ -274,6 +274,17 @@
       "name": "Denver Nuggets",
       "players": [
         {
+          "id": "4066648",
+          "name": "Rui Hachimura",
+          "status": "Out",
+          "updated_at": "2026-12-27T23:24Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-28",
+          "comment": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
+          "details": "Hachimura will miss a second straight game due to an illness. Derrick Jones is expected to retain an expanded role in his absence."
+        },
+        {
           "id": "4592427",
           "name": "Spencer Jones",
           "status": "Out",
@@ -296,17 +307,6 @@
           "details": "Brazile will miss a fifth straight game due to a right thumb sprain. He's a depth option in the frontcourt, so his absence shouldn't affect many fantasy decisions."
         },
         {
-          "id": "4066648",
-          "name": "Rui Hachimura",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T00:10Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-27",
-          "comment": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers.",
-          "details": "Hachimura is in line for his second consecutive absence due to an illness after missing the 116-108 win over Golden State. If he is officially ruled out, Derrick Jones would likely remain with the first unit."
-        },
-        {
           "id": "3978",
           "name": "DeMar DeRozan",
           "status": "Out",
@@ -324,6 +324,17 @@
       "name": "Detroit Pistons",
       "players": [
         {
+          "id": "4397882",
+          "name": "Tolu Smith",
+          "status": "Out",
+          "updated_at": "2026-12-27T22:20Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-30",
+          "comment": "Smith (knee) has been ruled out for Sunday's game against Portland.",
+          "details": "Smith will join Jalen Duren (hamstring) and John Collins (ankle) on the sidelines for Detroit, leaving Paul Reed and Ronald Holland to handle additional minutes in a decimated frontcourt. Smith's next chance to play will come Wednesday against the Pelicans."
+        },
+        {
           "id": "2990962",
           "name": "Taurean Prince",
           "status": "Out",
@@ -333,17 +344,6 @@
           "return_date": "2027-01-05",
           "comment": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
           "details": "Prince hasn't played since undergoing arthroscopic right knee surgery Nov. 18. The Pistons have yet to provide an update on his progress, so the veteran forward can be considered week-to-week until more information comes to light."
-        },
-        {
-          "id": "4397882",
-          "name": "Tolu Smith",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T18:39Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-27",
-          "comment": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain.",
-          "details": "Smith has taken on an expanded role in the absence of Jalen Duren (hamstring), and John Collins (ankle) is set to miss his first game of the season Sunday. The Pistons will be shorthanded in the frontcourt yet again, meaning Smith should see significant burn if he's cleared to play. Paul Reed and Ronald Holland would likely see increased playing time if Smith joins Collins and Duren on the inactive list."
         },
         {
           "id": "3908845",
@@ -886,13 +886,35 @@
         {
           "id": "4222252",
           "name": "Isaiah Hartenstein",
-          "status": "Out",
-          "updated_at": "2026-12-26T23:31Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-27T23:21Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-29",
           "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets.",
           "details": "Hartenstein will miss just his third outing of the season due to lower-back soreness, and his next chance to suit up will come against the Bucks on Tuesday. Oklahoma City has nine players ruled out for the road matchup in Houston, meaning Aday Mara, Kenrich Williams and Micah Peavy should all handle heavy workloads on Sunday."
+        },
+        {
+          "id": "4278073",
+          "name": "Shai Gilgeous-Alexander",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-27T23:21Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2026-12-29",
+          "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
+          "details": "Gilgeous-Alexander will miss just his second game of the season due to a sprained right ankle, and his next chance to suit up will arrive Tuesday against the Bucks. Jared McCain, Nique Clifford and Nikola Topic should all earn extra minutes with Gilgeous-Alexander sidelined."
+        },
+        {
+          "id": "2991350",
+          "name": "Alex Caruso",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-27T23:21Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2026-12-29",
+          "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
+          "details": "The Thunder will be significantly depleted for this contest, and not having Caruso will restrict the Thunder from having a lockdown defender and three-point specialist on the hardwood. Caruso's next chance to play will come against the Bucks on Tuesday. With Caruso out, Aday Mara and Nique Clifford could be in line for more playing time in the frontcourt. Caruso is shooting 39.7 percent from three-point range this season."
         },
         {
           "id": "4432823",
@@ -904,28 +926,6 @@
           "return_date": "2026-12-29",
           "comment": "Williams (illness) won't play in Sunday's game against the Rockets.",
           "details": "Williams will miss his fifth consecutive outing due to an illness, and his next chance to return to the court will come Tuesday against Milwaukee. The Thunder have nine players ruled out for Sunday's road tilt in Houston, so Aday Mara, Kenrich Williams and Micah Peavy should all see a major bump in playing time in the frontcourt."
-        },
-        {
-          "id": "2991350",
-          "name": "Alex Caruso",
-          "status": "Out",
-          "updated_at": "2026-12-26T23:27Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-29",
-          "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
-          "details": "The Thunder will be significantly depleted for this contest, and not having Caruso will restrict the Thunder from having a lockdown defender and three-point specialist on the hardwood. Caruso's next chance to play will come against the Bucks on Tuesday. With Caruso out, Aday Mara and Nique Clifford could be in line for more playing time in the frontcourt. Caruso is shooting 39.7 percent from three-point range this season."
-        },
-        {
-          "id": "4278073",
-          "name": "Shai Gilgeous-Alexander",
-          "status": "Out",
-          "updated_at": "2026-12-26T23:23Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2026-12-29",
-          "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
-          "details": "Gilgeous-Alexander will miss just his second game of the season due to a sprained right ankle, and his next chance to suit up will arrive Tuesday against the Bucks. Jared McCain, Nique Clifford and Nikola Topic should all earn extra minutes with Gilgeous-Alexander sidelined."
         },
         {
           "id": "4900671",
@@ -1250,17 +1250,6 @@
           "details": "McLaughlin will miss his second consecutive game due to an illness, and his next opportunity to suit up will arrive Tuesday in Memphis. Stephon Castle (biceps) is listed as questionable, so if he's ultimately ruled out, Dylan Harper and rookie Ja'Kobi Gillespie would be the primary options in the Spurs' backcourt."
         },
         {
-          "id": "4845367",
-          "name": "Stephon Castle",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T20:50Z",
-          "injury": "Biceps",
-          "side": "Right",
-          "return_date": "2026-12-27",
-          "comment": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks.",
-          "details": "Castle is a late addition to the injury report due to a right bicep contusion. If he's unable to play, Dylan Harper would be in line for additional playmaking responsibilities, and rookie Ja'Kobi Gillespie could see an uptick in minutes off the bench."
-        },
-        {
           "id": "5104157",
           "name": "Victor Wembanyama",
           "status": "Out",
@@ -1420,17 +1409,6 @@
           "return_date": "2027-01-05",
           "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
           "details": "Vukcevic has yet to make his season debut due to a left hip impingement. He can be considered week-to-week until the Wizards offer an update on his progress."
-        },
-        {
-          "id": "5144126",
-          "name": "Will Riley",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T17:41Z",
-          "injury": "Head",
-          "side": null,
-          "return_date": "2026-12-27",
-          "comment": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland.",
-          "details": "Riley is in danger of missing the second half of this back-to-back set due to a migraine. The second-year forward's absence would leave additional minutes available for the likes of Bilal Coulibaly and Khris Middleton."
         },
         {
           "id": "5174563",
