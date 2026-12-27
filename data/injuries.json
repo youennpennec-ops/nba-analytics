@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-27T15:21:49.574489+01:00",
+  "updated_at": "2026-12-27T16:39:32.187800+01:00",
   "teams": [
     {
       "id": "1",
@@ -113,6 +113,17 @@
       "name": "Charlotte Hornets",
       "players": [
         {
+          "id": "4395651",
+          "name": "Coby White",
+          "status": "Out",
+          "updated_at": "2026-12-27T15:15Z",
+          "injury": "Groin",
+          "side": "Left",
+          "return_date": "2026-12-29",
+          "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+          "details": "White will miss both halves of this back-to-back set due to a left groin strain he sustained in Wednesday's win over Orlando. With the 26-year-old guard sidelined, Christian Anderson and Dennis Schroder are candidates for increased playing time."
+        },
+        {
           "id": "4433249",
           "name": "Moussa Diabate",
           "status": "Day-To-Day",
@@ -133,17 +144,6 @@
           "return_date": "2026-12-27",
           "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
           "details": "Allen will miss his first game since Nov. 25 due to right knee inflammation, and his next chance to suit up will come Sunday at Miami. With the veteran wing and Coby White (groin) both sidelined, Christian Anderson and Dennis Schroder are both candidates to see increased burn."
-        },
-        {
-          "id": "4395651",
-          "name": "Coby White",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-26T23:08Z",
-          "injury": "Groin",
-          "side": "Left",
-          "return_date": "2026-12-29",
-          "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
-          "details": "White will miss both halves of this back-to-back set due to a left groin strain he sustained in Wednesday's win over Orlando. With the 26-year-old guard sidelined, Christian Anderson and Dennis Schroder are candidates for increased playing time."
         },
         {
           "id": "5061575",
@@ -280,6 +280,17 @@
       "name": "Denver Nuggets",
       "players": [
         {
+          "id": "4592427",
+          "name": "Spencer Jones",
+          "status": "Out",
+          "updated_at": "2026-12-27T15:05Z",
+          "injury": "Thumb",
+          "side": "Left",
+          "return_date": "2026-12-28",
+          "comment": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
+          "details": "Jones will miss a second consecutive contest with a left thumb sprain, marking his 10th absence since Nov. 30 due to the thumb injury. Derrick Jones and Julian Strawther are candidates for a bump in minutes with Rui Hachimura (illness) expected to join Jones on the inactive list."
+        },
+        {
           "id": "4698719",
           "name": "Trevon Brazile",
           "status": "Out",
@@ -300,17 +311,6 @@
           "return_date": "2026-12-27",
           "comment": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers.",
           "details": "Hachimura is in line for his second consecutive absence due to an illness after missing the 116-108 win over Golden State. If he is officially ruled out, Derrick Jones would likely remain with the first unit."
-        },
-        {
-          "id": "4592427",
-          "name": "Spencer Jones",
-          "status": "Out",
-          "updated_at": "2026-12-25T01:03Z",
-          "injury": "Thumb",
-          "side": "Left",
-          "return_date": "2026-12-27",
-          "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
-          "details": "Jones appeared in Denver's previous two games but will be unavailable Christmas Day due to a right thumb sprain suffered Nov. 29 that had previously sidelined him for eight contests. The 25-year-old's absence could lead to more minutes for Derrick Jones and Julian Strawther. Jones' next chance to suit up will come Sunday against Indiana."
         },
         {
           "id": "3978",
@@ -1298,8 +1298,8 @@
         {
           "id": "3102530",
           "name": "Jusuf Nurkic",
-          "status": "Out",
-          "updated_at": "2026-12-26T21:14Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-27T15:15Z",
           "injury": "Foot",
           "side": "Right",
           "return_date": "2026-12-27",

@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-27T15:22:01.671606+01:00",
+  "updated_at": "2026-12-27T16:39:40.653850+01:00",
   "teams": [
     {
       "id": "1",
@@ -5516,8 +5516,8 @@
             "name": "Jusuf Nurkic",
             "position": "C",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-26T21:14Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-27T15:15Z"
           },
           {
             "id": "4397077",
@@ -5595,12 +5595,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4397077",
-          "name": "Jaxson Hayes",
+          "id": "3102530",
+          "name": "Jusuf Nurkic",
           "position": "C",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-27T15:15Z"
         }
       ],
       "status": "estimated"
@@ -6306,8 +6306,8 @@
             "name": "Coby White",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-26T23:08Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-27T15:15Z"
           },
           {
             "id": "5060701",
@@ -6372,8 +6372,8 @@
             "name": "Coby White",
             "position": "SG",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-26T23:08Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-27T15:15Z"
           },
           {
             "id": "5239590",
@@ -6585,12 +6585,12 @@
       },
       "lineup": [
         {
-          "id": "4395651",
-          "name": "Coby White",
+          "id": "5060701",
+          "name": "Christian Anderson",
           "position": "PG",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-26T23:08Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "3135045",
@@ -7009,7 +7009,7 @@
             "position": "SG",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-25T01:03Z"
+            "injury_updated_at": "2026-12-27T15:05Z"
           },
           {
             "id": "3978",
@@ -7051,7 +7051,7 @@
             "position": "SF",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-25T01:03Z"
+            "injury_updated_at": "2026-12-27T15:05Z"
           },
           {
             "id": "4065813",
@@ -7133,7 +7133,7 @@
             "position": "PF",
             "rank": 6,
             "status": "Out",
-            "injury_updated_at": "2026-12-25T01:03Z"
+            "injury_updated_at": "2026-12-27T15:05Z"
           },
           {
             "id": "4065813",
