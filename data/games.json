@@ -2,7 +2,7 @@
   "version": "0.1.0",
   "source": "ESPN",
   "timezone": "Europe/Paris",
-  "updated_at": "2026-12-27T23:14:33.416554+01:00",
+  "updated_at": "2026-12-28T07:25:00.407523+01:00",
   "night": "2026-12-27",
   "total_games": 12,
   "games": [
@@ -17,7 +17,7 @@
         "abbreviation": "HOU",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
         "color": "ce0e2d",
-        "score": "74"
+        "score": "102"
       },
       "away": {
         "id": "25",
@@ -25,10 +25,10 @@
         "abbreviation": "OKC",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
         "color": "007ac1",
-        "score": "76"
+        "score": "119"
       },
-      "status": "STATUS_IN_PROGRESS",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Toyota Center (Houston)"
     },
     {
@@ -42,7 +42,7 @@
         "abbreviation": "CLE",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
         "color": "860038",
-        "score": "0"
+        "score": "123"
       },
       "away": {
         "id": "27",
@@ -50,10 +50,10 @@
         "abbreviation": "WSH",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "color": "e31837",
-        "score": "0"
+        "score": "104"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Rocket Arena"
     },
     {
@@ -67,7 +67,7 @@
         "abbreviation": "MIA",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
         "color": "98002e",
-        "score": "0"
+        "score": "123"
       },
       "away": {
         "id": "30",
@@ -75,10 +75,10 @@
         "abbreviation": "CHA",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
         "color": "008ca8",
-        "score": "0"
+        "score": "129"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Kaseya Center"
     },
     {
@@ -92,7 +92,7 @@
         "abbreviation": "NY",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
         "color": "1d428a",
-        "score": "0"
+        "score": "115"
       },
       "away": {
         "id": "17",
@@ -100,10 +100,10 @@
         "abbreviation": "BKN",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
         "color": "000000",
-        "score": "0"
+        "score": "106"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Madison Square Garden"
     },
     {
@@ -117,7 +117,7 @@
         "abbreviation": "ORL",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
         "color": "0150b5",
-        "score": "0"
+        "score": "113"
       },
       "away": {
         "id": "15",
@@ -125,10 +125,10 @@
         "abbreviation": "MIL",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
         "color": "00471b",
-        "score": "0"
+        "score": "92"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Kia Center"
     },
     {
@@ -142,7 +142,7 @@
         "abbreviation": "SAC",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
         "color": "5a2d81",
-        "score": "0"
+        "score": "117"
       },
       "away": {
         "id": "26",
@@ -150,10 +150,10 @@
         "abbreviation": "UTAH",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
         "color": "4e008e",
-        "score": "0"
+        "score": "122"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Golden 1 Center"
     },
     {
@@ -167,7 +167,7 @@
         "abbreviation": "DET",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
         "color": "1d428a",
-        "score": "0"
+        "score": "104"
       },
       "away": {
         "id": "22",
@@ -175,10 +175,10 @@
         "abbreviation": "POR",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
         "color": "e03a3e",
-        "score": "0"
+        "score": "97"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Little Caesars Arena"
     },
     {
@@ -192,7 +192,7 @@
         "abbreviation": "SA",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
         "color": "000000",
-        "score": "0"
+        "score": "132"
       },
       "away": {
         "id": "1",
@@ -200,10 +200,10 @@
         "abbreviation": "ATL",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
         "color": "c8102e",
-        "score": "0"
+        "score": "96"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Frost Bank Center"
     },
     {
@@ -217,7 +217,7 @@
         "abbreviation": "DEN",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
         "color": "0e2240",
-        "score": "0"
+        "score": "125"
       },
       "away": {
         "id": "11",
@@ -225,10 +225,10 @@
         "abbreviation": "IND",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
         "color": "0c2340",
-        "score": "0"
+        "score": "102"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Ball Arena"
     },
     {
@@ -242,7 +242,7 @@
         "abbreviation": "GS",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
         "color": "fdb927",
-        "score": "0"
+        "score": "105"
       },
       "away": {
         "id": "16",
@@ -250,10 +250,10 @@
         "abbreviation": "MIN",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
         "color": "266092",
-        "score": "0"
+        "score": "104"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Chase Center"
     },
     {
@@ -267,7 +267,7 @@
         "abbreviation": "LAC",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
         "color": "12173f",
-        "score": "0"
+        "score": "117"
       },
       "away": {
         "id": "20",
@@ -275,10 +275,10 @@
         "abbreviation": "PHI",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "color": "1d428a",
-        "score": "0"
+        "score": "119"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Intuit Dome"
     },
     {
@@ -292,7 +292,7 @@
         "abbreviation": "LAL",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
         "color": "552583",
-        "score": "0"
+        "score": "110"
       },
       "away": {
         "id": "29",
@@ -300,10 +300,10 @@
         "abbreviation": "MEM",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "color": "5d76a9",
-        "score": "0"
+        "score": "98"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "crypto.com Arena"
     }
   ]

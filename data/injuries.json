@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-28T00:45:10.579206+01:00",
+  "updated_at": "2026-12-28T07:25:21.517345+01:00",
   "teams": [
     {
       "id": "1",
@@ -385,26 +385,48 @@
       "name": "Golden State Warriors",
       "players": [
         {
+          "id": "6589",
+          "name": "Draymond Green",
+          "status": "Out",
+          "updated_at": "2026-12-28T04:58Z",
+          "injury": "Rest",
+          "side": null,
+          "return_date": "2026-12-30",
+          "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
+          "details": "Green, unsurprisingly, will not play in the second half of the team's back-to-back set Monday. Charles Bassey figures to see a sizable role, especially with Al Horford (rest) also out."
+        },
+        {
           "id": "4066436",
           "name": "De'Anthony Melton",
           "status": "Out",
-          "updated_at": "2026-12-27T00:58Z",
+          "updated_at": "2026-12-28T04:40Z",
           "injury": "Knee",
           "side": "Left",
-          "return_date": "2026-12-28",
-          "comment": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves.",
-          "details": "Melton is set to miss a seventh straight game due to left knee injury management, and his next chance to play will come against the Suns on Monday. Brandon Williams, Gary Payton and Will Richard should continue divvying up the vacated minutes off the bench."
+          "return_date": "2026-12-30",
+          "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
+          "details": "Melton will miss a seventh straight game due to left knee soreness. Will Richard and Brandon Williams figure to see expanded roles, especially with Stephen Curry (knee) also out."
+        },
+        {
+          "id": "3213",
+          "name": "Al Horford",
+          "status": "Out",
+          "updated_at": "2026-12-28T04:38Z",
+          "injury": "Rest",
+          "side": null,
+          "return_date": "2026-12-30",
+          "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
+          "details": "Horford, unsurprisingly, will not play in the second half of the team's back-to-back set Monday. Charles Bassey figures to see an expanded role with Horford out."
         },
         {
           "id": "3975",
           "name": "Stephen Curry",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T00:52Z",
-          "injury": "Elbow",
-          "side": null,
-          "return_date": "2026-12-27",
-          "comment": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management.",
-          "details": "The probable tag suggests Curry is likely to play and handle his regular workload in the Warriors' backcourt alongside Brandin Podziemski. The star guard has scored at least 20 points in all but one of his last eight appearances, averaging 29.9 points, 4.1 rebounds and 4.0 assists per game while shooting 46.7 percent from three-point range in that span."
+          "status": "Out",
+          "updated_at": "2026-12-28T04:31Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2026-12-30",
+          "comment": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
+          "details": "Curry exited Sunday's game briefly but was able to return after what was initially reported to be an ankle injury, but head coach Steve Kerr confirmed postgame that it was a right knee hyperextension. Curry will not travel with the team to Phoenix for Monday's bout and will undergo further imaging. Brandon Williams and Will Richard could see extra minutes with Curry sidelined."
         },
         {
           "id": "4432171",
@@ -446,26 +468,15 @@
       "name": "Indiana Pacers",
       "players": [
         {
-          "id": "2530530",
-          "name": "T.J. McConnell",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T20:24Z",
-          "injury": "Hamstring",
-          "side": "Left",
-          "return_date": "2026-12-27",
-          "comment": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets.",
-          "details": "McConnell played 17 minutes during Saturday's 118-114 win over Utah, and with Sunday's road tilt representing the second leg of a back-to-back set for Indiana, the 34-year-old veteran could get the night off due to left hamstring injury management."
-        },
-        {
           "id": "5157066",
           "name": "Johnny Furphy",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T20:21Z",
+          "status": "Out",
+          "updated_at": "2026-12-27T23:52Z",
           "injury": "Knee",
           "side": "Right",
-          "return_date": "2026-12-27",
-          "comment": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets.",
-          "details": "Furphy has appeared in all four games since his season debut on Dec. 20, which included a back-to-back set on Dec. 21. Sunday's road tilt in Denver is also the second leg of a current back-to-back for Indiana, so there's a decent chance Furphy could be available again due to the absences of Pascal Siakam (personal), Aaron Nesmith (ankle) and Tyrese Haliburton (hamstring)."
+          "return_date": "2026-12-29",
+          "comment": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports.",
+          "details": "Furphy will sit out for the second half of the team's back-to-back set Sunday as he continues to manage his right knee injury. His next chance to suit up comes Tuesday against the Clippers."
         },
         {
           "id": "4396909",
@@ -531,13 +542,13 @@
         {
           "id": "5075626",
           "name": "Baba Miller",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T21:26Z",
+          "status": "Out",
+          "updated_at": "2026-12-28T00:17Z",
           "injury": "Foot",
           "side": "Right",
-          "return_date": "2026-12-27",
-          "comment": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",
-          "details": "Miller has started three of the last four games, and he's coming off his first career double-double in Saturday's loss to Memphis. If he's unable to play, his next chance to do so will arrive Tuesday against the Pacers, while Brook Lopez, Kobe Sanders and Zeke Nnaji would all be candidates for extra minutes."
+          "return_date": "2026-12-29",
+          "comment": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports.",
+          "details": "Miller was questionable to play due to right foot soreness, but he'll be forced to sit out Sunday's home tilt against Philadelphia. Brook Lopez, Kobe Sanders and Zeke Nnaji could all see their playing time increase with Brandon Ingram (heel), Darius Garland (ankle) and Isaiah Jackson (illness) sidelined."
         },
         {
           "id": "4432170",
@@ -603,24 +614,24 @@
         {
           "id": "5113969",
           "name": "Cameron Carr",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T01:13Z",
+          "status": "Out",
+          "updated_at": "2026-12-28T00:10Z",
           "injury": "Hip",
           "side": "Right",
-          "return_date": "2026-12-27",
-          "comment": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies.",
-          "details": "Carr played five minutes during the Lakers' loss to the 76ers on Christmas Day, though that's likely the result of the lopsided score. He's now questionable to play versus Memphis due to a right hip contusion, but even if he's unable to play, it won't have much, if any, impact on LA's rotation."
+          "return_date": "2026-12-29",
+          "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+          "details": "Carr will miss Sunday's game due to a right hip contusion. His absence doesn't figure to have an impact on the rotation."
         },
         {
           "id": "3945274",
           "name": "Luka Doncic",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T01:11Z",
+          "status": "Out",
+          "updated_at": "2026-12-28T00:10Z",
           "injury": "Quadriceps",
           "side": "Right",
-          "return_date": "2026-12-27",
-          "comment": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis.",
-          "details": "Doncic missed the Lakers' Christmas Day loss to the 76ers due to a right quad contusion, and he's now likely headed towards a second consecutive absence because of the injury. If he is indeed sidelined, Austin Reaves will continue operating as the No. 1 option on offense, while Quentin Grimes should earn another spot start in Doncic's stead."
+          "return_date": "2026-12-29",
+          "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+          "details": "Doncic will miss a second consecutive game due to a right quad contusion, and his next chance to take the court will come Tuesday against the Rockets. Quentin Grimes should remain in the starting lineup, and with Austin Reaves (illness) now questionable to play, Collin Sexton would likely join Grimes as starters in the backcourt."
         }
       ]
     },
@@ -629,15 +640,15 @@
       "name": "Memphis Grizzlies",
       "players": [
         {
-          "id": "4431785",
-          "name": "Scotty Pippen Jr.",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T21:10Z",
+          "id": "4594326",
+          "name": "Kris Murray",
+          "status": "Out",
+          "updated_at": "2026-12-28T01:14Z",
           "injury": "Back",
           "side": null,
-          "return_date": "2026-12-27",
-          "comment": "Pippen (back) is listed as questionable for Sunday's game against the Lakers.",
-          "details": "Pippen is questionable due to lower-back soreness, though it's important to note that Sunday is the second leg of a back-to-back set for Memphis. He played a season-high 23 minutes during Saturday's win over the Clippers, but if Pippen is ultimately ruled out, Javon Small would likely earn extra minutes off the bench."
+          "return_date": "2026-12-29",
+          "comment": "Murray (back) is out for Sunday's game against the Lakers.",
+          "details": "Murray will miss his first game since Nov. 11 due to a back injury. Taylor Hendricks and Jerami Grant could pick up some extra minutes with Murray sidelined."
         },
         {
           "id": "4593016",
@@ -649,17 +660,6 @@
           "return_date": "2026-12-29",
           "comment": "Post (ankle) has been ruled out for Sunday's game against the Lakers.",
           "details": "Post will remain on the inactive list for a seventh straight game due to a left ankle sprain. The big man's next chance to return to game action will come Tuesday against the Spurs."
-        },
-        {
-          "id": "4594326",
-          "name": "Kris Murray",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T21:06Z",
-          "injury": "Back",
-          "side": null,
-          "return_date": "2026-12-27",
-          "comment": "Murray (back) is listed as questionable for Sunday's game against the Lakers.",
-          "details": "Murray is dealing with lower-back soreness, leaving his status for Sunday's road tilt in LA up in the air. If he's unable to suit up, Jerami Grant and Taylor Hendricks would likely see additional minutes."
         },
         {
           "id": "5231919",
@@ -679,7 +679,7 @@
           "updated_at": "2026-12-15T15:22Z",
           "injury": "Toe",
           "side": "Right",
-          "return_date": "2026-12-27",
+          "return_date": "2026-12-28",
           "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
           "details": "Isaiah Stewart will replace Lovering in the first unit for Tuesday's game. As a reserve this season, Lovering is averaging 1.3 rebounds in 7.6 minutes per game."
         },
@@ -773,6 +773,17 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
+          "id": "4433247",
+          "name": "Jonathan Kuminga",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-28T03:12Z",
+          "injury": "Shoulder",
+          "side": "Right",
+          "return_date": "2026-12-28",
+          "comment": "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury.",
+          "details": "Kuminga appeared to injure his right shoulder while fighting over a screen, and he will not be able to return. He concludes the contest with 11 points (4-9 FG, 0-4 3Pt, 3-4 FT), four rebounds, three assists and two steals in 17 minutes. With the team playing the second half of the back-to-back set Monday, it wouldn't be surprising for Kuminga to miss time."
+        },
+        {
           "id": "4432847",
           "name": "Terrence Shannon Jr.",
           "status": "Out",
@@ -804,17 +815,6 @@
           "return_date": "2026-12-28",
           "comment": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
           "details": "As expected, DiVincenzo will sit out Sunday's road tilt due to right Achilles injury management. It's the first leg of a back-to-back set for Minnesota, and DiVincenzo will take a seat on the sideline after making his season debut during the Christmas Day loss to Oklahoma City. With Bones Hyland (ankle) and Terrence Shannon (wrist) both ruled out, Ayo Dosunmu, LaMelo Ball and Zyon Pullin will be the only guards available."
-        },
-        {
-          "id": "4433247",
-          "name": "Jonathan Kuminga",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-27T01:23Z",
-          "injury": "Foot",
-          "side": null,
-          "return_date": "2026-12-27",
-          "comment": "Kuminga (foot) is questionable for Sunday's game against Golden State.",
-          "details": "Kuminga didn't play in the 114-107 loss to Oklahoma City on Christmas. Jaylen Clark got the start for him in that one. However, Clark is listed as out for Sunday's meeting with the Warriors after suffering a hamstring injury, and if Kuminga follows suit, it should mean more minutes for Trey Lyles and Zyon Pullin."
         },
         {
           "id": "4432247",
@@ -1083,17 +1083,6 @@
           "details": "James will be held out of Sunday's contest due to a lingering back issue, and his next opportunity to play will come at Sacramento on Tuesday. With the veteran forward sidelined, Dean Wade and Jabari Walker are candidates for increased playing time."
         },
         {
-          "id": "3059318",
-          "name": "Joel Embiid",
-          "status": "Out",
-          "updated_at": "2026-12-27T01:16Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-27",
-          "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.",
-          "details": "Embiid has missed the last three games. Although he likely won't be back on the court Sunday against the Clippers, it appears he's moving in the right direction. If Embiid is ruled out for a fourth consecutive contest, Adem Bona is expected to remain with the first unit."
-        },
-        {
           "id": "4871141",
           "name": "Ariel Hukporti",
           "status": "Out",
@@ -1149,6 +1138,17 @@
       "id": "22",
       "name": "Portland Trail Blazers",
       "players": [
+        {
+          "id": "5105565",
+          "name": "Donovan Clingan",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-28T02:15Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2026-12-29",
+          "comment": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury.",
+          "details": "Clingan concludes the contest with 10 points (4-7 FG, 1-2 3Pt, 1-2 FT), 10 rebounds, three blocks and a steal in 18 minutes. Micah Potter could see extra minutes in Clingan's absence."
+        },
         {
           "id": "4066211",
           "name": "Robert Williams III",
@@ -1267,7 +1267,7 @@
           "updated_at": "2026-12-22T16:11Z",
           "injury": "Lower Leg",
           "side": "Left",
-          "return_date": "2026-12-27",
+          "return_date": "2026-12-29",
           "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
           "details": "Brown missed the preseason opener against the Hawks on Thursday due to a back injury, but he was one of seven bench players to log double-digit minutes in this matchup. A second-round pick out of Duke in the 2026 NBA Draft, Brown isn't expected to have a big role with the Spurs in 2026-27, and it wouldn't be surprising if he spent most of his rookie year in the G League."
         },
@@ -1361,6 +1361,17 @@
       "name": "Utah Jazz",
       "players": [
         {
+          "id": "4065663",
+          "name": "Josh Okogie",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-28T00:34Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-30",
+          "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury.",
+          "details": "Okogie has been ruled out for the remainder of Sunday's home tilt against Sacramento. He'll finish with five points, four rebounds and one assist across 10 minutes of action. Cam Thomas and Isaiah Collier could see an uptick in minutes off the bench in the meantime."
+        },
+        {
           "id": "3102530",
           "name": "Jusuf Nurkic",
           "status": "Out",
@@ -1399,6 +1410,17 @@
       "id": "27",
       "name": "Washington Wizards",
       "players": [
+        {
+          "id": "5144126",
+          "name": "Will Riley",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-28T01:02Z",
+          "injury": "Head",
+          "side": null,
+          "return_date": "2026-12-30",
+          "comment": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports.",
+          "details": "Riley carried a questionable tag into Sunday's game due to migraines, but was ultimately available before being shut down after logging 22 minutes. John Ukomadu could pick up some extra minutes with Riley out."
+        },
         {
           "id": "4997537",
           "name": "Tristan Vukcevic",
