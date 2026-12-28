@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-28T15:56:20.020664+01:00",
+  "updated_at": "2026-12-28T18:38:06.751146+01:00",
   "teams": [
     {
       "id": "16",
@@ -28,16 +28,16 @@
             "name": "Bones Hyland",
             "position": "PG",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-27T01:44Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-28T15:23Z"
           },
           {
             "id": "3934673",
             "name": "Donte DiVincenzo",
             "position": "PG",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-27T01:34Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-28T15:24Z"
           },
           {
             "id": "4592979",
@@ -78,8 +78,8 @@
             "name": "Bones Hyland",
             "position": "SG",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-27T01:44Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-28T15:23Z"
           },
           {
             "id": "4432847",
@@ -94,16 +94,16 @@
             "name": "Donte DiVincenzo",
             "position": "SG",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-27T01:34Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-28T15:24Z"
           },
           {
             "id": "4432247",
             "name": "Jaylen Clark",
             "position": "SG",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-27T01:23Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-28T15:23Z"
           },
           {
             "id": "4895758",
@@ -152,8 +152,8 @@
             "name": "Donte DiVincenzo",
             "position": "SF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-27T01:34Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-28T15:24Z"
           },
           {
             "id": "4592979",
@@ -192,8 +192,8 @@
             "name": "Jaylen Clark",
             "position": "SF",
             "rank": 7,
-            "status": "Out",
-            "injury_updated_at": "2026-12-27T01:23Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-28T15:23Z"
           },
           {
             "id": "4895758",
@@ -1274,8 +1274,8 @@
             "name": "Nate Bittle",
             "position": "C",
             "rank": 5,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-28T17:03Z"
           }
         ]
       },
@@ -2126,8 +2126,8 @@
             "name": "Rui Hachimura",
             "position": "PF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-27T23:24Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-28T15:22Z"
           },
           {
             "id": "3936099",
@@ -2263,12 +2263,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "3936099",
-          "name": "Derrick Jones Jr.",
+          "id": "4066648",
+          "name": "Rui Hachimura",
           "position": "PF",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-28T15:22Z"
         },
         {
           "id": "3112335",
