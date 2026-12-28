@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-28T18:38:03.511646+01:00",
+  "updated_at": "2026-12-28T20:59:51.210056+01:00",
   "teams": [
     {
       "id": "1",
@@ -213,6 +213,17 @@
       "name": "Dallas Mavericks",
       "players": [
         {
+          "id": "6442",
+          "name": "Kyrie Irving",
+          "status": "Out",
+          "updated_at": "2026-12-28T18:45Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-29",
+          "comment": "Head coach Dusty May said Monday that Irving (knee) is moving well and can be considered day-to-day, Ron Harrod Jr. of DLLS Sports reports.",
+          "details": "Irving has missed Dallas' last five games due to left knee injury management. He can be considered highly questionable for Tuesday's game against Miami until the Mavericks offer an update on his status. Walter Clayton, Max Christie and Sergio de Larrea would be candidates for increased playing time if Irving misses more time."
+        },
+        {
           "id": "4683688",
           "name": "Dereck Lively II",
           "status": "Out",
@@ -235,24 +246,13 @@
           "details": "Lawal will miss a second straight game due to a right ankle impingement. However, he's rarely a part of the rotation as a two-way player, so his absence won't affect many fantasy decisions. His next chance to play will come against the Heat on Tuesday."
         },
         {
-          "id": "6442",
-          "name": "Kyrie Irving",
-          "status": "Out",
-          "updated_at": "2026-12-25T23:27Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-29",
-          "comment": "Irving (knee) has been ruled out for Saturday's game against the Suns.",
-          "details": "Irving will miss a fifth consecutive game with a sore left knee, which will allow Cooper Flagg to continue working as the team's clear top offensive option. Irving's next opportunity to play will come Tuesday against the Heat."
-        },
-        {
           "id": "5105806",
           "name": "Jett Howard",
           "status": "Out",
           "updated_at": "2026-12-23T21:07Z",
           "injury": "Knee",
           "side": "Right",
-          "return_date": "2026-12-29",
+          "return_date": "2027-01-01",
           "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
           "details": "A right knee sprain continues to bother Howard. Dallas has not yet offered up a timeline for the two-way player's return to the floor."
         },
@@ -305,17 +305,6 @@
           "return_date": "2026-12-28",
           "comment": "Brazile (thumb) is out for Sunday's game against the Pacers.",
           "details": "Brazile will miss a fifth straight game due to a right thumb sprain. He's a depth option in the frontcourt, so his absence shouldn't affect many fantasy decisions."
-        },
-        {
-          "id": "3978",
-          "name": "DeMar DeRozan",
-          "status": "Out",
-          "updated_at": "2026-12-24T23:30Z",
-          "injury": "Personal",
-          "side": null,
-          "return_date": "2027-01-02",
-          "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
-          "details": "DeRozan exited Wednesday's win over the Lakers early on his own accord, and this development leaves his standing with Denver even murkier. The veteran forward's absence from the team leaves more playing time available on the wing for the likes of Derrick Jones, Spencer Jones and Julian Strawther for the foreseeable future."
         }
       ]
     },
@@ -690,7 +679,7 @@
           "updated_at": "2026-12-10T19:22Z",
           "injury": "Hamstring",
           "side": "Right",
-          "return_date": "2027-01-03",
+          "return_date": "2027-01-05",
           "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
           "details": "The upstart point guard was sidelined by the issue earlier this week, but Memphis now has a clearer timeline for his absence. A multi-week layoff leaves the Grizzlies, who are also still waiting for Cameron Boozer (ankle) to return, without one of their key backcourt options for the foreseeable future. Jerome's absence should keep Cam Spencer in must-roster fantasy territory, while Jaylen Wells could see an uptick in usage as well."
         },
@@ -723,6 +712,17 @@
       "name": "Milwaukee Bucks",
       "players": [
         {
+          "id": "3134907",
+          "name": "Kyle Kuzma",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-28T18:36Z",
+          "injury": "Abdomen",
+          "side": "Not Specified",
+          "return_date": "2026-12-29",
+          "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
+          "details": "Kuzma will miss his seventh outing of the season, and his fifth in the last eight games, due to abdominal soreness. Jaime Jaquez (ankle) and Ousmane Dieng (finger) have also been ruled out for the contest, meaning Pete Nance and Nate Ament should see additional minutes."
+        },
+        {
           "id": "4997526",
           "name": "Ousmane Dieng",
           "status": "Day-To-Day",
@@ -732,17 +732,6 @@
           "return_date": "2026-12-29",
           "comment": "Dieng (finger) won't play in Sunday's game against the Magic.",
           "details": "Dieng will miss his first game since Nov. 27 due to a left finger fracture, and his next chance to play will come against the Thunder on Tuesday. Jaime Jaquez (ankle) remains sidelined, and Kyle Kuzma (abdomen) will also miss Sunday's road tilt in Orlando, leaving Pete Nance and Nate Ament to fill the void in Milwaukee's frontcourt."
-        },
-        {
-          "id": "3134907",
-          "name": "Kyle Kuzma",
-          "status": "Out",
-          "updated_at": "2026-12-26T22:28Z",
-          "injury": "Abdomen",
-          "side": "Not Specified",
-          "return_date": "2026-12-29",
-          "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
-          "details": "Kuzma will miss his seventh outing of the season, and his fifth in the last eight games, due to abdominal soreness. Jaime Jaquez (ankle) and Ousmane Dieng (finger) have also been ruled out for the contest, meaning Pete Nance and Nate Ament should see additional minutes."
         },
         {
           "id": "4432848",
@@ -1000,15 +989,37 @@
       "name": "Orlando Magic",
       "players": [
         {
+          "id": "4065654",
+          "name": "Jonathan Isaac",
+          "status": "Out",
+          "updated_at": "2026-12-28T19:21Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-29",
+          "comment": "Isaac (knee) is out for Tuesday's game against Charlotte.",
+          "details": "Orlando continues to hold out Isaac due to left knee injury management. The Magic have provided little reason to believe the oft-injured forward's season debut is at all imminent."
+        },
+        {
+          "id": "4432573",
+          "name": "Paolo Banchero",
+          "status": "Out",
+          "updated_at": "2026-12-28T19:21Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2027-01-05",
+          "comment": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte.",
+          "details": "Banchero remains without a clear timetable to return and hasn't played since Oct. 23 due to a high-ankle sprain. The star forward can be considered week-to-week until the Magic provide an update on his progress."
+        },
+        {
           "id": "5239561",
           "name": "Jase Richardson",
           "status": "Out",
-          "updated_at": "2026-12-27T16:57Z",
+          "updated_at": "2026-12-28T19:19Z",
           "injury": "Concussion",
           "side": null,
           "return_date": "2026-12-29",
-          "comment": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks.",
-          "details": "Richardson will miss a third consecutive contest while in the league's concussion protocol. The second-year guard's next opportunity to suit up will come at Charlotte on Tuesday."
+          "comment": "Richardson (concussion) is questionable for Tuesday's game against the Hornets.",
+          "details": "Richardson is trying to pass the league's concussion protocol. His status should have little effect on the Orlando rotation."
         },
         {
           "id": "4566434",
@@ -1017,20 +1028,9 @@
           "updated_at": "2026-12-23T16:18Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-29",
+          "return_date": "2026-12-31",
           "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",
           "details": "Wagner hasn't played since Dec. 12 due to a left ankle sprain, though he's trending toward returning in the near future. Until the star forward is cleared to return, Tristan da Silva, Anthony Black and Kevin Porter are all candidates for increased playing time."
-        },
-        {
-          "id": "4432573",
-          "name": "Paolo Banchero",
-          "status": "Out",
-          "updated_at": "2026-12-21T16:20Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2026-12-29",
-          "comment": "Banchero (ankle) has been ruled out for Monday's game against the Kings.",
-          "details": "Banchero hasn't played since Oct. 23 due to a high-ankle sprain, and he remains without a clear timetable to return. The star forward can be considered week-to-week until Orlando offers an update on his progress. Tristan da Silva should continue seeing increased burn in Banchero's absence."
         },
         {
           "id": "4348700",
@@ -1053,17 +1053,6 @@
           "return_date": "2027-01-12",
           "comment": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
           "details": "Penda continues to work his way back from a partially torn right hamstring. He's yet to play in 2026-27, and the 2025 second-round pick should still be considered week-to-week until Orlando provides an update on his recovery progress."
-        },
-        {
-          "id": "4065654",
-          "name": "Jonathan Isaac",
-          "status": "Out",
-          "updated_at": "2026-12-15T22:34Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-29",
-          "comment": "Isaac (knee) won't play Wednesday versus the Cavs.",
-          "details": "The Magic have not provided any updates on Isaac, but continue to rule him out 24 hours in advance of tipoff, suggesting he's still not close. He should be viewed as week-to-week moving forward."
         },
         {
           "id": "5107251",
@@ -1322,6 +1311,17 @@
       "name": "Toronto Raptors",
       "players": [
         {
+          "id": "4433134",
+          "name": "Scottie Barnes",
+          "status": "Out",
+          "updated_at": "2026-12-28T19:09Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2027-01-05",
+          "comment": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",
+          "details": "Barnes continues to work his way back from the right knee strain that has kept him out since Dec. 16. With the star forward set to miss a bit more time, Ja'Kobe Walter and Allen Graves remain viable streaming options for the short-handed Raptors."
+        },
+        {
           "id": "4432586",
           "name": "Nate Bittle",
           "status": "Day-To-Day",
@@ -1353,17 +1353,6 @@
           "return_date": "2026-12-30",
           "comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",
           "details": "Jackson-Davis is set to miss his 11th consecutive game due to a sprained left ankle. His next opportunity to suit up will come Wednesday against the Wizards."
-        },
-        {
-          "id": "4433134",
-          "name": "Scottie Barnes",
-          "status": "Out",
-          "updated_at": "2026-12-27T21:16Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-30",
-          "comment": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
-          "details": "Head coach Darko Rajakovic said last Sunday, Dec. 20, that Barnes would miss at least one more week due to his hyperextended right knee. He hasn't played since Dec. 16 because of the injury, and his next chance to return to the court will come against the Wizards on Wednesday. Allen Graves and Collin Murray-Boyles are the top candidates to continue earning additional minutes with Barnes sidelined."
         },
         {
           "id": "6450",

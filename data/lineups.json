@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-28T18:38:06.751146+01:00",
+  "updated_at": "2026-12-28T20:59:55.752091+01:00",
   "teams": [
     {
       "id": "16",
@@ -1067,7 +1067,7 @@
             "position": "PG",
             "rank": 7,
             "status": "Out",
-            "injury_updated_at": "2026-12-27T21:16Z"
+            "injury_updated_at": "2026-12-28T19:09Z"
           }
         ],
         "sg": [
@@ -1167,7 +1167,7 @@
             "position": "SF",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-27T21:16Z"
+            "injury_updated_at": "2026-12-28T19:09Z"
           },
           {
             "id": "2993874",
@@ -1233,7 +1233,7 @@
             "position": "PF",
             "rank": 6,
             "status": "Out",
-            "injury_updated_at": "2026-12-27T21:16Z"
+            "injury_updated_at": "2026-12-28T19:09Z"
           }
         ],
         "c": [
@@ -2044,14 +2044,6 @@
             "rank": 4,
             "status": "Out",
             "injury_updated_at": "2026-12-27T15:05Z"
-          },
-          {
-            "id": "3978",
-            "name": "DeMar DeRozan",
-            "position": "SG",
-            "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-24T23:30Z"
           }
         ],
         "sf": [
@@ -2110,14 +2102,6 @@
             "rank": 7,
             "status": null,
             "injury_updated_at": null
-          },
-          {
-            "id": "3978",
-            "name": "DeMar DeRozan",
-            "position": "SF",
-            "rank": 8,
-            "status": "Out",
-            "injury_updated_at": "2026-12-24T23:30Z"
           }
         ],
         "pf": [
@@ -2192,14 +2176,6 @@
             "rank": 9,
             "status": null,
             "injury_updated_at": null
-          },
-          {
-            "id": "3978",
-            "name": "DeMar DeRozan",
-            "position": "PF",
-            "rank": 10,
-            "status": "Out",
-            "injury_updated_at": "2026-12-24T23:30Z"
           }
         ],
         "c": [
