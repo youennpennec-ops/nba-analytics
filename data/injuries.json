@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-29T15:04:45.500727+01:00",
+  "updated_at": "2026-12-29T16:41:52.927574+01:00",
   "teams": [
     {
       "id": "1",
@@ -385,21 +385,32 @@
       "name": "Golden State Warriors",
       "players": [
         {
-          "id": "4897262",
-          "name": "Will Richard",
-          "status": "Out",
-          "updated_at": "2026-12-29T03:54Z",
-          "injury": "Back",
+          "id": "6589",
+          "name": "Draymond Green",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T15:24Z",
+          "injury": "Rest",
           "side": null,
           "return_date": "2026-12-30",
-          "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
-          "details": "Richard got tangled up with another player diving for a loose ball and hurt his lower back. He'll end his evening with four points (1-3 FG, 0-1 3Pt, 2-2 FT), two rebounds, one assist, one steal, one block and two turnovers across 15 minutes, and for now, he should be considered questionable for Wednesday's game against the Rockets. Georges Niang, Brandon Williams and Gary Payton will help pick up the slack if Richard needs to miss additional time."
+          "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
+          "details": "Green, unsurprisingly, will not play in the second half of the team's back-to-back set Monday. Charles Bassey figures to see a sizable role, especially with Al Horford (rest) also out."
+        },
+        {
+          "id": "3213",
+          "name": "Al Horford",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T15:23Z",
+          "injury": "Rest",
+          "side": null,
+          "return_date": "2026-12-30",
+          "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
+          "details": "Horford, unsurprisingly, will not play in the second half of the team's back-to-back set Monday. Charles Bassey figures to see an expanded role with Horford out."
         },
         {
           "id": "3975",
           "name": "Stephen Curry",
-          "status": "Out",
-          "updated_at": "2026-12-29T00:40Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T15:23Z",
           "injury": "Knee",
           "side": "Right",
           "return_date": "2026-12-30",
@@ -407,15 +418,15 @@
           "details": "Curry sustained the injury during Sunday's win against Minnesota, and the positive news is that there's no structural damage. His next chance to suit up will come against the Rockets on Wednesday. Brandon Williams and Will Richard are the top candidates to earn additional opportunities with Curry on the shelf."
         },
         {
-          "id": "6589",
-          "name": "Draymond Green",
-          "status": "Out",
-          "updated_at": "2026-12-28T04:58Z",
-          "injury": "Rest",
+          "id": "4897262",
+          "name": "Will Richard",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T15:08Z",
+          "injury": "Back",
           "side": null,
           "return_date": "2026-12-30",
-          "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
-          "details": "Green, unsurprisingly, will not play in the second half of the team's back-to-back set Monday. Charles Bassey figures to see a sizable role, especially with Al Horford (rest) also out."
+          "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
+          "details": "Richard got tangled up with another player diving for a loose ball and hurt his lower back. He'll end his evening with four points (1-3 FG, 0-1 3Pt, 2-2 FT), two rebounds, one assist, one steal, one block and two turnovers across 15 minutes, and for now, he should be considered questionable for Wednesday's game against the Rockets. Georges Niang, Brandon Williams and Gary Payton will help pick up the slack if Richard needs to miss additional time."
         },
         {
           "id": "4066436",
@@ -427,17 +438,6 @@
           "return_date": "2026-12-30",
           "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
           "details": "Melton will miss a seventh straight game due to left knee soreness. Will Richard and Brandon Williams figure to see expanded roles, especially with Stephen Curry (knee) also out."
-        },
-        {
-          "id": "3213",
-          "name": "Al Horford",
-          "status": "Out",
-          "updated_at": "2026-12-28T04:38Z",
-          "injury": "Rest",
-          "side": null,
-          "return_date": "2026-12-30",
-          "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
-          "details": "Horford, unsurprisingly, will not play in the second half of the team's back-to-back set Monday. Charles Bassey figures to see an expanded role with Horford out."
         },
         {
           "id": "4432171",
@@ -1273,7 +1273,7 @@
           "updated_at": "2026-12-27T21:19Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-30",
+          "return_date": "2027-01-05",
           "comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",
           "details": "Jackson-Davis is set to miss his 11th consecutive game due to a sprained left ankle. His next opportunity to suit up will come Wednesday against the Wizards."
         },
