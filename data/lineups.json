@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-29T23:46:18.208352+01:00",
+  "updated_at": "2026-12-30T00:23:40.715186+01:00",
   "teams": [
     {
       "id": "1",
@@ -1034,8 +1034,8 @@
             "name": "Darius Garland",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-29T17:43Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-29T22:50Z"
           },
           {
             "id": "4398390",
@@ -1208,8 +1208,8 @@
             "name": "Baba Miller",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-29T17:51Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5106258",
@@ -1266,16 +1266,16 @@
             "name": "Baba Miller",
             "position": "C",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-29T17:51Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432170",
             "name": "Isaiah Jackson",
             "position": "C",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-29T17:47Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4431690",
@@ -1289,12 +1289,12 @@
       },
       "lineup": [
         {
-          "id": "4396907",
-          "name": "Darius Garland",
+          "id": "4398390",
+          "name": "Jalen Pickett",
           "position": "PG",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-29T17:43Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "3913176",
@@ -5128,8 +5128,8 @@
             "name": "Naz Reid",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T22:15Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5211176",
@@ -5202,8 +5202,8 @@
             "name": "Moussa Diabate",
             "position": "C",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-28T22:34Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4576060",
@@ -5218,8 +5218,8 @@
             "name": "Naz Reid",
             "position": "C",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T22:15Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5281370",
@@ -5269,14 +5269,14 @@
           "name": "Naz Reid",
           "position": "PF",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-28T22:15Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
-          "id": "4576060",
-          "name": "Ryan Kalkbrenner",
+          "id": "4433249",
+          "name": "Moussa Diabate",
           "position": "C",
-          "rank": 2,
+          "rank": 1,
           "status": null,
           "injury_updated_at": null
         }

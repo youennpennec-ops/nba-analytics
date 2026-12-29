@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-29T23:46:10.580582+01:00",
+  "updated_at": "2026-12-30T00:23:33.900762+01:00",
   "teams": [
     {
       "id": "1",
@@ -122,28 +122,6 @@
           "return_date": "2027-01-07",
           "comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
           "details": "With White already sidelined by the groin issue, this update provides a firmer recovery checkpoint and suggests his absence will continue into January. His continued time away would keep Charlotte short a backcourt scorer and leave additional minutes available particularly for Dennis Schroder and Christian Anderson."
-        },
-        {
-          "id": "4433249",
-          "name": "Moussa Diabate",
-          "status": "Out",
-          "updated_at": "2026-12-28T22:34Z",
-          "injury": "Concussion",
-          "side": null,
-          "return_date": "2026-12-29",
-          "comment": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.",
-          "details": "Diabate seems poised to return from a three-game absence due to concussion-like symptoms after being upgraded to probable. Naz Reid (knee) is also listed as probable, so Ryan Kalkbrenner and Hannes Steinbach are likely to see their minutes heavily reduced if both Diabate and Reid return to action."
-        },
-        {
-          "id": "4396971",
-          "name": "Naz Reid",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-28T22:15Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-29",
-          "comment": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando.",
-          "details": "After sitting out Sunday's loss to Miami, Reid appears on track to return to Charlotte's starting frontcourt Tuesday. A return would restore a key scoring and rebounding presence for the Hornets, who would almost certainly shift Grant Williams back to the bench if Reid is indeed given the green light to suit up."
         }
       ]
     },
@@ -497,37 +475,15 @@
       "name": "LA Clippers",
       "players": [
         {
-          "id": "5075626",
-          "name": "Baba Miller",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-29T17:51Z",
-          "injury": "Foot",
-          "side": "Right",
-          "return_date": "2026-12-29",
-          "comment": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.",
-          "details": "Miller was initially listed as questionable but is now trending toward returning from a one-game absence due to right foot soreness. The rookie second-rounder has logged at least 23 minutes in each of his last five appearances (three starts), averaging 10.0 points, 7.0 rebounds, 2.6 assists and 0.8 blocks across 27.4 minutes per contest during that stretch."
-        },
-        {
-          "id": "4432170",
-          "name": "Isaiah Jackson",
-          "status": "Out",
-          "updated_at": "2026-12-29T17:47Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-29",
-          "comment": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
-          "details": "Jackson is on track to return following a four-game absence. His availability would bolster the Clippers' frontcourt depth behind Brook Lopez, likely reducing Yanic Konan Niederhauser's playing time."
-        },
-        {
           "id": "4396907",
           "name": "Darius Garland",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-29T17:43Z",
+          "status": "Out",
+          "updated_at": "2026-12-29T22:50Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2026-12-29",
-          "comment": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",
-          "details": "Garland is trending toward missing his third consecutive game due to a left ankle sprain after initially being listed as questionable. Keaton Wagler figures to remain in the starting lineup, while Jalen Pickett could see additional opportunities off the bench."
+          "return_date": "2026-12-31",
+          "comment": "Garland (ankle) has been ruled out for Tuesday's game at Indiana.",
+          "details": "Garland will remain on the inactive list for a third consecutive contest due to a left ankle sprain, and his next opportunity to play will come Thursday at Cleveland. With the veteran floor general sidelined, Keaton Wagler and Jalen Pickett will likely see increased playing time."
         },
         {
           "id": "6580",
@@ -811,12 +767,12 @@
           "id": "3914044",
           "name": "Landry Shamet",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-29T22:35Z",
+          "updated_at": "2026-12-29T22:38Z",
           "injury": "Calf",
           "side": "Right",
           "return_date": "2026-12-30",
-          "comment": "Shamet (calf) had six points (2-7 FG, 2-6 3Pt), three rebounds, two assists and one steal in 23 minutes during Sunday's 115-106 win over the Nets.",
-          "details": "Shamet returned from a four-game absence due to a right calf strain and had his minutes monitored. The 29-year-old swingman knocked down two triples, though he wasn't very efficient and scored just six points after totaling 36 in his previous two appearances. Over his last four outings, Shamet has averaged 11.3 points, 3.3 rebounds, 1.5 assists and 1.3 steals in 28.0 minutes per game off the bench."
+          "comment": "Shamet (calf) is listed as probable for Wednesday's game against the Jazz.",
+          "details": "Shamet played 23 minutes during Sunday's win over Brooklyn, which marked his first game back since Dec. 16 due to the same right calf strain. If he's able to suit up, which wouldn't be surprising considering the probable designation, Shamet will siphon minutes away from Jordan Clarkson and Tyler Kolek off the bench."
         },
         {
           "id": "4431823",
