@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-30T00:26:01.115090+01:00",
+  "updated_at": "2026-12-30T00:35:06.232973+01:00",
   "teams": [
     {
       "id": "1",
@@ -349,13 +349,13 @@
         {
           "id": "6583",
           "name": "Anthony Davis",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-29T18:41Z",
+          "status": "Out",
+          "updated_at": "2026-12-29T23:25Z",
           "injury": "Not Injury Related",
           "side": null,
-          "return_date": "2026-12-30",
-          "comment": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, Shams Charania of ESPN reports.",
-          "details": "Davis immediately gives Golden State an elite interior scoring threat and defensive anchor alongside Stephen Curry. The veteran big man averaged 24.2 points, 11.3 rebounds and 2.4 assists in 34.5 minutes across 27 appearances with Washington this season."
+          "return_date": "2027-01-02",
+          "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
+          "details": "Slater also notes that the earliest Davis will make his Warriors' debut would be Saturday at home versus Brooklyn, as Washington and Golden State are still working on finalizing the blockbuster deal that was reported Tuesday."
         },
         {
           "id": "3213",
