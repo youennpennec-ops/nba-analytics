@@ -1,11 +1,22 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-29T16:41:52.927574+01:00",
+  "updated_at": "2026-12-29T18:14:42.456568+01:00",
   "teams": [
     {
       "id": "1",
       "name": "Atlanta Hawks",
       "players": [
+        {
+          "id": "2490149",
+          "name": "CJ McCollum",
+          "status": "Out",
+          "updated_at": "2026-12-29T17:06Z",
+          "injury": "Calf",
+          "side": "Left",
+          "return_date": "2026-12-29",
+          "comment": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
+          "details": "McCollum is trending toward returning from a 17-game absence due to a left calf strain. While it wouldn't be surprising to see the veteran guard operate under a minutes restriction, his return would still leave fewer minutes available for the likes of RayJ Dennis, Kingston Flemings and Corey Kispert (personal), who is listed as questionable."
+        },
         {
           "id": "4712863",
           "name": "Mouhamed Gueye",
@@ -49,17 +60,6 @@
           "return_date": "2026-12-29",
           "comment": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago.",
           "details": "Kispert missed Sunday's loss to the Spurs for personal reasons, and he may need another night off before he's ready to return. If he's ruled out again Tuesday, Kispert's next chance to play will come Thursday against the Bucks."
-        },
-        {
-          "id": "2490149",
-          "name": "CJ McCollum",
-          "status": "Out",
-          "updated_at": "2026-12-28T22:17Z",
-          "injury": "Calf",
-          "side": "Left",
-          "return_date": "2026-12-29",
-          "comment": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls.",
-          "details": "McCollum hasn't played since Nov. 15 due to a left calf strain, but an upgrade to questionable from a doubtful designation is a positive sign for the 35-year-old veteran. If he's unable to play, however, his next chance to return will come Thursday against the Bucks."
         },
         {
           "id": "4873201",
@@ -157,15 +157,26 @@
       "name": "Chicago Bulls",
       "players": [
         {
+          "id": "4066650",
+          "name": "Zach Collins",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T16:21Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-29",
+          "comment": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.",
+          "details": "Collins presumably woke up under the weather before being a late addition to the injury report. If the big man joins Jalen Smith (calf) on the inactive list, Leonard Miller would likely reenter the rotation."
+        },
+        {
           "id": "4278067",
           "name": "Nic Claxton",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-28T20:13Z",
+          "updated_at": "2026-12-29T16:19Z",
           "injury": "Foot",
           "side": null,
           "return_date": "2026-12-29",
-          "comment": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks.",
-          "details": "With Jalen Smith (calf) already on the shelf, the Bulls could be especially thin at center Tuesday. If Claxton joins Smith in street clothes, Chicago could summon Zach Collins for a spot start."
+          "comment": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.",
+          "details": "The big man was initially handed a questionable tag but is now trending toward playing in Atlanta. Jalen Smith (calf) remains sidelined, so Claxton should continue to start if he's cleared to play. Over his last four games (all starts), the 27-year-old has averaged 12.5 points, 9.3 rebounds and 2.0 assists in 27.3 minutes per showing."
         },
         {
           "id": "4397189",
@@ -277,12 +288,12 @@
           "id": "3936099",
           "name": "Derrick Jones Jr.",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-29T04:42Z",
+          "updated_at": "2026-12-29T15:42Z",
           "injury": "Groin",
           "side": "Right",
           "return_date": "2026-12-31",
-          "comment": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports.",
-          "details": "Jones exited Monday's game after just six minutes. If he isn't able to get back out there, more minutes will fall to Julian Strawther, Bryce Hopkins and Marvin Bagley."
+          "comment": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes.",
+          "details": "Jones was deemed questionable to return due to a right adductor strain but never checked back in. If the veteran forward misses additional time, Julian Strawther and Bryce Hopkins would likely see increased minutes, especially if Rui Hachimura (illness) remains sidelined."
         },
         {
           "id": "4066648",
@@ -635,7 +646,7 @@
           "updated_at": "2026-12-28T23:28Z",
           "injury": "Ankle",
           "side": "Left",
-          "return_date": "2027-01-03",
+          "return_date": "2027-01-05",
           "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs.",
           "details": "Post will miss his eighth consecutive game due to a left ankle sprain. His next chance to suit up will arrive Sunday, Jan. 3, against the Magic."
         },
@@ -657,7 +668,7 @@
           "updated_at": "2026-12-21T19:11Z",
           "injury": "Hamstring",
           "side": "Right",
-          "return_date": "2027-01-02",
+          "return_date": "2027-01-05",
           "comment": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans.",
           "details": "Lopez will miss a sixth consecutive contest due to a right hamstring strain. The rookie forward's absence shouldn't impact the rotation, and he can be considered week-to-week until Memphis offers an update on his progress."
         },
@@ -751,6 +762,17 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
+          "id": "4432247",
+          "name": "Jaylen Clark",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T15:28Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2026-12-31",
+          "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
+          "details": "Clark will miss a second consecutive contest due to a right hamstring strain, and his next chance to play will come Thursday versus the Nuggets. The Timberwolves will be shorthanded on the wings Monday, so Cody Williams and Zyon Pullin could see increased burn."
+        },
+        {
           "id": "4433247",
           "name": "Jonathan Kuminga",
           "status": "Out",
@@ -771,17 +793,6 @@
           "return_date": "2027-01-05",
           "comment": "Beringer (knee) has been ruled out for Monday's game at Denver.",
           "details": "Beringer hasn't played since Dec. 14 due to a left knee sprain and remains without a clear timetable to return. The big man can be considered week-to-week until more information comes to light."
-        },
-        {
-          "id": "4432247",
-          "name": "Jaylen Clark",
-          "status": "Out",
-          "updated_at": "2026-12-28T20:11Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2026-12-31",
-          "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
-          "details": "Clark will miss a second consecutive contest due to a right hamstring strain, and his next chance to play will come Thursday versus the Nuggets. The Timberwolves will be shorthanded on the wings Monday, so Cody Williams and Zyon Pullin could see increased burn."
         },
         {
           "id": "4432847",
