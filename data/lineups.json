@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-29T21:42:54.002543+01:00",
+  "updated_at": "2026-12-29T23:46:18.208352+01:00",
   "teams": [
     {
       "id": "1",
@@ -20,8 +20,8 @@
             "name": "CJ McCollum",
             "position": "PG",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-29T17:06Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4431941",
@@ -70,8 +70,8 @@
             "name": "Corey Kispert",
             "position": "SG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T22:20Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4869342",
@@ -102,8 +102,8 @@
             "name": "CJ McCollum",
             "position": "SG",
             "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-29T17:06Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4397183",
@@ -136,8 +136,8 @@
             "name": "Corey Kispert",
             "position": "SF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T22:20Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4278039",
@@ -202,8 +202,8 @@
             "name": "Corey Kispert",
             "position": "PF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T22:20Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4431714",
@@ -844,8 +844,8 @@
             "name": "Jarace Walker",
             "position": "SF",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T22:38Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4431752",
@@ -878,8 +878,8 @@
             "name": "Pascal Siakam",
             "position": "PF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T22:19Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4278355",
@@ -902,8 +902,8 @@
             "name": "Jarace Walker",
             "position": "PF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T22:38Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "2580365",
@@ -968,8 +968,8 @@
             "name": "Pascal Siakam",
             "position": "C",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T22:19Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4431752",
@@ -1011,8 +1011,8 @@
           "name": "Pascal Siakam",
           "position": "PF",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-28T22:19Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4017837",
@@ -3040,8 +3040,8 @@
             "name": "Jaylen Brown",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-29T18:06Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-29T21:04Z"
           },
           {
             "id": "4873090",
@@ -3074,8 +3074,8 @@
             "name": "Jaylen Brown",
             "position": "SF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-29T18:06Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-29T21:04Z"
           },
           {
             "id": "3912848",
@@ -3253,12 +3253,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "3917376",
-          "name": "Jaylen Brown",
+          "id": "3912848",
+          "name": "Dean Wade",
           "position": "SF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-29T18:06Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "1966",
@@ -3312,8 +3312,8 @@
             "name": "Damian Lillard",
             "position": "PG",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-29T17:46Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4683021",
@@ -3346,8 +3346,8 @@
             "name": "Damian Lillard",
             "position": "SG",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-29T17:46Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4683678",
@@ -3583,10 +3583,10 @@
           "injury_updated_at": null
         },
         {
-          "id": "4683678",
-          "name": "Scoot Henderson",
+          "id": "6606",
+          "name": "Damian Lillard",
           "position": "SG",
-          "rank": 2,
+          "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
@@ -5474,8 +5474,8 @@
             "name": "Zach Collins",
             "position": "PF",
             "rank": 6,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-29T16:21Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5044385",
@@ -5516,16 +5516,16 @@
             "name": "Nic Claxton",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-29T16:19Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4066650",
             "name": "Zach Collins",
             "position": "C",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-29T16:21Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5044385",
@@ -5583,8 +5583,8 @@
           "name": "Nic Claxton",
           "position": "C",
           "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-29T16:19Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"

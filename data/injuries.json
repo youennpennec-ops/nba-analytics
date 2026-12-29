@@ -1,22 +1,11 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-29T21:42:47.066574+01:00",
+  "updated_at": "2026-12-29T23:46:10.580582+01:00",
   "teams": [
     {
       "id": "1",
       "name": "Atlanta Hawks",
       "players": [
-        {
-          "id": "2490149",
-          "name": "CJ McCollum",
-          "status": "Out",
-          "updated_at": "2026-12-29T17:06Z",
-          "injury": "Calf",
-          "side": "Left",
-          "return_date": "2026-12-29",
-          "comment": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
-          "details": "McCollum is trending toward returning from a 17-game absence due to a left calf strain. While it wouldn't be surprising to see the veteran guard operate under a minutes restriction, his return would still leave fewer minutes available for the likes of RayJ Dennis, Kingston Flemings and Corey Kispert (personal), who is listed as questionable."
-        },
         {
           "id": "4712863",
           "name": "Mouhamed Gueye",
@@ -51,17 +40,6 @@
           "details": "Johnson progressing to on-court work is a big step in his rehab, and once he's cleared for full-contact, 5-on-5 work, we'll know his return is right around the corner. Kingston Flemings, Nickeil Alexander-Walker and Onyeka Okongwu will continue to help pick up the slack on offense while Johnson is out, and there will be more minutes available for Luguentz Dort, Zuby Ejiofor and Corey Kispert (personal)."
         },
         {
-          "id": "4280151",
-          "name": "Corey Kispert",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-28T22:20Z",
-          "injury": "Personal",
-          "side": null,
-          "return_date": "2026-12-29",
-          "comment": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago.",
-          "details": "Kispert missed Sunday's loss to the Spurs for personal reasons, and he may need another night off before he's ready to return. If he's ruled out again Tuesday, Kispert's next chance to play will come Thursday against the Bucks."
-        },
-        {
           "id": "4873201",
           "name": "Asa Newell",
           "status": "Out",
@@ -82,6 +60,23 @@
           "return_date": "2027-07-01",
           "comment": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
           "details": "Veesaar suffered the injury during a workout on Sept. 15, and an MRI confirmed the diagnosis. The No. 52 overall pick in the 2026 NBA Draft, Veesaar was expected to spend a lot of time with Atlanta's G League affiliate this season."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Boston Celtics",
+      "players": [
+        {
+          "id": "4433188",
+          "name": "Devin Carter",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T21:46Z",
+          "injury": "Wrist",
+          "side": "Right",
+          "return_date": "2026-12-30",
+          "comment": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site.",
+          "details": "Boston's backcourt depth could be affected if Carter isn't available. The two-way guard has spent much of the season between the NBA club and Maine, so this mainly matters for the Celtics' reserve depth rather than most fantasy formats."
         }
       ]
     },
@@ -156,28 +151,6 @@
       "id": "4",
       "name": "Chicago Bulls",
       "players": [
-        {
-          "id": "4066650",
-          "name": "Zach Collins",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-29T16:21Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-29",
-          "comment": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.",
-          "details": "Collins presumably woke up under the weather before being a late addition to the injury report. If the big man joins Jalen Smith (calf) on the inactive list, Leonard Miller would likely reenter the rotation."
-        },
-        {
-          "id": "4278067",
-          "name": "Nic Claxton",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-29T16:19Z",
-          "injury": "Foot",
-          "side": null,
-          "return_date": "2026-12-29",
-          "comment": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.",
-          "details": "The big man was initially handed a questionable tag but is now trending toward playing in Atlanta. Jalen Smith (calf) remains sidelined, so Claxton should continue to start if he's cleared to play. Over his last four games (all starts), the 27-year-old has averaged 12.5 points, 9.3 rebounds and 2.0 assists in 27.3 minutes per showing."
-        },
         {
           "id": "4397189",
           "name": "Jalen Smith",
@@ -335,6 +308,28 @@
       "name": "Detroit Pistons",
       "players": [
         {
+          "id": "4397882",
+          "name": "Tolu Smith",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T20:50Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2026-12-30",
+          "comment": "Smith (knee) is questionable for Wednesday's game against the Pelicans.",
+          "details": "Smith has a chance to return Wednesday from a right knee sprain. His streaming appeal in fantasy leagues is largely contingent upon the status of Jalen Duren (hamstring), who's also questionable to play."
+        },
+        {
+          "id": "4433621",
+          "name": "Jalen Duren",
+          "status": "Out",
+          "updated_at": "2026-12-29T20:49Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2026-12-30",
+          "comment": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans.",
+          "details": "The star big man is looking to move past his balky right hamstring once and for all. Duren's return would likely push Tolu Smith (knee), who's also questionable, into a much lesser role at center."
+        },
+        {
           "id": "3908845",
           "name": "John Collins",
           "status": "Out",
@@ -346,17 +341,6 @@
           "details": "Collins appears unlikely to play Wednesday against New Orleans after suffering a left ankle sprain Saturday against Chicago. Paul Reed should continue seeing extended minutes, particularly if Jalen Duren (hamstring) remains sidelined."
         },
         {
-          "id": "4397882",
-          "name": "Tolu Smith",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-28T15:26Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-30",
-          "comment": "Smith (knee) has been ruled out for Sunday's game against Portland.",
-          "details": "Smith will join Jalen Duren (hamstring) and John Collins (ankle) on the sidelines for Detroit, leaving Paul Reed and Ronald Holland to handle additional minutes in a decimated frontcourt. Smith's next chance to play will come Wednesday against the Pelicans."
-        },
-        {
           "id": "2990962",
           "name": "Taurean Prince",
           "status": "Out",
@@ -366,17 +350,6 @@
           "return_date": "2027-01-05",
           "comment": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
           "details": "Prince hasn't played since undergoing arthroscopic right knee surgery Nov. 18. The Pistons have yet to provide an update on his progress, so the veteran forward can be considered week-to-week until more information comes to light."
-        },
-        {
-          "id": "4433621",
-          "name": "Jalen Duren",
-          "status": "Out",
-          "updated_at": "2026-12-27T18:33Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2026-12-30",
-          "comment": "Duren (hamstring) has been ruled out for Sunday's game against Portland.",
-          "details": "Duren will miss a sixth consecutive contest due to right hamstring injury management. With John Collins (ankle) joining Duren on the inactive list, more minutes will be available for Paul Reed and Tolu Smith, who is listed as questionable due to a left knee sprain."
         },
         {
           "id": "4432166",
@@ -471,12 +444,12 @@
           "id": "4433192",
           "name": "Tari Eason",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-29T20:33Z",
+          "updated_at": "2026-12-29T20:34Z",
           "injury": "Thigh",
           "side": null,
           "return_date": "2026-12-29",
-          "comment": "Eason amassed 11 points (4-5 FG, 3-3 FT), seven rebounds, three steals and one assist across 25 minutes during Sunday's 119-102 loss to the Thunder.",
-          "details": "Eason provided a strong spark off the bench Sunday, albeit in a losing effort. The 25-year-old forward led the second unit in points and rebounds while racking up a game-high three steals. He's supplied multiple steals in four straight games, averaging 12.8 points, 6.0 rebounds, 2.3 steals, 1.5 blocks and 1.5 assists in 26.8 minutes per contest over that stretch."
+          "comment": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
+          "details": "Eason is a late addition to the injury report for the first part of this back-to-back set. If he misses his first contest of the season, Marcus Smart and Reed Sheppard would both be asked to step up for the Rockets on Tuesday."
         }
       ]
     },
@@ -484,28 +457,6 @@
       "id": "11",
       "name": "Indiana Pacers",
       "players": [
-        {
-          "id": "5106060",
-          "name": "Jarace Walker",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-28T22:38Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-29",
-          "comment": "Walker (illness) is listed as questionable for Tuesday's game against the Clippers.",
-          "details": "Walker has been in and out of the rotation for the majority of the season, so if he's forced to miss Tuesday's home tilt, it's not likely to have much of an impact overall. In fact, Aaron Nesmith and Johnny Furphy are both returning from short absences, so even if Walker plays, there's no guarantee he'll receive any playing time."
-        },
-        {
-          "id": "3149673",
-          "name": "Pascal Siakam",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-28T22:19Z",
-          "injury": "Personal",
-          "side": null,
-          "return_date": "2026-12-29",
-          "comment": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers.",
-          "details": "The star forward has a chance to rejoin the Pacers in time for Tuesday's matchup. Siakam's return would significantly decrease Obi Toppin's streaming value in fantasy leagues."
-        },
         {
           "id": "4396993",
           "name": "Tyrese Haliburton",
@@ -836,9 +787,48 @@
       ]
     },
     {
+      "id": "3",
+      "name": "New Orleans Pelicans",
+      "players": [
+        {
+          "id": "4397136",
+          "name": "Saddiq Bey",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T21:34Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2026-12-30",
+          "comment": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
+          "details": "Bey is at risk of sitting out Wednesday for the first time all year. Herbert Jones and Bryce McGowens would be needed to handle more playing time for the Pelicans if Bey is unable to suit up."
+        }
+      ]
+    },
+    {
       "id": "18",
       "name": "New York Knicks",
       "players": [
+        {
+          "id": "3914044",
+          "name": "Landry Shamet",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T22:35Z",
+          "injury": "Calf",
+          "side": "Right",
+          "return_date": "2026-12-30",
+          "comment": "Shamet (calf) had six points (2-7 FG, 2-6 3Pt), three rebounds, two assists and one steal in 23 minutes during Sunday's 115-106 win over the Nets.",
+          "details": "Shamet returned from a four-game absence due to a right calf strain and had his minutes monitored. The 29-year-old swingman knocked down two triples, though he wasn't very efficient and scored just six points after totaling 36 in his previous two appearances. Over his last four outings, Shamet has averaged 11.3 points, 3.3 rebounds, 1.5 assists and 1.3 steals in 28.0 minutes per game off the bench."
+        },
+        {
+          "id": "4431823",
+          "name": "Miles McBride",
+          "status": "Out",
+          "updated_at": "2026-12-29T22:34Z",
+          "injury": "Groin",
+          "side": "Left",
+          "return_date": "2027-01-06",
+          "comment": "McBride (groin) is out for Wednesday's game against the Jazz.",
+          "details": "McBride can be deemed out indefinitely due to a lingering left groin injury. The guard hasn't appeared since Dec. 10 in Charlotte, and it's unknown if he's traveling with the Knicks on their West Coast road trip."
+        },
         {
           "id": "4838721",
           "name": "Tyler Nickel",
@@ -860,17 +850,6 @@
           "return_date": "2027-01-02",
           "comment": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
           "details": "Diawara will miss a sixth consecutive contest due to a left calf strain. He can be considered doubtful for Wednesday's game at Utah until the Knicks offer an update on his progress."
-        },
-        {
-          "id": "4431823",
-          "name": "Miles McBride",
-          "status": "Out",
-          "updated_at": "2026-12-26T21:36Z",
-          "injury": "Groin",
-          "side": "Left",
-          "return_date": "2026-12-30",
-          "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
-          "details": "McBride's stretch of absences will reach eight games Sunday as he continues to battle a left groin injury. His next opportunity to return to action will come Wednesday against the Jazz, though he remains without a clear return timeline."
         }
       ]
     },
@@ -1025,13 +1004,13 @@
         {
           "id": "3917376",
           "name": "Jaylen Brown",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-29T18:06Z",
+          "status": "Out",
+          "updated_at": "2026-12-29T21:04Z",
           "injury": "Hamstring",
-          "side": "Left",
+          "side": null,
           "return_date": "2026-12-30",
-          "comment": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
-          "details": "Brown has struggled offensively since returning from an extended absence, shooting just 36.6 percent from the field over his last five appearances. Anfernee Simons and VJ Edgecombe could see increased offensive opportunities if Brown is sidelined."
+          "comment": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
+          "details": "With Brown sidelined again due to left hamstring injury management, Philadelphia will be without one of its key forwards Tuesday. His absence should keep more wing and forward minutes available for Dominick Barlow and Dean Wade."
         },
         {
           "id": "3059318",
@@ -1111,17 +1090,6 @@
       "id": "22",
       "name": "Portland Trail Blazers",
       "players": [
-        {
-          "id": "6606",
-          "name": "Damian Lillard",
-          "status": "Out",
-          "updated_at": "2026-12-29T17:46Z",
-          "injury": "Calf",
-          "side": "Right",
-          "return_date": "2026-12-29",
-          "comment": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
-          "details": "Lillard hasn't played since Nov. 25 due to a right calf issue, though he's officially been cleared to return with the support of vascular specialists. If the veteran point guard returns to the court Tuesday, Jayson Kent and Gary Trent would likely see fewer minutes."
-        },
         {
           "id": "5105565",
           "name": "Donovan Clingan",
@@ -1273,6 +1241,28 @@
       "name": "Toronto Raptors",
       "players": [
         {
+          "id": "4432586",
+          "name": "Nate Bittle",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T22:06Z",
+          "injury": "Lower Leg",
+          "side": "Right",
+          "return_date": "2026-12-30",
+          "comment": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards.",
+          "details": "After being listed as probable due to right shin inflammation on Monday, Bittle ultimately suited up and played five minutes during the win. However, he's now questionable for Wednesday's home tilt because of the same injury. If Bittle is unable to play, his next chance to do so will arrive Friday against the Clippers."
+        },
+        {
+          "id": "4395724",
+          "name": "Immanuel Quickley",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T21:31Z",
+          "injury": "Finger",
+          "side": null,
+          "return_date": "2026-12-30",
+          "comment": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",
+          "details": "With the Raptors shorthanded already, an absence for Quickley would further test Toronto's backcourt depth and playmaking. He is coming off a 23-point, 10-assist performance Monday against the Pelicans, and Jamal Shead would likely draw the spot start at point guard Wednesday if Quickley cannot suit up."
+        },
+        {
           "id": "4433134",
           "name": "Scottie Barnes",
           "status": "Out",
@@ -1362,6 +1352,28 @@
       "name": "Washington Wizards",
       "players": [
         {
+          "id": "5174563",
+          "name": "Kyshawn George",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T22:08Z",
+          "injury": "Groin",
+          "side": "Right",
+          "return_date": "2026-12-30",
+          "comment": "George (groin) is questionable for Wednesday's game against Toronto.",
+          "details": "More usage is on tap for George, once healthy, in the aftermath of Tuesday's Anthony Davis, but the swingman could be facing a third consecutive absence. Tre Johnson and Bilal Coulibaly are candidates for increased run if George cannot play Wednesday."
+        },
+        {
+          "id": "5144126",
+          "name": "Will Riley",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T22:06Z",
+          "injury": "Head",
+          "side": null,
+          "return_date": "2026-12-30",
+          "comment": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto.",
+          "details": "Riley exited Sunday's loss to Cleveland with a migraine and is now in danger of hitting the inactive list Wednesday. With Anthony Davis no longer in the mix, Riley's absence would open up additional minutes for the likes of Khris Middleton, John Ukomadu and Bilal Coulibaly."
+        },
+        {
           "id": "3102531",
           "name": "Kristaps Porzingis",
           "status": "Out",
@@ -1393,28 +1405,6 @@
           "return_date": "2026-12-30",
           "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
           "details": "The move seemingly ends Green's 15-year career with Golden State, but Bobby Krivitsky of Forbes.com notes the veteran forward could end up back with the Warriors perhaps via buyout. If Green sticks around with the rebuilding Wizards, however, he's likely to slot in as the team's starting power forward."
-        },
-        {
-          "id": "5174563",
-          "name": "Kyshawn George",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-28T15:18Z",
-          "injury": "Groin",
-          "side": "Right",
-          "return_date": "2026-12-30",
-          "comment": "George (groin) has been ruled out for Sunday's game at Cleveland.",
-          "details": "George will miss a second consecutive contest due to right groin soreness, and his next opportunity to play will come Wednesday at Toronto. Tre Johnson, Bilal Coulibaly and Bub Carrington are all candidates for increased playing time in George's absence."
-        },
-        {
-          "id": "5144126",
-          "name": "Will Riley",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-28T01:02Z",
-          "injury": "Head",
-          "side": null,
-          "return_date": "2026-12-30",
-          "comment": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports.",
-          "details": "Riley carried a questionable tag into Sunday's game due to migraines, but was ultimately available before being shut down after logging 22 minutes. John Ukomadu could pick up some extra minutes with Riley out."
         },
         {
           "id": "4997537",
