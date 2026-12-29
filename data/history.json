@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-28T20:59:47.703961+01:00",
+  "updated_at": "2026-12-29T04:42:11.973737+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -92,10 +92,11 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "failed_dates": [],
-  "total_games": 478,
+  "total_games": 480,
   "games": [
     {
       "id": "401909088",
@@ -13518,6 +13519,62 @@
       },
       "total_points": 208,
       "margin": 12
+    },
+    {
+      "id": "401910207",
+      "date_utc": "2026-12-29T00:30Z",
+      "home": {
+        "id": "28",
+        "name": "Toronto Raptors",
+        "score": 108,
+        "periods": [
+          27.0,
+          28.0,
+          31.0,
+          22.0
+        ]
+      },
+      "away": {
+        "id": "3",
+        "name": "New Orleans Pelicans",
+        "score": 95,
+        "periods": [
+          26.0,
+          26.0,
+          17.0,
+          26.0
+        ]
+      },
+      "total_points": 203,
+      "margin": 13
+    },
+    {
+      "id": "401910208",
+      "date_utc": "2026-12-29T01:00Z",
+      "home": {
+        "id": "2",
+        "name": "Boston Celtics",
+        "score": 134,
+        "periods": [
+          31.0,
+          29.0,
+          35.0,
+          39.0
+        ]
+      },
+      "away": {
+        "id": "5",
+        "name": "Cleveland Cavaliers",
+        "score": 120,
+        "periods": [
+          26.0,
+          30.0,
+          37.0,
+          27.0
+        ]
+      },
+      "total_points": 254,
+      "margin": 14
     }
   ]
 }
