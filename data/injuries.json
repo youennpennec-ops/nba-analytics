@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-29T04:42:17.994490+01:00",
+  "updated_at": "2026-12-29T15:04:45.500727+01:00",
   "teams": [
     {
       "id": "1",
@@ -274,6 +274,17 @@
       "name": "Denver Nuggets",
       "players": [
         {
+          "id": "3936099",
+          "name": "Derrick Jones Jr.",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-29T04:42Z",
+          "injury": "Groin",
+          "side": "Right",
+          "return_date": "2026-12-31",
+          "comment": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports.",
+          "details": "Jones exited Monday's game after just six minutes. If he isn't able to get back out there, more minutes will fall to Julian Strawther, Bryce Hopkins and Marvin Bagley."
+        },
+        {
           "id": "4066648",
           "name": "Rui Hachimura",
           "status": "Out",
@@ -373,6 +384,17 @@
       "id": "9",
       "name": "Golden State Warriors",
       "players": [
+        {
+          "id": "4897262",
+          "name": "Will Richard",
+          "status": "Out",
+          "updated_at": "2026-12-29T03:54Z",
+          "injury": "Back",
+          "side": null,
+          "return_date": "2026-12-30",
+          "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
+          "details": "Richard got tangled up with another player diving for a loose ball and hurt his lower back. He'll end his evening with four points (1-3 FG, 0-1 3Pt, 2-2 FT), two rebounds, one assist, one steal, one block and two turnovers across 15 minutes, and for now, he should be considered questionable for Wednesday's game against the Rockets. Georges Niang, Brandon Williams and Gary Payton will help pick up the slack if Richard needs to miss additional time."
+        },
         {
           "id": "3975",
           "name": "Stephen Curry",
@@ -646,7 +668,7 @@
           "updated_at": "2026-12-15T15:22Z",
           "injury": "Toe",
           "side": "Right",
-          "return_date": "2026-12-28",
+          "return_date": "2026-12-30",
           "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
           "details": "Isaiah Stewart will replace Lovering in the first unit for Tuesday's game. As a reserve this season, Lovering is averaging 1.3 rebounds in 7.6 minutes per game."
         },
