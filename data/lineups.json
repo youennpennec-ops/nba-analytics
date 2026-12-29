@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-29T18:14:49.636842+01:00",
+  "updated_at": "2026-12-29T21:42:54.002543+01:00",
   "teams": [
     {
       "id": "1",
@@ -448,8 +448,8 @@
             "name": "Tari Eason",
             "position": "SG",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-29T20:34Z"
           },
           {
             "id": "3202",
@@ -498,8 +498,8 @@
             "name": "Tari Eason",
             "position": "SF",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-29T20:34Z"
           },
           {
             "id": "3037789",
@@ -556,8 +556,8 @@
             "name": "Tari Eason",
             "position": "PF",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-29T20:34Z"
           },
           {
             "id": "4871144",
@@ -1035,7 +1035,7 @@
             "position": "PG",
             "rank": 1,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T22:06Z"
+            "injury_updated_at": "2026-12-29T17:43Z"
           },
           {
             "id": "4398390",
@@ -1209,7 +1209,7 @@
             "position": "PF",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T22:07Z"
+            "injury_updated_at": "2026-12-29T17:51Z"
           },
           {
             "id": "5106258",
@@ -1267,7 +1267,7 @@
             "position": "C",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T22:07Z"
+            "injury_updated_at": "2026-12-29T17:51Z"
           },
           {
             "id": "4432170",
@@ -1275,7 +1275,7 @@
             "position": "C",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-28T22:09Z"
+            "injury_updated_at": "2026-12-29T17:47Z"
           },
           {
             "id": "4431690",
@@ -1294,7 +1294,7 @@
           "position": "PG",
           "rank": 1,
           "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-28T22:06Z"
+          "injury_updated_at": "2026-12-29T17:43Z"
         },
         {
           "id": "3913176",
@@ -1968,8 +1968,8 @@
             "name": "Ryan Rollins",
             "position": "PG",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-29T18:08Z"
           },
           {
             "id": "5082206",
@@ -2239,10 +2239,10 @@
       },
       "lineup": [
         {
-          "id": "4591725",
-          "name": "Ryan Rollins",
+          "id": "5082206",
+          "name": "Brayden Burries",
           "position": "PG",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         },
@@ -2660,8 +2660,8 @@
             "name": "Jase Richardson",
             "position": "PG",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-28T19:19Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4593034",
@@ -2718,8 +2718,8 @@
             "name": "Jase Richardson",
             "position": "SG",
             "rank": 6,
-            "status": "Out",
-            "injury_updated_at": "2026-12-28T19:19Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4593034",
@@ -3040,8 +3040,8 @@
             "name": "Jaylen Brown",
             "position": "SG",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-29T18:06Z"
           },
           {
             "id": "4873090",
@@ -3074,8 +3074,8 @@
             "name": "Jaylen Brown",
             "position": "SF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-29T18:06Z"
           },
           {
             "id": "3912848",
@@ -3257,8 +3257,8 @@
           "name": "Jaylen Brown",
           "position": "SF",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2026-12-29T18:06Z"
         },
         {
           "id": "1966",
@@ -3313,7 +3313,7 @@
             "position": "PG",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-29T01:24Z"
+            "injury_updated_at": "2026-12-29T17:46Z"
           },
           {
             "id": "4683021",
@@ -3347,7 +3347,7 @@
             "position": "SG",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-29T01:24Z"
+            "injury_updated_at": "2026-12-29T17:46Z"
           },
           {
             "id": "4683678",
@@ -4963,7 +4963,7 @@
             "position": "PG",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-28T22:18Z"
+            "injury_updated_at": "2026-12-29T19:29Z"
           },
           {
             "id": "5060701",
@@ -5029,7 +5029,7 @@
             "position": "SG",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-28T22:18Z"
+            "injury_updated_at": "2026-12-29T19:29Z"
           },
           {
             "id": "5239590",
@@ -5053,7 +5053,7 @@
             "position": "SG",
             "rank": 8,
             "status": "Out",
-            "injury_updated_at": "2026-12-20T22:08Z"
+            "injury_updated_at": "2026-12-29T19:33Z"
           }
         ],
         "sf": [
