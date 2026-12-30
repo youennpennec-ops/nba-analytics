@@ -46,7 +46,7 @@ if(fs.existsSync(enginePath)){
  const statsCalc="makeFootballRows(engine,fg,fh,ts,fn,fo)";
  assert.ok(run(statsCalc+".some(x=>x.key==='Tirs'&&x.odds===1.75&&x.score===100)"));
  assert.ok(run(statsCalc+".some(x=>x.key==='Tirs cadrés'&&x.name==='A'&&x.odds===1.9)"));
- assert.ok(run(statsCalc+".some(x=>x.key==='Corners'&&x.odds===1.8&&x.score===100)"));
+ assert.ok(run(statsCalc+".every(x=>x.key!=='Corners')"));
  assert.ok(run(calc+".every(x=>!['Tirs','Tirs cadrés','Corners'].includes(x.key))"));
  context.fo.games.now.kickoff='2026-12-30T21:00:00Z';assert.equal(run(calc+'.length'),0);
 
