@@ -7,7 +7,7 @@ Object.assign(els.rankRate,{value:'80'});Object.assign(els.rankMin,{value:'10'})
 const nav=['overview','nba','el','football','calendar','admin'].map(view=>Object.assign(new E(),{dataset:{view}}));
 const filters=['all','nba','el','football'].map(filter=>Object.assign(new E(),{dataset:{filter}})),tabs=['nba','el','football'].map(rankSport=>Object.assign(new E(),{dataset:{rankSport}}));
 const document={getElementById:id=>{assert(els[id],'Missing '+id);return els[id]},querySelectorAll:s=>s.includes('rank-sport')?tabs:s.includes('filter')?filters:nav,createElement:()=>new E(),body:new E()};
-const example=(id,score,hits,status='pending')=>({id,name:id,match:'A – B',time:'01:00',key:'PTS',label:'Points',line:9.5,threshold:10,plus:true,odds:1.6,l5:{hits:4,n:5},l10:{hits,n:10},extended:{hits:16,n:20},at:{hits:1,n:10},score,status,statusLabel:'Test'});
+const example=(id,score,hits,status='pending')=>({id,name:id,match:'A – B',time:'01:00',key:'PTS',label:'Points',line:9.5,threshold:10,plus:true,odds:1.6,l5:{hits:4,n:5},l10:{hits,n:10},extended:{hits:16,n:20},at:{hits:1,n:10},h2h:{hits:1,n:2,mean:11.5},score,status,statusLabel:'Test'});
 let broken=false;const location={hash:'#overview'};
 const context=vm.createContext({document,location,addEventListener(){},Intl,Date,AbortController,setTimeout,clearTimeout,console,URL,window:null,fetch:async url=>{let key=new URL(url).pathname.slice(1).replaceAll('/','_');if(broken&&key==='soccer-analytics_data_games.json')return{ok:false};return{ok:true,json:async()=>fixtures[key],headers:{get:()=> 'Tue, 29 Dec 2026 23:35:37 GMT'}}}});
 context.window=context;context.youpiFixture={nba:{state:'ready',rows:[example('meilleur',73,9),example('second',65,8),example('absent',90,10,'out'),example('faible',75,7)]},el:{state:'ready',rows:[]},football:{state:'ready',rows:[]}};
@@ -18,7 +18,7 @@ assert.equal(els.ranking.hidden,false);assert.equal(els.overview.hidden,true);as
 assert.equal(run("matchingRankRows(rankData.nba.rows,{presence:'active',direction:'over',min:10,rate:80}).map(r=>r.id).join(',')"),'meilleur,second');
 els.rankRate.value='90';run('renderRanking()');assert.match(els.rankCount.textContent,/1 profil/);
 els.rankRate.value='80';els.rankPresence.value='all';run('renderRanking()');assert.match(els.rankCount.textContent,/3 profil/);
-run("expandedId='meilleur';renderRanking()");assert.equal(els.rankingBody.children.length,4);
+run("expandedId='meilleur';renderRanking()");assert.equal(els.rankingBody.children.length,4);assert.equal(els.rankingBody.children.find(tr=>tr.className==='rank-detail').children[0].colSpan,10);const first=els.rankingBody.children.find(tr=>tr.className==='rank-row');const h=first.children.find(td=>td.className==='h2h-cell');assert.equal(h.children[1].textContent,'1/2 · 50 %');assert.equal(h.children[2].textContent,'Moy. 11,5');assert.equal(h.children[3].textContent,'Échant. faible');assert.equal(run('h2hFormat({n:0,hits:0})'),'—');
 run("view('el')");assert.equal(els.rankTitle.textContent,'Classement global · EuroLeague');
 run("view('football')");assert.equal(els.rankTitle.textContent,'Classement global · Football');assert.equal(els.rankOdds.disabled,true);
 run("view('admin')");assert.equal(els.admin.hidden,false);assert.equal(els.ranking.hidden,true);assert.equal(els.overview.hidden,true);assert.equal(location.hash.replace(/#/g,''),'admin');run("view('calendar')");assert.equal(els.admin.hidden,true);assert.equal(els.overview.hidden,false);assert.equal(els.ranking.hidden,true);
@@ -30,6 +30,9 @@ const enginePath=path.join(__dirname,'cross-engine.js');
 if(fs.existsSync(enginePath)){
  context.engine=require(enginePath);const now=Date.parse('2026-12-30T00:00:00Z'),fixture={id:'now',status:'not_started',kickoff:'2026-12-30T20:00:00Z',competition:'en1',home:{id:'A',name:'A'},away:{id:'B',name:'B'}};
  context.fg=[fixture];context.fh={games:Array.from({length:10},(_,i)=>({id:'A'+i,status:'finished',kickoff:new Date(now-(i+1)*86400000).toISOString(),competition:'en1',home:fixture.home,away:{id:'X',name:'X'},score:'3 - 0'})).concat(Array.from({length:10},(_,i)=>({id:'B'+i,status:'finished',kickoff:new Date(now-(i+1)*86400000).toISOString(),competition:'en1',home:{id:'Y',name:'Y'},away:fixture.away,score:'3 - 0'})))};context.fn=now;
+ context.fh.games.push({id:'h2h1',status:'finished',kickoff:'2026-12-10T20:00:00Z',competition:'en1',home:fixture.away,away:fixture.home,score:'1 - 4'},{id:'h2h2',status:'finished',kickoff:'2026-12-09T20:00:00Z',competition:'en1',home:fixture.home,away:fixture.away,score:'1 - 2'},{id:'future',status:'finished',kickoff:'2026-12-31T20:00:00Z',competition:'en1',home:fixture.home,away:fixture.away,score:'5 - 5'});
+ assert.ok(run("makeFootballRows(engine,fg,fh,{matches:{}},fn).some(x=>x.key==='Buts'&&x.line===1.5&&x.name==='A'&&x.h2h.n===2&&x.h2h.hits===1&&x.h2h.mean===2.5)"));
+ assert.ok(run("makeFootballRows(engine,fg,fh,{matches:{}},fn).some(x=>x.key==='Buts'&&x.line===3.5&&x.name==='A – B'&&x.h2h.n===2&&x.h2h.hits===1&&x.h2h.mean===4)"));
  assert.ok(run("makeFootballRows(engine,fg,fh,{matches:{}},fn).some(x=>x.key==='Buts'&&x.score===100&&x.odds===null&&x.l10.n===10)"));
 }
 console.log('PASS classement, filtres, absents, détails, navigation NBA/EL/football, calendrier, reprise et moteur football.');
