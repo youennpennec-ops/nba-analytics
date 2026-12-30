@@ -21,7 +21,7 @@
 @media(max-width:1100px){.admin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.admin-grid{grid-template-columns:1fr;gap:11px}.admin-heading{margin-bottom:10px}.admin-instructions{margin-bottom:12px}.admin-label-desktop{display:none}.admin-label-mobile{display:inline}.nav{grid-template-columns:repeat(6,minmax(0,1fr))}.admin-steps li{padding:9px}.admin-heading p{font-size:12px}}
 @media(max-width:350px){.nav button{font-size:9px}}
-</style></head><body>
+.rank-table-scroll{overflow-x:auto}.ranking-table .h2h-cell{min-width:100px}.h2h-value{font-weight:750}.h2h-meta,.h2h-small{display:block;font-size:10px;margin-top:3px;color:var(--muted)}.h2h-small{color:#edc483}@media(max-width:800px){.rank-table-scroll{overflow:visible}.ranking-table td.h2h-cell{grid-column:1/5;grid-row:4;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;border-top:1px solid #243b50;padding-top:7px;min-width:0}.ranking-table td.h2h-cell .rank-label{margin-bottom:0}.h2h-meta,.h2h-small{display:inline;margin-top:0}}</style></head><body>
 <aside class="sidebar"><a class="brand" href="#overview" aria-label="YoupiStats accueil"><span class="logo" aria-hidden="true"></span><span class="wordmark">YoupiStats<small>by Youpitoup</small></span></a><nav class="nav" aria-label="Navigation principale" role="tablist"><button role="tab" data-view="overview" aria-selected="true"><span class="nav-icon" aria-hidden="true">⌂</span>Classement</button><button role="tab" data-view="nba" aria-selected="false"><span class="nav-icon" aria-hidden="true">🏀</span>NBA</button><button role="tab" data-view="el" aria-selected="false"><span class="nav-icon" aria-hidden="true">🏀</span>EuroLeague</button><button role="tab" data-view="football" aria-selected="false"><span class="nav-icon" aria-hidden="true">⚽</span>Football</button><button role="tab" data-view="calendar" aria-selected="false"><span class="nav-icon" aria-hidden="true">▦</span>Calendrier</button><button role="tab" data-view="admin" aria-label="Mises à jour" aria-selected="false"><span class="nav-icon" aria-hidden="true">↻</span><span class="admin-label-desktop">Mises à jour</span><span class="admin-label-mobile">MAJ</span></button></nav><div class="side-bottom">NBA · EuroLeague · Football<br>Heure de Paris</div></aside>
 <div class="content">
 <header class="topbar"><a class="brand mobile-brand" href="#overview" aria-label="YoupiStats accueil"><span class="logo" aria-hidden="true"></span><span class="wordmark">YoupiStats<small>by Youpitoup</small></span></a><span id="todayLabel" class="today"></span><div class="refresh"><button id="refresh" aria-label="Actualiser les données">↻ Actualiser</button><span id="refreshState" class="refreshState" role="status"></span></div></header>
@@ -40,7 +40,7 @@
 <label>Cote min.<input id="rankOdds" type="number" min="1" step=".05" placeholder="Toutes"></label>
 <label>Présence<select id="rankPresence"><option value="active">Hors absents</option><option value="all">Toutes</option></select></label></div>
 <p class="rank-count" id="rankCount"></p>
-<table class="ranking-table"><thead><tr><th>#</th><th>Joueur / équipe</th><th>Heure</th><th>Marché</th><th>Cote</th><th>L10</th><th id="rankExtendedHead">Historique élargi</th><th>Pile au seuil</th><th id="rankScoreHead">Score</th></tr></thead><tbody id="rankingBody"></tbody></table>
+<div class="rank-table-scroll"><table class="ranking-table"><thead><tr><th>#</th><th>Joueur / équipe</th><th>Heure</th><th>Marché</th><th>Cote</th><th>L10</th><th id="rankExtendedHead">Historique élargi</th><th>Face adversaire</th><th>Pile au seuil</th><th id="rankScoreHead">Score</th></tr></thead><tbody id="rankingBody"></tbody></table></div>
 <button id="rankMore" class="rank-more" hidden>Afficher plus</button><p class="rank-note" id="rankNote"></p>
 </section>
 </section><iframe id="basketEngine" class="engine-frame" title="Moteur statistique basket" aria-hidden="true" tabindex="-1"></iframe>
@@ -115,6 +115,8 @@ const rankData={nba:{state:'loading',rows:[]},el:{state:'loading',rows:[]},footb
 let rankSport='nba',rankLimit=30,expandedId=null,footballBusy=false;
 const channel='youpi-ranking-v1',fmtNumber=v=>Number.isFinite(v)?v.toLocaleString('fr-FR',{maximumFractionDigits:2}):'—';
 const fraction=v=>v?.n?v.hits+'/'+v.n:'—';
+const h2hFormat=v=>v?.n?fraction(v)+' · '+Math.round(100*v.hits/v.n)+' %':'—';
+const h2hDetail=v=>v?.n?h2hFormat(v)+' · Moy. '+fmtNumber(v.mean)+(v.n<3?' · Échantillon faible':''):v?'Aucun match documenté':'Non disponible';
 const fmtOdds=v=>Number.isFinite(v)?v.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2}):'—';
 const rankRate=v=>v?.n?100*v.hits/v.n:0;
 const rankLabels={nba:'NBA',el:'EuroLeague',football:'Football'};
@@ -125,9 +127,9 @@ function matchingRankRows(rows,opts){
 }
 function rankCell(row,cls,label,value,extraClass=''){const td=document.createElement('td');td.className=cls;const l=textNode('span','rank-label',label);td.append(l,textNode('span',extraClass,String(value)));row.append(td);return td}
 function rankDetail(r,tr){
- const td=document.createElement('td');td.colSpan=9;
+ const td=document.createElement('td');td.colSpan=10;
  const grid=textNode('div','detail-grid','');
- for(const [label,value] of [['L5',fraction(r.l5)],['L10',fraction(r.l10)],['Historique élargi',fraction(r.extended)],['Indice contextuel',r.context==null?'—':r.context+'/100'],['Temps de jeu',r.minutes||'—'],['Disponibilité',r.role||r.statusLabel||'—']]){
+ for(const [label,value] of [['L5',fraction(r.l5)],['L10',fraction(r.l10)],['Historique élargi',fraction(r.extended)],['Face à l’adversaire',h2hDetail(r.h2h)],['Indice contextuel',r.context==null?'—':r.context+'/100'],['Temps de jeu',r.minutes||'—'],['Disponibilité',r.role||r.statusLabel||'—']]){
   const item=textNode('div','',label);item.append(textNode('strong','',value));grid.append(item);
  }
  td.append(textNode('strong','',r.name+' · '+(r.binary?r.plus?'Oui':'Non':(r.plus?'Plus de ':'Moins de ')+fmtNumber(r.line))+' · '+r.label),grid);
@@ -143,12 +145,12 @@ function renderRanking(){
  const state=rankData[rankSport],football=rankSport==='football';const title=$('rankTitle');title.textContent='Classement global · '+rankLabels[rankSport];
  $('rankOriginal').href=APPS[rankSport].url;
  $('rankSource').textContent=(state.asOf?'Source : '+stamp(state.asOf)+' · ':'')+(state.state==='ready'?(window.youpiFixture?'Aperçu archivé':'Données disponibles ('+state.rows.length+' lignes)'):state.state==='loading'?'Chargement du moteur…':state.state==='error'?'Source indisponible':'En attente')+(state.date?' · Radar du '+state.date:'')+(state.warning?' · '+state.warning:'');
- $('rankNote').textContent=football?'Football : fréquence minimale des deux échantillons L10 du moteur CrossEngine, sans score basket ni cote fournie. L10 affiche l’échantillon à la fréquence la plus faible ; les détails donnent les deux. Fréquences descriptives, non prédictives.':'Tri : marge et régularité du radar (L10 et jusqu’à L20), tous terrains. Pile au seuil = part de matchs L10 exactement au seuil gagnant. Fréquences historiques non prédictives ; présence non confirmée ≠ absence.';
+ $('rankNote').textContent=football?'Football : fréquence minimale des deux échantillons L10 du moteur CrossEngine, sans score basket ni cote fournie. L10 affiche l’échantillon à la fréquence la plus faible ; les détails donnent les deux. Face adversaire : jusqu’à 10 confrontations documentées de la même compétition ; moins de 3 = échantillon faible. Fréquences descriptives, non prédictives.':'Tri : marge et régularité du radar (L10 et jusqu’à L20), tous terrains. Pile au seuil = part de matchs L10 exactement au seuil gagnant. Face adversaire : matchs documentés par le radar, tous terrains, au même seuil ; moins de 3 matchs = échantillon faible. Fréquences historiques non prédictives ; présence non confirmée ≠ absence.';
  $('rankScoreHead').textContent=football?'Fréquence':'Score';$('rankExtendedHead').textContent=football?'Historique L20':'Historique élargi';
  const opts={presence:$('rankPresence').value,direction:football?'over':$('rankDirection').value,key:$('rankStat').value,search:$('rankSearch').value.trim(),odds:football?0:Number($('rankOdds').value),min:Number($('rankMin').value),rate:Number($('rankRate').value)};
  const rows=matchingRankRows(state.rows,opts);$('rankCount').textContent=rows.length+' profil(s) · '+(football?'fréquence croisée':'score décroissant')+' · '+opts.rate+' % minimum';
  const body=$('rankingBody');body.replaceChildren();
- if(!rows.length){let tr=document.createElement('tr'),td=textNode('td','rank-empty',state.state==='loading'?'Calcul et chargement des profils…':state.state==='error'?'Données indisponibles. Actualise les sources puis réessaie.':'Aucun profil pour les filtres choisis.');td.colSpan=9;tr.append(td);body.append(tr)}
+ if(!rows.length){let tr=document.createElement('tr'),td=textNode('td','rank-empty',state.state==='loading'?'Calcul et chargement des profils…':state.state==='error'?'Données indisponibles. Actualise les sources puis réessaie.':'Aucun profil pour les filtres choisis.');td.colSpan=10;tr.append(td);body.append(tr)}
  for(const [i,r] of rows.slice(0,rankLimit).entries()){
   const tr=document.createElement('tr');tr.className='rank-row';rankCell(tr,'rank-num','#',i+1);
   const player=document.createElement('td');player.className='player-cell';
@@ -160,6 +162,9 @@ function renderRanking(){
   rankCell(tr,'odd-cell','Cote',fmtOdds(r.odds),'rank-odd');
   rankCell(tr,'freq-cell','L10',fraction(r.l10));
   rankCell(tr,'extended-cell',football?'Historique L20':'Historique',fraction(r.extended));
+  const h=rankCell(tr,'h2h-cell','Face adversaire',h2hFormat(r.h2h),'h2h-value');
+  if(r.h2h?.n){h.append(textNode('span','h2h-meta','Moy. '+fmtNumber(r.h2h.mean)));if(r.h2h.n<3)h.append(textNode('span','h2h-small','Échant. faible'))}
+  else h.append(textNode('span','h2h-meta',r.h2h?'Aucun match':'Non disponible'));
   const pct=r.at?.n?Math.round(100*r.at.hits/r.at.n):null;rankCell(tr,'threshold-cell','Pile au seuil',pct===null?'—':pct+' %',pct===0?'at-zero':pct>=40?'at-high':'');
   rankCell(tr,'score-cell',football?'Fréquence':'Score',Math.round(r.score)+(football?' %':''),'rank-score '+(r.score>=70?'good':r.score>=55?'medium':''));
   body.append(tr);
@@ -183,10 +188,12 @@ function makeFootballRows(engine,games,history,stats,now){
  const select=(g,side,opts)=>{const id=g[side].id,seen=new Set(),cutoff=Math.min(Date.parse(g.kickoff),now);return history.games.filter(m=>{if(!m?.id||seen.has(m.id)||m.id===g.id||m.status!=='finished'||!(Date.parse(m.kickoff)<cutoff)||m.home?.id!==id&&m.away?.id!==id||canonicalRank(m.competition)!==canonicalRank(opts.competition)||!/^\d+\s*-\s*\d+$/.test(m.score||''))return false;seen.add(m.id);return true}).sort((a,b)=>Date.parse(b.kickoff)-Date.parse(a.kickoff)).slice(0,Number(opts.period))};
  const result=[];
  for(const g of games.filter(g=>g.status==='not_started'&&Date.parse(g.kickoff)>=now&&dayOf(g.kickoff)===dayOf(now))){
+  const seenH2H=new Set(),h2hGames=history.games.filter(m=>{if(!m?.id||seenH2H.has(m.id)||m.id===g.id||m.status!=='finished'||!(Date.parse(m.kickoff)<Math.min(now,Date.parse(g.kickoff)))||canonicalRank(m.competition)!==canonicalRank(g.competition)||!((m.home?.id===g.home.id&&m.away?.id===g.away.id)||(m.home?.id===g.away.id&&m.away?.id===g.home.id)))return false;seenH2H.add(m.id);return true}).sort((a,b)=>Date.parse(b.kickoff)-Date.parse(a.kickoff)).slice(0,10);
+  const matchup=r=>{const values=h2hGames.map(m=>{const pair=engine.pair(m,r.key,stats);if(r.side==='total')return pair.every(Number.isFinite)?pair[0]+pair[1]:null;return pair[m.home.id===g[r.side].id?0:1]});const a=engine.summarize(values,r.threshold);return {n:a.n,hits:a.k,mean:a.mean}};
   const key=r=>[r.key,r.side,r.threshold].join('|'),compute=period=>engine.analyze(g,g.competition,{period:String(period),venue:'all'},select,stats);
   const l5=new Map(compute(5).map(r=>[key(r),r])),l20=new Map(compute(20).map(r=>[key(r),r]));
   const weakest=r=>{if(!r?.a?.n||!r?.b?.n)return {hits:0,n:0};const n=Math.min(r.a.n,r.b.n),x=r.a.p<=r.b.p?r.a:r.b;return {hits:x.k,n:x.n,minN:n}};
-  for(const r of compute(10)){if(r.strength===null||r.minN<5)continue;const e=weakest(l20.get(key(r))),a=weakest(r);result.push({id:g.id+'|'+key(r),matchId:g.id,name:r.side==='total'?g.home.name+' – '+g.away.name:g[r.side].name,match:g.home.name+' – '+g.away.name+' · '+(r.side==='total'?'Total match':r.side==='home'?'Domicile':'Extérieur'),start:g.kickoff,time:fmtTime.format(new Date(g.kickoff)),key:r.label,label:r.label,line:r.threshold,threshold:Math.floor(r.threshold)+1,plus:true,odds:null,l5:weakest(l5.get(key(r))),l10:a,extended:e,score:r.strength,at:null,status:'pending',statusLabel:'Composition non intégrée',context:null,minN:r.minN,footballDetail:'L10 : '+r.a.k+'/'+r.a.n+' d’un côté et '+r.b.k+'/'+r.b.n+' de l’autre · fréquence minimale '+Math.round(r.strength)+' %. Aucune cote incluse par ce moteur.'})}
+  for(const r of compute(10)){if(r.strength===null||r.minN<5)continue;const e=weakest(l20.get(key(r))),a=weakest(r);result.push({id:g.id+'|'+key(r),matchId:g.id,name:r.side==='total'?g.home.name+' – '+g.away.name:g[r.side].name,match:g.home.name+' – '+g.away.name+' · '+(r.side==='total'?'Total match':r.side==='home'?'Domicile':'Extérieur'),start:g.kickoff,time:fmtTime.format(new Date(g.kickoff)),key:r.label,label:r.label,line:r.threshold,threshold:Math.floor(r.threshold)+1,plus:true,odds:null,l5:weakest(l5.get(key(r))),l10:a,extended:e,h2h:matchup(r),score:r.strength,at:null,status:'pending',statusLabel:'Composition non intégrée',context:null,minN:r.minN,footballDetail:'L10 : '+r.a.k+'/'+r.a.n+' d’un côté et '+r.b.k+'/'+r.b.n+' de l’autre · fréquence minimale '+Math.round(r.strength)+' %. Aucune cote incluse par ce moteur.'})}
  }
  return result;
 }
