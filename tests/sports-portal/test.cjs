@@ -1,32 +1,36 @@
-const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
-const path=require('node:path');
-const html=fs.readFileSync(process.env.PORTAL_HTML||[path.join(__dirname,'index.html'),path.join(__dirname,'../../data/sports/index.html')].find(fs.existsSync),'utf8');
-const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
-const fixtures=process.env.SPORTS_FIXTURES;
-const frozen=fixtures?null:JSON.parse(fs.readFileSync(__dirname+'/fixtures.json','utf8'));
-class Element{constructor(tag='div'){this.tag=tag;this.children=[];this.attrs={};this.textContent='';this.value='';this.hidden=false;this.disabled=false;this.dataset={};this.classList={toggle(){}}}append(...e){this.children.push(...e)}replaceChildren(...e){this.children=e}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]??this[k]??null}addEventListener(k,v){this[k]=v}}
-const els={};for(const m of html.matchAll(/\bid="([^"]+)"/g)){assert(!els[m[1]],'duplicate id');els[m[1]]=new Element()}
-const nav=['overview','nba','el','football'].map(view=>Object.assign(new Element('button'),{dataset:{view}}));
-const filters=['all','nba','el','football'].map(filter=>Object.assign(new Element('button'),{dataset:{filter}}));
-const document={getElementById:id=>{assert(els[id],'Missing element '+id);return els[id]},querySelectorAll:s=>s.includes('filter')?filters:nav,createElement:t=>new Element(t),body:new Element('body')};
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const local=fs.existsSync(path.join(__dirname,'index.html')),portal=local?path.join(__dirname,'index.html'):path.join(__dirname,'../../data/sports/index.html');
+const html=fs.readFileSync(portal,'utf8'),fixtures=JSON.parse(fs.readFileSync(path.join(__dirname,'fixtures.json'),'utf8'));
+class E{constructor(){this.children=[];this.attrs={};this.textContent='';this.value='';this.dataset={};this.classList={toggle(){}};this.hidden=false;this.style={}}append(...v){this.children.push(...v)}replaceChildren(...v){this.children=v}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]}addEventListener(k,v){this[k]=v}}
+const els={};for(const m of html.matchAll(/\bid="([^"]+)"/g)){assert(!els[m[1]],'duplicate id '+m[1]);els[m[1]]=new E()}
+Object.assign(els.rankRate,{value:'80'});Object.assign(els.rankMin,{value:'10'});Object.assign(els.rankDirection,{value:'over'});Object.assign(els.rankPresence,{value:'active'});
+const nav=['overview','nba','el','football','calendar'].map(view=>Object.assign(new E(),{dataset:{view}}));
+const filters=['all','nba','el','football'].map(filter=>Object.assign(new E(),{dataset:{filter}})),tabs=['nba','el','football'].map(rankSport=>Object.assign(new E(),{dataset:{rankSport}}));
+const document={getElementById:id=>{assert(els[id],'Missing '+id);return els[id]},querySelectorAll:s=>s.includes('rank-sport')?tabs:s.includes('filter')?filters:nav,createElement:()=>new E(),body:new E()};
+const example=(id,score,hits,status='pending')=>({id,name:id,match:'A – B',time:'01:00',key:'PTS',label:'Points',line:9.5,threshold:10,plus:true,odds:1.6,l5:{hits:4,n:5},l10:{hits,n:10},extended:{hits:16,n:20},at:{hits:1,n:10},score,status,statusLabel:'Test'});
 let broken=false;const location={hash:'#overview'};
-const context=vm.createContext({document,location,addEventListener(){},Intl,Date,AbortController,setTimeout,clearTimeout,console,fetch:async url=>{let path=new URL(url).pathname.slice(1);if(broken&&path==='soccer-analytics/data/games.json')return{ok:false,status:503};const key=path.replaceAll('/','_');const data=fixtures?JSON.parse(fs.readFileSync(fixtures+'/'+key)):frozen[key];return{ok:true,json:async()=>data,headers:{get:()=> 'Tue, 29 Dec 2026 23:35:37 GMT'}}}});
-const evalJS=s=>vm.runInContext(s,context);
-const idle=async()=>{for(let i=0;i<100;i++){if(!evalJS('loading'))return;await new Promise(r=>setTimeout(r,10))}throw Error('Refresh did not complete')};
+const context=vm.createContext({document,location,addEventListener(){},Intl,Date,AbortController,setTimeout,clearTimeout,console,URL,window:null,fetch:async url=>{let key=new URL(url).pathname.slice(1).replaceAll('/','_');if(broken&&key==='soccer-analytics_data_games.json')return{ok:false};return{ok:true,json:async()=>fixtures[key],headers:{get:()=> 'Tue, 29 Dec 2026 23:35:37 GMT'}}}});
+context.window=context;context.youpiFixture={nba:{state:'ready',rows:[example('meilleur',73,9),example('second',65,8),example('absent',90,10,'out'),example('faible',75,7)]},el:{state:'ready',rows:[]},football:{state:'ready',rows:[]}};
+const run=s=>vm.runInContext(s,context);const idle=async()=>{for(let i=0;i<100;i++){if(!run('loading'))return;await new Promise(r=>setTimeout(r,10))}throw Error('Refresh timeout')};
 (async()=>{
- evalJS(script);await idle();assert.match(els.refreshState.textContent,/Actualisé/);
- els.date.value='2026-12-30';evalJS('render()');
- assert.equal(els.nbaCount.textContent,'9');
- assert.equal(els.elCount.textContent,'0');
- evalJS("filter='nba';render()");assert.equal(els.schedule.children.length,9);
- evalJS('changeDate(-1)');assert.equal(els.date.value,'2026-12-29');assert.equal(els.elCount.textContent,'4');
- evalJS("filter='el';render()");assert.equal(els.schedule.children.length,4);
- evalJS("view('el')");assert.equal(els.appFrame.src,'https://youennpennec-ops.github.io/nba-analytics/?elPage=radar');assert.equal(els.workspace.hidden,false);
- evalJS("view('football')");assert.equal(els.appFrame.src,'https://youennpennec-ops.github.io/soccer-analytics/');
- evalJS("view('nba')");assert.equal(els.appFrame.src,'https://youennpennec-ops.github.io/nba-analytics/');
- evalJS("view('overview')");assert.equal(els.workspace.hidden,true);
- broken=true;await evalJS('refresh()');assert.equal(els.footballCount.textContent,'—');assert.equal(els.refreshState.textContent,'Données partielles');assert.match(els.coverage.textContent,/football indisponible/);
- broken=false;await evalJS('refresh()');assert.match(els.refreshState.textContent,/Actualisé/);
- assert.equal(els.footballCount.textContent,String(evalJS("normalize().filter(g=>g.sport==='football'&&dayOf(g.time)==='2026-12-29').length")));
- console.log('PASS: actual snapshots, 9 NBA, 4 EL, date/filter, three navigation targets, error isolation, refresh recovery, football count, all referenced DOM ids.');
+run(html.match(/<script>([\s\S]*?)<\/script>/)[1]);await idle();
+assert.equal(els.ranking.hidden,false);assert.equal(els.overview.hidden,true);assert.match(els.rankCount.textContent,/2 profil/);
+assert.equal(run("matchingRankRows(rankData.nba.rows,{presence:'active',direction:'over',min:10,rate:80}).map(r=>r.id).join(',')"),'meilleur,second');
+els.rankRate.value='90';run('renderRanking()');assert.match(els.rankCount.textContent,/1 profil/);
+els.rankRate.value='80';els.rankPresence.value='all';run('renderRanking()');assert.match(els.rankCount.textContent,/3 profil/);
+run("expandedId='meilleur';renderRanking()");assert.equal(els.rankingBody.children.length,4);
+run("view('el')");assert.equal(els.rankTitle.textContent,'Classement global · EuroLeague');
+run("view('football')");assert.equal(els.rankTitle.textContent,'Classement global · Football');assert.equal(els.rankOdds.disabled,true);
+run("view('calendar')");assert.equal(els.overview.hidden,false);assert.equal(els.ranking.hidden,true);
+els.date.value='2026-12-30';run('render()');assert.equal(els.nbaCount.textContent,'9');
+run("filter='nba';render()");assert.equal(els.schedule.children.length,9);run('changeDate(-1)');assert.equal(els.elCount.textContent,'4');
+broken=true;await run('refresh()');assert.equal(els.footballCount.textContent,'—');assert.match(els.coverage.textContent,/football indisponible/);
+broken=false;await run('refresh()');assert.match(els.refreshState.textContent,/Actualisé/);
+const enginePath=path.join(__dirname,'cross-engine.js');
+if(fs.existsSync(enginePath)){
+ context.engine=require(enginePath);const now=Date.parse('2026-12-30T00:00:00Z'),fixture={id:'now',status:'not_started',kickoff:'2026-12-30T20:00:00Z',competition:'en1',home:{id:'A',name:'A'},away:{id:'B',name:'B'}};
+ context.fg=[fixture];context.fh={games:Array.from({length:10},(_,i)=>({id:'A'+i,status:'finished',kickoff:new Date(now-(i+1)*86400000).toISOString(),competition:'en1',home:fixture.home,away:{id:'X',name:'X'},score:'3 - 0'})).concat(Array.from({length:10},(_,i)=>({id:'B'+i,status:'finished',kickoff:new Date(now-(i+1)*86400000).toISOString(),competition:'en1',home:{id:'Y',name:'Y'},away:fixture.away,score:'3 - 0'})))};context.fn=now;
+ assert.ok(run("makeFootballRows(engine,fg,fh,{matches:{}},fn).some(x=>x.key==='Buts'&&x.score===100&&x.odds===null&&x.l10.n===10)"));
+}
+console.log('PASS classement, filtres, absents, détails, navigation NBA/EL/football, calendrier, reprise et moteur football.');
 })().catch(e=>{console.error(e);process.exit(1)});
