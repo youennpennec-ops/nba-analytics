@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-30T22:40:55.784359+01:00",
+  "updated_at": "2026-12-30T23:28:53.328188+01:00",
   "teams": [
     {
       "id": "10",
@@ -2720,8 +2720,8 @@
             "name": "Michael Porter Jr.",
             "position": "SF",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T17:06Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-30T22:08Z"
           },
           {
             "id": "4277813",
@@ -2802,8 +2802,8 @@
             "name": "Michael Porter Jr.",
             "position": "PF",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T17:06Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-30T22:08Z"
           },
           {
             "id": "4277813",
@@ -2923,12 +2923,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4278104",
-          "name": "Michael Porter Jr.",
+          "id": "4277813",
+          "name": "Herbert Jones",
           "position": "SF",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-30T17:06Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4395628",
