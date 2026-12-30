@@ -1,0 +1,43 @@
+name: NBA - Historique adversaires multi-saisons
+on:
+  workflow_dispatch:
+    inputs:
+      max_players:
+        description: "0 = tous les joueurs, nombre positif = lot prioritaire de joueurs non importés"
+        default: "0"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: nba-h2h-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Import indépendant
+        id: import
+        continue-on-error: true
+        env:
+          MAX_PLAYERS: ${{ inputs.max_players }}
+        run: python scripts/import_nba_h2h.py --max-players "$MAX_PLAYERS"
+      - name: Enregistrer les résultats valides (même en cas d'erreur partielle)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if test -f data/nba_h2h_archive.json; then
+            git add data/nba_h2h_archive.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Update NBA matchup archive"
+              git pull --rebase
+              git push
+            fi
+          fi
+      - name: Signaler les erreurs partielles
+        if: steps.import.outcome == 'failure'
+        run: exit 1
