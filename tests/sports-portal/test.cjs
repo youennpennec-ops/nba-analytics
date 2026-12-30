@@ -48,6 +48,18 @@ if(fs.existsSync(enginePath)){
  assert.ok(run(statsCalc+".some(x=>x.key==='Tirs cadrés'&&x.name==='A'&&x.odds===1.9)"));
  assert.ok(run(statsCalc+".every(x=>x.key!=='Corners')"));
  assert.ok(run(calc+".every(x=>!['Tirs','Tirs cadrés','Corners'].includes(x.key))"));
+ const cc="makeCornerRows(engine,fg,fh,ts,fn)";
+ assert.equal(run(cc+'.length'),26);
+ assert.ok(run(cc+".every(x=>x.corner&&x.odds===null&&x.minN===10)"));
+ assert.ok(run(cc+".some(x=>x.scope==='total'&&x.line===9.5&&x.plus&&x.l10.hits===10&&x.h2h.n===2&&x.h2h.mean===10)"));
+ assert.ok(run(cc+".some(x=>x.scope==='home'&&x.line===6.5&&x.plus&&x.cornerSamples.l10.every(v=>v.mean===7&&v.hits===10)&&x.h2h.mean===5)"));
+ assert.ok(run(cc+".some(x=>x.scope==='away'&&x.line===3.5&&!x.plus&&x.cornerSamples.l10.every(v=>v.mean===3&&v.hits===10)&&x.h2h.mean===5)"));
+ run("delete ts.matches.A0");
+ assert.ok(run(cc+".every(x=>x.minN===9&&x.cornerSamples.l5[0].n===4&&x.cornerSamples.l5[0].requested===5)"));
+ run("rankData.corners={state:'ready',rows:"+cc+"};view('football');");
+ els.footballCorners.onclick();assert.equal(els.rankTitle.textContent,'Corners – Analyse statistique');assert.equal(els.rankOdds.disabled,true);assert.equal(els.rankOddsControl.hidden,true);assert.equal(els.rankOddsHead.textContent,'Moy. L10 (A / B)');
+ els.footballBetclic.onclick();assert.equal(els.rankTitle.textContent,'Classement global · Football');assert.equal(els.rankOdds.disabled,false);assert.equal(els.rankOddsControl.hidden,false);
+ console.log('PASS corners : orientations, L5/L10/L20, H2H, données manquantes, absence de cotes, navigation.');
  context.fo.games.now.kickoff='2026-12-30T21:00:00Z';assert.equal(run(calc+'.length'),0);
 
 }
