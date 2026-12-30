@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-30T07:19:57.626953+01:00",
+  "updated_at": "2026-12-30T14:16:08.010427+01:00",
   "teams": [
     {
       "id": "1",
@@ -410,8 +410,8 @@
         {
           "id": "4433192",
           "name": "Tari Eason",
-          "status": "Out",
-          "updated_at": "2026-12-30T02:10Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-30T06:24Z",
           "injury": "Thigh",
           "side": "Left",
           "return_date": "2026-12-30",
@@ -505,8 +505,8 @@
         {
           "id": "5113969",
           "name": "Cameron Carr",
-          "status": "Out",
-          "updated_at": "2026-12-29T01:14Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-30T06:25Z",
           "injury": "Hip",
           "side": "Right",
           "return_date": "2026-12-31",
