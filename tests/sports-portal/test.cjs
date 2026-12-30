@@ -4,7 +4,7 @@ const html=fs.readFileSync(portal,'utf8'),fixtures=JSON.parse(fs.readFileSync(pa
 class E{constructor(){this.children=[];this.attrs={};this.textContent='';this.value='';this.dataset={};this.classList={toggle(){}};this.hidden=false;this.style={}}append(...v){this.children.push(...v)}replaceChildren(...v){this.children=v}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]}addEventListener(k,v){this[k]=v}}
 const els={};for(const m of html.matchAll(/\bid="([^"]+)"/g)){assert(!els[m[1]],'duplicate id '+m[1]);els[m[1]]=new E()}
 Object.assign(els.rankRate,{value:'80'});Object.assign(els.rankMin,{value:'10'});Object.assign(els.rankDirection,{value:'over'});Object.assign(els.rankPresence,{value:'active'});
-const nav=['overview','nba','el','football','calendar'].map(view=>Object.assign(new E(),{dataset:{view}}));
+const nav=['overview','nba','el','football','calendar','admin'].map(view=>Object.assign(new E(),{dataset:{view}}));
 const filters=['all','nba','el','football'].map(filter=>Object.assign(new E(),{dataset:{filter}})),tabs=['nba','el','football'].map(rankSport=>Object.assign(new E(),{dataset:{rankSport}}));
 const document={getElementById:id=>{assert(els[id],'Missing '+id);return els[id]},querySelectorAll:s=>s.includes('rank-sport')?tabs:s.includes('filter')?filters:nav,createElement:()=>new E(),body:new E()};
 const example=(id,score,hits,status='pending')=>({id,name:id,match:'A – B',time:'01:00',key:'PTS',label:'Points',line:9.5,threshold:10,plus:true,odds:1.6,l5:{hits:4,n:5},l10:{hits,n:10},extended:{hits:16,n:20},at:{hits:1,n:10},score,status,statusLabel:'Test'});
@@ -21,7 +21,7 @@ els.rankRate.value='80';els.rankPresence.value='all';run('renderRanking()');asse
 run("expandedId='meilleur';renderRanking()");assert.equal(els.rankingBody.children.length,4);
 run("view('el')");assert.equal(els.rankTitle.textContent,'Classement global · EuroLeague');
 run("view('football')");assert.equal(els.rankTitle.textContent,'Classement global · Football');assert.equal(els.rankOdds.disabled,true);
-run("view('calendar')");assert.equal(els.overview.hidden,false);assert.equal(els.ranking.hidden,true);
+run("view('admin')");assert.equal(els.admin.hidden,false);assert.equal(els.ranking.hidden,true);assert.equal(els.overview.hidden,true);assert.equal(location.hash.replace(/#/g,''),'admin');run("view('calendar')");assert.equal(els.admin.hidden,true);assert.equal(els.overview.hidden,false);assert.equal(els.ranking.hidden,true);
 els.date.value='2026-12-30';run('render()');assert.equal(els.nbaCount.textContent,'9');
 run("filter='nba';render()");assert.equal(els.schedule.children.length,9);run('changeDate(-1)');assert.equal(els.elCount.textContent,'4');
 broken=true;await run('refresh()');assert.equal(els.footballCount.textContent,'—');assert.match(els.coverage.textContent,/football indisponible/);
