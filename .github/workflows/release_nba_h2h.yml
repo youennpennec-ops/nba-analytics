@@ -1,0 +1,145 @@
+name: YoupiStats - Import complet et publication H2H
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/release_nba_h2h.yml
+permissions:
+  contents: read
+concurrency:
+  group: youpi-h2h-release
+  cancel-in-progress: false
+jobs:
+  import_and_test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    permissions:
+      contents: write
+    outputs:
+      release_sha: ${{ steps.checkpoint.outputs.release_sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/youpi-h2h-multiseasons
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Importer tous les joueurs et toutes les saisons disponibles
+        run: |
+          python scripts/import_nba_h2h.py --max-players 0 || true
+          # Retry wholly missing players once; partially unavailable seasons stay explicitly flagged.
+          python - <<'PY' > /tmp/youpi-missing.txt
+          import json
+          s=json.load(open("data/players.json"));a=json.load(open("data/nba_h2h_archive.json"))
+          ids={str(p["id"]) for g in s["games"] for p in g["players"] if not p.get("did_not_play")}
+          for pid in sorted(ids-set(a["players"])): print(pid)
+          PY
+          args=()
+          while IFS= read -r pid; do args+=(--player "$pid"); done < /tmp/youpi-missing.txt
+          if (( ${#args[@]} )); then python scripts/import_nba_h2h.py "${args[@]}" || true; fi
+      - name: Sauvegarder l’archive sur la branche de validation uniquement
+        id: checkpoint
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/nba_h2h_archive.json
+          if ! git diff --cached --quiet; then git commit -m "Import NBA H2H complet"; git push; fi
+          echo "release_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Vérifier tous les joueurs et les données de confrontation
+        run: |
+          set -o pipefail
+          python tests/sports-portal/validate_archive.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Tester les moteurs et le classement existants
+        run: |
+          node tests/sports-portal/test.cjs
+          node tests/sports-portal/test-bridge.cjs
+      - name: Installer Chromium de test
+        run: |
+          npm install --no-save --no-package-lock playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Tester les données réelles dans Chromium PC et mobile
+        run: |
+          set -o pipefail
+          node tests/sports-portal/test-responsive.cjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: YoupiStats-PC-mobile
+          path: responsive-artifacts/
+          if-no-files-found: warn
+  promote:
+    needs: import_and_test
+    runs-on: ubuntu-latest
+    concurrency:
+      group: nba-import
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fusionner uniquement la révision testée
+        env:
+          RELEASE_SHA: ${{ needs.import_and_test.outputs.release_sha }}
+        run: |
+          git fetch origin main feature/youpi-h2h-multiseasons
+          test "$(git rev-parse origin/feature/youpi-h2h-multiseasons)" = "$RELEASE_SHA"
+          git checkout main
+          git merge --ff-only origin/main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --no-ff --no-edit "$RELEASE_SHA"
+          # Abort if new active players have appeared in the meantime, or any archive row is invalid.
+          python tests/sports-portal/validate_archive.py
+          git push origin HEAD:main
+      - uses: actions/configure-pages@v5
+      - name: Préparer le portail complet avec les anciens moteurs
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          cp -r data _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: promote
+    runs-on: ubuntu-latest
+    concurrency:
+      group: nba-import
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Déployer seulement après les contrôles
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Vérifier les fichiers publics
+        run: |
+          set -e
+          base=https://youennpennec-ops.github.io/nba-analytics/
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
+            if curl -fsSL "${base}data/sports/?release=$GITHUB_RUN_ID" -o /tmp/portal.html &&
+               grep -q 'Archives H2H' /tmp/portal.html &&
+               curl -fsSL "${base}data/nba_h2h_archive.json?release=$GITHUB_RUN_ID" -o /tmp/archive.json &&
+               python -c 'import json; d=json.load(open("/tmp/archive.json")); assert len(d["players"]) >= d["active_total"]; print("Public archive:",len(d["players"]),"/",d["active_total"])'; then
+              echo "Portail multi-saisons publié et archive accessible." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 15
+          done
+          exit 1
