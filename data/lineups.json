@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-30T00:35:15.743863+01:00",
+  "updated_at": "2026-12-30T02:41:03.984050+01:00",
   "teams": [
     {
       "id": "1",
@@ -3536,8 +3536,8 @@
             "name": "Donovan Clingan",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-29T01:29Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4066211",
@@ -3611,8 +3611,8 @@
           "name": "Donovan Clingan",
           "position": "C",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-29T01:29Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -3972,8 +3972,8 @@
             "name": "Jordan McLaughlin",
             "position": "PG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T23:05Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5107968",
@@ -4038,8 +4038,8 @@
             "name": "Jordan McLaughlin",
             "position": "SG",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T23:05Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4713010",
@@ -4188,8 +4188,8 @@
             "name": "Victor Wembanyama",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T23:03Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3064560",
@@ -4255,8 +4255,8 @@
           "name": "Victor Wembanyama",
           "position": "C",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-28T23:03Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -4756,8 +4756,8 @@
             "name": "Kris Murray",
             "position": "SF",
             "rank": 7,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T23:21Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-30T00:14Z"
           },
           {
             "id": "5231919",
@@ -4798,8 +4798,8 @@
             "name": "Kris Murray",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-28T23:21Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-30T00:14Z"
           },
           {
             "id": "4684806",
