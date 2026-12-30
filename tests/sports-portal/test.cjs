@@ -80,5 +80,25 @@ if(fs.existsSync(enginePath)){
  context.fo.games.now.kickoff='2026-12-30T21:00:00Z';assert.equal(run(calc+'.length'),0);
 
 }
+assert.equal(run('perfSeed.length'),6);assert.equal(run('perfSeed.filter(p=>p.odds===null).length'),2);
+context.pnow=Date.parse('2026-12-30T23:59:00+01:00');
+run("var sample=perfSeed[4];var game={id:sample.matchId,status:'finished',home:{id:sample.homeId},away:{id:sample.awayId},score:'1 - 2'};var sampleStats={matches:{[game.id]:{home_team:{id:game.home.id},away_team:{id:game.away.id},periods:[{period:'All',groups:[{items:[{key:'ShotsOnTarget',home:3,away:5}]}]}]}}};");
+assert.equal(run('perfEvaluate(sample,game,sampleStats,engine,pnow).status'),'won');
+assert.equal(run('perfEvaluate(sample,game,{matches:{}},engine,pnow).status'),'missing');
+assert.equal(run("game.score='1 - 3';perfEvaluate(sample,game,sampleStats,engine,pnow).status"),'lost');
+assert.equal(run("game.status='not_started';perfEvaluate(sample,game,sampleStats,engine,pnow).status"),'pending');
+assert.equal(run("game.status='postponed';perfEvaluate(sample,game,sampleStats,engine,pnow).status"),'void');
+assert.equal(run("game.status='finished';perfEvaluate(sample,{...game,away:{id:'wrong'}},sampleStats,engine,pnow).status"),'missing');
+assert.equal(run("perfEvaluate(sample,game,sampleStats,engine,Date.parse('2026-12-30T12:00:00+01:00')).status"),'pending');
+assert.equal(run("perfSummary(perfSeed,new Map(perfSeed.map((p,i)=>[p.id,{status:i===2?'lost':'won'}]))).priced"),4);
+assert.ok(Math.abs(run("perfSummary(perfSeed,new Map(perfSeed.map((p,i)=>[p.id,{status:i===2?'lost':'won'}]))).roi")+2.5)<1e-8);
+assert.equal(run("perfSummary(perfSeed.slice(4),new Map(perfSeed.slice(4).map(p=>[p.id,{status:'won'}]))).roi"),null);
+assert.equal(run("perfWindow(perfSeed[0],7,Date.parse('2027-01-06T12:00:00+01:00'))"),false);
+assert.equal(run("perfWindow(perfSeed[0],30,Date.parse('2027-01-06T12:00:00+01:00'))"),true);
+run("view('football');rankingSelect('performance')");assert.equal(els.perfPanel.hidden,false);assert.equal(els.rankMain.hidden,true);
+run("var futureGame={id:'test-new',status:'not_started',kickoff:new Date(Date.now()+3600000).toISOString(),home:{id:'A',name:'A'},away:{id:'B',name:'B'}};perfGames.set(futureGame.id,futureGame);var newRow={id:'test-new|OVER_UNDER|OVER|1.5',matchId:'test-new',name:'Match',marketText:'Plus de 1,5 buts',score:85,odds:1.55,plus:true,footballDirection:'over'}");
+assert.equal(run('perfAdd(newRow)'),true);assert.equal(run('perfAdd(newRow)'),false);assert.equal(run("perfLedger.get(newRow.id).odds"),1.55);
+assert.equal(run("futureGame.status='finished';perfAdd({...newRow,id:'test-new|OVER_UNDER|OVER|2.5'})"),false);
+console.log('PASS suivi : six sélections, date, identité, résultat final, MyMatch AND, données manquantes, ROI sans cotes inventées, période, navigation.');
 console.log('PASS classement, filtres, absents, détails, navigation NBA/EL/football, calendrier, reprise et moteur football.');
 })().catch(e=>{console.error(e);process.exit(1)});
