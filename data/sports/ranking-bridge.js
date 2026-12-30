@@ -58,7 +58,7 @@ function snapshots(){
  const nbaError=/échouée/i.test(document.getElementById('uStatus').textContent||'');
  const nbaState=radarBusy||!uReady&&Date.now()-started<35000&&!nbaError?'loading':(!uReady||!radarOdds||nbaError?'error':'ready');
  const elState=elCrossBusy||!elCrossData&&!elCrossError&&Date.now()-started<35000?'loading':elCrossError||!elCrossData?'error':'ready';
- return {nba:{state:nbaState,asOf:radarOdds?.updated_at??null,rows:nbaState==='ready'?nbaRows():[],warning:nbaError?'Dernière actualisation du radar échouée.':!radarOdds&&nbaState==='error'?'Cotes NBA indisponibles.':null},el:{state:elState,asOf:elCrossData?.as_of??null,date:elCrossData?.date_fr??null,rows:elState==='ready'?elRows():[],warning:elCrossError||null}};
+ return {nba:{state:nbaState,asOf:radarOdds?.updated_at??null,h2hCoverage:archive?{players:Object.keys(archive.players).length,total:archive.active_total??null,partial:Object.keys(archive.failed||{}).length}:null,rows:nbaState==='ready'?nbaRows():[],warning:nbaError?'Dernière actualisation du radar échouée.':!radarOdds&&nbaState==='error'?'Cotes NBA indisponibles.':null},el:{state:elState,asOf:elCrossData?.as_of??null,date:elCrossData?.date_fr??null,rows:elState==='ready'?elRows():[],warning:elCrossError||null}};
 }
 if(mode==='ranking'){
  if(parent===window)return;
