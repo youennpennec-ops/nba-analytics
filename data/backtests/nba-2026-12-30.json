@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-30",
+  "timezone": "Europe/Paris",
+  "session": "2026-12-30/31",
+  "source": "Conversation YoupiStats and Betify screenshot; contextual claims not independently reverified during archival",
+  "mode": "selection_tracking",
+  "stakeConfirmed": false,
+  "probabilitiesCalibrated": false,
+  "picks": [
+    {
+      "player": "Ace Bailey",
+      "market": "PTS",
+      "line": 13.5,
+      "odds": 1.81,
+      "score": 72,
+      "l10": 8,
+      "h2h": [
+        2,
+        3
+      ],
+      "margin": 3.7,
+      "minutesL5": 32,
+      "minutesL10": 30.9,
+      "pile": 2,
+      "estimatedProbability": 0.75,
+      "context": "Titulaire probable; absences favorables selon analyse précédente",
+      "result": null,
+      "direction": "over",
+      "stake": null
+    },
+    {
+      "player": "Baylor Scheierman",
+      "market": "REB",
+      "line": 3.5,
+      "odds": 1.85,
+      "score": 68,
+      "l10": 9,
+      "h2h": [
+        2,
+        5
+      ],
+      "margin": 2.9,
+      "minutesL5": 21.6,
+      "minutesL10": 22.7,
+      "pile": 3,
+      "estimatedProbability": 0.65,
+      "context": "Rotation banc; H2H mitigé",
+      "result": null,
+      "direction": "over",
+      "stake": null
+    },
+    {
+      "player": "Caleb Wilson",
+      "market": "REB",
+      "line": 3.5,
+      "odds": 1.58,
+      "score": 69,
+      "l10": 10,
+      "h2h": [
+        2,
+        2
+      ],
+      "margin": 2.5,
+      "minutesL5": 22,
+      "minutesL10": 28.3,
+      "pile": 2,
+      "estimatedProbability": 0.6,
+      "context": "Retour de blessure, restriction et B2B selon analyse précédente",
+      "result": null,
+      "direction": "over",
+      "stake": null
+    }
+  ]
+}
