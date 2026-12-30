@@ -20,7 +20,7 @@ els.rankRate.value='90';run('renderRanking()');assert.match(els.rankCount.textCo
 els.rankRate.value='80';els.rankPresence.value='all';run('renderRanking()');assert.match(els.rankCount.textContent,/3 profil/);
 run("expandedId='meilleur';renderRanking()");assert.equal(els.rankingBody.children.length,4);assert.equal(els.rankingBody.children.find(tr=>tr.className==='rank-detail').children[0].colSpan,10);const first=els.rankingBody.children.find(tr=>tr.className==='rank-row');const h=first.children.find(td=>td.className==='h2h-cell');assert.equal(h.children[1].textContent,'1/2 · 50 %');assert.equal(h.children[2].textContent,'Moy. 11,5');assert.equal(h.children[3].textContent,'Échant. faible');assert.equal(run('h2hFormat({n:0,hits:0})'),'—');
 run("view('el')");assert.equal(els.rankTitle.textContent,'Classement global · EuroLeague');
-run("view('football')");assert.equal(els.rankTitle.textContent,'Classement global · Football');assert.equal(els.rankOdds.disabled,true);
+run("view('football')");assert.equal(els.rankTitle.textContent,'Classement global · Football');assert.equal(els.rankOdds.disabled,false);assert.equal(els.rankOdds.value,'1.50');assert.equal(els.rankDirection.value,'');
 run("view('admin')");assert.equal(els.admin.hidden,false);assert.equal(els.ranking.hidden,true);assert.equal(els.overview.hidden,true);assert.equal(location.hash.replace(/#/g,''),'admin');run("view('calendar')");assert.equal(els.admin.hidden,true);assert.equal(els.overview.hidden,false);assert.equal(els.ranking.hidden,true);
 els.date.value='2026-12-30';run('render()');assert.equal(els.nbaCount.textContent,'9');
 run("filter='nba';render()");assert.equal(els.schedule.children.length,9);run('changeDate(-1)');assert.equal(els.elCount.textContent,'4');
@@ -31,9 +31,25 @@ if(fs.existsSync(enginePath)){
  context.engine=require(enginePath);const now=Date.parse('2026-12-30T00:00:00Z'),fixture={id:'now',status:'not_started',kickoff:'2026-12-30T20:00:00Z',competition:'en1',home:{id:'A',name:'A'},away:{id:'B',name:'B'}};
  context.fg=[fixture];context.fh={games:Array.from({length:10},(_,i)=>({id:'A'+i,status:'finished',kickoff:new Date(now-(i+1)*86400000).toISOString(),competition:'en1',home:fixture.home,away:{id:'X',name:'X'},score:'3 - 0'})).concat(Array.from({length:10},(_,i)=>({id:'B'+i,status:'finished',kickoff:new Date(now-(i+1)*86400000).toISOString(),competition:'en1',home:{id:'Y',name:'Y'},away:fixture.away,score:'3 - 0'})))};context.fn=now;
  context.fh.games.push({id:'h2h1',status:'finished',kickoff:'2026-12-10T20:00:00Z',competition:'en1',home:fixture.away,away:fixture.home,score:'1 - 4'},{id:'h2h2',status:'finished',kickoff:'2026-12-09T20:00:00Z',competition:'en1',home:fixture.home,away:fixture.away,score:'1 - 2'},{id:'future',status:'finished',kickoff:'2026-12-31T20:00:00Z',competition:'en1',home:fixture.home,away:fixture.away,score:'5 - 5'});
- assert.ok(run("makeFootballRows(engine,fg,fh,{matches:{}},fn).some(x=>x.key==='Buts'&&x.line===1.5&&x.name==='A'&&x.h2h.n===2&&x.h2h.hits===1&&x.h2h.mean===2.5)"));
- assert.ok(run("makeFootballRows(engine,fg,fh,{matches:{}},fn).some(x=>x.key==='Buts'&&x.line===3.5&&x.name==='A – B'&&x.h2h.n===2&&x.h2h.hits===1&&x.h2h.mean===4)"));
- assert.ok(run("makeFootballRows(engine,fg,fh,{matches:{}},fn).some(x=>x.key==='Buts'&&x.score===100&&x.odds===null&&x.l10.n===10)"));
+ context.fo={bookmaker:'Betclic',games:{now:{capturedAt:'2026-12-29T23:00:00Z',kickoff:fixture.kickoff,markets:[{canonicalMarket:'HOME_OVER_UNDER',period:'FULL_TIME',selections:[{canonicalOutcome:'OVER',line:1.5,odds:1.6}]},{canonicalMarket:'OVER_UNDER',period:'FULL_TIME',selections:[{canonicalOutcome:'OVER',line:3.5,odds:1.9},{canonicalOutcome:'UNDER',line:4.5,odds:1.4}]},{canonicalMarket:'DOUBLE_CHANCE',period:'FULL_TIME',selections:[{canonicalOutcome:'HOME_DRAW',line:null,odds:1.5}]},{canonicalMarket:'MATCH_RESULT',period:'FULL_TIME',selections:[{canonicalOutcome:'HOME',line:null,odds:1.75}]},{canonicalMarket:'BOTH_TEAMS_TO_SCORE',period:'FULL_TIME',selections:[{canonicalOutcome:'NO',line:null,odds:1.7}]},{canonicalMarket:'HOME_OVER_UNDER',period:'FIRST_HALF',selections:[{canonicalOutcome:'OVER',line:1.5,odds:9}]},{canonicalMarket:'HOME_OVER_UNDER',period:'FULL_TIME',selections:[{canonicalOutcome:'OVER',line:1,odds:9}]}]}}};
+ const calc="makeFootballRows(engine,fg,fh,{matches:{}},fn,fo)";
+ assert.ok(run(calc+".some(x=>x.key==='Buts'&&x.line===1.5&&x.name==='A'&&x.h2h.n===2&&x.h2h.hits===1&&x.h2h.mean===2.5&&x.odds===1.6)"));
+ assert.ok(run(calc+".some(x=>x.key==='Buts'&&x.line===3.5&&x.name==='A – B'&&x.h2h.n===2&&x.h2h.hits===1&&x.h2h.mean===4)"));
+ assert.ok(run(calc+".some(x=>x.key==='Double chance'&&x.score===100&&x.odds===1.5&&x.l10.n===10)"));
+ assert.ok(run(calc+".some(x=>x.key==='Résultat'&&x.score===100)"));
+ assert.ok(run(calc+".some(x=>x.key==='Les deux marquent'&&x.score===100)"));
+ assert.ok(run(calc+".every(x=>x.odds!==9&&!x.oddsStale)"));
+ assert.equal(run("makeFootballRows(engine,fg,fh,{matches:{}},fn,null).length"),0);
+ // The exact numeric market is sourced from full-match Betclic odds and verified team stats.
+ context.ts={matches:Object.fromEntries(context.fh.games.map(m=>[m.id,{home_team:{id:m.home.id},away_team:{id:m.away.id},periods:[{period:'All',groups:[{items:[{key:'total_shots',home:17,away:12},{key:'ShotsOnTarget',home:6,away:4},{key:'corners',home:7,away:3}]}]}]}]))};
+ context.fo.games.now.markets.push({canonicalMarket:'SHOTS_OVER_UNDER',period:'FULL_TIME',selections:[{canonicalOutcome:'OVER',line:24.5,odds:1.75}]},{canonicalMarket:'HOME_SHOTS_ON_TARGET_OVER_UNDER',period:'FULL_TIME',selections:[{canonicalOutcome:'OVER',line:5.5,odds:1.9}]},{canonicalMarket:'CORNERS_OVER_UNDER',period:'FULL_TIME',selections:[{canonicalOutcome:'UNDER',line:10.5,odds:1.8}]});
+ const statsCalc="makeFootballRows(engine,fg,fh,ts,fn,fo)";
+ assert.ok(run(statsCalc+".some(x=>x.key==='Tirs'&&x.odds===1.75&&x.score===100)"));
+ assert.ok(run(statsCalc+".some(x=>x.key==='Tirs cadrés'&&x.name==='A'&&x.odds===1.9)"));
+ assert.ok(run(statsCalc+".some(x=>x.key==='Corners'&&x.odds===1.8&&x.score===100)"));
+ assert.ok(run(calc+".every(x=>!['Tirs','Tirs cadrés','Corners'].includes(x.key))"));
+ context.fo.games.now.kickoff='2026-12-30T21:00:00Z';assert.equal(run(calc+'.length'),0);
+
 }
 console.log('PASS classement, filtres, absents, détails, navigation NBA/EL/football, calendrier, reprise et moteur football.');
 })().catch(e=>{console.error(e);process.exit(1)});
