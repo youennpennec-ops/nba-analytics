@@ -2577,5 +2577,6 @@ if(!elMatchId){const p=new URLSearchParams(location.search).get("elPage");if(["r
 if(elMatchId){document.getElementById("elHeading").textContent="EuroLeague";document.getElementById("elEyebrow").textContent="EUROLEAGUE / MATCH";elPanel.classList.add("el-detail-mode");switchLeague(true);for(const id of ["elCalendarTitle","elCalendar","elRankingTitle","elRanking"])document.getElementById(id).hidden=true;const back=document.createElement("a");const u=new URL(location.href);u.searchParams.delete("elMatch");back.href=u.href;back.textContent="← Retour aux rencontres";back.style.color="#22d3ee";elPanel.prepend(back);elNBA.onclick=()=>{location.href=u.href};elRefresh();}
 </script>
 
+<script>if(["ranking","detail"].includes(new URLSearchParams(location.search).get("youpi"))){const s=document.createElement("script");s.src="data/sports/ranking-bridge.js";document.head.append(s)}</script>
 </body>
 </html>
