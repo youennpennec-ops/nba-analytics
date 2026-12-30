@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-30T15:57:44.769517+01:00",
+  "updated_at": "2026-12-30T17:36:26.416763+01:00",
   "teams": [
     {
       "id": "1",
@@ -175,6 +175,17 @@
       "name": "Dallas Mavericks",
       "players": [
         {
+          "id": "5041939",
+          "name": "Cooper Flagg",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-30T15:16Z",
+          "injury": "Arm",
+          "side": "Right",
+          "return_date": "2027-01-01",
+          "comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
+          "details": "Per NBA.com, Flagg became the youngest player in NBA history to record a 35-plus point triple-double without committing a turnover. The sensational sophomore continues to rewrite the history books, and he's now recorded both of his career triple-doubles over the last six contests. During that same span, Flagg is averaging 35.8 points, 8.8 rebounds, 11.3 assists, 1.7 steals, 1.8 blocks and 2.2 threes in 37.5 minutes per game."
+        },
+        {
           "id": "5106040",
           "name": "Tobi Lawal",
           "status": "Out",
@@ -285,6 +296,17 @@
       "id": "8",
       "name": "Detroit Pistons",
       "players": [
+        {
+          "id": "5037878",
+          "name": "Ugonna Onyenso",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-30T15:38Z",
+          "injury": "Knee",
+          "side": null,
+          "return_date": "2026-12-31",
+          "comment": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+          "details": "The No. 53 overall pick in the 2026 NBA Draft, Onyenso appears poised to see run in the G League after putting pen to paper on a two-way deal. He'll likely face an uphill battle to carve out a role in the rotation, so Detroit will presumably allow him to continue his development with Motor City."
+        },
         {
           "id": "4397882",
           "name": "Tolu Smith",
@@ -522,8 +544,8 @@
         {
           "id": "4594326",
           "name": "Kris Murray",
-          "status": "Out",
-          "updated_at": "2026-12-30T00:14Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-30T15:04Z",
           "injury": "Back",
           "side": null,
           "return_date": "2027-01-03",
@@ -864,6 +886,17 @@
       "name": "Orlando Magic",
       "players": [
         {
+          "id": "5214637",
+          "name": "Noah Penda",
+          "status": "Out",
+          "updated_at": "2026-12-30T15:26Z",
+          "injury": "Hamstring",
+          "side": "Right",
+          "return_date": "2027-01-12",
+          "comment": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday.",
+          "details": "Penda practiced with the G League team Tuesday after making progress in his recovery from a partial hamstring tear that has sidelined him throughout the regular season. He has been assessed week-to-week, but his return appears to be near if he can continue to increase his workloads in the coming days. Still, he'll likely be available only for limited minutes once he's healthy."
+        },
+        {
           "id": "4065654",
           "name": "Jonathan Isaac",
           "status": "Out",
@@ -906,17 +939,6 @@
           "return_date": "2027-10-01",
           "comment": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",
           "details": "Bitadze exited Saturday's 99-91 loss to the Hawks. He underwent an MRI on Sunday, revealing a ruptured left pectoral tendon. With Franz Wagner (ankle) and Paolo Banchero (ankle) both sidelined, Bitadze had started Orlando's previous 10 games. However, now that he is done for the remainder of the season, Nikola Vucevic and Tristan da Silva should be more involved, at least until Wagner and Banchero are cleared to get back on the floor. The Magic will presumably provide an update on Bitadze's condition at some point, though it's unclear if he will be ready to play come the start of the 2027-28 campaign."
-        },
-        {
-          "id": "5214637",
-          "name": "Noah Penda",
-          "status": "Out",
-          "updated_at": "2026-12-15T22:37Z",
-          "injury": "Hamstring",
-          "side": "Right",
-          "return_date": "2027-01-12",
-          "comment": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
-          "details": "Penda continues to work his way back from a partially torn right hamstring. He's yet to play in 2026-27, and the 2025 second-round pick should still be considered week-to-week until Orlando provides an update on his recovery progress."
         },
         {
           "id": "5107251",
@@ -1002,6 +1024,17 @@
       "id": "22",
       "name": "Portland Trail Blazers",
       "players": [
+        {
+          "id": "4706557",
+          "name": "Chris Youngblood",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-30T16:26Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2026-12-31",
+          "comment": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
+          "details": "Youngblood returned from an 11-game absence due to a right heel bone bruise and saw eight minutes in the absence of Damian Lillard (calf). Youngblood isn't guaranteed meaningful playing time moving forward, especially once Lillard returns."
+        },
         {
           "id": "4578893",
           "name": "Vit Krejci",
@@ -1230,6 +1263,17 @@
       "id": "27",
       "name": "Washington Wizards",
       "players": [
+        {
+          "id": "5105841",
+          "name": "Felix Okpara",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-30T16:00Z",
+          "injury": "Foot",
+          "side": "Right",
+          "return_date": "2026-12-30",
+          "comment": "Okpara (illness) is available for Friday's game against Toronto.",
+          "details": "Okpara will shed his questionable tag due to an illness and suit up Friday. However, the two-way player isn't guaranteed to see the floor."
+        },
         {
           "id": "5174563",
           "name": "Kyshawn George",

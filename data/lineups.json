@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-30T15:57:50.783668+01:00",
+  "updated_at": "2026-12-30T17:36:30.657915+01:00",
   "teams": [
     {
       "id": "10",
@@ -2224,8 +2224,8 @@
             "name": "Felix Okpara",
             "position": "C",
             "rank": 5,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-30T16:00Z"
           },
           {
             "id": "4997537",
@@ -3496,8 +3496,8 @@
             "name": "Ugonna Onyenso",
             "position": "C",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-30T15:38Z"
           },
           {
             "id": "5107818",
