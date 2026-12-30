@@ -9,17 +9,21 @@ function common(values,line,plus,binary,ranking){
  const sample=values.slice(0,10).filter(Number.isFinite),threshold=spotWinningThreshold(line,plus);
  return {score:ranking.score,extended:{hits:ranking.extended.hits,n:ranking.extended.n},threshold:binary?null:threshold,at:binary?null:{hits:sample.filter(v=>v===threshold).length,n:sample.length}};
 }
+function matchup(values,line,plus){
+ const measured=values.filter(Number.isFinite),n=measured.length;
+ return {n,hits:measured.filter(v=>plus?v>line:v<line).length,mean:n?measured.reduce((sum,v)=>sum+v,0)/n:null};
+}
 function nbaRows(){
  return uItems.filter(x=>Date.parse(x.g.date_utc)>Date.now()).map(x=>{
   const values=x.rows.map(r=>playerValue(r.player,x.key)),rank=spotMarginRanking(values,x.line,x.plus),a=availState(availNBA(x));
-  return {id:x.id,name:x.name,match:x.g.away.abbreviation+' – '+x.g.home.abbreviation,start:x.g.date_utc,time:time(x.g.date_utc),key:x.key,label:spotStats[x.key],line:x.line,plus:x.plus,odds:x.odds[0]??null,l5:uMeasure(x.rows.slice(0,5),x.key,x.line,x.plus),l10:uMeasure(x.rows.slice(0,10),x.key,x.line,x.plus),...common(values,x.line,x.plus,false,rank),status:a.kind,statusLabel:a.label,context:x.index.value,minutes:minuteSummary(minuteNBA(x)),role:spotFiveLabel(availNBA(x),spotNBAProjection(x.team.id,x.pid))};
+  return {id:x.id,name:x.name,match:x.g.away.abbreviation+' – '+x.g.home.abbreviation,start:x.g.date_utc,time:time(x.g.date_utc),key:x.key,label:spotStats[x.key],line:x.line,plus:x.plus,odds:x.odds[0]??null,l5:uMeasure(x.rows.slice(0,5),x.key,x.line,x.plus),l10:uMeasure(x.rows.slice(0,10),x.key,x.line,x.plus),...common(values,x.line,x.plus,false,rank),h2h:matchup(x.rows.filter(r=>x.opp?.id!=null&&String(r.opp)===String(x.opp.id)).map(r=>playerValue(r.player,x.key)),x.line,x.plus),status:a.kind,statusLabel:a.label,context:x.index.value,minutes:minuteSummary(minuteNBA(x)),role:spotFiveLabel(availNBA(x),spotNBAProjection(x.team.id,x.pid))};
  });
 }
 function elRows(){
  const d=elCrossData;if(!d)return [];
  return d.matches.filter(m=>Date.parse(m.time)>Date.now()).flatMap(m=>m.rows.map(r=>{
   const x={...r,match:m.match.join(' – '),time:m.time,contextAvailability:elContextAvailability(r,d)},plus=r.direction==='over',binary=elCrossBinary(r),values=r.l20_values?.length?r.l20_values:r.values,rank=spotMarginRanking(values,r.line,plus,binary),a=availState(availEL(x,d));
-  return {id:[m.time,x.match,r.player,r.market,r.line,r.direction].join('|'),name:r.player,match:x.match,start:m.time,time:time(m.time),key:elCrossKey[r.market]||r.market,label:elCrossLabels[r.market]||r.market,line:r.line,plus,binary,odds:r.odds,l5:elCrossMeasure(r,5,''),l10:elCrossMeasure(r,10,''),...common(r.values,r.line,plus,binary,rank),status:a.kind,statusLabel:a.label,context:elCrossIndex(x).value,minutes:minuteSummary(minuteEL(r)),role:spotFiveLabel(availEL(x,d))};
+  return {id:[m.time,x.match,r.player,r.market,r.line,r.direction].join('|'),name:r.player,match:x.match,start:m.time,time:time(m.time),key:elCrossKey[r.market]||r.market,label:elCrossLabels[r.market]||r.market,line:r.line,plus,binary,odds:r.odds,l5:elCrossMeasure(r,5,''),l10:elCrossMeasure(r,10,''),...common(r.values,r.line,plus,binary,rank),h2h:Array.isArray(r.h2h)?matchup(r.h2h,r.line,plus):null,status:a.kind,statusLabel:a.label,context:elCrossIndex(x).value,minutes:minuteSummary(minuteEL(r)),role:spotFiveLabel(availEL(x,d))};
  }));
 }
 const started=Date.now();
