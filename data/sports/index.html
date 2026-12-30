@@ -117,23 +117,23 @@ const channel='youpi-ranking-v1',fmtNumber=v=>Number.isFinite(v)?v.toLocaleStrin
 const fraction=v=>v?.n?v.hits+'/'+v.n:'—';
 const h2hFormat=v=>v?.n?fraction(v)+' · '+Math.round(100*v.hits/v.n)+' %':'—';
 const archiveLabel=v=>v?.source==='season-only'?'Saison seule':v?.source==='partial'?'Archive partielle':v?.source==='archive'?'Multi-saisons':null;
-const h2hDetail=v=>v?.n?h2hFormat(v)+' · Moy. '+fmtNumber(v.mean)+(v.n<3?' · Échantillon faible':''):v?'Aucun match documenté':'Non disponible';
+const h2hDetail=v=>v?.n?h2hFormat(v)+(Number.isFinite(v.mean)?' · Moy. '+fmtNumber(v.mean):'')+(v.n<3?' · Échantillon faible':''):v?'Aucun match documenté':'Non disponible';
 const fmtOdds=v=>Number.isFinite(v)?v.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2}):'—';
 const rankRate=v=>v?.n?100*v.hits/v.n:0;
 const rankLabels={nba:'NBA',el:'EuroLeague',football:'Football'};
-const rankMarket=r=>r.binary?(r.plus?'Oui':'Non')+' '+r.key:(r.threshold!==null&&Number.isFinite(r.threshold)&&Number.isFinite(r.line)&&r.line!==Math.floor(r.line)?r.threshold+(r.plus?'+':'−'):' '+(r.plus?'O ':'U ')+fmtNumber(r.line))+' '+r.key;
+const rankMarket=r=>r.marketText|| (r.binary?(r.plus?'Oui':'Non')+' '+r.key:(r.threshold!==null&&Number.isFinite(r.threshold)&&Number.isFinite(r.line)&&r.line!==Math.floor(r.line)?r.threshold+(r.plus?'+':'−'):' '+(r.plus?'O ':'U ')+fmtNumber(r.line))+' '+r.key);
 const rankOrder=(a,b)=> (b.score??-1)-(a.score??-1)||(b.extended?.n??0)-(a.extended?.n??0)||rankRate(b.l10)-rankRate(a.l10)||(b.l10?.n??0)-(a.l10?.n??0)||a.name.localeCompare(b.name,'fr')||a.line-b.line;
 function matchingRankRows(rows,opts){
- return rows.filter(r=>(opts.presence==='all'||r.status!=='out'&&r.status!=='archive')&&(!opts.direction||r.plus===(opts.direction==='over'))&&(!opts.key||r.key===opts.key)&&(!opts.search||(r.name+' '+r.match).toLocaleLowerCase('fr').includes(opts.search.toLocaleLowerCase('fr')))&&(!opts.odds||Number.isFinite(r.odds)&&r.odds>=opts.odds)&&(r.minN??r.l10?.n??0)>=opts.min&&rankRate(r.l10)>=opts.rate&&Number.isFinite(r.score)).sort(rankOrder);
+ return rows.filter(r=>(opts.presence==='all'||r.status!=='out'&&r.status!=='archive')&&(!opts.direction||(r.footballDirection?r.footballDirection===opts.direction:r.plus===(opts.direction==='over')))&&(!opts.key||r.key===opts.key)&&(!opts.search||(r.name+' '+r.match).toLocaleLowerCase('fr').includes(opts.search.toLocaleLowerCase('fr')))&&(!opts.odds||Number.isFinite(r.odds)&&r.odds>=opts.odds)&&(r.minN??r.l10?.n??0)>=opts.min&&rankRate(r.l10)>=opts.rate&&Number.isFinite(r.score)).sort(rankOrder);
 }
 function rankCell(row,cls,label,value,extraClass=''){const td=document.createElement('td');td.className=cls;const l=textNode('span','rank-label',label);td.append(l,textNode('span',extraClass,String(value)));row.append(td);return td}
 function rankDetail(r,tr){
  const td=document.createElement('td');td.colSpan=10;
  const grid=textNode('div','detail-grid','');
- for(const [label,value] of [['L5',fraction(r.l5)],['L10',fraction(r.l10)],['Historique élargi',fraction(r.extended)],['Face à l’adversaire',h2hDetail(r.h2h)],['Indice contextuel',r.context==null?'—':r.context+'/100'],['Temps de jeu',r.minutes||'—'],['Disponibilité',r.role||r.statusLabel||'—']]){
+ for(const [label,value] of (r.marketText?[['L5',fraction(r.l5)],['L10',fraction(r.l10)],['L20',fraction(r.extended)],['Face à l’adversaire',h2hDetail(r.h2h)],['Cote Betclic',fmtOdds(r.odds)],['Fréquence croisée',Math.round(r.score)+'%']]:[['L5',fraction(r.l5)],['L10',fraction(r.l10)],['Historique élargi',fraction(r.extended)],['Face à l’adversaire',h2hDetail(r.h2h)],['Indice contextuel',r.context==null?'—':r.context+'/100'],['Temps de jeu',r.minutes||'—'],['Disponibilité',r.role||r.statusLabel||'—']])){
   const item=textNode('div','',label);item.append(textNode('strong','',value));grid.append(item);
  }
- td.append(textNode('strong','',r.name+' · '+(r.binary?r.plus?'Oui':'Non':(r.plus?'Plus de ':'Moins de ')+fmtNumber(r.line))+' · '+r.label),grid);
+ td.append(textNode('strong','',r.name+' · '+(r.marketText||(r.binary?r.plus?'Oui':'Non':(r.plus?'Plus de ':'Moins de ')+fmtNumber(r.line))+' · '+r.label)),grid);
  if(r.statusLabel)td.append(textNode('p','notice',r.statusLabel));
  if(r.h2h?.games?.length){const list=textNode('div','h2h-games','');list.append(textNode('strong','','Confrontations · '+r.h2h.games.length+'/10 · '+(archiveLabel(r.h2h)||'Saison')));for(const g of r.h2h.games){const hit=r.plus?g.value>r.line:g.value<r.line;const item=textNode('div','h2h-game','');item.append(textNode('span','',new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',day:'2-digit',month:'2-digit',year:'2-digit'}).format(new Date(g.date))),textNode('strong',hit?'h2h-hit':'h2h-miss',fmtNumber(g.value)));list.append(item)}td.append(list)}
  if(r.footballDetail)td.append(textNode('p','notice',r.footballDetail));
@@ -147,9 +147,9 @@ function renderRanking(){
  const state=rankData[rankSport],football=rankSport==='football';const title=$('rankTitle');title.textContent='Classement global · '+rankLabels[rankSport];
  $('rankOriginal').href=APPS[rankSport].url;
  $('rankSource').textContent=(state.asOf?'Source : '+stamp(state.asOf)+' · ':'')+(state.state==='ready'?(window.youpiFixture?'Aperçu archivé':'Données disponibles ('+state.rows.length+' lignes)'):state.state==='loading'?'Chargement du moteur…':state.state==='error'?'Source indisponible':'En attente')+(state.date?' · Radar du '+state.date:'')+(state.warning?' · '+state.warning:'')+(rankSport==='nba'&&state.state==='ready'?(state.h2hCoverage?' · Archives H2H : '+state.h2hCoverage.players+'/'+(state.h2hCoverage.total??'—')+' joueurs'+(state.h2hCoverage.partial?' ('+state.h2hCoverage.partial+' partiel(s))':''):' · Archive multi-saisons indisponible'):'');
- $('rankNote').textContent=football?'Football : fréquence minimale des deux échantillons L10 du moteur CrossEngine, sans score basket ni cote fournie. L10 affiche l’échantillon à la fréquence la plus faible ; les détails donnent les deux. Face adversaire : jusqu’à 10 confrontations documentées de la même compétition ; moins de 3 = échantillon faible. Fréquences descriptives, non prédictives.':'Tri : marge et régularité du radar (L10 et jusqu’à L20), tous terrains. Pile au seuil = part de matchs L10 exactement au seuil gagnant. Face adversaire : NBA jusqu’à 10 confrontations en saison régulière, toutes saisons ESPN disponibles ; les lignes « Saison seule » attendent l’archive. EuroLeague : historique du radar. Moins de 3 matchs = échantillon faible. Fréquences historiques non prédictives ; présence non confirmée ≠ absence.';
+ $('rankNote').textContent=football?'Football : marchés Betclic exacts à temps réglementaire. Fréquence = minimum des deux L10 ; détail des deux équipes, L5/L20 et domicile/extérieur. Cotes de plus de 24 h signalées, à actualiser ; historiques descriptifs, non prédictifs.':'Tri : marge et régularité du radar (L10 et jusqu’à L20), tous terrains. Pile au seuil = part de matchs L10 exactement au seuil gagnant. Face adversaire : NBA jusqu’à 10 confrontations en saison régulière, toutes saisons ESPN disponibles ; les lignes « Saison seule » attendent l’archive. EuroLeague : historique du radar. Moins de 3 matchs = échantillon faible. Fréquences historiques non prédictives ; présence non confirmée ≠ absence.';
  $('rankH2HHead').textContent=rankSport==='nba'?'Face adversaire (10 max.)':'Face adversaire';$('rankScoreHead').textContent=football?'Fréquence':'Score';$('rankExtendedHead').textContent=football?'Historique L20':'Historique élargi';
- const opts={presence:$('rankPresence').value,direction:football?'over':$('rankDirection').value,key:$('rankStat').value,search:$('rankSearch').value.trim(),odds:football?0:Number($('rankOdds').value),min:Number($('rankMin').value),rate:Number($('rankRate').value)};
+ const opts={presence:$('rankPresence').value,direction:$('rankDirection').value,key:$('rankStat').value,search:$('rankSearch').value.trim(),odds:Number($('rankOdds').value),min:Number($('rankMin').value),rate:Number($('rankRate').value)};
  const rows=matchingRankRows(state.rows,opts);$('rankCount').textContent=rows.length+' profil(s) · '+(football?'fréquence croisée':'score décroissant')+' · '+opts.rate+' % minimum';
  const body=$('rankingBody');body.replaceChildren();
  if(!rows.length){let tr=document.createElement('tr'),td=textNode('td','rank-empty',state.state==='loading'?'Calcul et chargement des profils…':state.state==='error'?'Données indisponibles. Actualise les sources puis réessaie.':'Aucun profil pour les filtres choisis.');td.colSpan=10;tr.append(td);body.append(tr)}
@@ -161,11 +161,11 @@ function renderRanking(){
   if(!football)player.append(textNode('span','rank-status '+r.status,r.statusLabel||'Présence non confirmée'));
   tr.append(player);
   rankCell(tr,'time-cell','Heure',r.time);rankCell(tr,'market-cell','Marché',rankMarket(r),'rank-market');
-  rankCell(tr,'odd-cell','Cote',fmtOdds(r.odds),'rank-odd');
+  const odd=rankCell(tr,'odd-cell','Cote',fmtOdds(r.odds),'rank-odd');if(football&&r.oddsStale)odd.append(textNode('span','h2h-small','À actualiser'));
   rankCell(tr,'freq-cell','L10',fraction(r.l10));
   rankCell(tr,'extended-cell',football?'Historique L20':'Historique',fraction(r.extended));
   const h=rankCell(tr,'h2h-cell','Face adversaire',h2hFormat(r.h2h),'h2h-value');
-  if(r.h2h?.n){h.append(textNode('span','h2h-meta','Moy. '+fmtNumber(r.h2h.mean)));if(r.h2h.n<3)h.append(textNode('span','h2h-small','Échant. faible'))}
+  if(r.h2h?.n){if(Number.isFinite(r.h2h.mean))h.append(textNode('span','h2h-meta','Moy. '+fmtNumber(r.h2h.mean)));if(r.h2h.n<3)h.append(textNode('span','h2h-small','Échant. faible'))}
   else h.append(textNode('span','h2h-meta',r.h2h?'Aucun match':'Non disponible'));
   const scope=archiveLabel(r.h2h);if(scope)h.append(textNode('span','h2h-meta',scope));
   const pct=r.at?.n?Math.round(100*r.at.hits/r.at.n):null;rankCell(tr,'threshold-cell','Pile au seuil',pct===null?'—':pct+' %',pct===0?'at-zero':pct>=40?'at-high':'');
@@ -181,22 +181,45 @@ function rankOptions(){
  for(const [key,label] of keys){let option=textNode('option','',key+' · '+label);option.value=key;select.append(option)}select.value=keys.some(([k])=>k===was)?was:'';
 }
 function rankingSelect(sport){
- rankSport=sport;rankLimit=30;expandedId=null;$('rankStat').value='';$('rankOdds').disabled=sport==='football';$('rankDirection').disabled=sport==='football';$('rankPresence').disabled=sport==='football';
+ if(rankSport!==sport){$('rankDirection').value=sport==='football'?'':'over';$('rankOdds').value=sport==='football'?'1.50':''}rankSport=sport;rankLimit=30;expandedId=null;$('rankStat').value='';$('rankOdds').disabled=false;$('rankDirection').disabled=false;$('rankPresence').disabled=sport==='football';
  document.querySelectorAll('[data-rank-sport]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.rankSport===sport)));
  rankOptions();renderRanking();if(sport==='football'&&rankData.football.state==='idle')loadFootballRank();
 }
 const leagueAliasRank={ucl:'l_0bfbkO',uel:'l_38d9HA',uecl:'l_2WZ2tt',fr1:'l_3FJFUl',fr2:'l_0275VP',en1:'l_4WFCIZ',en2:'l_4DWyTT',de1:'l_1Isor4',de2:'l_3hvsne',it1:'l_0ALvwF',it2:'l_0jy5yE',es1:'l_0ErfuF',es2:'l_3kyHLd',nl1:'l_4H43wr',pt1:'l_4QexZg',be1:'l_2L6d1F',at1:'l_3zsMpo',tr1:'l_0S1uaf',ch1:'l_4d6Bwl',gr1:'l_3xwVF2',sc1:'l_1LMdEO',dk1:'l_49Zmno',cz1:'l_0F4I4F',hr1:'l_2tFk9k',rs1:'l_2xBPKk'};
 const canonicalRank=c=>leagueAliasRank[c]||c;
-function makeFootballRows(engine,games,history,stats,now){
- const select=(g,side,opts)=>{const id=g[side].id,seen=new Set(),cutoff=Math.min(Date.parse(g.kickoff),now);return history.games.filter(m=>{if(!m?.id||seen.has(m.id)||m.id===g.id||m.status!=='finished'||!(Date.parse(m.kickoff)<cutoff)||m.home?.id!==id&&m.away?.id!==id||canonicalRank(m.competition)!==canonicalRank(opts.competition)||!/^\d+\s*-\s*\d+$/.test(m.score||''))return false;seen.add(m.id);return true}).sort((a,b)=>Date.parse(b.kickoff)-Date.parse(a.kickoff)).slice(0,Number(opts.period))};
- const result=[];
- for(const g of games.filter(g=>g.status==='not_started'&&Date.parse(g.kickoff)>=now&&dayOf(g.kickoff)===dayOf(now))){
-  const seenH2H=new Set(),h2hGames=history.games.filter(m=>{if(!m?.id||seenH2H.has(m.id)||m.id===g.id||m.status!=='finished'||!(Date.parse(m.kickoff)<Math.min(now,Date.parse(g.kickoff)))||canonicalRank(m.competition)!==canonicalRank(g.competition)||!((m.home?.id===g.home.id&&m.away?.id===g.away.id)||(m.home?.id===g.away.id&&m.away?.id===g.home.id)))return false;seenH2H.add(m.id);return true}).sort((a,b)=>Date.parse(b.kickoff)-Date.parse(a.kickoff)).slice(0,10);
-  const matchup=r=>{const values=h2hGames.map(m=>{const pair=engine.pair(m,r.key,stats);if(r.side==='total')return pair.every(Number.isFinite)?pair[0]+pair[1]:null;return pair[m.home.id===g[r.side].id?0:1]});const a=engine.summarize(values,r.threshold);return {n:a.n,hits:a.k,mean:a.mean}};
-  const key=r=>[r.key,r.side,r.threshold].join('|'),compute=period=>engine.analyze(g,g.competition,{period:String(period),venue:'all'},select,stats);
-  const l5=new Map(compute(5).map(r=>[key(r),r])),l20=new Map(compute(20).map(r=>[key(r),r]));
-  const weakest=r=>{if(!r?.a?.n||!r?.b?.n)return {hits:0,n:0};const n=Math.min(r.a.n,r.b.n),x=r.a.p<=r.b.p?r.a:r.b;return {hits:x.k,n:x.n,minN:n}};
-  for(const r of compute(10)){if(r.strength===null||r.minN<5)continue;const e=weakest(l20.get(key(r))),a=weakest(r);result.push({id:g.id+'|'+key(r),matchId:g.id,name:r.side==='total'?g.home.name+' – '+g.away.name:g[r.side].name,match:g.home.name+' – '+g.away.name+' · '+(r.side==='total'?'Total match':r.side==='home'?'Domicile':'Extérieur'),start:g.kickoff,time:fmtTime.format(new Date(g.kickoff)),key:r.label,label:r.label,line:r.threshold,threshold:Math.floor(r.threshold)+1,plus:true,odds:null,l5:weakest(l5.get(key(r))),l10:a,extended:e,h2h:matchup(r),score:r.strength,at:null,status:'pending',statusLabel:'Composition non intégrée',context:null,minN:r.minN,footballDetail:'L10 : '+r.a.k+'/'+r.a.n+' d’un côté et '+r.b.k+'/'+r.b.n+' de l’autre · fréquence minimale '+Math.round(r.strength)+' %. Aucune cote incluse par ce moteur.'})}
+// Football: evaluate only exact Betclic full-time selections, never infer a price.
+const footballNumericMarkets={OVER_UNDER:['goals','Buts','total'],HOME_OVER_UNDER:['goals','Buts','home'],AWAY_OVER_UNDER:['goals','Buts','away'],SHOTS_OVER_UNDER:['total_shots','Tirs','total'],HOME_SHOTS_OVER_UNDER:['total_shots','Tirs','home'],AWAY_SHOTS_OVER_UNDER:['total_shots','Tirs','away'],SHOTS_ON_TARGET_OVER_UNDER:['ShotsOnTarget','Tirs cadrés','total'],HOME_SHOTS_ON_TARGET_OVER_UNDER:['ShotsOnTarget','Tirs cadrés','home'],AWAY_SHOTS_ON_TARGET_OVER_UNDER:['ShotsOnTarget','Tirs cadrés','away'],CORNERS_OVER_UNDER:['corners','Corners','total'],HOME_CORNERS_OVER_UNDER:['corners','Corners','home'],AWAY_CORNERS_OVER_UNDER:['corners','Corners','away']};
+function footballSelection(m,s){
+ const market=m.canonicalMarket,outcome=s.canonicalOutcome,line=s.line;
+ if(m.period!=='FULL_TIME'||typeof s.odds!=='number'||!Number.isFinite(s.odds)||s.odds<=1)return null;
+ const n=footballNumericMarkets[market];
+ if(n){if(!['OVER','UNDER'].includes(outcome)||typeof line!=='number'||!Number.isFinite(line)||line<0||line%1!==.5)return null;return {metric:n[0],label:n[1],side:n[2],line,plus:outcome==='OVER',direction:outcome.toLowerCase(),text:(outcome==='OVER'?'Plus de ':'Moins de ')+fmtNumber(line)+' '+n[1].toLowerCase()}}
+ if(line!==null)return null;
+ const choices={MATCH_RESULT:{HOME:'Victoire domicile',DRAW:'Match nul',AWAY:'Victoire extérieur'},DOUBLE_CHANCE:{HOME_DRAW:'1X · Domicile ou nul',HOME_AWAY:'12 · Pas de nul',DRAW_AWAY:'X2 · Extérieur ou nul'},BOTH_TEAMS_TO_SCORE:{YES:'Les deux marquent · Oui',NO:'Les deux marquent · Non'}};
+ if(!Object.hasOwn(choices[market]??{},outcome))return null;
+ return {metric:'goals',label:market==='MATCH_RESULT'?'Résultat':market==='DOUBLE_CHANCE'?'Double chance':'Les deux marquent',side:'total',line:null,plus:true,direction:'other',text:choices[market][outcome],event:market,outcome};
+}
+function makeFootballRows(engine,games,history,stats,now,odds){
+ const result=[];if(odds?.bookmaker!=='Betclic'||!odds.games)return result;
+ const historyByTeam=new Map();for(const m of history.games){if(!m?.id||m.status!=='finished'||!m.home?.id||!m.away?.id||!/^[0-9]+\s*-\s*[0-9]+$/.test(m.score||'')||!Number.isFinite(Date.parse(m.kickoff)))continue;for(const id of [m.home.id,m.away.id]){if(!historyByTeam.has(id))historyByTeam.set(id,[]);historyByTeam.get(id).push(m)}}
+ for(const a of historyByTeam.values())a.sort((x,y)=>Date.parse(y.kickoff)-Date.parse(x.kickoff));
+ for(const g of games.filter(g=>g.status==='not_started'&&Date.parse(g.kickoff)>now&&dayOf(g.kickoff)===dayOf(now))){
+  const offer=odds.games[g.id],kickoff=Date.parse(g.kickoff),captured=Date.parse(offer?.capturedAt);
+  if(!offer||Date.parse(offer.kickoff)!==kickoff||!Number.isFinite(captured)||captured>now||captured>=kickoff||!Array.isArray(offer.markets))continue;
+  const stale=now-captured>86400000;
+  const select=(side,venue=false,opponent=false)=>{const id=g[side].id,other=g[side==='home'?'away':'home'].id,seen=new Set();return (historyByTeam.get(id)||[]).filter(m=>{if(seen.has(m.id)||m.id===g.id||Date.parse(m.kickoff)>=Math.min(now,kickoff)||canonicalRank(m.competition)!==canonicalRank(g.competition)||venue&&m[side].id!==id||opponent&&m.home.id!==other&&m.away.id!==other)return false;seen.add(m.id);return true}).slice(0,20)};
+  const samples=[select('home'),select('away')],venue=[select('home',true),select('away',true)],h2h=select('home',false,true).slice(0,10);
+  const seen=new Map(),conflicts=new Set();for(const m of offer.markets)for(const s of m.selections||[]){const d=footballSelection(m,s);if(!d)continue;const key=[m.canonicalMarket,s.canonicalOutcome,s.line].join('|');if(seen.has(key)&&seen.get(key).odds!==s.odds){conflicts.add(key);continue}seen.set(key,{...d,odds:s.odds})}
+  for(const [key,d] of seen){if(conflicts.has(key))continue;
+   const evaluate=(m,side)=>{const p=engine.pair(m,d.metric,stats);if(!p.every(Number.isFinite))return null;const own=m.home.id===g[side].id?p:[p[1],p[0]],v=side==='home'?own:[own[1],own[0]],a=v[0],b=v[1];if(!d.event){const raw=d.side==='home'?a:d.side==='away'?b:a+b;return {value:raw,hit:d.plus?raw>d.line:raw<d.line}}const result=a>b?'HOME':a<b?'AWAY':'DRAW';let hit=d.event==='MATCH_RESULT'?result===d.outcome:d.event==='DOUBLE_CHANCE'?d.outcome.split('_').includes(result):d.outcome==='YES'?a>0&&b>0:!(a>0&&b>0);return {value:hit?1:0,hit}};
+   const summarize=(ms,side,n)=>{const v=ms.slice(0,n).map(m=>evaluate(m,side)).filter(Boolean);return {n:v.length,hits:v.filter(x=>x.hit).length,mean:v.length?v.reduce((s,x)=>s+x.value,0)/v.length:null,at:d.event?null:v.filter(x=>x.value===(d.plus?Math.floor(d.line)+1:Math.floor(d.line))).length}};
+   const pair=(ss,n)=>['home','away'].map((side,i)=>summarize(ss[i],side,n));
+   const weakest=([a,b])=>{if(!a.n||!b.n)return {hits:0,n:0};return a.hits/a.n<=b.hits/b.n?a:b};
+   const l5=pair(samples,5),l10=pair(samples,10),l20=pair(samples,20),vl10=pair(venue,10),w=weakest(l10),minN=Math.min(...l10.map(x=>x.n));if(minN<5)continue;
+   const direct=summarize(h2h,'home',10);if(d.event)direct.mean=null;
+   const f=x=>x.hits+'/'+x.n,detail=(a)=>a.map(f).join(' / ');
+   result.push({id:g.id+'|'+key,matchId:g.id,name:d.side==='total'?g.home.name+' – '+g.away.name:g[d.side].name,match:g.home.name+' – '+g.away.name+' · '+(d.side==='total'?'Match':d.side==='home'?'Domicile':'Extérieur'),start:g.kickoff,time:fmtTime.format(new Date(g.kickoff)),key:d.label,label:d.label,line:d.line,threshold:d.line===null?null:Math.floor(d.line)+1,plus:d.plus,footballDirection:d.direction,marketText:d.text,odds:d.odds,oddsCaptured:offer.capturedAt,oddsStale:stale,l5:weakest(l5),l10:w,extended:weakest(l20),h2h:direct,score:100*w.hits/w.n,at:w.at===null?null:{hits:w.at,n:w.n},status:'pending',statusLabel:'Composition non vérifiée',context:null,minN,footballDetail:'Domicile / extérieur · L5 : '+detail(l5)+' · L10 : '+detail(l10)+' · L20 : '+detail(l20)+' · L10 lieux respectifs : '+detail(vl10)+' · Betclic : '+stamp(offer.capturedAt)+(stale?' · Cote ancienne, à actualiser.':' · Cote enregistrée, susceptible d’évoluer.')});
+  }
  }
  return result;
 }
@@ -205,10 +228,10 @@ async function loadFootballRank(){
  try{
   const get=async path=>{const r=await fetch(SOCCER+path,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
   const engine=()=>window.CrossEngine?Promise.resolve():new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=SOCCER+'js/cross-engine.js?v=2.1.0';s.onload=resolve;s.onerror=reject;document.head.append(s)});
-  const [g,h,t]=await Promise.all([get('data/games.json'),get('data/history.json'),get('data/team_stats.json'),engine()]);
+  const [g,h,t,o]=await Promise.all([get('data/games.json'),get('data/history.json'),get('data/team_stats.json'),get('data/betclic_display.json'),engine()]);
   if(!Array.isArray(g.games)||!Array.isArray(h.games)||!t.matches||!window.CrossEngine)throw Error('Données incomplètes');
-  rankData.football={state:'ready',rows:makeFootballRows(window.CrossEngine,g.games,h,t,Date.now()),asOf:h.updated_at??null};
- }catch(e){rankData.football={state:'error',rows:[],warning:'Calendrier, historique ou statistiques indisponibles.'}}finally{footballBusy=false;if(rankSport==='football'){rankOptions();renderRanking()}}
+  const rows=makeFootballRows(window.CrossEngine,g.games,h,t,Date.now(),o);rankData.football={state:'ready',rows,asOf:o.updated_at??null,warning:rows.length?(rows.some(r=>r.oddsStale)?'Betclic : certaines cotes sont à actualiser.':'Betclic : cotes enregistrées'):'Aucun marché Betclic exact disponible pour les matchs à venir.'};
+ }catch(e){rankData.football={state:'error',rows:[],warning:'Calendrier, historique, statistiques ou cotes Betclic indisponibles.'}}finally{footballBusy=false;if(rankSport==='football'){rankOptions();renderRanking()}}
 }
 function rankRefresh(){if(window.youpiFixture)return;if($('basketEngine').contentWindow)$('basketEngine').contentWindow.postMessage({channel,type:'refresh'},new URL(NBA).origin);if(rankSport==='football')loadFootballRank()}
 function rankingInit(){
