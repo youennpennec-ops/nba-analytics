@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-30T02:40:55.886435+01:00",
+  "updated_at": "2026-12-30T07:19:57.626953+01:00",
   "teams": [
     {
       "id": "1",
@@ -410,13 +410,13 @@
         {
           "id": "4433192",
           "name": "Tari Eason",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-29T20:34Z",
+          "status": "Out",
+          "updated_at": "2026-12-30T02:10Z",
           "injury": "Thigh",
-          "side": null,
-          "return_date": "2026-12-29",
-          "comment": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
-          "details": "Eason is a late addition to the injury report for the first part of this back-to-back set. If he misses his first contest of the season, Marcus Smart and Reed Sheppard would both be asked to step up for the Rockets on Tuesday."
+          "side": "Left",
+          "return_date": "2026-12-30",
+          "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
+          "details": "Eason will miss his first game of the season due to a left thigh issue, and his next opportunity to play will come Wednesday against Golden State. With the 25-year-old forward unavailable, Bogdan Bogdanovic, Marcus Smart and Jae'Sean Tate are candidates for increased burn."
         }
       ]
     },
@@ -502,17 +502,6 @@
       "id": "13",
       "name": "Los Angeles Lakers",
       "players": [
-        {
-          "id": "3945274",
-          "name": "Luka Doncic",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-29T01:19Z",
-          "injury": "Quadriceps",
-          "side": "Right",
-          "return_date": "2026-12-29",
-          "comment": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
-          "details": "Doncic has missed the last two games due to a right quad contusion, and he's in danger of missing a third straight outing on Tuesday because of the injury. If he's unable to suit up, his next chance to do so will arrive Thursday in New Orleans."
-        },
         {
           "id": "5113969",
           "name": "Cameron Carr",
@@ -616,13 +605,24 @@
         {
           "id": "4591725",
           "name": "Ryan Rollins",
-          "status": "Out",
-          "updated_at": "2026-12-29T18:08Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-30T03:46Z",
           "injury": "Back",
           "side": null,
           "return_date": "2026-12-31",
           "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
           "details": "Rollins' next chance to play comes Thursday in Atlanta. Kasparas Jakucionis should play a much larger role in the Bucks' backcourt Tuesday."
+        },
+        {
+          "id": "3134907",
+          "name": "Kyle Kuzma",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-30T03:46Z",
+          "injury": "Abdomen",
+          "side": "Not Specified",
+          "return_date": "2026-12-31",
+          "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
+          "details": "Kuzma is out for the third time in Milwaukee's past four contests. His next chance to play comes Thursday in Atlanta. The likes of Pete Nance, Ousmane Dieng and AJ Green should soak up more playing time for the Bucks on Tuesday."
         },
         {
           "id": "4432848",
@@ -634,17 +634,6 @@
           "return_date": "2027-01-05",
           "comment": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder.",
           "details": "Jaquez hasn't played since Dec. 12 due to left ankle synovitis and remains without a clear timetable to return. The 25-year-old swingman can be considered week-to-week until the Bucks offer an update on his progress."
-        },
-        {
-          "id": "3134907",
-          "name": "Kyle Kuzma",
-          "status": "Out",
-          "updated_at": "2026-12-28T20:49Z",
-          "injury": "Abdomen",
-          "side": "Not Specified",
-          "return_date": "2026-12-31",
-          "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
-          "details": "Kuzma is out for the third time in Milwaukee's past four contests. His next chance to play comes Thursday in Atlanta. The likes of Pete Nance, Ousmane Dieng and AJ Green should soak up more playing time for the Bucks on Tuesday."
         },
         {
           "id": "3133628",
@@ -949,35 +938,13 @@
         {
           "id": "3917376",
           "name": "Jaylen Brown",
-          "status": "Out",
-          "updated_at": "2026-12-29T21:04Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-30T05:58Z",
           "injury": "Hamstring",
           "side": null,
           "return_date": "2026-12-30",
           "comment": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
           "details": "With Brown sidelined again due to left hamstring injury management, Philadelphia will be without one of its key forwards Tuesday. His absence should keep more wing and forward minutes available for Dominick Barlow and Dean Wade."
-        },
-        {
-          "id": "3059318",
-          "name": "Joel Embiid",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-29T01:14Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2026-12-29",
-          "comment": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.",
-          "details": "Embiid played 31 minutes during Sunday's win over the Clippers after sitting out the previous three contests due to a left ankle sprain and bone bruise. He has yet to play both games of a back-to-back this season, and with Tuesday's tilt in Sacramento representing the first leg of the Sixers' most recent set, Embiid is likely to sit out at least one of them."
-        },
-        {
-          "id": "1966",
-          "name": "LeBron James",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-29T01:08Z",
-          "injury": "Back",
-          "side": null,
-          "return_date": "2026-12-29",
-          "comment": "James (back) is listed as questionable for Tuesday's game against the Kings.",
-          "details": "James sat out Sunday's win over the Clippers due to his lingering back injury management. He's now questionable to suit up Tuesday, which is the first leg of a back-to-back set on the road for the 76ers. If he's ultimately ruled out again, Dean Wade and Jabari Walker could earn additional minutes."
         },
         {
           "id": "4871141",
@@ -1063,6 +1030,17 @@
       "id": "23",
       "name": "Sacramento Kings",
       "players": [
+        {
+          "id": "3137259",
+          "name": "Gabe Vincent",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-30T05:19Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2026-12-31",
+          "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports.",
+          "details": "Vincent limped back to the locker room immediately after sustaining the injury. His night ends after seven minutes of play, as the veteran recorded one assist and one steal off the bench. With the way Vincent reacted, it would be surprising to see him be able to suit up for Thursday's home tilt against the Nets. He should be considered doubtful until Sacramento provides an official update."
+        },
         {
           "id": "4395650",
           "name": "Leaky Black",
