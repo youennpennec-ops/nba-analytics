@@ -1,4 +1,4 @@
-name: YoupiStats - Validation Corners (sans publication)
+name: YoupiStats - Validation Corners et MyMatch (sans publication)
 on:
   push:
     branches: [feature/youpi-corners-statistics]
@@ -20,10 +20,12 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: node tests/sports-portal/test-football-responsive.cjs
       - run: node tests/sports-portal/test-corners-responsive.cjs
+      - run: node tests/sports-portal/test-mymatch-responsive.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: corners-PC-mobile
+          name: football-corners-mymatch-PC-mobile
           path: |
             corners-artifacts/
             football-artifacts/
+            mymatch-artifacts/
