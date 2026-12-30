@@ -181,7 +181,7 @@ function rankOptions(){
  for(const [key,label] of keys){let option=textNode('option','',key+' · '+label);option.value=key;select.append(option)}select.value=keys.some(([k])=>k===was)?was:'';
 }
 function rankingSelect(sport){
- if(rankSport!==sport){$('rankDirection').value=sport==='football'?'':'over';$('rankOdds').value=sport==='football'?'1.50':''}rankSport=sport;rankLimit=30;expandedId=null;$('rankStat').value='';$('rankOdds').disabled=false;$('rankDirection').disabled=false;$('rankPresence').disabled=sport==='football';
+ if(rankSport!==sport){$('rankDirection').value=sport==='football'?'':'over';$('rankOdds').value=''}rankSport=sport;rankLimit=30;expandedId=null;$('rankStat').value='';$('rankOdds').disabled=false;$('rankDirection').disabled=false;$('rankPresence').disabled=sport==='football';
  document.querySelectorAll('[data-rank-sport]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.rankSport===sport)));
  rankOptions();renderRanking();if(sport==='football'&&rankData.football.state==='idle')loadFootballRank();
 }
