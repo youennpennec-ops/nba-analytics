@@ -1,0 +1,53 @@
+name: YoupiStats - Validation Football (sans publication)
+on:
+  push:
+    branches: [feature/youpi-football-betclic]
+    paths:
+      - '.github/workflows/test_football_portal.yml'
+      - 'data/sports/index.html'
+      - 'tests/sports-portal/**'
+  pull_request:
+    paths:
+      - 'data/sports/index.html'
+      - 'tests/sports-portal/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node tests/sports-portal/test.cjs
+          node tests/sports-portal/test-bridge.cjs
+      - run: |
+          npm install --no-save --no-package-lock playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - run: node tests/sports-portal/test-football-responsive.cjs
+      - name: Vérifier les cotes publiques actualisées et le classement tirs
+        if: github.ref == 'refs/heads/feature/youpi-football-betclic' || github.head_ref == 'feature/youpi-football-betclic'
+        run: |
+          set -e
+          dir=/tmp/youpi-football-live
+          mkdir -p "$dir"
+          base=https://youennpennec-ops.github.io/soccer-analytics/
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
+            curl -fsSL --retry 2 "${base}data/betclic_display.json?check=$GITHUB_RUN_ID-$attempt" -o "$dir/betclic_display.json"
+            if node -e 'const o=require("/tmp/youpi-football-live/betclic_display.json"); if(Date.parse(o.updated_at)<Date.parse("2026-12-30T07:51:42Z"))process.exit(1)'; then break; fi
+            if [ "$attempt" = 10 ]; then echo "Public Betclic snapshot not updated"; exit 1; fi
+            sleep 15
+          done
+          for name in games history team_stats; do curl -fsSL --retry 2 "${base}data/$name.json?check=$GITHUB_RUN_ID" -o "$dir/$name.json"; done
+          curl -fsSL --retry 2 "${base}js/cross-engine.js" -o "$dir/cross-engine.js"
+          node tests/sports-portal/test-football-live.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: YoupiStats-Football-PC-mobile
+          path: football-artifacts/
+          if-no-files-found: warn
