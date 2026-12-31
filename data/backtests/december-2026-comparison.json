@@ -1,0 +1,55 @@
+{
+  "month": "2026-12",
+  "cutoff": "2026-12-25",
+  "status": "partial",
+  "source": "Prior conversation aggregate reports and confirmed NBA settlement",
+  "before": {
+    "through": "2026-12-17",
+    "tickets": 47,
+    "wins": 28,
+    "losses": 19,
+    "roiSample": 44,
+    "stakeBankrollPoints": 97.39,
+    "profitBankrollPoints": 10.52
+  },
+  "after": {
+    "periods": [
+      {
+        "from": "2026-12-25",
+        "to": "2026-12-28",
+        "tickets": 17,
+        "wins": 11,
+        "losses": 6,
+        "stake": 666.9,
+        "payout": 754.67,
+        "profit": 87.77
+      },
+      {
+        "from": "2026-12-30",
+        "to": "2026-12-31",
+        "sport": "NBA",
+        "tickets": 3,
+        "wins": 2,
+        "losses": 1,
+        "stake": 80.88,
+        "payout": 96.1,
+        "profit": 15.22
+      }
+    ],
+    "tickets": 20,
+    "wins": 13,
+    "losses": 7,
+    "stake": 747.78,
+    "payout": 850.77,
+    "profit": 102.99
+  },
+  "missing": [
+    "December 18–24",
+    "December 29",
+    "December 30 football and EuroLeague actual stakes",
+    "Individual historical ticket details",
+    "Melbourne–Wellington pending settlement"
+  ],
+  "siteExclusiveUseConfirmed": false,
+  "notes": "Site use reported as early as December 8; December 25 is proposed comparison boundary, not verified exclusive adoption. Exclude paper tests and non-sports tickets. Aggregates not individual ticket records."
+}
