@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-31T14:34:28.608053+01:00",
+  "updated_at": "2026-12-31T16:11:50.810922+01:00",
   "teams": [
     {
       "id": "1",
@@ -5038,8 +5038,8 @@
             "name": "Grant Williams",
             "position": "SF",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-31T15:05Z"
           },
           {
             "id": "3135045",
@@ -5112,8 +5112,8 @@
             "name": "Grant Williams",
             "position": "PF",
             "rank": 3,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Out",
+            "injury_updated_at": "2026-12-31T15:05Z"
           },
           {
             "id": "4602025",
@@ -5591,7 +5591,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T13:01Z"
+            "injury_updated_at": "2026-12-31T15:05Z"
           },
           {
             "id": "3135046",
