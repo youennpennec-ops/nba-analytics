@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-31T18:15:55.914058+01:00",
+  "updated_at": "2026-12-31T19:07:20.356421+01:00",
   "teams": [
     {
       "id": "1",
@@ -5591,7 +5591,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T17:08Z"
+            "injury_updated_at": "2026-12-31T18:03Z"
           },
           {
             "id": "3135046",

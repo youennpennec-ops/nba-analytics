@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-31T18:15:48.045024+01:00",
+  "updated_at": "2026-12-31T19:07:13.373444+01:00",
   "teams": [
     {
       "id": "1",
@@ -1277,12 +1277,12 @@
           "id": "4395724",
           "name": "Immanuel Quickley",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-31T04:00Z",
+          "updated_at": "2026-12-31T17:52Z",
           "injury": "Finger",
           "side": null,
           "return_date": "2027-01-01",
-          "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",
-          "details": "With Quickley unavailable, Jamal Shead will likely get the start and Malachi Smith could see a larger role in the rotation. For now, Quickley should be considered questionable for Friday's meeting with the Clippers."
+          "comment": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
+          "details": "Quickley went through an individual workout Thursday but is in danger of missing a second consecutive contest due to a sprained finger. Jamal Shead and Ja'Kobe Walter would be candidates for increased minutes if Quickley remains sidelined."
         },
         {
           "id": "4433134",
@@ -1427,17 +1427,6 @@
           "return_date": "2027-01-01",
           "comment": "George (groin) has been ruled out for Wednesday's game against Toronto.",
           "details": "George's injury is now being classified as a right groin strain rather than soreness. With Will Riley (migraine) also sidelined, Bilal Coulibaly and Khris Middleton should see expanded roles. George's next opportunity to return comes Friday against Brooklyn."
-        },
-        {
-          "id": "5105841",
-          "name": "Felix Okpara",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-30T16:00Z",
-          "injury": "Foot",
-          "side": "Right",
-          "return_date": "2026-12-30",
-          "comment": "Okpara (illness) is available for Friday's game against Toronto.",
-          "details": "Okpara will shed his questionable tag due to an illness and suit up Friday. However, the two-way player isn't guaranteed to see the floor."
         },
         {
           "id": "3102531",
