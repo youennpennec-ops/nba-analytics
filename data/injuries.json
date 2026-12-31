@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-31T16:11:44.366647+01:00",
+  "updated_at": "2026-12-31T18:10:25.002378+01:00",
   "teams": [
     {
       "id": "1",
@@ -102,6 +102,17 @@
       "name": "Charlotte Hornets",
       "players": [
         {
+          "id": "4066218",
+          "name": "Grant Williams",
+          "status": "Out",
+          "updated_at": "2026-12-31T15:06Z",
+          "injury": "Personal",
+          "side": null,
+          "return_date": "2027-01-02",
+          "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
+          "details": "Williams will miss his first game since Nov. 23 while attending to a personal matter. The veteran forward's absence leaves additional minutes available for guys like Sion James and Tidjane Salaun, and Williams' next chance to play will come Saturday against Cleveland."
+        },
+        {
           "id": "5061575",
           "name": "Kon Knueppel",
           "status": "Out",
@@ -129,6 +140,17 @@
       "id": "4",
       "name": "Chicago Bulls",
       "players": [
+        {
+          "id": "5105555",
+          "name": "Tobe Awaka",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T16:14Z",
+          "injury": "Shoulder",
+          "side": "Right",
+          "return_date": "2027-01-01",
+          "comment": "Awaka did not see the floor in Saturday's 115-106 loss to the Pistons.",
+          "details": "Awaka has appeared in just one game at the NBA level since Nov. 4, posting a career-high six points in Wednesday's win over Miami. He'll likely continue spending most of his time in the G League."
+        },
         {
           "id": "4397189",
           "name": "Jalen Smith",
@@ -175,26 +197,26 @@
       "name": "Dallas Mavericks",
       "players": [
         {
-          "id": "4683688",
-          "name": "Dereck Lively II",
-          "status": "Out",
-          "updated_at": "2026-12-30T17:41Z",
-          "injury": "Foot",
-          "side": "Right",
-          "return_date": "2027-01-01",
-          "comment": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday.",
-          "details": "Lively is inching closer to a return after undergoing right foot surgery last December. The big man will participate in practice and scrimmage with the G League club for the second time in the last four days. He'll be recalled after practice and can be considered doubtful for Friday's game at Houston until the Mavericks provide an update on his status."
-        },
-        {
           "id": "5041939",
           "name": "Cooper Flagg",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-30T15:16Z",
+          "updated_at": "2026-12-31T16:07Z",
           "injury": "Arm",
           "side": "Right",
           "return_date": "2027-01-01",
-          "comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
-          "details": "Per NBA.com, Flagg became the youngest player in NBA history to record a 35-plus point triple-double without committing a turnover. The sensational sophomore continues to rewrite the history books, and he's now recorded both of his career triple-doubles over the last six contests. During that same span, Flagg is averaging 35.8 points, 8.8 rebounds, 11.3 assists, 1.7 steals, 1.8 blocks and 2.2 threes in 37.5 minutes per game."
+          "comment": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein.",
+          "details": "Flagg injured his arm in the final quarter of Tuesday's win over Miami, finishing with a 39-point triple-double along with six combined steals-plus-blocks. The star forward's X-rays were negative, though he's still expected to miss some time. Flagg can be considered doubtful for Friday's game at Houston until Dallas offers an update on his status. His absence would open up additional minutes for guys like Naji Marshall, Walter Clayton, Zaccharie Risacher and Max Christie."
+        },
+        {
+          "id": "4683688",
+          "name": "Dereck Lively II",
+          "status": "Out",
+          "updated_at": "2026-12-31T15:43Z",
+          "injury": "Foot",
+          "side": "Right",
+          "return_date": "2027-01-01",
+          "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday.",
+          "details": "Lively was inactive for all of 2026 following surgery on his right foot in December of 2025, and he could finally bounce back after progressing in the final stages of his recovery. His participation in the G League squad's practice is a positive sign as he builds competitive shape. Even so, Lively's return to action might be gradual following such a long absence, so he'll try to make an all-around impact off the bench if he plays in upcoming games."
         },
         {
           "id": "5106040",
@@ -468,6 +490,17 @@
       "id": "11",
       "name": "Indiana Pacers",
       "players": [
+        {
+          "id": "2530530",
+          "name": "T.J. McConnell",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T15:09Z",
+          "injury": "Hamstring",
+          "side": "Left",
+          "return_date": "2026-12-31",
+          "comment": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.",
+          "details": "McConnell may be held out of Thursday's contest after suiting up in each of Indiana's last four games. If the veteran point guard is ruled out, Blake Wesley would likely see increased burn."
+        },
         {
           "id": "4396993",
           "name": "Tyrese Haliburton",
@@ -1279,6 +1312,28 @@
       "id": "26",
       "name": "Utah Jazz",
       "players": [
+        {
+          "id": "4590360",
+          "name": "Chucky Hepburn",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T16:39Z",
+          "injury": "Undisclosed",
+          "side": null,
+          "return_date": "2027-01-02",
+          "comment": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun.",
+          "details": "Jamarion Sharp is taking Hepburn's spot on the roster. Hepburn, previously a two-way player for Toronto, is looking to recover from a hamstring injury and find a home elsewhere this season."
+        },
+        {
+          "id": "4433618",
+          "name": "Harrison Ingram",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T16:25Z",
+          "injury": "Undisclosed",
+          "side": null,
+          "return_date": "2027-01-02",
+          "comment": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports.",
+          "details": "Ingram joined the Jazz for training camp and is being rewarded with a two-way deal ahead of the regular season. He'll likely spend most of his time with the club's G League affiliate, the Salt Lake City Stars."
+        },
         {
           "id": "4397077",
           "name": "Jaxson Hayes",
