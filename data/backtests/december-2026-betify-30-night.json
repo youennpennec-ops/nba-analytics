@@ -1,0 +1,43 @@
+{
+  "tickets": [
+    {
+      "id": "2750181448760750289",
+      "date": "2026-12-30",
+      "eventDate": "2026-12-31",
+      "sport": "NBA",
+      "selection": "Caleb Wilson 4+ REB",
+      "odds": 1.58,
+      "stake": 34.09,
+      "payout": 53.86,
+      "type": "single",
+      "result": "win",
+      "profit": 19.77
+    },
+    {
+      "id": "2750181448760750288",
+      "date": "2026-12-30",
+      "eventDate": "2026-12-31",
+      "sport": "NBA",
+      "selection": "Ace Bailey 14+ PTS",
+      "odds": 1.81,
+      "stake": 23.96,
+      "payout": 0,
+      "type": "single",
+      "result": "loss",
+      "profit": -23.96
+    },
+    {
+      "id": "2750181448760750286",
+      "date": "2026-12-30",
+      "eventDate": "2026-12-31",
+      "sport": "NBA",
+      "selection": "Baylor Scheierman 4+ REB",
+      "odds": 1.85,
+      "stake": 22.83,
+      "payout": 42.24,
+      "type": "single",
+      "result": "win",
+      "profit": 19.41
+    }
+  ]
+}
