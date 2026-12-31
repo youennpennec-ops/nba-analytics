@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-31T00:37:11.570295+01:00",
+  "updated_at": "2026-12-31T03:59:07.048052+01:00",
   "teams": [
     {
       "id": "10",
@@ -94,8 +94,8 @@
             "name": "Tari Eason",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T21:26Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-31T01:44Z"
           },
           {
             "id": "3202",
@@ -144,8 +144,8 @@
             "name": "Tari Eason",
             "position": "SF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T21:26Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-31T01:44Z"
           },
           {
             "id": "3037789",
@@ -202,16 +202,16 @@
             "name": "Tari Eason",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T21:26Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-31T01:44Z"
           },
           {
             "id": "4871144",
             "name": "Alperen Sengun",
             "position": "PF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T21:21Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3136777",
@@ -244,8 +244,8 @@
             "name": "Alperen Sengun",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T21:21Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "2991235",
@@ -299,12 +299,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4433192",
-          "name": "Tari Eason",
+          "id": "3037789",
+          "name": "Bogdan Bogdanovic",
           "position": "SF",
-          "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-30T21:26Z"
+          "rank": 3,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4432639",
@@ -319,8 +319,8 @@
           "name": "Alperen Sengun",
           "position": "C",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-30T21:21Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -367,7 +367,7 @@
             "position": "PG",
             "rank": 5,
             "status": "Out",
-            "injury_updated_at": "2026-12-29T22:34Z"
+            "injury_updated_at": "2026-12-31T01:18Z"
           },
           {
             "id": "4683730",
@@ -409,7 +409,7 @@
             "position": "SG",
             "rank": 4,
             "status": "Out",
-            "injury_updated_at": "2026-12-29T22:34Z"
+            "injury_updated_at": "2026-12-31T01:18Z"
           },
           {
             "id": "5211983",
@@ -1838,8 +1838,8 @@
             "name": "Jaxson Hayes",
             "position": "C",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T18:33Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-31T01:09Z"
           },
           {
             "id": "4277961",
@@ -1909,12 +1909,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4397077",
-          "name": "Jaxson Hayes",
+          "id": "4684793",
+          "name": "Kyle Filipowski",
           "position": "C",
-          "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-30T18:33Z"
+          "rank": 4,
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -3488,8 +3488,8 @@
             "name": "Tolu Smith",
             "position": "C",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-29T20:50Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "5037878",
@@ -3571,7 +3571,7 @@
             "position": "PG",
             "rank": 1,
             "status": "Out",
-            "injury_updated_at": "2026-12-30T00:36Z"
+            "injury_updated_at": "2026-12-31T01:26Z"
           },
           {
             "id": "4397040",
@@ -3602,8 +3602,8 @@
             "name": "Will Richard",
             "position": "PG",
             "rank": 5,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T00:48Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4433149",
@@ -3636,16 +3636,16 @@
             "name": "Gary Payton II",
             "position": "SG",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T20:34Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-30T23:49Z"
           },
           {
             "id": "4897262",
             "name": "Will Richard",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T00:48Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4997536",
@@ -3670,16 +3670,16 @@
             "name": "Will Richard",
             "position": "SF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T00:48Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "3134903",
             "name": "Gary Payton II",
             "position": "SF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-30T20:34Z"
+            "status": "Out",
+            "injury_updated_at": "2026-12-30T23:49Z"
           },
           {
             "id": "2990969",

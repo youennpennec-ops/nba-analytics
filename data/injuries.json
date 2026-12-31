@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-31T00:37:06.860708+01:00",
+  "updated_at": "2026-12-31T03:59:01.622237+01:00",
   "teams": [
     {
       "id": "1",
@@ -308,17 +308,6 @@
           "details": "The No. 53 overall pick in the 2026 NBA Draft, Onyenso appears poised to see run in the G League after putting pen to paper on a two-way deal. He'll likely face an uphill battle to carve out a role in the rotation, so Detroit will presumably allow him to continue his development with Motor City."
         },
         {
-          "id": "4397882",
-          "name": "Tolu Smith",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-29T20:50Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2026-12-30",
-          "comment": "Smith (knee) is questionable for Wednesday's game against the Pelicans.",
-          "details": "Smith has a chance to return Wednesday from a right knee sprain. His streaming appeal in fantasy leagues is largely contingent upon the status of Jalen Duren (hamstring), who's also questionable to play."
-        },
-        {
           "id": "3908845",
           "name": "John Collins",
           "status": "Out",
@@ -358,26 +347,26 @@
       "name": "Golden State Warriors",
       "players": [
         {
-          "id": "3134903",
-          "name": "Gary Payton II",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-30T20:34Z",
+          "id": "3975",
+          "name": "Stephen Curry",
+          "status": "Out",
+          "updated_at": "2026-12-31T01:26Z",
           "injury": "Knee",
-          "side": null,
-          "return_date": "2026-12-30",
-          "comment": "Payton (knee) is questionable for Wednesday's game against Houston.",
-          "details": "Payton is popping up on Golden State's gameday injury report due to left knee swelling, which bodes poorly for his chances of playing. The Warriors are shorthanded as it is, so each of Georges Niang and Brandon Williams could be forced into much bigger roles Wednesday."
+          "side": "Right",
+          "return_date": "2027-01-02",
+          "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
+          "details": "Curry will miss his second straight game Wednesday, but it sounds like there's a chance he could get back out there for Saturday's game, when Anthony Davis is expected to make his Warriors debut. In the meantime, Brandon Williams and Brandin Podziemski will continue to help pick up the slack in Curry's absence."
         },
         {
-          "id": "4897262",
-          "name": "Will Richard",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-30T00:48Z",
-          "injury": "Back",
+          "id": "3134903",
+          "name": "Gary Payton II",
+          "status": "Out",
+          "updated_at": "2026-12-30T23:49Z",
+          "injury": "Knee",
           "side": null,
-          "return_date": "2026-12-30",
-          "comment": "Richard (back) is listed as questionable for Wednesday's game against the Rockets.",
-          "details": "Richard exited Monday's loss to Phoenix due to left lower-back soreness, and he's now iffy to suit up at home versus Houston. If he is ultimately ruled out, Brandon Williams, Georges Niang and Gary Payton would all be candidates to see an uptick in minutes, especially with Stephen Curry (knee) sidelined."
+          "return_date": "2027-01-02",
+          "comment": "Payton (knee) is out for Wednesday's game against the Rockets.",
+          "details": "Left knee swelling is costing Payton Wednesday's matchup, with his next chance to suit up arriving Saturday versus the Nets. Georges Niang and Brandon Williams could be thrust into much larger roles for the undermanned Warriors on Wednesday."
         },
         {
           "id": "4066436",
@@ -389,17 +378,6 @@
           "return_date": "2027-01-02",
           "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
           "details": "Melton will miss his ninth consecutive game due to left knee injury management, and his next chance to suit up will arrive Saturday versus Brooklyn. Will Richard and Brandon Williams should continue earning extra minutes, especially with Stephen Curry (knee) already ruled out."
-        },
-        {
-          "id": "3975",
-          "name": "Stephen Curry",
-          "status": "Out",
-          "updated_at": "2026-12-30T00:36Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2027-01-02",
-          "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston.",
-          "details": "Curry will miss a second consecutive contest due to a right knee bone bruise but is still considered day-to-day moving forward. With De'Anthony Melton (knee) also sidelined, Brandon Williams and LJ Cryer are candidates for increased burn, especially if Will Richard (back) is downgraded from questionable to out."
         },
         {
           "id": "6583",
@@ -432,13 +410,13 @@
         {
           "id": "4433192",
           "name": "Tari Eason",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-30T21:26Z",
+          "status": "Out",
+          "updated_at": "2026-12-31T01:44Z",
           "injury": "Thigh",
           "side": "Left",
-          "return_date": "2026-12-30",
-          "comment": "Eason (thigh) is questionable to play Wednesday against the Warriors.",
-          "details": "Eason missed Tuesday's game due to the same thigh issue, and his status remains worth monitoring ahead of Houston's next tipoff. If he's unable to play again, the Rockets would once more need to cover his minutes in the frontcourt rotation and could call upon Jae'Sean Tate to soak up more playing time."
+          "return_date": "2027-01-01",
+          "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
+          "details": "Eason will miss back-to-back games due to a lingering thigh injury, and his next chance to play will come Friday against Dallas. With Kevin Durant (rest) and Fred VanVleet (knee) also sidelined, look for Marcus Smart, Reed Sheppard and Jae'Sean Tate to divvy up extra opportunities."
         },
         {
           "id": "2991230",
@@ -450,17 +428,6 @@
           "return_date": "2027-01-01",
           "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
           "details": "The Rockets typically hold VanVleet out for one leg of back-to-back sets, as the veteran point guard is coming off ACL surgery last year. Reed Sheppard is a logical option for an expanded role, though Houston has deployed Marcus Smart as its starting point guard in VanVleet's prior absences."
-        },
-        {
-          "id": "4871144",
-          "name": "Alperen Sengun",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-30T21:21Z",
-          "injury": "Hand",
-          "side": null,
-          "return_date": "2026-12-30",
-          "comment": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors.",
-          "details": "The star big man could sit out the second half of this back-to-back set. Steven Adams would likely draw the spot start at center in this case, with Clint Capela backing him up down low."
         },
         {
           "id": "3202",
@@ -841,6 +808,17 @@
       "name": "New York Knicks",
       "players": [
         {
+          "id": "4431823",
+          "name": "Miles McBride",
+          "status": "Out",
+          "updated_at": "2026-12-31T01:18Z",
+          "injury": "Groin",
+          "side": "Left",
+          "return_date": "2027-01-09",
+          "comment": "McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game road trip, Stefan Bondy of The New York Post reports.",
+          "details": "McBride will miss at least the next six outings, with his next opportunity to return to action coming Monday, Jan. 11 versus Denver. He's been out since Dec. 10 due to a left groin injury, and McBride can be considered week-to-week until the Knicks provide another update following the West Coast trip, which wraps up Jan. 8 in Sacramento."
+        },
+        {
           "id": "5289900",
           "name": "Mohamed Diawara",
           "status": "Out",
@@ -850,17 +828,6 @@
           "return_date": "2027-01-06",
           "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz.",
           "details": "Diawara is set to miss a seventh straight game due to a left calf strain. It's also unlikely he'll return for the second leg of this back-to-back set versus Phoenix on Thursday, and he should be considered week-to-week until the Knicks provide an update."
-        },
-        {
-          "id": "4431823",
-          "name": "Miles McBride",
-          "status": "Out",
-          "updated_at": "2026-12-29T22:34Z",
-          "injury": "Groin",
-          "side": "Left",
-          "return_date": "2027-01-06",
-          "comment": "McBride (groin) is out for Wednesday's game against the Jazz.",
-          "details": "McBride can be deemed out indefinitely due to a lingering left groin injury. The guard hasn't appeared since Dec. 10 in Charlotte, and it's unknown if he's traveling with the Knicks on their West Coast road trip."
         },
         {
           "id": "4838721",
@@ -879,6 +846,17 @@
       "id": "25",
       "name": "Oklahoma City Thunder",
       "players": [
+        {
+          "id": "4433255",
+          "name": "Chet Holmgren",
+          "status": "Out",
+          "updated_at": "2026-12-30T23:29Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2027-01-07",
+          "comment": "Holmgren (knee) is out for Thursday's game against the Heat.",
+          "details": "We're a little past the eight-week mark of Holmgren's initial 8-10-week recovery timetable for his right patellar tendon tear, but he continues to be ruled out a full day ahead of tipoff. The Thunder rarely provide injury updates on their players, but his return doesn't appear to be imminent. He should continue to be viewed as week-to-week."
+        },
         {
           "id": "4900671",
           "name": "Ajay Mitchell",
@@ -922,17 +900,6 @@
           "return_date": "2027-03-02",
           "comment": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",
           "details": "Wallace is expected to miss most, if not all, of the season. However, there's still a chance he will return late in the campaign after sustaining the shoulder injury in Sunday's win over the Clippers. With Jalen Williams (leg) also set to be re-evaluated before the end of the regular season, Alex Caruso (ankle) should see significant playing time once cleared to return. In the meantime, Jared McCain, Bennett Stirtz and Josh Dix are expected to see increased burn."
-        },
-        {
-          "id": "4433255",
-          "name": "Chet Holmgren",
-          "status": "Out",
-          "updated_at": "2026-10-31T01:02Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2027-01-07",
-          "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
-          "details": "This is another massive blow to an Oklahoma City squad that's already set to be without Jalen Williams (leg) and Cason Wallace (shoulder) for most, if not all, of the season. With Holmgren sidelined, Kenrich Williams, Jaylin Williams and Aday Mara are all candidates to see increased playing time. Two-way player Brooks Barnhizer could also see more minutes."
         }
       ]
     },
@@ -1130,37 +1097,48 @@
       "name": "Sacramento Kings",
       "players": [
         {
-          "id": "3137259",
-          "name": "Gabe Vincent",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-30T05:19Z",
-          "injury": "Knee",
-          "side": "Right",
-          "return_date": "2026-12-31",
-          "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports.",
-          "details": "Vincent limped back to the locker room immediately after sustaining the injury. His night ends after seven minutes of play, as the veteran recorded one assist and one steal off the bench. With the way Vincent reacted, it would be surprising to see him be able to suit up for Thursday's home tilt against the Nets. He should be considered doubtful until Sacramento provides an official update."
-        },
-        {
           "id": "4395650",
           "name": "Leaky Black",
           "status": "Out",
-          "updated_at": "2026-12-29T00:58Z",
+          "updated_at": "2026-12-31T01:07Z",
           "injury": "Foot",
           "side": "Left",
+          "return_date": "2027-01-08",
+          "comment": "Black (foot) will remain on the inactive list for Thursday's game versus the Nets.",
+          "details": "This will be Black's fourth straight game on the sidelines, and it's not a great sign that he continues to be ruled out 24 hours in advance of tipoff. Until the Kings provide an update on where he stands in his rehab, Black should be considered week-to-week."
+        },
+        {
+          "id": "3137259",
+          "name": "Gabe Vincent",
+          "status": "Out",
+          "updated_at": "2026-12-31T01:04Z",
+          "injury": "Knee",
+          "side": "Right",
+          "return_date": "2027-01-15",
+          "comment": "Vincent (knee) is on the inactive list for Thursday's game against the Nets.",
+          "details": "Vincent suffered a sprained MCL in his right knee during Tuesday's loss to the 76ers, and he's expected to be sidelined at least 2-4 weeks. Emanuel Sharp and Malik Monk are candidates to earn additional opportunities off the bench."
+        },
+        {
+          "id": "4065732",
+          "name": "De'Andre Hunter",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T01:04Z",
+          "injury": "Hip",
+          "side": "Right",
           "return_date": "2026-12-31",
-          "comment": "Black (ankle) won't play in Tuesday's game against the 76ers.",
-          "details": "Black will miss a third consecutive contest due to plantar fasciitis in his left foot. His next chance to play will arrive Thursday against the Nets."
+          "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness.",
+          "details": "Hunter hasn't missed a game since Nov. 15, but there's a chance he'll need to hit the sidelines Thursday night. If he's out, there will be more minutes available for Malik Monk and Daeqwon Plowden."
         },
         {
           "id": "4594327",
           "name": "Keegan Murray",
           "status": "Out",
-          "updated_at": "2026-12-24T01:01Z",
+          "updated_at": "2026-12-31T01:00Z",
           "injury": "Ankle",
           "side": "Left",
           "return_date": "2026-12-31",
-          "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
-          "details": "An MRI revealed no structural damage to Murray's left ankle, but he continues to deal with capsulitis, so the Kings will shut him down for at least one more week. That means Murray's earliest possible return date will come Dec. 31 against the Nets. Leaky Black and Precious Achiuwa will continue to help pick up the slack in Murray's absence."
+          "comment": "Murray (ankle) is listed as questionable for Thursday's game against the Nets.",
+          "details": "Murray has been upgraded to questionable after missing the last six games due to left ankle injury management. If he's cleared to play, he could have a larger role due to the absence of Leaky Black (foot) and possibly De'Andre Hunter (hip), who's listed as questionable. However, if Murray is forced to miss a seventh straight outing, his next chance to play will come Saturday against the Suns."
         },
         {
           "id": "3907387",
@@ -1282,13 +1260,13 @@
         {
           "id": "4397077",
           "name": "Jaxson Hayes",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-30T18:33Z",
+          "status": "Out",
+          "updated_at": "2026-12-31T01:09Z",
           "injury": "Knee",
-          "side": null,
-          "return_date": "2026-12-30",
-          "comment": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks.",
-          "details": "Hayes is a late addition to the injury report. Either Kyle Filipowski or Mo Bamba would likely re-enter Utah's rotation as a backup center if Hayes is downgraded to out."
+          "side": "Left",
+          "return_date": "2027-01-01",
+          "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks.",
+          "details": "Hayes will miss his first outing since Nov. 23 due to left knee tendinitis, and his next chance to play will arrive Friday against the Celtics. With Jusuf Nurkic (foot) also sidelined, Mo Bamba and Kyle Filipowski could see larger roles off the Jazz bench."
         },
         {
           "id": "3102530",
