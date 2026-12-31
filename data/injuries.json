@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-31T03:59:01.622237+01:00",
+  "updated_at": "2026-12-31T07:16:39.999538+01:00",
   "teams": [
     {
       "id": "1",
@@ -70,8 +70,8 @@
         {
           "id": "4433188",
           "name": "Devin Carter",
-          "status": "Out",
-          "updated_at": "2026-12-30T18:08Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T03:59Z",
           "injury": "Wrist",
           "side": "Right",
           "return_date": "2027-01-01",
@@ -347,10 +347,32 @@
       "name": "Golden State Warriors",
       "players": [
         {
+          "id": "3134903",
+          "name": "Gary Payton II",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T05:43Z",
+          "injury": "Knee",
+          "side": null,
+          "return_date": "2027-01-02",
+          "comment": "Payton (knee) is out for Wednesday's game against the Rockets.",
+          "details": "Left knee swelling is costing Payton Wednesday's matchup, with his next chance to suit up arriving Saturday versus the Nets. Georges Niang and Brandon Williams could be thrust into much larger roles for the undermanned Warriors on Wednesday."
+        },
+        {
+          "id": "6583",
+          "name": "Anthony Davis",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T05:43Z",
+          "injury": "Not Injury Related",
+          "side": null,
+          "return_date": "2027-01-02",
+          "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
+          "details": "Slater also notes that the earliest Davis will make his Warriors' debut would be Saturday at home versus Brooklyn, as Washington and Golden State are still working on finalizing the blockbuster deal that was reported Tuesday."
+        },
+        {
           "id": "3975",
           "name": "Stephen Curry",
-          "status": "Out",
-          "updated_at": "2026-12-31T01:26Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T05:43Z",
           "injury": "Knee",
           "side": "Right",
           "return_date": "2027-01-02",
@@ -358,15 +380,15 @@
           "details": "Curry will miss his second straight game Wednesday, but it sounds like there's a chance he could get back out there for Saturday's game, when Anthony Davis is expected to make his Warriors debut. In the meantime, Brandon Williams and Brandin Podziemski will continue to help pick up the slack in Curry's absence."
         },
         {
-          "id": "3134903",
-          "name": "Gary Payton II",
-          "status": "Out",
-          "updated_at": "2026-12-30T23:49Z",
-          "injury": "Knee",
+          "id": "4709138",
+          "name": "Brandin Podziemski",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T05:41Z",
+          "injury": "Hip",
           "side": null,
           "return_date": "2027-01-02",
-          "comment": "Payton (knee) is out for Wednesday's game against the Rockets.",
-          "details": "Left knee swelling is costing Payton Wednesday's matchup, with his next chance to suit up arriving Saturday versus the Nets. Georges Niang and Brandon Williams could be thrust into much larger roles for the undermanned Warriors on Wednesday."
+          "comment": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes.",
+          "details": "Podziemski led the Warriors in scoring to help pick up the slack with Stephen Curry (knee) sidelined. Unfortunately for Podziemski, he left the game in the closing minutes of the fourth quarter due to an apparent hip injury and did not return. He hasn't missed a game since Oct. 26, though the 2023 first-round pick can be considered questionable for Saturday's home tilt against Brooklyn."
         },
         {
           "id": "4066436",
@@ -378,17 +400,6 @@
           "return_date": "2027-01-02",
           "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
           "details": "Melton will miss his ninth consecutive game due to left knee injury management, and his next chance to suit up will arrive Saturday versus Brooklyn. Will Richard and Brandon Williams should continue earning extra minutes, especially with Stephen Curry (knee) already ruled out."
-        },
-        {
-          "id": "6583",
-          "name": "Anthony Davis",
-          "status": "Out",
-          "updated_at": "2026-12-29T23:25Z",
-          "injury": "Not Injury Related",
-          "side": null,
-          "return_date": "2027-01-02",
-          "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-          "details": "Slater also notes that the earliest Davis will make his Warriors' debut would be Saturday at home versus Brooklyn, as Washington and Golden State are still working on finalizing the blockbuster deal that was reported Tuesday."
         },
         {
           "id": "6430",
@@ -408,21 +419,10 @@
       "name": "Houston Rockets",
       "players": [
         {
-          "id": "4433192",
-          "name": "Tari Eason",
-          "status": "Out",
-          "updated_at": "2026-12-31T01:44Z",
-          "injury": "Thigh",
-          "side": "Left",
-          "return_date": "2027-01-01",
-          "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
-          "details": "Eason will miss back-to-back games due to a lingering thigh injury, and his next chance to play will come Friday against Dallas. With Kevin Durant (rest) and Fred VanVleet (knee) also sidelined, look for Marcus Smart, Reed Sheppard and Jae'Sean Tate to divvy up extra opportunities."
-        },
-        {
           "id": "2991230",
           "name": "Fred VanVleet",
-          "status": "Out",
-          "updated_at": "2026-12-30T21:23Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T05:43Z",
           "injury": "Knee",
           "side": null,
           "return_date": "2027-01-01",
@@ -430,10 +430,21 @@
           "details": "The Rockets typically hold VanVleet out for one leg of back-to-back sets, as the veteran point guard is coming off ACL surgery last year. Reed Sheppard is a logical option for an expanded role, though Houston has deployed Marcus Smart as its starting point guard in VanVleet's prior absences."
         },
         {
+          "id": "4433192",
+          "name": "Tari Eason",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T05:43Z",
+          "injury": "Thigh",
+          "side": "Left",
+          "return_date": "2027-01-01",
+          "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
+          "details": "Eason will miss back-to-back games due to a lingering thigh injury, and his next chance to play will come Friday against Dallas. With Kevin Durant (rest) and Fred VanVleet (knee) also sidelined, look for Marcus Smart, Reed Sheppard and Jae'Sean Tate to divvy up extra opportunities."
+        },
+        {
           "id": "3202",
           "name": "Kevin Durant",
-          "status": "Out",
-          "updated_at": "2026-12-30T21:19Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T05:43Z",
           "injury": "Rest",
           "side": null,
           "return_date": "2027-01-01",
@@ -614,7 +625,7 @@
           "updated_at": "2026-12-15T15:22Z",
           "injury": "Toe",
           "side": "Right",
-          "return_date": "2026-12-30",
+          "return_date": "2027-01-02",
           "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
           "details": "Isaiah Stewart will replace Lovering in the first unit for Tuesday's game. As a reserve this season, Lovering is averaging 1.3 rebounds in 7.6 minutes per game."
         },
@@ -782,8 +793,8 @@
         {
           "id": "4278104",
           "name": "Michael Porter Jr.",
-          "status": "Out",
-          "updated_at": "2026-12-30T22:08Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T04:02Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-31",
@@ -793,8 +804,8 @@
         {
           "id": "4397136",
           "name": "Saddiq Bey",
-          "status": "Out",
-          "updated_at": "2026-12-30T17:12Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T04:02Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2026-12-31",
@@ -980,26 +991,37 @@
       "name": "Philadelphia 76ers",
       "players": [
         {
-          "id": "3059318",
-          "name": "Joel Embiid",
-          "status": "Out",
-          "updated_at": "2026-12-30T20:06Z",
-          "injury": "Ankle",
-          "side": null,
+          "id": "5124612",
+          "name": "VJ Edgecombe",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T04:44Z",
+          "injury": "Back",
+          "side": "Not Specified",
           "return_date": "2027-01-01",
-          "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
-          "details": "The star big man is joining LeBron James (back) as a spectator for the second half of this back-to-back set. Dominick Barlow stands out as a strong streaming option Wednesday, with Adem Bona also being on hand for the 76ers to help shore up the center position."
+          "comment": "Edgecombe (head) did not return to Wednesday's 123-117 loss to Phoenix.",
+          "details": "Edgecombe landed forcefully on his head near the midway point of the fourth quarter after what was later deemed a Flagrant 1 foul by Devin Booker. Edgecombe made both free throws and remained in the game for a brief period of time prior to his exit. He finished with eight points (2-4 FG, 0-1 3Pt, 4-4 FT), four rebounds, two assists, one steal and one block across 28 minutes. Philadelphia plays in Milwaukee on Friday, so the Sixers will have some form of an update Thursday at the earliest."
         },
         {
           "id": "1966",
           "name": "LeBron James",
-          "status": "Out",
-          "updated_at": "2026-12-30T20:04Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T04:41Z",
           "injury": "Back",
           "side": null,
           "return_date": "2027-01-01",
           "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
           "details": "The future Hall of Famer is getting Wednesday night off for the second leg of this back-to-back set. Tyrese Maxey and Jaylen Brown should do the heavy lifting offensively for the 76ers, while Dean Wade and Kentavious Caldwell-Pope are candidates for added run."
+        },
+        {
+          "id": "3059318",
+          "name": "Joel Embiid",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T04:41Z",
+          "injury": "Ankle",
+          "side": null,
+          "return_date": "2027-01-01",
+          "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+          "details": "The star big man is joining LeBron James (back) as a spectator for the second half of this back-to-back set. Dominick Barlow stands out as a strong streaming option Wednesday, with Adem Bona also being on hand for the 76ers to help shore up the center position."
         },
         {
           "id": "4871141",
@@ -1210,8 +1232,8 @@
         {
           "id": "4395724",
           "name": "Immanuel Quickley",
-          "status": "Out",
-          "updated_at": "2026-12-30T23:04Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T04:00Z",
           "injury": "Finger",
           "side": null,
           "return_date": "2027-01-01",
@@ -1260,8 +1282,8 @@
         {
           "id": "4397077",
           "name": "Jaxson Hayes",
-          "status": "Out",
-          "updated_at": "2026-12-31T01:09Z",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T05:37Z",
           "injury": "Knee",
           "side": "Left",
           "return_date": "2027-01-01",
@@ -1308,6 +1330,17 @@
       "name": "Washington Wizards",
       "players": [
         {
+          "id": "5144126",
+          "name": "Will Riley",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T04:01Z",
+          "injury": "Head",
+          "side": null,
+          "return_date": "2027-01-01",
+          "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+          "details": "Riley exited Sunday's loss to Cleveland with a migraine and will now miss Wednesday's contest. The Wizards will be shorthanded after trading away Anthony Davis, potentially opening up additional opportunities for guys like Bilal Coulibaly, Bub Carrington and Khris Middleton. Riley's next chance to play will come Friday against the Spurs."
+        },
+        {
           "id": "6589",
           "name": "Draymond Green",
           "status": "Out",
@@ -1317,17 +1350,6 @@
           "return_date": "2027-01-05",
           "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
           "details": "The move seemingly ends Green's 15-year career with Golden State, but Bobby Krivitsky of Forbes.com notes the veteran forward could end up back with the Warriors perhaps via buyout. If Green sticks around with the rebuilding Wizards, however, he's likely to slot in as the team's starting power forward."
-        },
-        {
-          "id": "5144126",
-          "name": "Will Riley",
-          "status": "Out",
-          "updated_at": "2026-12-30T17:53Z",
-          "injury": "Head",
-          "side": null,
-          "return_date": "2027-01-01",
-          "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
-          "details": "Riley exited Sunday's loss to Cleveland with a migraine and will now miss Wednesday's contest. The Wizards will be shorthanded after trading away Anthony Davis, potentially opening up additional opportunities for guys like Bilal Coulibaly, Bub Carrington and Khris Middleton. Riley's next chance to play will come Friday against the Spurs."
         },
         {
           "id": "5174563",
