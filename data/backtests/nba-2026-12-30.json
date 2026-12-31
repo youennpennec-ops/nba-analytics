@@ -4,7 +4,7 @@
   "session": "2026-12-30/31",
   "source": "Conversation YoupiStats and Betify screenshot; contextual claims not independently reverified during archival",
   "mode": "selection_tracking",
-  "stakeConfirmed": false,
+  "stakeConfirmed": true,
   "probabilitiesCalibrated": false,
   "picks": [
     {
@@ -24,9 +24,12 @@
       "pile": 2,
       "estimatedProbability": 0.75,
       "context": "Titulaire probable; absences favorables selon analyse précédente",
-      "result": null,
+      "result": "loss",
       "direction": "over",
-      "stake": null
+      "stake": 23.96,
+      "payout": 0,
+      "profit": -23.96,
+      "actual": null
     },
     {
       "player": "Baylor Scheierman",
@@ -45,9 +48,12 @@
       "pile": 3,
       "estimatedProbability": 0.65,
       "context": "Rotation banc; H2H mitigé",
-      "result": null,
+      "result": "win",
       "direction": "over",
-      "stake": null
+      "stake": 22.83,
+      "payout": 42.24,
+      "profit": 19.41,
+      "actual": null
     },
     {
       "player": "Caleb Wilson",
@@ -66,9 +72,22 @@
       "pile": 2,
       "estimatedProbability": 0.6,
       "context": "Retour de blessure, restriction et B2B selon analyse précédente",
-      "result": null,
+      "result": "win",
       "direction": "over",
-      "stake": null
+      "stake": 34.09,
+      "payout": 53.86,
+      "profit": 19.77,
+      "actual": null
     }
-  ]
+  ],
+  "settlement": {
+    "source": "User Betify settled ticket screenshots",
+    "stake": 80.88,
+    "payout": 96.1,
+    "profit": 15.22,
+    "roi": 0.18818001978239368,
+    "wins": 2,
+    "losses": 1,
+    "actualStatsVerified": false
+  }
 }
