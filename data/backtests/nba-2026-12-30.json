@@ -29,7 +29,23 @@
       "stake": 23.96,
       "payout": 0,
       "profit": -23.96,
-      "actual": null
+      "actual": 12,
+      "actualStats": {
+        "minutes": 32,
+        "points": 12,
+        "fgm": 5,
+        "fga": 10,
+        "twoMade": 5,
+        "twoAttempted": 7,
+        "threeMade": 0,
+        "threeAttempted": 3,
+        "ftm": 2,
+        "fta": 2,
+        "rebounds": 4,
+        "assists": 5,
+        "source": "User Sofascore screenshot"
+      },
+      "review": "Minutes consistent with forecast; 10 FGA and 0/3 three-pointers; missed target by 2 points."
     },
     {
       "player": "Baylor Scheierman",
