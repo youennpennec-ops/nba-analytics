@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2026-12-31T18:15:44.789932+01:00",
+  "updated_at": "2027-01-01T00:35:29.775035+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -95,10 +95,11 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "failed_dates": [],
-  "total_games": 497,
+  "total_games": 502,
   "games": [
     {
       "id": "401909088",
@@ -14053,6 +14054,146 @@
       },
       "total_points": 211,
       "margin": 1
+    },
+    {
+      "id": "401910226",
+      "date_utc": "2026-12-31T18:00Z",
+      "home": {
+        "id": "30",
+        "name": "Charlotte Hornets",
+        "score": 93,
+        "periods": [
+          29.0,
+          29.0,
+          14.0,
+          21.0
+        ]
+      },
+      "away": {
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "score": 115,
+        "periods": [
+          24.0,
+          31.0,
+          27.0,
+          33.0
+        ]
+      },
+      "total_points": 208,
+      "margin": -22
+    },
+    {
+      "id": "401910227",
+      "date_utc": "2026-12-31T20:00Z",
+      "home": {
+        "id": "1",
+        "name": "Atlanta Hawks",
+        "score": 128,
+        "periods": [
+          31.0,
+          25.0,
+          37.0,
+          35.0
+        ]
+      },
+      "away": {
+        "id": "15",
+        "name": "Milwaukee Bucks",
+        "score": 111,
+        "periods": [
+          26.0,
+          20.0,
+          34.0,
+          31.0
+        ]
+      },
+      "total_points": 239,
+      "margin": 17
+    },
+    {
+      "id": "401910228",
+      "date_utc": "2026-12-31T20:00Z",
+      "home": {
+        "id": "5",
+        "name": "Cleveland Cavaliers",
+        "score": 135,
+        "periods": [
+          35.0,
+          30.0,
+          36.0,
+          34.0
+        ]
+      },
+      "away": {
+        "id": "12",
+        "name": "LA Clippers",
+        "score": 123,
+        "periods": [
+          24.0,
+          39.0,
+          22.0,
+          38.0
+        ]
+      },
+      "total_points": 258,
+      "margin": 12
+    },
+    {
+      "id": "401910229",
+      "date_utc": "2026-12-31T20:00Z",
+      "home": {
+        "id": "11",
+        "name": "Indiana Pacers",
+        "score": 110,
+        "periods": [
+          19.0,
+          27.0,
+          26.0,
+          38.0
+        ]
+      },
+      "away": {
+        "id": "19",
+        "name": "Orlando Magic",
+        "score": 135,
+        "periods": [
+          32.0,
+          29.0,
+          36.0,
+          38.0
+        ]
+      },
+      "total_points": 245,
+      "margin": -25
+    },
+    {
+      "id": "401910230",
+      "date_utc": "2026-12-31T21:00Z",
+      "home": {
+        "id": "16",
+        "name": "Minnesota Timberwolves",
+        "score": 114,
+        "periods": [
+          25.0,
+          28.0,
+          30.0,
+          31.0
+        ]
+      },
+      "away": {
+        "id": "7",
+        "name": "Denver Nuggets",
+        "score": 123,
+        "periods": [
+          32.0,
+          21.0,
+          38.0,
+          32.0
+        ]
+      },
+      "total_points": 237,
+      "margin": -9
     }
   ]
 }
