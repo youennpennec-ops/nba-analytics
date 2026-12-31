@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2026-12-31T18:10:25.002378+01:00",
+  "updated_at": "2026-12-31T18:15:48.045024+01:00",
   "teams": [
     {
       "id": "1",
@@ -601,6 +601,17 @@
       "id": "13",
       "name": "Los Angeles Lakers",
       "players": [
+        {
+          "id": "4702972",
+          "name": "Chris Manon",
+          "status": "Day-To-Day",
+          "updated_at": "2026-12-31T17:08Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2027-01-03",
+          "comment": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",
+          "details": "Manon did all of his damage in the fourth quarter after receiving praise from coach JJ Redick for his work during training camp. The two-way guard remains a long shot for consistent NBA minutes, but his strong camp and productive preseason debut are encouraging signs."
+        },
         {
           "id": "5113969",
           "name": "Cameron Carr",

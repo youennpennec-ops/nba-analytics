@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2026-12-31T18:10:31.785671+01:00",
+  "updated_at": "2026-12-31T18:15:55.914058+01:00",
   "teams": [
     {
       "id": "1",
@@ -1124,8 +1124,8 @@
             "name": "Chris Manon",
             "position": "SG",
             "rank": 10,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-31T17:08Z"
           }
         ],
         "sf": [
@@ -1190,8 +1190,8 @@
             "name": "Chris Manon",
             "position": "SF",
             "rank": 8,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2026-12-31T17:08Z"
           },
           {
             "id": "4433599",
@@ -5591,7 +5591,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T17:01Z"
+            "injury_updated_at": "2026-12-31T17:08Z"
           },
           {
             "id": "3135046",
