@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2027-01-01T15:01:51.975107+01:00",
+  "updated_at": "2027-01-01T16:42:22.223500+01:00",
   "teams": [
     {
       "id": "1",
@@ -380,7 +380,7 @@
           "updated_at": "2026-12-30T15:38Z",
           "injury": "Knee",
           "side": null,
-          "return_date": "2026-12-31",
+          "return_date": "2027-01-02",
           "comment": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
           "details": "The No. 53 overall pick in the 2026 NBA Draft, Onyenso appears poised to see run in the G League after putting pen to paper on a two-way deal. He'll likely face an uphill battle to carve out a role in the rotation, so Detroit will presumably allow him to continue his development with Motor City."
         },
@@ -1191,7 +1191,7 @@
           "updated_at": "2026-12-30T16:26Z",
           "injury": "Ankle",
           "side": "Right",
-          "return_date": "2026-12-31",
+          "return_date": "2027-01-06",
           "comment": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
           "details": "Youngblood returned from an 11-game absence due to a right heel bone bruise and saw eight minutes in the absence of Damian Lillard (calf). Youngblood isn't guaranteed meaningful playing time moving forward, especially once Lillard returns."
         },
@@ -1302,7 +1302,7 @@
           "updated_at": "2026-12-22T16:11Z",
           "injury": "Lower Leg",
           "side": "Left",
-          "return_date": "2026-12-31",
+          "return_date": "2027-01-03",
           "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
           "details": "Brown missed the preseason opener against the Hawks on Thursday due to a back injury, but he was one of seven bench players to log double-digit minutes in this matchup. A second-round pick out of Duke in the 2026 NBA Draft, Brown isn't expected to have a big role with the Spurs in 2026-27, and it wouldn't be surprising if he spent most of his rookie year in the G League."
         },
