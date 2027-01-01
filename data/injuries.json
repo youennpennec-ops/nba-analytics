@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2027-01-01T16:42:22.223500+01:00",
+  "updated_at": "2027-01-01T18:22:26.031685+01:00",
   "teams": [
     {
       "id": "1",
@@ -201,6 +201,17 @@
       "id": "5",
       "name": "Cleveland Cavaliers",
       "players": [
+        {
+          "id": "5106261",
+          "name": "Ernest Udeh Jr.",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-01T15:43Z",
+          "injury": "Personal",
+          "side": null,
+          "return_date": "2027-01-02",
+          "comment": null,
+          "details": null
+        },
         {
           "id": "4683747",
           "name": "Jaylon Tyson",
@@ -444,17 +455,6 @@
           "return_date": "2027-01-02",
           "comment": "Payton (knee) is out for Wednesday's game against the Rockets.",
           "details": "Left knee swelling is costing Payton Wednesday's matchup, with his next chance to suit up arriving Saturday versus the Nets. Georges Niang and Brandon Williams could be thrust into much larger roles for the undermanned Warriors on Wednesday."
-        },
-        {
-          "id": "6583",
-          "name": "Anthony Davis",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-31T05:43Z",
-          "injury": "Not Injury Related",
-          "side": null,
-          "return_date": "2027-01-02",
-          "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-          "details": "Slater also notes that the earliest Davis will make his Warriors' debut would be Saturday at home versus Brooklyn, as Washington and Golden State are still working on finalizing the blockbuster deal that was reported Tuesday."
         },
         {
           "id": "3975",
