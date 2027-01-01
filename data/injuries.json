@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2027-01-01T00:35:38.160917+01:00",
+  "updated_at": "2027-01-01T07:50:24.070197+01:00",
   "teams": [
     {
       "id": "1",
@@ -79,15 +79,37 @@
       "name": "Boston Celtics",
       "players": [
         {
+          "id": "4351852",
+          "name": "Mitchell Robinson",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-01T00:18Z",
+          "injury": "Rest",
+          "side": null,
+          "return_date": "2027-01-01",
+          "comment": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+          "details": "The Celtics will play back-to-back games, beginning Friday versus Utah. If Robinson doesn't suit up, which could be the case, Luka Garza and Chris Cenac are in line to receive more minutes behind Neemias Queta."
+        },
+        {
           "id": "4433188",
           "name": "Devin Carter",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-31T03:59Z",
+          "updated_at": "2027-01-01T00:16Z",
           "injury": "Wrist",
           "side": "Right",
           "return_date": "2027-01-01",
-          "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",
-          "details": "Carter is being downgraded from questionable to out, so Boston loses some backcourt depth for Wednesday. The guard has spent much of the season between the Celtics and Maine in the G League, so the absence is more notable for reserve depth than for most fantasy formats."
+          "comment": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+          "details": "Carter sat out Wednesday's win over Chicago due to a right wrist sprain, and he appears to be headed towards another absence Friday. However, he's unlikely to make much of a dent in Boston's rotation even if he's available."
+        },
+        {
+          "id": "4065648",
+          "name": "Jayson Tatum",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-01T00:13Z",
+          "injury": "Rest",
+          "side": null,
+          "return_date": "2027-01-01",
+          "comment": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports.",
+          "details": "The Celtics will play the first of a back-to-back Friday versus the Jazz, so it wouldn't be surprising if Tatum weren't available for that one. If that's the case, Sam Hauser, Baylor Scheierman and Hugo Gonzalez might each receive more minutes."
         }
       ]
     },
@@ -302,6 +324,17 @@
       "name": "Denver Nuggets",
       "players": [
         {
+          "id": "3936099",
+          "name": "Derrick Jones Jr.",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-01T05:22Z",
+          "injury": "Groin",
+          "side": "Right",
+          "return_date": "2027-01-02",
+          "comment": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
+          "details": "Jones exited Monday's loss to Minnesota and failed to return, and Denver will now be without a forward who had recently stepped into added minutes. His absence could again leave the Nuggets thinner on the wing, especially with Rui Hachimura still not practicing due to illness, so Kris Dunn and Cameron Johnson appear to be strong streaming options for Thursday."
+        },
+        {
           "id": "4066648",
           "name": "Rui Hachimura",
           "status": "Out",
@@ -311,17 +344,6 @@
           "return_date": "2027-01-02",
           "comment": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
           "details": "The offensive-minded forward still isn't practicing with Denver and is missing a fourth consecutive contest. With both Derrick Jones (adductor) and Hachimura sidelined, Kris Dunn, Cameron Johnson and Julian Strawther should all experience a bump in streaming value Thursday."
-        },
-        {
-          "id": "3936099",
-          "name": "Derrick Jones Jr.",
-          "status": "Out",
-          "updated_at": "2026-12-30T19:45Z",
-          "injury": "Groin",
-          "side": "Right",
-          "return_date": "2027-01-02",
-          "comment": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
-          "details": "Jones exited Monday's loss to Minnesota and failed to return, and Denver will now be without a forward who had recently stepped into added minutes. His absence could again leave the Nuggets thinner on the wing, especially with Rui Hachimura still not practicing due to illness, so Kris Dunn and Cameron Johnson appear to be strong streaming options for Thursday."
         },
         {
           "id": "4698719",
@@ -694,12 +716,12 @@
           "id": "2528210",
           "name": "Tim Hardaway Jr.",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-31T18:21Z",
+          "updated_at": "2027-01-01T05:24Z",
           "injury": "Illness",
           "side": null,
-          "return_date": "2026-12-31",
-          "comment": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City.",
-          "details": "Hardaway is under the weather and could be held out of Thursday's contest after logging eight points in 18 minutes during Tuesday's loss to Dallas. If the veteran wing is ruled out, Ryan Conwell and Myron Gardner would be candidates to see a slight bump in minutes."
+          "return_date": "2027-01-02",
+          "comment": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder.",
+          "details": "Hardaway logged 18 minutes in Tuesday's 115-99 loss to Dallas, though he will miss Thursday's meeting with Oklahoma City due to an illness, marking his second absence in the last three games. Without him, Ryan Conwell and Myron Gardner are the favorites to see increased action."
         }
       ]
     },
@@ -830,21 +852,10 @@
       "name": "New Orleans Pelicans",
       "players": [
         {
-          "id": "4277813",
-          "name": "Herbert Jones",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-31T19:18Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2026-12-31",
-          "comment": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers.",
-          "details": "Jones is in danger of missing just his third contest of the season due to right ankle soreness. If he's unable to suit up, Bryce McGowens and Trendon Watford are candidates to earn extra burn, especially if Michael Porter and Saddiq Bey, who are both questionable, remain sidelined due to an illness."
-        },
-        {
           "id": "4395628",
           "name": "Zion Williamson",
-          "status": "Out",
-          "updated_at": "2026-12-31T19:09Z",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-01T05:24Z",
           "injury": "Back",
           "side": null,
           "return_date": "2027-01-02",
@@ -852,26 +863,26 @@
           "details": "The star power forward is sitting out the second part of this back-to-back set. Jalen Green and Jeremiah Fears should handle the lion's share of the playmaking duties, while Bennedict Mathurin has  a chance to step up for the Pelicans on Thursday."
         },
         {
-          "id": "4397136",
-          "name": "Saddiq Bey",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-31T19:06Z",
-          "injury": "Illness",
-          "side": null,
-          "return_date": "2026-12-31",
-          "comment": "Bey (illness) is questionable for Thursday's game against the Lakers.",
-          "details": "Bey is in danger of missing both halves of this back-to-back set. With Herbert Jones (ankle) also a question mark, Trendon Watford could be needed to soak up meaningful playing time Thursday."
-        },
-        {
           "id": "4278104",
           "name": "Michael Porter Jr.",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-31T19:04Z",
+          "updated_at": "2027-01-01T05:24Z",
           "injury": "Illness",
           "side": null,
-          "return_date": "2026-12-31",
-          "comment": "Porter (illness) is questionable for Thursday's game against the Lakers.",
-          "details": "Porter is in jeopardy of missing both ends of this back-to-back set. Bryce McGowens would likely draw another start at small forward for the Pelicans on Thursday if Porter sits out again."
+          "return_date": "2027-01-02",
+          "comment": "Porter (illness) has been ruled out for Thursday's game against the Lakers.",
+          "details": "Porter will miss a second consecutive game due to an illness, and his next chance to take the court will come Saturday versus Miami. With Herbert Jones (ankle) also sidelined, Bryce McGowens is the top candidate to earn another start for the shorthanded Pelicans."
+        },
+        {
+          "id": "4277813",
+          "name": "Herbert Jones",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-01T05:24Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2027-01-02",
+          "comment": "Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
+          "details": "Jones was listed as questionable earlier Thursday due to right ankle soreness, but he'll be in street clothes for the home matchup versus LA. His next chance to suit up will arrive Saturday against Miami. With Michael Porter (illness) also ruled out, Bryce McGowens and Trendon Watford should continue to absorb most of the vacated minutes."
         }
       ]
     },
@@ -880,10 +891,21 @@
       "name": "New York Knicks",
       "players": [
         {
+          "id": "3934719",
+          "name": "OG Anunoby",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-01T05:25Z",
+          "injury": "Toe",
+          "side": null,
+          "return_date": "2027-01-02",
+          "comment": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
+          "details": "It's a new injury for Anunoby, who's sitting out for the first time since Dec. 10 in Charlotte. It could be a maintenance-related absence on the second night of a back-to-back set, so Jose Alvarado could be in line for an expanded role for the Knicks on Thursday."
+        },
+        {
           "id": "3914044",
           "name": "Landry Shamet",
-          "status": "Out",
-          "updated_at": "2026-12-31T20:07Z",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-01T05:24Z",
           "injury": "Calf",
           "side": "Right",
           "return_date": "2027-01-02",
@@ -891,26 +913,15 @@
           "details": "Shamet will miss the second leg of this back-to-back set, and his next opportunity to play will come Saturday at Denver. With OG Anunoby (toe), Miles McBride (groin), Mohamed Diawara (calf) and Shamet all sidelined, there will be more minutes available for guys like Pacome Dadiet, Jordan Clarkson and Tyler Kolek."
         },
         {
-          "id": "3934672",
-          "name": "Jalen Brunson",
+          "id": "2528426",
+          "name": "Jordan Clarkson",
           "status": "Day-To-Day",
-          "updated_at": "2026-12-31T20:04Z",
-          "injury": "Neck",
+          "updated_at": "2027-01-01T05:24Z",
+          "injury": "Foot",
           "side": "Right",
-          "return_date": "2026-12-31",
-          "comment": "Brunson (neck) is listed as questionable for Thursday's game against the Suns.",
-          "details": "Brunson is dealing with a cervical compression in the right side of his neck, leaving his status for Thursday's road tilt in Phoenix up in the air. If he's unable to suit up, Jose Alvarado and Tyler Kolek would step in to handle playmaking duties for the Knicks."
-        },
-        {
-          "id": "3934719",
-          "name": "OG Anunoby",
-          "status": "Out",
-          "updated_at": "2026-12-31T20:04Z",
-          "injury": "Toe",
-          "side": null,
           "return_date": "2027-01-02",
-          "comment": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
-          "details": "It's a new injury for Anunoby, who's sitting out for the first time since Dec. 10 in Charlotte. It could be a maintenance-related absence on the second night of a back-to-back set, so Jose Alvarado could be in line for an expanded role for the Knicks on Thursday."
+          "comment": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.",
+          "details": "The exact nature of the injury is unclear, but it's worth noting that Clarkson recently missed time due to plantar fasciitis in his right foot. With the 34-year-old veteran sidelined for the remainder of Thursday's meeting with the Suns, Jose Alvarado and Tyler Kolek could each receive more minutes."
         },
         {
           "id": "4431823",
@@ -1124,6 +1135,17 @@
       "name": "Phoenix Suns",
       "players": [
         {
+          "id": "3907497",
+          "name": "Dejounte Murray",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-01T05:25Z",
+          "injury": "Illness",
+          "side": null,
+          "return_date": "2027-01-02",
+          "comment": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",
+          "details": "Murray was a late addition to the injury report due to an illness. He has since been downgraded to out after carrying a questionable tag, and his next opportunity to get back on the court will come Saturday versus the Kings. In the meantime, Collin Gillespie is the favorite to handle things at the one Thursday against the Knicks."
+        },
+        {
           "id": "5041953",
           "name": "Koa Peat",
           "status": "Out",
@@ -1204,8 +1226,8 @@
         {
           "id": "4065732",
           "name": "De'Andre Hunter",
-          "status": "Out",
-          "updated_at": "2026-12-31T18:19Z",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-01T05:23Z",
           "injury": "Hip",
           "side": "Right",
           "return_date": "2027-01-02",
@@ -1363,6 +1385,50 @@
       "name": "Utah Jazz",
       "players": [
         {
+          "id": "4432811",
+          "name": "Josh Green",
+          "status": "Out",
+          "updated_at": "2027-01-01T00:13Z",
+          "injury": "Ankle",
+          "side": "Right",
+          "return_date": "2027-01-04",
+          "comment": "Green (ankle) has been ruled out for Friday's game against the Celtics.",
+          "details": "Green was recently cleared to return to practice, but as expected, he'll remain sidelined due to a sprained right ankle. His next chance to play will come against the Thunder on Saturday, though he can be considered doubtful for that contest until the Jazz provide an official update on his recovery."
+        },
+        {
+          "id": "4873138",
+          "name": "Ace Bailey",
+          "status": "Out",
+          "updated_at": "2027-01-01T00:09Z",
+          "injury": "Hip",
+          "side": "Right",
+          "return_date": "2027-01-02",
+          "comment": "Bailey (hip) won't play in Friday's game against the Celtics.",
+          "details": "Bailey will miss his first outing of the season due to right hip soreness, though it's important to note that Friday's matchup is the first leg of a back-to-back for Utah. His next chance to play will arrive Saturday in Oklahoma City. In the meantime, Brice Sensabaugh, Svi Mykhailiuk and Josh Okogie are all candidates to earn additional minutes."
+        },
+        {
+          "id": "4397077",
+          "name": "Jaxson Hayes",
+          "status": "Out",
+          "updated_at": "2027-01-01T00:06Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2027-01-02",
+          "comment": "Hayes (knee) has been ruled out for Friday's game against the Celtics.",
+          "details": "Hayes is set to miss his second consecutive contest due to left knee tendinitis, and his next opportunity to return to the court will arrive Saturday in Oklahoma City. Jusuf Nurkic (foot) has also been ruled out for Friday, leaving Mo Bamba to soak up additional minutes off the bench."
+        },
+        {
+          "id": "3102530",
+          "name": "Jusuf Nurkic",
+          "status": "Out",
+          "updated_at": "2027-01-01T00:02Z",
+          "injury": "Foot",
+          "side": "Right",
+          "return_date": "2027-01-02",
+          "comment": "Nurkic (foot) has been ruled out for Friday's game against the Celtics.",
+          "details": "Nurkic will miss a fourth consecutive game due to a right foot injury, and his next chance to suit up will come Saturday against the Thunder. With Jaxson Hayes (knee) also ruled out, Mo Bamba should continue earning additional minutes off the bench."
+        },
+        {
           "id": "4590360",
           "name": "Chucky Hepburn",
           "status": "Day-To-Day",
@@ -1385,39 +1451,6 @@
           "details": "Ingram joined the Jazz for training camp and is being rewarded with a two-way deal ahead of the regular season. He'll likely spend most of his time with the club's G League affiliate, the Salt Lake City Stars."
         },
         {
-          "id": "4397077",
-          "name": "Jaxson Hayes",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-31T05:37Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2027-01-01",
-          "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks.",
-          "details": "Hayes will miss his first outing since Nov. 23 due to left knee tendinitis, and his next chance to play will arrive Friday against the Celtics. With Jusuf Nurkic (foot) also sidelined, Mo Bamba and Kyle Filipowski could see larger roles off the Jazz bench."
-        },
-        {
-          "id": "3102530",
-          "name": "Jusuf Nurkic",
-          "status": "Out",
-          "updated_at": "2026-12-30T00:05Z",
-          "injury": "Foot",
-          "side": "Right",
-          "return_date": "2027-01-01",
-          "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.",
-          "details": "Nurkic will miss a third straight game due to a right foot injury, and his next opportunity to play will come Friday against Boston. Jaxson Hayes will likely see increased playing time for as long as Nurkic is sidelined."
-        },
-        {
-          "id": "4432811",
-          "name": "Josh Green",
-          "status": "Out",
-          "updated_at": "2026-12-26T20:08Z",
-          "injury": "Ankle",
-          "side": "Right",
-          "return_date": "2027-01-04",
-          "comment": "Green (ankle) was cleared to return to practice Saturday.",
-          "details": "Green had already been seen participating in shooting drills, and his return to practice Saturday marks another step forward in his recovery from a right ankle sprain. It remains unclear how far the 26-year-old is from playing in games, but the Jazz will continue to provide updates as he checks off boxes."
-        },
-        {
           "id": "5041955",
           "name": "Darryn Peterson",
           "status": "Out",
@@ -1434,6 +1467,17 @@
       "id": "27",
       "name": "Washington Wizards",
       "players": [
+        {
+          "id": "6589",
+          "name": "Draymond Green",
+          "status": "Out",
+          "updated_at": "2026-12-31T23:28Z",
+          "injury": "Not Injury Related",
+          "side": null,
+          "return_date": "2027-01-05",
+          "comment": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports.",
+          "details": "Green was traded to Washington on Tuesday in the deal that sent Anthony Davis to Golden State. In 973 regular-season games for the Warriors, the 36-year-old averaged 8.6 points, 6.8 rebounds, 5.6 assists, 1.0 blocks and 1.3 steals over 28.5 minutes per contest. During his time with the franchise, Green helped lead the team to four championships in addition to earning four All-Star trips and a Defensive Player of the Year award in 2017. He is in the final year of his contract, so he should draw attention from at least a few clubs. However, even if he's not traded, it doesn't appear Green will suit up for Washington anytime soon."
+        },
         {
           "id": "4997537",
           "name": "Tristan Vukcevic",
@@ -1488,17 +1532,6 @@
           "return_date": "2027-01-03",
           "comment": "George (right groin strain) is out for Friday's game against the Spurs.",
           "details": "Although George is in line for more involvement in the aftermath of Tuesday's Anthony Davis trade, he's facing a fourth consecutive absence Friday. The likes of Bilal Coulibaly, Tre Johnson and Bub Carrington should continue to see significant minutes for the Wizards."
-        },
-        {
-          "id": "6589",
-          "name": "Draymond Green",
-          "status": "Out",
-          "updated_at": "2026-12-30T19:12Z",
-          "injury": "Not Injury Related",
-          "side": null,
-          "return_date": "2027-01-05",
-          "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
-          "details": "The move seemingly ends Green's 15-year career with Golden State, but Bobby Krivitsky of Forbes.com notes the veteran forward could end up back with the Warriors perhaps via buyout. If Green sticks around with the rebuilding Wizards, however, he's likely to slot in as the team's starting power forward."
         },
         {
           "id": "4432171",

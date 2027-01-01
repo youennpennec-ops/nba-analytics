@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2027-01-01T00:35:45.515871+01:00",
+  "updated_at": "2027-01-01T07:50:33.808251+01:00",
   "teams": [
     {
       "id": "1",
@@ -1415,7 +1415,7 @@
             "position": "SG",
             "rank": 4,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T18:21Z"
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "3899664",
@@ -1465,7 +1465,7 @@
             "position": "SF",
             "rank": 4,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T18:21Z"
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "4431772",
@@ -2636,8 +2636,8 @@
             "name": "Jalen Brunson",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T20:04Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4277869",
@@ -2660,8 +2660,8 @@
             "name": "Jordan Clarkson",
             "position": "PG",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "4431823",
@@ -2694,16 +2694,16 @@
             "name": "Jordan Clarkson",
             "position": "SG",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "3914044",
             "name": "Landry Shamet",
             "position": "SG",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2026-12-31T20:07Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "4431823",
@@ -2760,8 +2760,8 @@
             "name": "Landry Shamet",
             "position": "SF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-31T20:07Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "3062679",
@@ -2776,8 +2776,8 @@
             "name": "Jordan Clarkson",
             "position": "SF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "5211983",
@@ -2810,8 +2810,8 @@
             "name": "OG Anunoby",
             "position": "PF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-31T20:04Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:25Z"
           },
           {
             "id": "5289900",
@@ -2834,8 +2834,8 @@
             "name": "Landry Shamet",
             "position": "PF",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2026-12-31T20:07Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "3136195",
@@ -2887,8 +2887,8 @@
           "name": "Jalen Brunson",
           "position": "PG",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-31T20:04Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "3062679",
@@ -2907,12 +2907,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "5211983",
-          "name": "Pacome Dadiet",
+          "id": "3934719",
+          "name": "OG Anunoby",
           "position": "PF",
-          "rank": 3,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-01T05:25Z"
         },
         {
           "id": "3136195",
@@ -3272,8 +3272,8 @@
             "name": "Dejounte Murray",
             "position": "PG",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:25Z"
           },
           {
             "id": "4278585",
@@ -3362,8 +3362,8 @@
             "name": "Dejounte Murray",
             "position": "SG",
             "rank": 5,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:25Z"
           },
           {
             "id": "4280245",
@@ -3555,8 +3555,8 @@
           "name": "Dejounte Murray",
           "position": "PG",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-01T05:25Z"
         },
         {
           "id": "3136193",
@@ -3710,8 +3710,8 @@
             "name": "De'Andre Hunter",
             "position": "SF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-31T18:19Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:23Z"
           },
           {
             "id": "4066262",
@@ -3800,8 +3800,8 @@
             "name": "De'Andre Hunter",
             "position": "PF",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-31T18:19Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:23Z"
           },
           {
             "id": "4433174",
@@ -3905,12 +3905,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4066262",
-          "name": "Malik Monk",
+          "id": "4065732",
+          "name": "De'Andre Hunter",
           "position": "SF",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-01T05:23Z"
         },
         {
           "id": "4594327",
@@ -4642,8 +4642,8 @@
             "name": "Saddiq Bey",
             "position": "SG",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T19:06Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4576086",
@@ -4693,7 +4693,7 @@
             "position": "SF",
             "rank": 1,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T19:04Z"
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "4277813",
@@ -4701,15 +4701,15 @@
             "position": "SF",
             "rank": 2,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T19:18Z"
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "4397136",
             "name": "Saddiq Bey",
             "position": "SF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T19:06Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4576086",
@@ -4742,8 +4742,8 @@
             "name": "Zion Williamson",
             "position": "PF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2026-12-31T19:09Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "4431675",
@@ -4766,8 +4766,8 @@
             "name": "Saddiq Bey",
             "position": "PF",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T19:06Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4278104",
@@ -4775,7 +4775,7 @@
             "position": "PF",
             "rank": 5,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T19:04Z"
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "4277813",
@@ -4783,7 +4783,7 @@
             "position": "PF",
             "rank": 6,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T19:18Z"
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "4997538",
@@ -4848,8 +4848,8 @@
             "name": "Zion Williamson",
             "position": "C",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2026-12-31T19:09Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:24Z"
           },
           {
             "id": "4997538",
@@ -4900,15 +4900,15 @@
           "position": "SF",
           "rank": 1,
           "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-31T19:04Z"
+          "injury_updated_at": "2027-01-01T05:24Z"
         },
         {
-          "id": "4431675",
-          "name": "Trendon Watford",
+          "id": "4395628",
+          "name": "Zion Williamson",
           "position": "PF",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-01T05:24Z"
         },
         {
           "id": "5061589",
@@ -5591,7 +5591,7 @@
             "position": "PG",
             "rank": 3,
             "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T23:12Z"
+            "injury_updated_at": "2027-01-01T06:01Z"
           },
           {
             "id": "3135046",
@@ -5650,8 +5650,8 @@
             "name": "Derrick Jones Jr.",
             "position": "SF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-30T19:45Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:22Z"
           },
           {
             "id": "4431767",
@@ -5716,8 +5716,8 @@
             "name": "Derrick Jones Jr.",
             "position": "PF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2026-12-30T19:45Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-01T05:22Z"
           },
           {
             "id": "3138196",
@@ -5837,12 +5837,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4277848",
-          "name": "Marvin Bagley III",
+          "id": "3936099",
+          "name": "Derrick Jones Jr.",
           "position": "PF",
-          "rank": 4,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 2,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-01T05:22Z"
         },
         {
           "id": "3112335",

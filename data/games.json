@@ -2,7 +2,7 @@
   "version": "0.1.0",
   "source": "ESPN",
   "timezone": "Europe/Paris",
-  "updated_at": "2027-01-01T00:35:28.981167+01:00",
+  "updated_at": "2027-01-01T07:50:14.578944+01:00",
   "night": "2026-12-31",
   "total_games": 9,
   "games": [
@@ -142,7 +142,7 @@
         "abbreviation": "SAC",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
         "color": "5a2d81",
-        "score": "31"
+        "score": "105"
       },
       "away": {
         "id": "17",
@@ -150,10 +150,10 @@
         "abbreviation": "BKN",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
         "color": "000000",
-        "score": "25"
+        "score": "129"
       },
-      "status": "STATUS_IN_PROGRESS",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Golden 1 Center"
     },
     {
@@ -167,7 +167,7 @@
         "abbreviation": "NO",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
         "color": "0a2240",
-        "score": "0"
+        "score": "111"
       },
       "away": {
         "id": "13",
@@ -175,10 +175,10 @@
         "abbreviation": "LAL",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
         "color": "552583",
-        "score": "0"
+        "score": "116"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Smoothie King Center"
     },
     {
@@ -192,7 +192,7 @@
         "abbreviation": "OKC",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
         "color": "007ac1",
-        "score": "0"
+        "score": "114"
       },
       "away": {
         "id": "14",
@@ -200,10 +200,10 @@
         "abbreviation": "MIA",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
         "color": "98002e",
-        "score": "0"
+        "score": "109"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Paycom Center"
     },
     {
@@ -217,7 +217,7 @@
         "abbreviation": "PHX",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
         "color": "29127a",
-        "score": "0"
+        "score": "121"
       },
       "away": {
         "id": "18",
@@ -225,10 +225,10 @@
         "abbreviation": "NY",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
         "color": "1d428a",
-        "score": "0"
+        "score": "102"
       },
-      "status": "STATUS_SCHEDULED",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "completed": true,
       "venue": "Mortgage Matchup Center"
     }
   ]

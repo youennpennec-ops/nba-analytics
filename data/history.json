@@ -2,7 +2,7 @@
   "version": "0.4.0",
   "season": 2027,
   "source": "ESPN",
-  "updated_at": "2027-01-01T00:35:29.775035+01:00",
+  "updated_at": "2027-01-01T07:50:15.638624+01:00",
   "covered_dates": [
     "2026-10-01",
     "2026-10-02",
@@ -99,7 +99,7 @@
     "2027-01-01"
   ],
   "failed_dates": [],
-  "total_games": 502,
+  "total_games": 506,
   "games": [
     {
       "id": "401909088",
@@ -14194,6 +14194,118 @@
       },
       "total_points": 237,
       "margin": -9
+    },
+    {
+      "id": "401910231",
+      "date_utc": "2026-12-31T23:00Z",
+      "home": {
+        "id": "23",
+        "name": "Sacramento Kings",
+        "score": 105,
+        "periods": [
+          31.0,
+          21.0,
+          24.0,
+          29.0
+        ]
+      },
+      "away": {
+        "id": "17",
+        "name": "Brooklyn Nets",
+        "score": 129,
+        "periods": [
+          25.0,
+          41.0,
+          31.0,
+          32.0
+        ]
+      },
+      "total_points": 234,
+      "margin": -24
+    },
+    {
+      "id": "401910232",
+      "date_utc": "2027-01-01T01:00Z",
+      "home": {
+        "id": "3",
+        "name": "New Orleans Pelicans",
+        "score": 111,
+        "periods": [
+          28.0,
+          31.0,
+          19.0,
+          33.0
+        ]
+      },
+      "away": {
+        "id": "13",
+        "name": "Los Angeles Lakers",
+        "score": 116,
+        "periods": [
+          32.0,
+          37.0,
+          21.0,
+          26.0
+        ]
+      },
+      "total_points": 227,
+      "margin": -5
+    },
+    {
+      "id": "401910233",
+      "date_utc": "2027-01-01T01:00Z",
+      "home": {
+        "id": "25",
+        "name": "Oklahoma City Thunder",
+        "score": 114,
+        "periods": [
+          23.0,
+          33.0,
+          30.0,
+          28.0
+        ]
+      },
+      "away": {
+        "id": "14",
+        "name": "Miami Heat",
+        "score": 109,
+        "periods": [
+          24.0,
+          30.0,
+          33.0,
+          22.0
+        ]
+      },
+      "total_points": 223,
+      "margin": 5
+    },
+    {
+      "id": "401910234",
+      "date_utc": "2027-01-01T02:00Z",
+      "home": {
+        "id": "21",
+        "name": "Phoenix Suns",
+        "score": 121,
+        "periods": [
+          33.0,
+          38.0,
+          23.0,
+          27.0
+        ]
+      },
+      "away": {
+        "id": "18",
+        "name": "New York Knicks",
+        "score": 102,
+        "periods": [
+          25.0,
+          27.0,
+          29.0,
+          21.0
+        ]
+      },
+      "total_points": 223,
+      "margin": 19
     }
   ]
 }
