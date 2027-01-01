@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2027-01-01T21:29:37.377614+01:00",
+  "updated_at": "2027-01-02T00:35:30.111324+01:00",
   "teams": [
     {
       "id": "10",
@@ -640,8 +640,8 @@
             "name": "Ryan Rollins",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2027-01-01T19:08Z"
+            "status": "Out",
+            "injury_updated_at": "2027-01-01T23:06Z"
           },
           {
             "id": "5082206",
@@ -911,12 +911,12 @@
       },
       "lineup": [
         {
-          "id": "4591725",
-          "name": "Ryan Rollins",
+          "id": "5082206",
+          "name": "Brayden Burries",
           "position": "PG",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2027-01-01T19:08Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4395725",
@@ -2630,8 +2630,8 @@
             "name": "Will Riley",
             "position": "SG",
             "rank": 4,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T21:55Z"
+            "status": "Out",
+            "injury_updated_at": "2027-01-01T21:10Z"
           },
           {
             "id": "4845374",
@@ -2680,8 +2680,8 @@
             "name": "Will Riley",
             "position": "SF",
             "rank": 3,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T21:55Z"
+            "status": "Out",
+            "injury_updated_at": "2027-01-01T21:10Z"
           },
           {
             "id": "5174563",
@@ -2746,8 +2746,8 @@
             "name": "Will Riley",
             "position": "PF",
             "rank": 2,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T21:55Z"
+            "status": "Out",
+            "injury_updated_at": "2027-01-01T21:10Z"
           },
           {
             "id": "5142718",
@@ -2820,8 +2820,8 @@
             "name": "Alex Sarr",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T21:52Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4278129",
@@ -2891,20 +2891,20 @@
           "injury_updated_at": null
         },
         {
-          "id": "5144126",
-          "name": "Will Riley",
+          "id": "5104155",
+          "name": "Bilal Coulibaly",
           "position": "PF",
-          "rank": 2,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-31T21:55Z"
+          "rank": 4,
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "5160992",
           "name": "Alex Sarr",
           "position": "C",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-31T21:52Z"
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
@@ -2918,8 +2918,8 @@
             "name": "Immanuel Quickley",
             "position": "PG",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T17:52Z"
+            "status": null,
+            "injury_updated_at": null
           },
           {
             "id": "4432241",
@@ -3142,8 +3142,8 @@
             "name": "Jakob Poeltl",
             "position": "C",
             "rank": 1,
-            "status": "Day-To-Day",
-            "injury_updated_at": "2026-12-31T21:19Z"
+            "status": "Out",
+            "injury_updated_at": "2027-01-01T22:54Z"
           },
           {
             "id": "5093267",
@@ -3185,8 +3185,8 @@
           "name": "Immanuel Quickley",
           "position": "PG",
           "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-31T17:52Z"
+          "status": null,
+          "injury_updated_at": null
         },
         {
           "id": "4684272",
@@ -3205,20 +3205,20 @@
           "injury_updated_at": null
         },
         {
-          "id": "5093267",
-          "name": "Collin Murray-Boyles",
+          "id": "5149115",
+          "name": "Allen Graves",
           "position": "PF",
-          "rank": 1,
+          "rank": 2,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "3134908",
-          "name": "Jakob Poeltl",
+          "id": "5093267",
+          "name": "Collin Murray-Boyles",
           "position": "C",
-          "rank": 1,
-          "status": "Day-To-Day",
-          "injury_updated_at": "2026-12-31T21:19Z"
+          "rank": 2,
+          "status": null,
+          "injury_updated_at": null
         }
       ],
       "status": "estimated"
