@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2027-01-02T07:06:57.045519+01:00",
+  "updated_at": "2027-01-02T13:43:04.802117+01:00",
   "teams": [
     {
       "id": "1",
@@ -79,6 +79,17 @@
       "name": "Boston Celtics",
       "players": [
         {
+          "id": "4251",
+          "name": "Paul George",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T06:01Z",
+          "injury": "Arm",
+          "side": "Left",
+          "return_date": "2027-01-02",
+          "comment": "George stated his arm feels \"fine\" after exiting Friday's 121-107 win over Utah, Bobby Krivitsky of Forbes.com reports.",
+          "details": "George had a quality showing Friday, though his night came to an early end after he suffered an arm injury late in the fourth quarter. However, it appears George avoided a serious issue, with the 36-year-old stating after the game that his arm feels \"fine.\" The Celtics play again Saturday in Portland, but he likely won't suit up for that one even if he's healthy."
+        },
+        {
           "id": "4065648",
           "name": "Jayson Tatum",
           "status": "Day-To-Day",
@@ -110,17 +121,6 @@
           "return_date": "2027-01-02",
           "comment": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
           "details": "Carter is already operating as a depth option in Boston's backcourt, meaning this absence is unlikely to affect most fantasy formats. He had previously been listed as doubtful for the matchup, and he's facing a quick turnaround ahead of Saturday's matchup in Portland."
-        },
-        {
-          "id": "4251",
-          "name": "Paul George",
-          "status": "Day-To-Day",
-          "updated_at": "2027-01-02T05:03Z",
-          "injury": "Arm",
-          "side": "Left",
-          "return_date": "2027-01-02",
-          "comment": "George (arm) did not return to Friday's 121-107 win over the Jazz. He finished with 33 points (10-16 FG, 4-9 3Pt, 9-10 FT), eight rebounds, four assists and one steal across 35 minutes.",
-          "details": "The Celtics were without Jayson Tatum (rest), so George stepped up to record his fourth game of the 2026-27 campaign with at least 30 points. However, the veteran's night came to an abrupt end after he suffered a left arm injury late in the fourth quarter and was in obvious discomfort on the way to the locker room. Boston plays again Saturday in Portland, and while the plan may already have been for George to sit out the second game of a back-to-back, the injury adds uncertainty regarding his availability beyond the meeting with the Trail Blazers."
         }
       ]
     },
