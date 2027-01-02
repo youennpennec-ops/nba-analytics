@@ -1,7 +1,7 @@
 {
   "version": "0.8.0",
   "source": "ESPN Depth Chart + Injuries",
-  "updated_at": "2027-01-02T02:33:01.536485+01:00",
+  "updated_at": "2027-01-02T07:07:04.398629+01:00",
   "teams": [
     {
       "id": "10",
@@ -20,8 +20,8 @@
             "name": "Marcus Smart",
             "position": "PG",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2027-01-02T00:10Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:24Z"
           },
           {
             "id": "4684740",
@@ -86,8 +86,8 @@
             "name": "Marcus Smart",
             "position": "SG",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2027-01-02T00:10Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:24Z"
           },
           {
             "id": "4433192",
@@ -342,8 +342,8 @@
             "name": "Jalen Pickett",
             "position": "PG",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T02:35Z"
           },
           {
             "id": "5254165",
@@ -508,8 +508,8 @@
             "name": "Baba Miller",
             "position": "PF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T18:08Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:21Z"
           },
           {
             "id": "5106258",
@@ -566,8 +566,8 @@
             "name": "Baba Miller",
             "position": "C",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T18:08Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:21Z"
           },
           {
             "id": "4432170",
@@ -593,8 +593,8 @@
           "name": "Jalen Pickett",
           "position": "PG",
           "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-02T02:35Z"
         },
         {
           "id": "3913176",
@@ -1324,8 +1324,8 @@
             "name": "Devin Carter",
             "position": "PG",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T19:15Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:25Z"
           }
         ],
         "sg": [
@@ -1382,8 +1382,8 @@
             "name": "Devin Carter",
             "position": "SG",
             "rank": 7,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T19:15Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:25Z"
           }
         ],
         "sf": [
@@ -1392,8 +1392,8 @@
             "name": "Jayson Tatum",
             "position": "SF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T19:11Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:25Z"
           },
           {
             "id": "4593841",
@@ -1416,8 +1416,8 @@
             "name": "Paul George",
             "position": "SF",
             "rank": 4,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T06:01Z"
           },
           {
             "id": "4683689",
@@ -1458,8 +1458,8 @@
             "name": "Paul George",
             "position": "PF",
             "rank": 1,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T06:01Z"
           },
           {
             "id": "4065804",
@@ -1474,8 +1474,8 @@
             "name": "Jayson Tatum",
             "position": "PF",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T19:11Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:25Z"
           },
           {
             "id": "4593841",
@@ -1548,8 +1548,8 @@
             "name": "Mitchell Robinson",
             "position": "C",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T19:13Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:25Z"
           },
           {
             "id": "4277951",
@@ -1595,20 +1595,20 @@
           "injury_updated_at": null
         },
         {
-          "id": "4593841",
-          "name": "Baylor Scheierman",
+          "id": "4065648",
+          "name": "Jayson Tatum",
           "position": "SF",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-02T05:25Z"
         },
         {
           "id": "4251",
           "name": "Paul George",
           "position": "PF",
           "rank": 1,
-          "status": null,
-          "injury_updated_at": null
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-02T06:01Z"
         },
         {
           "id": "4397424",
@@ -1646,16 +1646,16 @@
             "name": "VJ Edgecombe",
             "position": "PG",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T23:36Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:22Z"
           },
           {
             "id": "2581018",
             "name": "Kentavious Caldwell-Pope",
             "position": "PG",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T23:37Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:22Z"
           },
           {
             "id": "4873090",
@@ -1680,16 +1680,16 @@
             "name": "VJ Edgecombe",
             "position": "SG",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T23:36Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:22Z"
           },
           {
             "id": "2581018",
             "name": "Kentavious Caldwell-Pope",
             "position": "SG",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T23:37Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:22Z"
           },
           {
             "id": "4351851",
@@ -1754,8 +1754,8 @@
             "name": "Kentavious Caldwell-Pope",
             "position": "SF",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T23:37Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:22Z"
           },
           {
             "id": "1966",
@@ -1909,12 +1909,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4351851",
-          "name": "Anfernee Simons",
+          "id": "5124612",
+          "name": "VJ Edgecombe",
           "position": "SG",
-          "rank": 3,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-02T05:22Z"
         },
         {
           "id": "3917376",
@@ -1994,8 +1994,8 @@
             "name": "Stephon Castle",
             "position": "SG",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T17:23Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T02:45Z"
           },
           {
             "id": "6578",
@@ -2010,8 +2010,8 @@
             "name": "Julian Champagnie",
             "position": "SG",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T17:32Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T02:46Z"
           },
           {
             "id": "5037871",
@@ -2052,8 +2052,8 @@
             "name": "Julian Champagnie",
             "position": "SF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T17:32Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T02:46Z"
           },
           {
             "id": "5061568",
@@ -2134,8 +2134,8 @@
             "name": "Julian Champagnie",
             "position": "PF",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T17:32Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T02:46Z"
           },
           {
             "id": "3064560",
@@ -2215,20 +2215,20 @@
           "injury_updated_at": null
         },
         {
-          "id": "6578",
-          "name": "Harrison Barnes",
+          "id": "4845367",
+          "name": "Stephon Castle",
           "position": "SG",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-02T02:45Z"
         },
         {
-          "id": "5061568",
-          "name": "Carter Bryant",
+          "id": "4592479",
+          "name": "Julian Champagnie",
           "position": "SF",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-02T02:46Z"
         },
         {
           "id": "4395630",
@@ -2332,8 +2332,8 @@
             "name": "Ace Bailey",
             "position": "SG",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T00:09Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:26Z"
           },
           {
             "id": "4065663",
@@ -2366,8 +2366,8 @@
             "name": "Ace Bailey",
             "position": "SF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T00:09Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:26Z"
           },
           {
             "id": "5105839",
@@ -2448,8 +2448,8 @@
             "name": "Ace Bailey",
             "position": "PF",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T00:09Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:26Z"
           },
           {
             "id": "4684793",
@@ -2482,8 +2482,8 @@
             "name": "Jaxson Hayes",
             "position": "C",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T00:06Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:27Z"
           },
           {
             "id": "4277961",
@@ -2553,12 +2553,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4684793",
-          "name": "Kyle Filipowski",
+          "id": "4397077",
+          "name": "Jaxson Hayes",
           "position": "C",
-          "rank": 4,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 2,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-02T05:27Z"
         }
       ],
       "status": "estimated"
@@ -2630,8 +2630,8 @@
             "name": "Will Riley",
             "position": "SG",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T21:10Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T02:47Z"
           },
           {
             "id": "4845374",
@@ -2680,8 +2680,8 @@
             "name": "Will Riley",
             "position": "SF",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T21:10Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T02:47Z"
           },
           {
             "id": "5174563",
@@ -2746,8 +2746,8 @@
             "name": "Will Riley",
             "position": "PF",
             "rank": 2,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T21:10Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T02:47Z"
           },
           {
             "id": "5142718",
@@ -2891,12 +2891,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "5104155",
-          "name": "Bilal Coulibaly",
+          "id": "5144126",
+          "name": "Will Riley",
           "position": "PF",
-          "rank": 4,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 2,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-02T02:47Z"
         },
         {
           "id": "5160992",
@@ -3142,8 +3142,8 @@
             "name": "Jakob Poeltl",
             "position": "C",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T22:54Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:22Z"
           },
           {
             "id": "5093267",
@@ -3205,20 +3205,20 @@
           "injury_updated_at": null
         },
         {
-          "id": "5149115",
-          "name": "Allen Graves",
+          "id": "5093267",
+          "name": "Collin Murray-Boyles",
           "position": "PF",
-          "rank": 2,
+          "rank": 1,
           "status": null,
           "injury_updated_at": null
         },
         {
-          "id": "5093267",
-          "name": "Collin Murray-Boyles",
+          "id": "3134908",
+          "name": "Jakob Poeltl",
           "position": "C",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-02T05:22Z"
         }
       ],
       "status": "estimated"
@@ -3248,8 +3248,8 @@
             "name": "Cooper Flagg",
             "position": "PG",
             "rank": 3,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T23:59Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:23Z"
           },
           {
             "id": "5279129",
@@ -3274,8 +3274,8 @@
             "name": "Caleb Martin",
             "position": "SG",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2027-01-02T00:05Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:23Z"
           },
           {
             "id": "4432582",
@@ -3324,8 +3324,8 @@
             "name": "Cooper Flagg",
             "position": "SF",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T23:59Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:23Z"
           },
           {
             "id": "5211175",
@@ -3356,8 +3356,8 @@
             "name": "Caleb Martin",
             "position": "SF",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2027-01-02T00:05Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:23Z"
           },
           {
             "id": "4593125",
@@ -3430,16 +3430,16 @@
             "name": "Caleb Martin",
             "position": "PF",
             "rank": 4,
-            "status": "Out",
-            "injury_updated_at": "2027-01-02T00:05Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:23Z"
           },
           {
             "id": "5041939",
             "name": "Cooper Flagg",
             "position": "PF",
             "rank": 5,
-            "status": "Out",
-            "injury_updated_at": "2027-01-01T23:59Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:23Z"
           },
           {
             "id": "5106040",
@@ -3480,8 +3480,8 @@
             "name": "Daniel Gafford",
             "position": "C",
             "rank": 1,
-            "status": "Out",
-            "injury_updated_at": "2027-01-02T00:03Z"
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T05:24Z"
           },
           {
             "id": "4873153",
@@ -3535,20 +3535,20 @@
           "injury_updated_at": null
         },
         {
-          "id": "4432582",
-          "name": "Max Christie",
+          "id": "3138160",
+          "name": "Caleb Martin",
           "position": "SG",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-02T05:23Z"
         },
         {
-          "id": "5211175",
-          "name": "Zaccharie Risacher",
+          "id": "5041939",
+          "name": "Cooper Flagg",
           "position": "SF",
-          "rank": 2,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-02T05:23Z"
         },
         {
           "id": "4873153",
@@ -3559,12 +3559,12 @@
           "injury_updated_at": null
         },
         {
-          "id": "4593125",
-          "name": "Santi Aldama",
+          "id": "4278049",
+          "name": "Daniel Gafford",
           "position": "C",
-          "rank": 3,
-          "status": null,
-          "injury_updated_at": null
+          "rank": 1,
+          "status": "Day-To-Day",
+          "injury_updated_at": "2027-01-02T05:24Z"
         }
       ],
       "status": "estimated"
@@ -3794,8 +3794,8 @@
             "name": "Paul Reed",
             "position": "C",
             "rank": 2,
-            "status": null,
-            "injury_updated_at": null
+            "status": "Day-To-Day",
+            "injury_updated_at": "2027-01-02T02:16Z"
           },
           {
             "id": "4397882",

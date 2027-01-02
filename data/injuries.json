@@ -1,6 +1,6 @@
 {
   "source": "ESPN",
-  "updated_at": "2027-01-02T02:32:56.887437+01:00",
+  "updated_at": "2027-01-02T07:06:57.045519+01:00",
   "teams": [
     {
       "id": "1",
@@ -79,21 +79,21 @@
       "name": "Boston Celtics",
       "players": [
         {
-          "id": "4433188",
-          "name": "Devin Carter",
-          "status": "Out",
-          "updated_at": "2027-01-01T19:15Z",
-          "injury": "Wrist",
-          "side": "Right",
+          "id": "4065648",
+          "name": "Jayson Tatum",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:25Z",
+          "injury": "Rest",
+          "side": null,
           "return_date": "2027-01-02",
-          "comment": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
-          "details": "Carter is already operating as a depth option in Boston's backcourt, meaning this absence is unlikely to affect most fantasy formats. He had previously been listed as doubtful for the matchup, and he's facing a quick turnaround ahead of Saturday's matchup in Portland."
+          "comment": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+          "details": "With Boston holding Tatum out for rest after he had initially been listed as questionable, the Celtics will be without their top forward Friday. His absence should open up extra minutes and usage elsewhere in the rotation for the likes of Sam Hauser, Baylor Scheierman and Hugo Gonzalez."
         },
         {
           "id": "4351852",
           "name": "Mitchell Robinson",
-          "status": "Out",
-          "updated_at": "2027-01-01T19:13Z",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:25Z",
           "injury": "Rest",
           "side": null,
           "return_date": "2027-01-02",
@@ -101,15 +101,26 @@
           "details": "Robinson is moving from questionable to out, so Boston will be without one of its center options Friday. His absence should leave more frontcourt minutes available for Neemias Queta, with Luka Garza being in line to back him up."
         },
         {
-          "id": "4065648",
-          "name": "Jayson Tatum",
-          "status": "Out",
-          "updated_at": "2027-01-01T19:11Z",
-          "injury": "Rest",
-          "side": null,
+          "id": "4433188",
+          "name": "Devin Carter",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:25Z",
+          "injury": "Wrist",
+          "side": "Right",
           "return_date": "2027-01-02",
-          "comment": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
-          "details": "With Boston holding Tatum out for rest after he had initially been listed as questionable, the Celtics will be without their top forward Friday. His absence should open up extra minutes and usage elsewhere in the rotation for the likes of Sam Hauser, Baylor Scheierman and Hugo Gonzalez."
+          "comment": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
+          "details": "Carter is already operating as a depth option in Boston's backcourt, meaning this absence is unlikely to affect most fantasy formats. He had previously been listed as doubtful for the matchup, and he's facing a quick turnaround ahead of Saturday's matchup in Portland."
+        },
+        {
+          "id": "4251",
+          "name": "Paul George",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:03Z",
+          "injury": "Arm",
+          "side": "Left",
+          "return_date": "2027-01-02",
+          "comment": "George (arm) did not return to Friday's 121-107 win over the Jazz. He finished with 33 points (10-16 FG, 4-9 3Pt, 9-10 FT), eight rebounds, four assists and one steal across 35 minutes.",
+          "details": "The Celtics were without Jayson Tatum (rest), so George stepped up to record his fourth game of the 2026-27 campaign with at least 30 points. However, the veteran's night came to an abrupt end after he suffered a left arm injury late in the fourth quarter and was in obvious discomfort on the way to the locker room. Boston plays again Saturday in Portland, and while the plan may already have been for George to sit out the second game of a back-to-back, the injury adds uncertainty regarding his availability beyond the meeting with the Trail Blazers."
         }
       ]
     },
@@ -134,17 +145,6 @@
       "id": "30",
       "name": "Charlotte Hornets",
       "players": [
-        {
-          "id": "4066218",
-          "name": "Grant Williams",
-          "status": "Day-To-Day",
-          "updated_at": "2026-12-31T22:18Z",
-          "injury": "Personal",
-          "side": null,
-          "return_date": "2027-01-02",
-          "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
-          "details": "Williams will miss his first game since Nov. 23 while attending to a personal matter. The veteran forward's absence leaves additional minutes available for guys like Sion James and Tidjane Salaun, and Williams' next chance to play will come Saturday against Cleveland."
-        },
         {
           "id": "5061575",
           "name": "Kon Knueppel",
@@ -263,21 +263,10 @@
       "name": "Dallas Mavericks",
       "players": [
         {
-          "id": "3138160",
-          "name": "Caleb Martin",
-          "status": "Out",
-          "updated_at": "2027-01-02T00:05Z",
-          "injury": "Ankle",
-          "side": "Left",
-          "return_date": "2027-01-02",
-          "comment": "Martin (ankle) has been ruled out for Friday's game against Houston.",
-          "details": "Martin joins a laundry list of Mavs listed as out on the injury report Friday, including Cooper Flagg (arm), Kyrie Irving (knee), Daniel Gafford (knee) and P.J. Washington (finger). Naji Marshall, Santi Aldama and Zaccharie Risacher are all candidates to earn extra minutes as Dallas fights to extend a five-game winning streak."
-        },
-        {
           "id": "4278049",
           "name": "Daniel Gafford",
-          "status": "Out",
-          "updated_at": "2027-01-02T00:03Z",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:24Z",
           "injury": "Knee",
           "side": null,
           "return_date": "2027-01-02",
@@ -285,10 +274,21 @@
           "details": "Gafford is battling a sprained left knee, so he will miss his first game of the 2026-27 campaign Friday. With the Mavericks down several other prominent contributors, Morez Johnson and Santi Aldama should handle most of the minutes at the five. There's also a chance Moussa Cisse will receive meaningful action."
         },
         {
+          "id": "3138160",
+          "name": "Caleb Martin",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:23Z",
+          "injury": "Ankle",
+          "side": "Left",
+          "return_date": "2027-01-02",
+          "comment": "Martin (ankle) has been ruled out for Friday's game against Houston.",
+          "details": "Martin joins a laundry list of Mavs listed as out on the injury report Friday, including Cooper Flagg (arm), Kyrie Irving (knee), Daniel Gafford (knee) and P.J. Washington (finger). Naji Marshall, Santi Aldama and Zaccharie Risacher are all candidates to earn extra minutes as Dallas fights to extend a five-game winning streak."
+        },
+        {
           "id": "5041939",
           "name": "Cooper Flagg",
-          "status": "Out",
-          "updated_at": "2027-01-01T23:59Z",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:23Z",
           "injury": "Arm",
           "side": "Right",
           "return_date": "2027-01-02",
@@ -357,6 +357,17 @@
       "name": "Denver Nuggets",
       "players": [
         {
+          "id": "2991139",
+          "name": "Kris Dunn",
+          "status": "Suspension",
+          "updated_at": "2027-01-02T02:05Z",
+          "injury": "Suspension",
+          "side": null,
+          "return_date": "2027-01-03",
+          "comment": "Dunn (suspension) won't play in Saturday's game versus the Knicks.",
+          "details": "Dunn was suspended for one game for \"forcibly shoving\" Rudy Gobert during Thursday's 123-114 win over Minnesota. With Dunn, Derrick Jones (adductor) and Rui Hachimura (illness) sidelined Saturday against New York, Julian Strawther, Bryce Hopkins and Trevon Brazile are candidates for more minutes, with one of them in line to enter the starting lineup."
+        },
+        {
           "id": "3936099",
           "name": "Derrick Jones Jr.",
           "status": "Out",
@@ -395,6 +406,17 @@
       "id": "8",
       "name": "Detroit Pistons",
       "players": [
+        {
+          "id": "4278562",
+          "name": "Paul Reed",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T02:16Z",
+          "injury": "Head",
+          "side": "Not Specified",
+          "return_date": "2027-01-03",
+          "comment": "Reed will not return to Friday's game against the Magic due to a head injury, Coty M. Davis of The Detroit News reports.",
+          "details": "Reed's night is over after just six minutes of play off the bench. Jalen Duren and Tolu Smith will handle the minutes at center in the meantime."
+        },
         {
           "id": "5037878",
           "name": "Ugonna Onyenso",
@@ -446,15 +468,26 @@
       "name": "Golden State Warriors",
       "players": [
         {
-          "id": "3134903",
-          "name": "Gary Payton II",
+          "id": "4066436",
+          "name": "De'Anthony Melton",
           "status": "Out",
-          "updated_at": "2027-01-02T01:25Z",
+          "updated_at": "2027-01-02T01:31Z",
           "injury": "Knee",
           "side": "Left",
           "return_date": "2027-01-06",
-          "comment": "Payton (knee) is out for Wednesday's game against the Rockets.",
-          "details": "Left knee swelling is costing Payton Wednesday's matchup, with his next chance to suit up arriving Saturday versus the Nets. Georges Niang and Brandon Williams could be thrust into much larger roles for the undermanned Warriors on Wednesday."
+          "comment": "Melton (knee) has been ruled out for Saturday's game against Brooklyn.",
+          "details": "Melton hasn't played since Dec. 14 due to left knee injury management, and his next opportunity to do so will arrive next Wednesday against the Knicks. Brandon Williams, Will Richard and LJ Cryer are all candidates to see an uptick in minutes off the bench due to the absences of Melton and now Brandin Podziemski (oblique tear)."
+        },
+        {
+          "id": "3134903",
+          "name": "Gary Payton II",
+          "status": "Out",
+          "updated_at": "2027-01-02T01:27Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2027-01-06",
+          "comment": "Payton (knee) has been ruled out for Saturday's game against the Nets.",
+          "details": "Payton will miss his second straight outing due to left knee injury management, and his next chance to suit up will arrive next Wednesday, Jan. 6, against the Knicks. Georges Niang and Brandon Willilams are the likely candidates to earn extra minutes off the bench."
         },
         {
           "id": "3975",
@@ -479,17 +512,6 @@
           "details": "Podziemski exited Wednesday's win over Houston due to the injury, and an MRI has revealed an oblique strain for the 2023 first-round pick. He's in the midst of his best season, averaging career highs with 17.3 points, 3.8 assists and 3.0 threes in addition to 4.6 rebounds and 1.1 steals per game across 32 regular-season appearances. With Podziemski sidelined, Brandon Williams, Will Richard and Gary Payton are all candidates for increased playing time."
         },
         {
-          "id": "4066436",
-          "name": "De'Anthony Melton",
-          "status": "Out",
-          "updated_at": "2026-12-30T00:37Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2027-01-06",
-          "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
-          "details": "Melton will miss his ninth consecutive game due to left knee injury management, and his next chance to suit up will arrive Saturday versus Brooklyn. Will Richard and Brandon Williams should continue earning extra minutes, especially with Stephen Curry (knee) already ruled out."
-        },
-        {
           "id": "6430",
           "name": "Jimmy Butler III",
           "status": "Out",
@@ -509,8 +531,8 @@
         {
           "id": "2990992",
           "name": "Marcus Smart",
-          "status": "Out",
-          "updated_at": "2027-01-02T00:10Z",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:24Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2027-01-03",
@@ -576,13 +598,24 @@
         {
           "id": "5075626",
           "name": "Baba Miller",
-          "status": "Out",
-          "updated_at": "2027-01-01T18:08Z",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:21Z",
           "injury": "Foot",
           "side": null,
           "return_date": "2027-01-03",
           "comment": "Miller (foot) is out for Friday's game against Toronto.",
           "details": "Miller is missing both parts of this back-to-back set for right foot injury management. Max Strus and Kobe Sanders should both push for minutes in the 30s for the short-handed Clippers on Friday."
+        },
+        {
+          "id": "4398390",
+          "name": "Jalen Pickett",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T02:35Z",
+          "injury": "Calf",
+          "side": "Left",
+          "return_date": "2027-01-03",
+          "comment": "Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
+          "details": "With Pickett done for the night, Keaton Wagler and Cam Christie will handle the playmaking responsibilities due to the absence of Darius Garland (ankle). Pickett notched 11 points (4-6 FG, 3-4 3Pt) in 12 minutes off the bench prior to his exit."
         },
         {
           "id": "4396907",
@@ -1140,26 +1173,26 @@
       "name": "Philadelphia 76ers",
       "players": [
         {
-          "id": "2581018",
-          "name": "Kentavious Caldwell-Pope",
-          "status": "Out",
-          "updated_at": "2027-01-01T23:37Z",
-          "injury": "Toe",
-          "side": "Left",
-          "return_date": "2027-01-04",
-          "comment": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
-          "details": "Caldwell-Pope is unavailable after previously being listed as questionable due to a sprained left toe, so Philadelphia loses a rotation guard and his games-played streak comes to an end. His first absence of the year should allow the likes of Dean Wade, Anfernee Simons and Jabari Walker to occupy meaningful roles off the bench for the 76ers on Friday."
-        },
-        {
           "id": "5124612",
           "name": "VJ Edgecombe",
-          "status": "Out",
-          "updated_at": "2027-01-01T23:36Z",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:22Z",
           "injury": "Back",
           "side": "Not Specified",
           "return_date": "2027-01-04",
           "comment": "Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
           "details": "Edgecombe exited Wednesday's 123-117 loss to Phoenix after taking a hard foul and didn't return. Since then, he has been diagnosed with a lumbar spine contusion and will miss his second game of the 2026-27 campaign Friday versus Milwaukee. With Kentavious Caldwell-Pope (toe) also sidelined, it should mean more minutes for Anfernee Simons."
+        },
+        {
+          "id": "2581018",
+          "name": "Kentavious Caldwell-Pope",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:22Z",
+          "injury": "Toe",
+          "side": "Left",
+          "return_date": "2027-01-04",
+          "comment": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+          "details": "Caldwell-Pope is unavailable after previously being listed as questionable due to a sprained left toe, so Philadelphia loses a rotation guard and his games-played streak comes to an end. His first absence of the year should allow the likes of Dean Wade, Anfernee Simons and Jabari Walker to occupy meaningful roles off the bench for the 76ers on Friday."
         },
         {
           "id": "4871141",
@@ -1221,12 +1254,12 @@
           "id": "4279888",
           "name": "Ja Morant",
           "status": "Day-To-Day",
-          "updated_at": "2027-01-02T01:32Z",
+          "updated_at": "2027-01-02T01:36Z",
           "injury": "Illness",
           "side": null,
           "return_date": "2027-01-02",
-          "comment": "Morant notched 11 points (5-7 FG, 1-2 3Pt, 0-1 FT), one rebound and seven assists across 31 minutes during Tuesday's 132-118 victory over Brooklyn.",
-          "details": "Morant has attempted just 15 field goals across his last two appearances after putting up a season-high 35 points against the Wizards on Saturday. The star guard's usage remains an intriguing storyline given the number of established ball-handlers in Portland's rotation, and his season-long averages of 18.4 points and 5.8 assists across 17 appearances are relatively modest by his standards. Nevertheless, he's averaged 6.8 assists over his last five outings, maintaining a respectable fantasy floor through his playmaking."
+          "comment": "Morant (illness) is listed as questionable for Saturday's game versus Boston.",
+          "details": "Morant isn't feeling well and is now in danger of missing Saturday's meeting with the Celtics. If that's the case, Scoot Henderson would be in line for more minutes."
         },
         {
           "id": "4706557",
@@ -1320,13 +1353,24 @@
         {
           "id": "4592479",
           "name": "Julian Champagnie",
-          "status": "Out",
-          "updated_at": "2027-01-01T17:32Z",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T02:46Z",
           "injury": "Rest",
           "side": null,
           "return_date": "2027-01-03",
           "comment": "Champagnie is out for Friday's game against the Wizards due to rest.",
           "details": "Champagnie is out for the Spurs due to rest, joining Stephon Castle (rest), De'Aaron Fox (hamstring), and Keldon Johnson (hamstring) on the sidelines. With Johnson and Champagnie out, and Carter Bryant likely moving to the backcourt to fill the void left by Castle, Harrison Barnes and Tobias Harris could be in line for expanded roles against Washington."
+        },
+        {
+          "id": "4845367",
+          "name": "Stephon Castle",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T02:45Z",
+          "injury": "Rest",
+          "side": "Not Specified",
+          "return_date": "2027-01-03",
+          "comment": "Castle is out for Friday's game against the Wizards due to rest.",
+          "details": "The Spurs are monitoring Castle's workload closely, and this will be just his second absence of the season. The star guard is averaging 18.9 points, 3.5 rebounds, 8.7 assists and 1.7 steals per game over his last 10 appearances. With Castle, Julian Champagnie (rest), De'Aaron Fox (hamstring) and Keldon Johnson (hamstring) all out, Carter Bryant could be in line for a bigger role Friday."
         },
         {
           "id": "4395723",
@@ -1338,17 +1382,6 @@
           "return_date": "2027-01-06",
           "comment": "Johnson (hamstring) is out for Friday's game against the Wizards.",
           "details": "Johnson will miss a 12th straight game due to the injury, and his absence Friday isn't surprising, as the veteran forward had already missed the first leg of the back-to-back set Thursday against Charlotte. Johnson should be considered week-to-week moving forward."
-        },
-        {
-          "id": "4845367",
-          "name": "Stephon Castle",
-          "status": "Out",
-          "updated_at": "2027-01-01T17:23Z",
-          "injury": "Rest",
-          "side": "Not Specified",
-          "return_date": "2027-01-03",
-          "comment": "Castle is out for Friday's game against the Wizards due to rest.",
-          "details": "The Spurs are monitoring Castle's workload closely, and this will be just his second absence of the season. The star guard is averaging 18.9 points, 3.5 rebounds, 8.7 assists and 1.7 steals per game over his last 10 appearances. With Castle, Julian Champagnie (rest), De'Aaron Fox (hamstring) and Keldon Johnson (hamstring) all out, Carter Bryant could be in line for a bigger role Friday."
         },
         {
           "id": "5101845",
@@ -1392,8 +1425,8 @@
         {
           "id": "3134908",
           "name": "Jakob Poeltl",
-          "status": "Out",
-          "updated_at": "2027-01-01T22:54Z",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:22Z",
           "injury": "Ribs",
           "side": "Right",
           "return_date": "2027-01-03",
@@ -1440,6 +1473,28 @@
       "name": "Utah Jazz",
       "players": [
         {
+          "id": "4397077",
+          "name": "Jaxson Hayes",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:27Z",
+          "injury": "Knee",
+          "side": "Left",
+          "return_date": "2027-01-02",
+          "comment": "Hayes (knee) has been ruled out for Friday's game against the Celtics.",
+          "details": "Hayes is set to miss his second consecutive contest due to left knee tendinitis, and his next opportunity to return to the court will arrive Saturday in Oklahoma City. Jusuf Nurkic (foot) has also been ruled out for Friday, leaving Mo Bamba to soak up additional minutes off the bench."
+        },
+        {
+          "id": "4873138",
+          "name": "Ace Bailey",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T05:26Z",
+          "injury": "Hip",
+          "side": "Right",
+          "return_date": "2027-01-02",
+          "comment": "Bailey (hip) won't play in Friday's game against the Celtics.",
+          "details": "Bailey will miss his first outing of the season due to right hip soreness, though it's important to note that Friday's matchup is the first leg of a back-to-back for Utah. His next chance to play will arrive Saturday in Oklahoma City. In the meantime, Brice Sensabaugh, Svi Mykhailiuk and Josh Okogie are all candidates to earn additional minutes."
+        },
+        {
           "id": "4432811",
           "name": "Josh Green",
           "status": "Out",
@@ -1449,28 +1504,6 @@
           "return_date": "2027-01-04",
           "comment": "Green (ankle) has been ruled out for Friday's game against the Celtics.",
           "details": "Green was recently cleared to return to practice, but as expected, he'll remain sidelined due to a sprained right ankle. His next chance to play will come against the Thunder on Saturday, though he can be considered doubtful for that contest until the Jazz provide an official update on his recovery."
-        },
-        {
-          "id": "4873138",
-          "name": "Ace Bailey",
-          "status": "Out",
-          "updated_at": "2027-01-01T00:09Z",
-          "injury": "Hip",
-          "side": "Right",
-          "return_date": "2027-01-02",
-          "comment": "Bailey (hip) won't play in Friday's game against the Celtics.",
-          "details": "Bailey will miss his first outing of the season due to right hip soreness, though it's important to note that Friday's matchup is the first leg of a back-to-back for Utah. His next chance to play will arrive Saturday in Oklahoma City. In the meantime, Brice Sensabaugh, Svi Mykhailiuk and Josh Okogie are all candidates to earn additional minutes."
-        },
-        {
-          "id": "4397077",
-          "name": "Jaxson Hayes",
-          "status": "Out",
-          "updated_at": "2027-01-01T00:06Z",
-          "injury": "Knee",
-          "side": "Left",
-          "return_date": "2027-01-02",
-          "comment": "Hayes (knee) has been ruled out for Friday's game against the Celtics.",
-          "details": "Hayes is set to miss his second consecutive contest due to left knee tendinitis, and his next opportunity to return to the court will arrive Saturday in Oklahoma City. Jusuf Nurkic (foot) has also been ruled out for Friday, leaving Mo Bamba to soak up additional minutes off the bench."
         },
         {
           "id": "3102530",
@@ -1525,8 +1558,8 @@
         {
           "id": "5144126",
           "name": "Will Riley",
-          "status": "Out",
-          "updated_at": "2027-01-01T21:10Z",
+          "status": "Day-To-Day",
+          "updated_at": "2027-01-02T02:47Z",
           "injury": "Head",
           "side": null,
           "return_date": "2027-01-03",
@@ -1543,17 +1576,6 @@
           "return_date": "2027-01-05",
           "comment": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports.",
           "details": "Green was traded to Washington on Tuesday in the deal that sent Anthony Davis to Golden State. In 973 regular-season games for the Warriors, the 36-year-old averaged 8.6 points, 6.8 rebounds, 5.6 assists, 1.0 blocks and 1.3 steals over 28.5 minutes per contest. During his time with the franchise, Green helped lead the team to four championships in addition to earning four All-Star trips and a Defensive Player of the Year award in 2017. He is in the final year of his contract, so he should draw attention from at least a few clubs. However, even if he's not traded, it doesn't appear Green will suit up for Washington anytime soon."
-        },
-        {
-          "id": "4997537",
-          "name": "Tristan Vukcevic",
-          "status": "Out",
-          "updated_at": "2026-12-31T23:11Z",
-          "injury": "Hip",
-          "side": "Left",
-          "return_date": "2027-01-05",
-          "comment": "Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic.",
-          "details": "With Washington moving him off the roster as part of the Anthony Davis trade that became official Thursday, Vukcevic no longer has a path to minutes with the Wizards. He had yet to make his season debut while dealing with a hip issue, so his fantasy relevance remains on hold unless he catches on elsewhere."
         },
         {
           "id": "3102531",
